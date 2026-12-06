@@ -4504,7 +4504,9 @@
       '.xt-part-box',
       '.xt-part-badge-row',
       '.tj-handbook-card',
-      '.tj-card-header'
+      '.tj-card-header',
+      '.sp-micro-card',
+      '.sp-micro-card-header'
     ].join(', ');
 
     const targets = container.querySelectorAll(cardOrHeaderSelectors);
@@ -4530,7 +4532,7 @@
         }
 
         // 向上锁定所属板块卡片
-        const card = targetEl.closest('.exam-section-card, .logic-block-card, .xt-part-box, .stream-card, .xt-day-point-card, .tj-handbook-card, .en-essay-para, .sub-card') || targetEl;
+        const card = targetEl.closest('.exam-section-card, .logic-block-card, .xt-part-box, .stream-card, .xt-day-point-card, .tj-handbook-card, .sp-micro-card, .en-essay-para, .sub-card') || targetEl;
 
         // 获取该卡片内的第一句带时间戳的句子（跳过无时间戳的副标题或关联句）
         const timedSents = getCardTimedSentences(card);
@@ -6375,7 +6377,7 @@
     } else if (state.currentSubject === 'en' && el.paperContent.querySelector('.en-essay-para')) {
       cards = Array.from(el.paperContent.querySelectorAll('.en-essay-para'));
     } else {
-      cards = Array.from(el.paperContent.querySelectorAll('.exam-section-card, .logic-block-card, section.exam-section-card, .xt-section, .xt-day-point-card, .stream-card, .tj-handbook-card'));
+      cards = Array.from(el.paperContent.querySelectorAll('.exam-section-card, .logic-block-card, section.exam-section-card, .xt-section, .xt-day-point-card, .stream-card, .tj-handbook-card, .sp-micro-card'));
     }
     
     cards.forEach((card, idx) => {
@@ -6481,6 +6483,11 @@
         }
         const titleEl = card.querySelector('.stream-card-title, h4, h3');
         desc = titleEl ? titleEl.textContent.trim() : '';
+      } else if (card.classList.contains('sp-micro-card')) {
+        const tagEl = card.querySelector('.sp-code-tag');
+        const spTitleEl = card.querySelector('.sp-card-title');
+        badge = tagEl ? tagEl.textContent.trim() : `卡 ${idx + 1}`;
+        desc = spTitleEl ? spTitleEl.textContent.trim() : '5页底座核心微卡';
       } else if (card.classList.contains('xt-day-point-card')) {
         const tagEl = card.querySelector('.xt-point-num-tag');
         const spTitleEl = card.querySelector('.sp-card-title');
@@ -6511,7 +6518,7 @@
         secType = 'conclusion';
       }
 
-      const thesisSentEl = card.querySelector('.thesis-sent, .teacher-explain-row .recite-sent, .recite-sent[data-sent-id], .recite-sent[data-sent-idx], .recite-sent');
+      const thesisSentEl = card.querySelector('.thesis-sent, .teacher-explain-row .recite-sent, .sp-sent-span, .recite-sent[data-sent-id], .recite-sent[data-sent-idx], .recite-sent');
       const thesisText = thesisSentEl ? thesisSentEl.textContent.replace(/【[^】]+】/g, '').trim() : '';
 
       currentFrameworkSections.push({
@@ -6583,14 +6590,14 @@
 
     let hostEl = null;
     if (showFinite && el.paperContent) {
-      if (state.playMode === 'loop3' && state.currentSubject === 'pol' && (state.polSubMode === 'xutao16' || state.polSubMode === 'sprint5')) {
+      if (state.playMode === 'loop3' && state.currentSubject === 'pol' && state.polSubMode === 'xutao16') {
         hostEl = el.paperContent.querySelector('.xt-day-point-card.active-spotlight .xt-day-point-header');
         if (!hostEl && state.currentSentIndex >= 0) {
           hostEl = el.paperContent.querySelector(`.xt-day-point-card[data-sent-idx="${state.currentSentIndex}"] .xt-day-point-header`);
         }
       } else if (state.playMode === 'section' && activeSecIdx >= 0 && currentFrameworkSections[activeSecIdx]?.cardEl) {
         const cardEl = currentFrameworkSections[activeSecIdx].cardEl;
-        hostEl = cardEl.querySelector('.section-card-header, .logic-block-title, .xt-day-point-header, .tj-card-header');
+        hostEl = cardEl.querySelector('.section-card-header, .logic-block-title, .xt-day-point-header, .tj-card-header, .sp-micro-card-header');
       }
     }
 
@@ -9530,7 +9537,7 @@
   // ==========================================
   // PWA 自动热更新与版本检视服务
   // ==========================================
-  const APP_BUILD_ID = '3.5.19';
+  const APP_BUILD_ID = '3.5.20';
   let latestUpdatePayload = null;
 
   function showToast(msg, duration = 2500, actionOpt = null) {
@@ -11531,23 +11538,66 @@
       ? `<div class="sp-notes-box">${modNotes.map(n => `<div><span class="sp-note-label">${escapeHtml(n.label || '')}：</span><span>${escapeHtml(n.text || '')}</span></div>`).join('')}</div>`
       : '';
 
+    const allSentences = [];
     const cardsHtml = `
       <div class="xt-day-points-grid sp-cards-grid" id="spCardsGrid">
         ${points.map((p, idx) => {
           const isStar = String(p.priority || '').includes('★');
           const segs = Array.isArray(p.segments) ? p.segments : [];
-          const bodyHtml = segs.map(seg => `
+          const hasLeadAudio = typeof p.lead_start === 'number' && typeof p.lead_end === 'number' && p.lead_end > p.lead_start;
+          const leadId = `${p.id}_lead`;
+          if (hasLeadAudio) {
+            allSentences.push({
+              id: leadId,
+              start: p.lead_start,
+              end: p.lead_end,
+              text: `${p.code || ''} ${p.title || ''}`.trim()
+            });
+          }
+          const bodyHtml = segs.map((seg, sIdx) => {
+            const clauses = Array.isArray(seg.clauses) && seg.clauses.length > 0 ? seg.clauses : null;
+            let segInnerHtml = '';
+            if (clauses) {
+              segInnerHtml = clauses.map((cl, cIdx) => {
+                const clId = cl.id || `${p.id}_s${sIdx}_c${cIdx}`;
+                const st = typeof cl.start === 'number' ? cl.start : (typeof p.anlang_start === 'number' ? p.anlang_start : 0);
+                const ed = typeof cl.end === 'number' ? cl.end : (typeof p.anlang_end === 'number' ? p.anlang_end : st + 1);
+                allSentences.push({
+                  id: clId,
+                  start: st,
+                  end: ed,
+                  text: cl.text || ''
+                });
+                return `<span class="recite-sent sp-sent-span" data-sent-id="${escapeHtml(clId)}" data-start="${st}" data-end="${ed}">${cl.html || ''}</span>`;
+              }).join('');
+            } else {
+              const fbId = `${p.id}_s${sIdx}`;
+              const st = typeof p.anlang_start === 'number' ? p.anlang_start : 0;
+              const ed = typeof p.anlang_end === 'number' ? p.anlang_end : st + 1;
+              allSentences.push({
+                id: fbId,
+                start: st,
+                end: ed,
+                text: seg.label || ''
+              });
+              segInnerHtml = `<span class="recite-sent sp-sent-span" data-sent-id="${escapeHtml(fbId)}" data-start="${st}" data-end="${ed}">${seg.html || ''}</span>`;
+            }
+            return `
             <div class="sp-seg-row">
               <span class="sp-seg-label">${escapeHtml(seg.label || '')}</span>
-              <span class="sp-seg-text">${seg.html || ''}</span>
-            </div>`).join('');
+              <span class="sp-seg-text">${segInnerHtml}</span>
+            </div>`;
+          }).join('');
+          const titleTag = hasLeadAudio
+            ? `<span class="sp-card-title recite-sent" data-sent-id="${escapeHtml(leadId)}" data-start="${p.lead_start}" data-end="${p.lead_end}">${escapeHtml(p.title || '')}</span>`
+            : `<span class="sp-card-title">${escapeHtml(p.title || '')}</span>`;
           return `
-          <div class="xt-day-point-card sp-micro-card" data-point-id="${escapeHtml(p.id)}" data-point-idx="${idx}" data-card-code="${escapeHtml(p.code || '')}">
-            <div class="xt-day-point-header">
+          <article class="sp-micro-card" data-point-id="${escapeHtml(p.id)}" data-point-idx="${idx}" data-card-code="${escapeHtml(p.code || '')}">
+            <div class="sp-micro-card-header">
               <span class="xt-point-num-tag sp-code-tag">${escapeHtml(p.code || `#${idx + 1}`)}</span>
-              <span class="sp-card-title">${escapeHtml(p.title || '')}</span>
+              ${titleTag}
               ${p.priority ? `<span class="sp-priority-pill ${isStar ? 'is-star' : ''}">${escapeHtml(p.priority)}</span>` : ''}
-              <span class="xt-point-jump-hint">点击跳播</span>
+              <span class="xt-point-jump-hint">点击分句跳播</span>
             </div>
             ${p.triggers ? `
             <div class="sp-card-triggers">
@@ -11557,7 +11607,7 @@
             <div class="xt-point-content sp-card-body">
               ${bodyHtml}
             </div>
-          </div>`;
+          </article>`;
         }).join('')}
       </div>`;
 
@@ -11573,12 +11623,7 @@
       clearAudioSource();
     }
 
-    state.activeSentences = sanitizeSentences(points.map(p => ({
-      id: p.id,
-      start: typeof p.anlang_start === 'number' ? p.anlang_start : 0,
-      end: typeof p.anlang_end === 'number' ? p.anlang_end : 1,
-      text: `${p.code || ''} ${p.title || ''}`.trim()
-    })));
+    state.activeSentences = sanitizeSentences(allSentences);
     stampSentenceIndices();
     renderRangeLoopUI();
 
@@ -11590,40 +11635,7 @@
     }
     updatePlayBtnUI();
 
-    el.paperContent.querySelectorAll('.sp-micro-card').forEach(card => {
-      card.addEventListener('click', (e) => {
-        if (hasActiveTextSelection()) return;
-        if (e.target.closest('.card-ai-btn, .card-relay-btn, .relay-toolbar, .relay-t1-drawer, .relay-t1-chain-bar, .relay-origin-drawer')) return;
-        if (e.target.closest('.relay-sent.masked')) return;
-        if (e.target.closest('.relay-chain-bar') && !e.target.closest('.relay-narrative-hook .recite-sent')) return;
-        const pIdx = parseInt(card.dataset.pointIdx, 10);
-        if (state.rangeSelection && (state.rangeSelection.step === 'pick-start' || state.rangeSelection.step === 'pick-end')) {
-          if (!isNaN(pIdx)) handleRangeSentencePick(pIdx);
-          return;
-        }
-        if (state.clozeMode === 'keyword' && (e.target.closest('.cloze') || e.target.closest('.kw-red') || e.target.closest('.stream-kw'))) return;
-        if (state.clozeMode === 'body') {
-          const isAlreadyVisible = card.classList.contains('cloze-revealed') || card.classList.contains('active-spotlight');
-          if (!isAlreadyVisible) {
-            card.classList.add('cloze-revealed');
-            return;
-          }
-        }
-        let matched = null;
-        if (state.activeSentences && !isNaN(pIdx) && pIdx >= 0 && pIdx < state.activeSentences.length) {
-          matched = state.activeSentences[pIdx];
-        }
-        if (matched && typeof matched.start === 'number' && !isNaN(matched.start)) {
-          seekToSentence(matched.idx, matched.start);
-        } else {
-          const p = points[pIdx];
-          if (p && typeof p.anlang_start === 'number') {
-            seekToSentence(pIdx, p.anlang_start);
-          }
-        }
-      });
-    });
-
+    bindSentenceClickHandlers(el.paperContent);
     bindCardSectionClickHandlers(el.paperContent);
     attachSealButtonListeners(modItem.id);
     buildFrameworkIndex();

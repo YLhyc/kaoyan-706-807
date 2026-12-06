@@ -4540,7 +4540,7 @@ body {
   cursor: pointer;
 }
 
-#paper-content.cloze-body .recite-sent:not(.thesis-sent):not(.active-spotlight):not(.cloze-revealed),
+#paper-content.cloze-body .recite-sent:not(.thesis-sent):not(.sp-card-title):not(.active-spotlight):not(.cloze-revealed),
 #paper-content.cloze-body .tj-sent-span:not(.active-spotlight):not(.cloze-revealed),
 #paper-content.cloze-body .recite-sent-item:not(.active-spotlight):not(.cloze-revealed),
 #paper-content.cloze-body .recite-sentence:not(.active-spotlight):not(.cloze-revealed),
@@ -15105,9 +15105,66 @@ body.drawer-scroll-locked .floating-quick-stack {
   color: #f87171;
 }
 
-.sp-micro-card .xt-day-point-header {
+.sp-micro-card {
+  padding: 14px 16px;
+  background: var(--bg-card, #ffffff);
+  border: 1px solid var(--line-main, rgba(0, 0, 0, 0.08));
+  border-radius: 10px;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+}
+
+[data-theme="dark"] .sp-micro-card {
+  background: var(--bg-card, #1c1917);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.sp-micro-card:hover {
+  border-color: rgba(185, 28, 28, 0.32);
+}
+
+.sp-micro-card.active-section-card,
+.sp-micro-card.loop-sec-active {
+  border-color: var(--vermilion, #b91c1c);
+  box-shadow: 0 2px 12px rgba(185, 28, 28, 0.10);
+}
+
+[data-theme="dark"] .sp-micro-card.active-section-card,
+[data-theme="dark"] .sp-micro-card.loop-sec-active {
+  border-color: #f87171;
+  box-shadow: 0 2px 14px rgba(248, 113, 113, 0.14);
+}
+
+.sp-micro-card-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 6px;
+  cursor: pointer;
+}
+
+.sp-micro-card-header .live-repeat-badge {
+  margin-left: 0;
+}
+
+.sp-sent-span {
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 0 2px;
+  transition: background 0.14s ease, box-shadow 0.14s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .sp-sent-span:hover:not(.active-spotlight) {
+    background: rgba(185, 28, 28, 0.06);
+  }
+}
+
+.sp-card-title.recite-sent {
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 1px 4px;
 }
 
 .sp-code-tag {

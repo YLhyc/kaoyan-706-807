@@ -95,6 +95,7 @@ assert(Array.isArray(polData.sprint5pages), 'sprint5pages is not an array');
 assert.strictEqual(polData.sprint5pages.length, 5, `sprint5pages length expected 5, got ${polData.sprint5pages.length}`);
 const expectedSprintOrder = ['Sprint-Q34', 'Sprint-Q35', 'Sprint-Q36', 'Sprint-Q37', 'Sprint-Q38'];
 let totalSprintCards = 0;
+let totalSprintClauses = 0;
 polData.sprint5pages.forEach((mod, idx) => {
   assert.strictEqual(mod.module_id, expectedSprintOrder[idx], `Module order mismatch at ${idx}: ${mod.module_id}`);
   assert(mod.audio && fs.existsSync(path.join(REPO_DIR, mod.audio)), `Missing sprint audio: ${mod.audio}`);
@@ -105,15 +106,26 @@ polData.sprint5pages.forEach((mod, idx) => {
     assert(typeof p.anlang_start === 'number' && typeof p.anlang_end === 'number', `${p.code} invalid anlang ts`);
     assert(p.anlang_start >= 0 && p.anlang_end > p.anlang_start, `${p.code} bad ts span`);
     assert(p.anlang_start >= prevEnd - 0.01, `${p.code} overlaps previous card`);
+    assert(typeof p.lead_start === 'number' && typeof p.lead_end === 'number' && p.lead_end > p.lead_start, `${p.code} invalid lead ts`);
     prevEnd = p.anlang_end;
     assert(Array.isArray(p.segments) && p.segments.length > 0, `${p.code} missing segments`);
+    let prevClEnd = p.lead_start - 0.01;
     p.segments.forEach(seg => {
       assert(!seg.html.includes('{{') && !seg.html.includes('}}'), `${p.code} has unconverted {{...}} cloze`);
+      assert(Array.isArray(seg.clauses) && seg.clauses.length > 0, `${p.code} ${seg.label} missing clauses`);
+      seg.clauses.forEach(cl => {
+        totalSprintClauses++;
+        assert(typeof cl.start === 'number' && typeof cl.end === 'number' && cl.end > cl.start, `${cl.id} bad clause ts`);
+        assert(cl.start >= prevClEnd - 0.02, `${cl.id} overlaps previous clause (${cl.start} < ${prevClEnd})`);
+        assert(!cl.html.includes('{{') && !cl.html.includes('}}'), `${cl.id} has unconverted {{...}} cloze`);
+        prevClEnd = cl.end;
+      });
     });
   });
 });
 assert(totalSprintCards >= 41, `Expected >= 41 sprint5pages cards, got ${totalSprintCards}`);
-console.log(`  ✓ Checked ${polData.sprint5pages.length} modules (${totalSprintCards} cards) in sprint5pages`);
+assert(totalSprintClauses >= 188, `Expected >= 188 sprint5pages body clauses, got ${totalSprintClauses}`);
+console.log(`  ✓ Checked ${polData.sprint5pages.length} modules (${totalSprintCards} cards, ${totalSprintClauses} sentence clauses) in sprint5pages`);
 
 console.log('\n============================================================');
 console.log('🎉 ALL INTEGRITY AND REGRESSION TESTS PASSED (8/8)!');

@@ -156,10 +156,13 @@ def run():
         q34_info = page.evaluate("""() => {
             const cards = Array.from(document.querySelectorAll('.sp-micro-card'));
             const first = cards[0];
+            const sentSpans = document.querySelectorAll('.sp-micro-card .sp-sent-span').length;
             const clozes = document.querySelectorAll('.sp-micro-card .xt-keyword.cloze').length;
             const text = document.querySelector('#paper-content')?.textContent || '';
             return {
                 cardCount: cards.length,
+                sentSpans,
+                activeSentencesLen: window.state?.activeSentences?.length || 0,
                 firstCode: first?.dataset.cardCode,
                 hasIronRule: text.includes('答题三铁律'),
                 hasTriggers: Boolean(first?.querySelector('.sp-card-triggers')),
@@ -169,6 +172,7 @@ def run():
             };
         }""")
         check(q34_info["cardCount"] == 17, f"Sprint-Q34 renders 17 cards (got {q34_info['cardCount']})")
+        check(q34_info["sentSpans"] == 74 and q34_info["activeSentencesLen"] == 91, f"Sprint-Q34 has 74 clause spans & 91 total activeSentences (got {q34_info['sentSpans']} / {q34_info['activeSentencesLen']})")
         check(q34_info["hasIronRule"] and q34_info["hasTriggers"], "Iron rule banner & trigger row rendered")
         check(q34_info["clozes"] > 30, f"Cloze spans present in Q34 ({q34_info['clozes']})")
         check("龙安朗" in q34_info["voiceBadge"] and "5页底座" in q34_info["voicePill"], f"Voice badge & pill indicate 龙安朗 · 5页底座 ({q34_info['voiceBadge']!r} / {q34_info['voicePill']!r})")
@@ -188,38 +192,64 @@ def run():
             f"Cloze keyword mode masks & single-click reveals blank (ghost={cloze_res['ghost']!r})",
         )
 
-        # Test Cloze body mode (front visible, body masked until clicked) & then turn cloze off
+        # Test Cloze body mode (title & triggers crisp, individual body clauses masked until clicked)
         page.click("#btn-cloze-mode")
         body_cloze_res = page.evaluate("""() => {
             const paper = document.querySelector('#paper-content');
             const card2 = document.querySelector('.sp-micro-card[data-point-idx="1"]');
+            const titleEl = card2?.querySelector('.sp-card-title');
+            const clause1 = card2?.querySelector('.sp-sent-span');
             const hasBodyMask = paper.classList.contains('cloze-body');
-            const bodyOpacityBefore = card2 ? getComputedStyle(card2.querySelector('.sp-card-body')).color : '';
-            const triggerVisible = card2 ? getComputedStyle(card2.querySelector('.sp-card-triggers')).color : '';
-            if (card2) card2.click();
-            const revealedAfterClick = card2 ? card2.classList.contains('cloze-revealed') : false;
-            return { hasBodyMask, bodyOpacityBefore, triggerVisible, revealedAfterClick };
+            const titleFilter = titleEl ? getComputedStyle(titleEl).filter : '';
+            const clauseFilterBefore = clause1 ? getComputedStyle(clause1).filter : '';
+            if (clause1) clause1.click();
+            const revealedAfterClick = clause1 ? clause1.classList.contains('cloze-revealed') : false;
+            return { hasBodyMask, titleFilter, clauseFilterBefore, revealedAfterClick };
         }""")
         check(
-            body_cloze_res["hasBodyMask"] and body_cloze_res["revealedAfterClick"],
-            f"Cloze body mode masks card back while keeping triggers visible & reveals on click ({body_cloze_res})",
+            body_cloze_res["hasBodyMask"]
+            and body_cloze_res["titleFilter"] == "none"
+            and "blur" in body_cloze_res["clauseFilterBefore"]
+            and body_cloze_res["revealedAfterClick"],
+            f"Cloze body mode blurs individual clauses while keeping title sharp & reveals clause on click ({body_cloze_res})",
         )
 
-        # Turn cloze back off & test click-to-seek on card #5
+        # Turn cloze back off & test clause-level click-to-seek inside Q34-01 (3rd body clause) + spotlight
         page.click("#btn-cloze-mode")
-        page.locator('.sp-micro-card[data-point-idx="4"]').click()
-        page.wait_for_timeout(300)
+        page.locator('.sp-micro-card[data-point-idx="0"] .sp-sent-span').nth(2).click()
+        page.wait_for_timeout(350)
+        clause_seek = page.evaluate("""() => {
+            const cl3 = document.querySelectorAll('.sp-micro-card[data-point-idx="0"] .sp-sent-span')[2];
+            const expStart = parseFloat(cl3?.dataset.start || '0');
+            const spotEl = document.querySelector('.sp-sent-span.active-spotlight');
+            return {
+                curTime: window.audio.currentTime,
+                expStart,
+                clId: cl3?.dataset.sentId,
+                spotId: spotEl?.dataset.sentId
+            };
+        }""")
+        check(
+            clause_seek["expStart"] > 5.0
+            and abs(clause_seek["curTime"] - clause_seek["expStart"]) < 0.8
+            and clause_seek["spotId"] == clause_seek["clId"],
+            f"Click 3rd clause in Q34-01 seeks specifically to clause timestamp & spotlights it ({clause_seek})",
+        )
+
+        # Test card-level header click jump on card #5
+        page.locator('.sp-micro-card[data-point-idx="4"] .sp-micro-card-header .sp-code-tag').click()
+        page.wait_for_timeout(350)
         seek_info = page.evaluate("""() => {
             const p5 = window.KAOYAN_POL_DATA.sprint5pages[0].points[4];
             return {
                 curTime: window.audio.currentTime,
                 expectedStart: p5.anlang_start,
-                spotlightIdx: document.querySelector('.sp-micro-card.active-spotlight')?.dataset.pointIdx
+                spotSentId: document.querySelector('.recite-sent.active-spotlight')?.dataset.sentId
             };
         }""")
         check(
             abs(seek_info["curTime"] - seek_info["expectedStart"]) < 0.8,
-            f"Click Q34-05 seeks audio cleanly ({seek_info['curTime']:.2f}s vs {seek_info['expectedStart']:.2f}s)",
+            f"Click Q34-05 header seeks audio cleanly ({seek_info['curTime']:.2f}s vs {seek_info['expectedStart']:.2f}s, spot={seek_info['spotSentId']})",
         )
 
         # Open Sprint-Q35 (reserved hot slot) and Sprint-Q38
@@ -230,8 +260,11 @@ def run():
 
         page.click('#item-list .question-card-item[data-id="pol_sp_q38"]')
         page.wait_for_function("() => window.state?.activeItemId === 'pol_sp_q38' && window.audio.readyState >= 1", timeout=12000)
-        q38_cnt = page.locator(".sp-micro-card").count()
-        check(q38_cnt == 10, f"Sprint-Q38 renders 10 cards and loads sp_q38.mp3 (got {q38_cnt})")
+        q38_stats = page.evaluate("""() => ({
+            cards: document.querySelectorAll('.sp-micro-card').length,
+            clauses: document.querySelectorAll('.sp-micro-card .sp-sent-span').length
+        })""")
+        check(q38_stats["cards"] == 10 and q38_stats["clauses"] == 46, f"Sprint-Q38 renders 10 cards & 46 clause spans and loads sp_q38.mp3 ({q38_stats})")
 
         # Mobile 390x844 layout check (no horizontal overflow in submode bar)
         page.set_viewport_size({"width": 390, "height": 844})

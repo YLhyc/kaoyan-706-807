@@ -54,6 +54,7 @@
     '.stream-card',
     '.xt-day-point-card',
     '.tj-handbook-card',
+    '.sp-micro-card',
     '.en-essay-para',
     '.sub-card'
   ].join(', ');
@@ -1449,6 +1450,7 @@
       ':scope > .stream-card-label',
       ':scope > .xt-day-point-header',
       ':scope > .tj-card-header',
+      ':scope > .sp-micro-card-header',
       ':scope > .sub-card-audio-ctrl .sub-card-title-row',
       ':scope > .sub-card-title-row'
     ];
@@ -1466,7 +1468,7 @@
     const cards = paperEl.querySelectorAll(CARD_SELECTORS);
     cards.forEach((card) => {
       if (card.classList.contains('stream-card-tips')) return;
-      if (card.querySelector(':scope > .card-ai-btn, :scope > .section-card-header .card-ai-btn, :scope > .logic-block-title .card-ai-btn, :scope > .xt-part-badge-row .card-ai-btn, :scope > .stream-card-label .card-ai-btn, :scope > .xt-day-point-header .card-ai-btn, :scope > .tj-card-header .card-ai-btn, .sub-card-title-row .card-ai-btn')) {
+      if (card.querySelector(':scope > .card-ai-btn, :scope > .section-card-header .card-ai-btn, :scope > .logic-block-title .card-ai-btn, :scope > .xt-part-badge-row .card-ai-btn, :scope > .stream-card-label .card-ai-btn, :scope > .xt-day-point-header .card-ai-btn, :scope > .tj-card-header .card-ai-btn, :scope > .sp-micro-card-header .card-ai-btn, .sub-card-title-row .card-ai-btn')) {
         return;
       }
       const cleanTxt = extractCleanTextFromElement(card);

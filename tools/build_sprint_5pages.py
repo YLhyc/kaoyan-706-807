@@ -4,8 +4,9 @@
 tools/build_sprint_5pages.py
 
 将《双轨背诵接入交接包_27政治大题5页底座.md》无损解析为结构化数据源 data/sprint_5pages_source.json，
+按自然意群切分为 15~32 字句级微单元（100% 保留官方规范原句并转换 {{...}} Cloze 挖空），
 使用阿里云通义语音大模型播音腔 (qwen-audio-3.1-tts-flash + longanlang_v3.1) 逐卡缓存合成 44.1kHz/96kbps 音频，
-并安全增量合入 data/kaoyan_data_pol.js 的 window.KAOYAN_POL_DATA.sprint5pages（绝对不动 chapters47 / xutao16 / tuijie11）。
+并借助词级 SequenceMatcher 对齐每一分句的毫秒级起止时间戳，安全合入 data/kaoyan_data_pol.js。
 
 后续 12.9 追加小谭《肖四速背版》Q35-HOT-* / Q36-HOT-* 时，只需向 data/sprint_5pages_source.json 的
 Sprint-Q35 / Sprint-Q36 points 数组追加卡片（或使用 --append-md <file.md>），重新运行本脚本即可：
@@ -14,6 +15,7 @@ Sprint-Q35 / Sprint-Q36 points 数组追加卡片（或使用 --append-md <file.
 """
 
 import argparse
+import concurrent.futures
 import hashlib
 import html as html_lib
 import json
@@ -36,6 +38,9 @@ from dashscope.audio.tts_v2 import AudioFormat, ResultCallback, SpeechSynthesize
 from dashscope.audio.tts_v2.speech_synthesizer import HotFix
 
 REPO_DIR = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO_DIR / "tools"))
+from batch_synth_micro_audio import _align_batch_words_to_clauses  # noqa: E402
+
 DEFAULT_HANDOFF_MD = Path(r"D:\AAA考研\政治复习助手\outputs\知识框架\双轨背诵接入交接包_27政治大题5页底座.md")
 SOURCE_JSON = REPO_DIR / "data" / "sprint_5pages_source.json"
 POL_JS_PATH = REPO_DIR / "data" / "kaoyan_data_pol.js"
@@ -113,7 +118,7 @@ POLITICS_HOT_FIX = HotFix(pronunciation=[
 class CardCollector(ResultCallback):
     def __init__(self):
         self.audio = bytearray()
-        self.sents = []
+        self.words: list[dict] = []
         self.err = None
         self.done = threading.Event()
 
@@ -132,7 +137,14 @@ class CardCollector(ResultCallback):
             msg = json.loads(message)
             out = msg.get("payload", {}).get("output", {})
             if out.get("type") == "sentence-end":
-                self.sents.append(out.get("sentence", {}))
+                sent = out.get("sentence", {})
+                for w in (sent.get("words") or []):
+                    if w.get("begin_time") is not None and w.get("end_time") is not None:
+                        self.words.append({
+                            "text": w.get("text", ""),
+                            "begin_time": w["begin_time"],
+                            "end_time": w["end_time"],
+                        })
         except Exception:
             pass
 
@@ -173,6 +185,107 @@ def convert_cloze_to_html(raw_text: str) -> str:
     return result_html
 
 
+def _plain_char_len(s: str) -> int:
+    t = re.sub(r"\{\{|\}\}", "", s)
+    return len(re.sub(r"[\s，。！？；：、（）()“”\"\"《》]", "", t))
+
+
+def split_raw_cloze_to_clauses(raw_text: str) -> list[str]:
+    """
+    将带 {{...}} 标注的官方原句无损切分为自然呼吸分句：
+    - 绝不在 {{...}}、括号（...）或双引号“...”内部切断；
+    - 一级按 。！？； 切分；
+    - 长复合句（> 26 字）二级按 ，： 切分；仍 > 36 字的并列项按 、 切分；
+    - 严格保证 "".join(clauses) == raw_text，零字符增删。
+    """
+    n = len(raw_text)
+    in_cloze = False
+    paren_depth = 0
+    in_quote = False
+    hard_breaks = []
+    soft_breaks = []
+    enum_breaks = []
+
+    i = 0
+    while i < n:
+        if raw_text[i:i + 2] == "{{":
+            in_cloze = True
+            i += 2
+            continue
+        if raw_text[i:i + 2] == "}}":
+            in_cloze = False
+            i += 2
+            continue
+        ch = raw_text[i]
+        if not in_cloze:
+            if ch in "（(":
+                paren_depth += 1
+            elif ch in "）)" and paren_depth > 0:
+                paren_depth -= 1
+            elif ch == "“":
+                in_quote = True
+            elif ch == "”":
+                in_quote = False
+            elif paren_depth == 0 and not in_quote:
+                if ch in "。！？；":
+                    j = i + 1
+                    while j < n and raw_text[j] in "”’）)》":
+                        j += 1
+                    hard_breaks.append(j)
+                elif ch in "，：":
+                    soft_breaks.append(i + 1)
+                elif ch == "、":
+                    enum_breaks.append(i + 1)
+        i += 1
+
+    hard_bounds = [0]
+    for b in hard_breaks:
+        if b > hard_bounds[-1]:
+            hard_bounds.append(b)
+    if hard_bounds[-1] < n:
+        hard_bounds.append(n)
+
+    stage1 = []
+    for k in range(len(hard_bounds) - 1):
+        s_idx, e_idx = hard_bounds[k], hard_bounds[k + 1]
+        chunk = raw_text[s_idx:e_idx]
+        if _plain_char_len(chunk) <= 26:
+            stage1.append((s_idx, e_idx))
+            continue
+        local_softs = [b for b in soft_breaks if s_idx < b < e_idx]
+        cur = s_idx
+        for sb in local_softs:
+            left = raw_text[cur:sb]
+            right = raw_text[sb:e_idx]
+            if _plain_char_len(left) >= 10 and _plain_char_len(right) >= 7:
+                stage1.append((cur, sb))
+                cur = sb
+        if cur < e_idx:
+            stage1.append((cur, e_idx))
+
+    final_spans = []
+    for s_idx, e_idx in stage1:
+        chunk = raw_text[s_idx:e_idx]
+        if _plain_char_len(chunk) <= 36:
+            final_spans.append((s_idx, e_idx))
+            continue
+        local_enums = [b for b in enum_breaks if s_idx < b < e_idx]
+        cur = s_idx
+        for eb in local_enums:
+            left = raw_text[cur:eb]
+            right = raw_text[eb:e_idx]
+            if _plain_char_len(left) >= 12 and _plain_char_len(right) >= 10:
+                final_spans.append((cur, eb))
+                cur = eb
+        if cur < e_idx:
+            final_spans.append((cur, e_idx))
+
+    clauses = [raw_text[a:b] for a, b in final_spans if a < b]
+    if "".join(clauses) != raw_text:
+        raise ValueError(f"Clause split round-trip mismatch on: {raw_text}")
+    return clauses
+
+
 def normalize_spoken_fragment(text: str, is_title: bool = False) -> str:
     """仅用于 TTS 朗读脚本的符号规整（绝不修改界面展示文本）。"""
     t = re.sub(r"\{\{(.+?)\}\}", r"\1", text).strip()
@@ -207,7 +320,12 @@ def normalize_spoken_fragment(text: str, is_title: bool = False) -> str:
     return t
 
 
-def build_card_tts_text(card: dict) -> str:
+def build_card_tts_plan(card: dict) -> tuple[str, list[dict]]:
+    """
+    为每张卡片生成：
+    1. 完整 TTS 文本（标题引导句 + 各分段口语文本）
+    2. 按分句展开的对齐列表 [{'kind': 'lead'|'clause', 'tts_text': ...}, ...]
+    """
     code = card.get("code", "")
     num = card.get("num", 1)
     title_spoken = normalize_spoken_fragment(card.get("title", ""), is_title=True)
@@ -219,13 +337,28 @@ def build_card_tts_text(card: dict) -> str:
         lead = f"第{num}卡，{title_spoken}。"
 
     seg_lines = [lead]
-    for seg in card.get("segments", []):
-        spoken = normalize_spoken_fragment(seg.get("raw_text", ""), is_title=False)
-        if spoken:
-            if not spoken.endswith(("。", "！", "？")):
-                spoken += "。"
-            seg_lines.append(spoken)
-    return "\n".join(seg_lines)
+    clause_plan = [{"kind": "lead", "tts_text": lead}]
+
+    for s_idx, seg in enumerate(card.get("segments", [])):
+        raw_clauses = seg.get("raw_clauses") or split_raw_cloze_to_clauses(seg.get("raw_text", ""))
+        seg_spoken_parts = []
+        for c_idx, cl_raw in enumerate(raw_clauses):
+            cl_spoken = normalize_spoken_fragment(cl_raw, is_title=False)
+            seg_spoken_parts.append(cl_spoken)
+            clause_plan.append({
+                "kind": "clause",
+                "seg_idx": s_idx,
+                "clause_idx": c_idx,
+                "raw_text": cl_raw,
+                "tts_text": cl_spoken,
+            })
+        full_seg_spoken = "".join(seg_spoken_parts).strip()
+        if full_seg_spoken and not full_seg_spoken.endswith(("。", "！", "？")):
+            full_seg_spoken += "。"
+        if full_seg_spoken:
+            seg_lines.append(full_seg_spoken)
+
+    return "\n".join(seg_lines), clause_plan
 
 
 def parse_cards_from_section(section_text: str, module_id: str) -> list[dict]:
@@ -233,7 +366,6 @@ def parse_cards_from_section(section_text: str, module_id: str) -> list[dict]:
         r"^####\s+`([A-Z0-9-]+)`\s+(.+?)\s+`\[(.+?)\]`\s*$([\s\S]*?)(?=^####\s+`|^###\s+模块|\Z)",
         re.M,
     )
-    q_num = int(module_id.split("Q")[-1])
     cards = []
     for idx, m in enumerate(card_pat.finditer(section_text), 1):
         code = m.group(1).strip()
@@ -294,13 +426,11 @@ def parse_handoff_markdown(md_path: Path) -> list[dict]:
     for m in mod_pat.finditer(md):
         mod_id = m.group(1).strip()
         raw_mod_title = m.group(2).strip()
-        # 去掉末尾括号如（17 卡）/（3 卡 + 预留热点位）
         clean_title = re.sub(r"[（(][^）)]*[）)]\s*$", "", raw_mod_title).strip()
         sec_body = m.group(3)
 
         meta = MODULE_META_DEFAULTS[mod_id]
 
-        # 提取模块顶部说明（> **模块答题公式**：...）与底部预留接口（> **[预留增量接口]**：...）
         module_notes = []
         reserved_hot_note = ""
         for qm in re.finditer(r"^>\s*\*\*([^*]+)\*\*[：:]\s*(.+)$", sec_body, re.M):
@@ -369,7 +499,7 @@ def append_hot_cards_from_md(modules: list[dict], hot_md_path: Path) -> list[dic
     return modules
 
 
-def synthesize_card_to_cache(card: dict, tts_text: str, force: bool = False) -> tuple[Path, float]:
+def synthesize_card_to_cache(card: dict, tts_text: str, force: bool = False) -> tuple[Path, float, list[dict]]:
     CARD_CACHE_DIR.mkdir(parents=True, exist_ok=True)
     digest = hashlib.sha256(f"{MODEL_NAME}|{VOICE_NAME}|{tts_text}".encode("utf-8")).hexdigest()[:12]
     base = f"{card['code']}_{digest}"
@@ -378,7 +508,8 @@ def synthesize_card_to_cache(card: dict, tts_text: str, force: bool = False) -> 
 
     if not force and wav_path.exists() and meta_path.exists() and wav_path.stat().st_size > 2000:
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
-        return wav_path, float(meta["duration_sec"])
+        if isinstance(meta.get("words"), list) and len(meta["words"]) > 0:
+            return wav_path, float(meta["duration_sec"]), meta["words"]
 
     api_key = os.environ.get("DASHSCOPE_API_KEY", "").strip()
     if not api_key:
@@ -407,6 +538,8 @@ def synthesize_card_to_cache(card: dict, tts_text: str, force: bool = False) -> 
                 raise RuntimeError(f"DashScope error on {card['code']}: {cb.err}")
             if len(cb.audio) < 2000:
                 raise RuntimeError(f"Tiny audio ({len(cb.audio)} bytes) on {card['code']}")
+            if not cb.words:
+                raise RuntimeError(f"No word timestamps returned on {card['code']}")
 
             with tempfile.TemporaryDirectory(prefix="sp_card_") as tmpd:
                 tmp_mp3 = Path(tmpd) / "raw.mp3"
@@ -433,13 +566,14 @@ def synthesize_card_to_cache(card: dict, tts_text: str, force: bool = False) -> 
                         "duration_sec": round(dur_sec, 4),
                         "model": MODEL_NAME,
                         "voice": VOICE_NAME,
+                        "words": cb.words,
                     },
                     ensure_ascii=False,
                     indent=2,
                 ),
                 encoding="utf-8",
             )
-            return wav_path, dur_sec
+            return wav_path, dur_sec, cb.words
         except Exception as ex:
             last_err = ex
             time.sleep(1.0 * attempt)
@@ -447,8 +581,15 @@ def synthesize_card_to_cache(card: dict, tts_text: str, force: bool = False) -> 
     raise RuntimeError(f"Failed to synthesize {card['code']} after 3 attempts: {last_err}")
 
 
-def stitch_module_audio(mod: dict, card_wavs: list[tuple[Path, float]], out_mp3: Path) -> tuple[float, list[tuple[float, float]]]:
-    """将模块内所有卡片 WAV 无损拼接为单一 44.1kHz/96kbps MP3，返回 (总时长, [(start, end), ...])。"""
+def stitch_module_audio(
+    mod: dict,
+    card_assets: list[tuple[dict, Path, float, list[dict]]],
+    out_mp3: Path,
+) -> tuple[float, list[tuple[float, float, list[tuple[float, float]]]]]:
+    """
+    将模块内所有卡片 WAV 无损拼接为单一 44.1kHz/96kbps MP3，
+    同时基于词级时间戳精确对齐每张卡内 [lead, *body_clauses] 的绝对起止秒数。
+    """
     out_mp3.parent.mkdir(parents=True, exist_ok=True)
     lead_frames = int(round(LEAD_PAD_SEC * SAMPLE_RATE))
     gap_frames = int(round(INTER_CARD_GAP_SEC * SAMPLE_RATE))
@@ -456,20 +597,35 @@ def stitch_module_audio(mod: dict, card_wavs: list[tuple[Path, float]], out_mp3:
 
     pcm_chunks = [b"\x00\x00" * lead_frames]
     cursor_sec = lead_frames / float(SAMPLE_RATE)
-    spans = []
+    card_results = []
 
-    for idx, (wpath, _dur) in enumerate(card_wavs):
+    for idx, (card, wpath, _dur, words) in enumerate(card_assets):
         with wave.open(str(wpath), "rb") as wf:
             assert wf.getnchannels() == 1 and wf.getframerate() == SAMPLE_RATE and wf.getsampwidth() == 2
             frames = wf.getnframes()
             pcm = wf.readframes(frames)
         dur = frames / float(SAMPLE_RATE)
-        start_s = round(cursor_sec, 2)
-        end_s = round(cursor_sec + dur, 2)
-        spans.append((start_s, end_s))
+
+        plan = card["_clause_plan"]
+        local_spans = _align_batch_words_to_clauses(words, plan)
+        assert len(local_spans) == len(plan), f"{card['code']}: span count mismatch"
+
+        abs_spans = []
+        for l_st, l_en in local_spans:
+            a_st = round(cursor_sec + max(0.0, l_st), 3)
+            a_en = round(cursor_sec + min(dur, max(l_st + 0.08, l_en)), 3)
+            if abs_spans and a_st < abs_spans[-1][1] + 0.005:
+                a_st = round(abs_spans[-1][1] + 0.008, 3)
+                a_en = max(a_st + 0.08, a_en)
+            abs_spans.append((a_st, a_en))
+
+        card_start = round(abs_spans[0][0], 3)
+        card_end = round(max(abs_spans[-1][1], cursor_sec + dur), 3)
+        card_results.append((card_start, card_end, abs_spans))
+
         pcm_chunks.append(pcm)
         cursor_sec += dur
-        if idx < len(card_wavs) - 1:
+        if idx < len(card_assets) - 1:
             pcm_chunks.append(b"\x00\x00" * gap_frames)
             cursor_sec += gap_frames / float(SAMPLE_RATE)
 
@@ -504,7 +660,7 @@ def stitch_module_audio(mod: dict, card_wavs: list[tuple[Path, float]], out_mp3:
         text=True,
     )
     total_dur = float(probe_out.strip())
-    return total_dur, spans
+    return total_dur, card_results
 
 
 def load_pol_js_via_node() -> dict:
@@ -519,12 +675,13 @@ def load_pol_js_via_node() -> dict:
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Build Sprint-Q34..Q38 (5-page base) data & broadcast audio")
+    parser = argparse.ArgumentParser(description="Build Sprint-Q34..Q38 (5-page base) sentence-segmented data & broadcast audio")
     parser.add_argument("--handoff", type=Path, default=DEFAULT_HANDOFF_MD, help="Path to handoff markdown")
     parser.add_argument("--append-md", type=Path, default=None, help="Optional HOT cards markdown to append to Q35/Q36")
     parser.add_argument("--from-source", action="store_true", help="Read existing data/sprint_5pages_source.json instead of reparsing handoff md")
-    parser.add_argument("--dry-run", action="store_true", help="Parse & validate CloZe/TTS text without calling TTS API or writing data/kaoyan_data_pol.js")
+    parser.add_argument("--dry-run", action="store_true", help="Parse & validate Cloze/clause splitting without calling TTS API")
     parser.add_argument("--force-tts", action="store_true", help="Ignore card WAV cache and re-synthesize")
+    parser.add_argument("--workers", type=int, default=3, help="Parallel DashScope synthesis workers")
     args = parser.parse_args()
 
     if args.from_source and SOURCE_JSON.exists():
@@ -537,46 +694,106 @@ def main():
     if args.append_md:
         modules = append_hot_cards_from_md(modules, args.append_md)
 
-    # Enrich cloze HTML & TTS text, and validate 100% verbatim text preservation
+    total_clauses = 0
     for mod in modules:
         for idx, card in enumerate(mod["points"], 1):
             card["num"] = idx
             for seg in card["segments"]:
+                raw_clauses = split_raw_cloze_to_clauses(seg["raw_text"])
+                seg["raw_clauses"] = raw_clauses
                 seg["html"] = convert_cloze_to_html(seg["raw_text"])
-            card["tts_text"] = build_card_tts_text(card)
+                seg["clause_htmls"] = [convert_cloze_to_html(rc) for rc in raw_clauses]
+                total_clauses += len(raw_clauses)
+            tts_text, clause_plan = build_card_tts_plan(card)
+            card["tts_text"] = tts_text
+            card["_clause_plan"] = clause_plan
 
     if args.dry_run:
         for mod in modules:
-            print(f"\n=== {mod['module_id']}: {mod['title']} ({len(mod['points'])} cards) ===")
+            mod_cl = sum(len(seg["raw_clauses"]) for c in mod["points"] for seg in c["segments"])
+            print(f"\n=== {mod['module_id']}: {mod['title']} ({len(mod['points'])} cards, {mod_cl} body clauses) ===")
             for c in mod["points"]:
                 print(f"  [{c['code']}] {c['title']} | {c['priority']}")
-                print(f"    TTS: {c['tts_text'].replace(chr(10), ' / ')}")
-        print("\n[DRY RUN] All Cloze round-trip checks & TTS script generation succeeded.")
+                for seg in c["segments"]:
+                    for ci, rc in enumerate(seg["raw_clauses"], 1):
+                        print(f"    {seg['label']}-{ci}: {rc}")
+        print(f"\n[DRY RUN] Verified {total_clauses} body clauses across 41 cards with 100% verbatim round-trip.")
         return
 
-    # Persist clean source JSON (supporting future incremental appends)
+    # Save clean source JSON (omit transient _clause_plan & clause_htmls)
+    clean_source = []
+    for mod in modules:
+        m_copy = dict(mod)
+        m_copy["points"] = []
+        for c in mod["points"]:
+            c_copy = {k: v for k, v in c.items() if k != "_clause_plan"}
+            c_copy["segments"] = [
+                {"label": s["label"], "raw_text": s["raw_text"], "html": s["html"]}
+                for s in c["segments"]
+            ]
+            m_copy["points"].append(c_copy)
+        clean_source.append(m_copy)
+
     SOURCE_JSON.parent.mkdir(parents=True, exist_ok=True)
-    SOURCE_JSON.write_text(json.dumps(modules, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    SOURCE_JSON.write_text(json.dumps(clean_source, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Saved source definition -> {SOURCE_JSON}")
 
-    # Synthesize & stitch each module
+    # Synthesize cards in parallel (with cache hit when words already exist)
+    all_cards = [c for mod in modules for c in mod["points"]]
+    synth_map: dict[str, tuple[Path, float, list[dict]]] = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+        fut_to_code = {
+            pool.submit(synthesize_card_to_cache, c, c["tts_text"], args.force_tts): c["code"]
+            for c in all_cards
+        }
+        for fut in concurrent.futures.as_completed(fut_to_code):
+            code = fut_to_code[fut]
+            wpath, dur, words = fut.result()
+            synth_map[code] = (wpath, dur, words)
+            print(f"  [OK] {code} ({dur:.2f}s, {len(words)} words)", flush=True)
+
+    # Stitch each module & align every clause
     sprint_out_modules = []
     for mod in modules:
-        print(f"\n>>> Synthesizing {mod['module_id']} ({len(mod['points'])} cards) with {VOICE_NAME}...")
-        card_wavs = []
+        card_assets = []
         for c in mod["points"]:
-            wpath, dur = synthesize_card_to_cache(c, c["tts_text"], force=args.force_tts)
-            card_wavs.append((wpath, dur))
-            print(f"  [OK] {c['code']} ({dur:.2f}s)")
+            wpath, dur, words = synth_map[c["code"]]
+            card_assets.append((c, wpath, dur, words))
 
         out_mp3 = REPO_DIR / mod["audio"]
-        total_dur, spans = stitch_module_audio(mod, card_wavs, out_mp3)
-        print(f"  -> Stitched {out_mp3.name}: {total_dur:.2f}s ({len(spans)} cards)")
+        total_dur, card_results = stitch_module_audio(mod, card_assets, out_mp3)
+        print(f"  -> Stitched {out_mp3.name}: {total_dur:.2f}s ({len(card_results)} cards)", flush=True)
 
         out_points = []
-        for c, (st, en) in zip(mod["points"], spans):
-            if not (0 <= st < en <= total_dur + 0.05):
-                raise AssertionError(f"Invalid span in {c['code']}: {st}->{en} vs {total_dur}")
+        for c, (c_start, c_end, abs_spans) in zip(mod["points"], card_results):
+            lead_st, lead_en = abs_spans[0]
+            plan = c["_clause_plan"]
+            seg_clause_map: dict[int, list[dict]] = {}
+            sent_serial = 0
+            for item, (st, en) in zip(plan, abs_spans):
+                if item["kind"] != "clause":
+                    continue
+                sent_serial += 1
+                s_idx = item["seg_idx"]
+                c_idx = item["clause_idx"]
+                cl_html = c["segments"][s_idx]["clause_htmls"][c_idx]
+                cl_plain = re.sub(r"<[^>]+>", "", html_lib.unescape(cl_html))
+                seg_clause_map.setdefault(s_idx, []).append({
+                    "id": f"{c['id']}_s{sent_serial}",
+                    "html": cl_html,
+                    "text": cl_plain,
+                    "start": st,
+                    "end": en,
+                })
+
+            out_segments = []
+            for s_idx, seg in enumerate(c["segments"]):
+                out_segments.append({
+                    "label": seg["label"],
+                    "html": seg["html"],
+                    "clauses": seg_clause_map.get(s_idx, []),
+                })
+
             out_points.append({
                 "id": c["id"],
                 "code": c["code"],
@@ -584,15 +801,11 @@ def main():
                 "title": c["title"],
                 "priority": c["priority"],
                 "triggers": c["triggers"],
-                "segments": [
-                    {
-                        "label": seg["label"],
-                        "html": seg["html"],
-                    }
-                    for seg in c["segments"]
-                ],
-                "anlang_start": st,
-                "anlang_end": en,
+                "lead_start": lead_st,
+                "lead_end": lead_en,
+                "segments": out_segments,
+                "anlang_start": c_start,
+                "anlang_end": c_end,
             })
 
         sprint_out_modules.append({
@@ -629,7 +842,6 @@ def main():
     json_text = json.dumps(next_pol, ensure_ascii=False, indent=2).replace("\r\n", "\n")
     POL_JS_PATH.write_text(f"window.KAOYAN_POL_DATA = {json_text};\n", encoding="utf-8", newline="\n")
 
-    # Verify zero mutation to existing data
     verify_pol = load_pol_js_via_node()
     assert json.dumps(verify_pol["chapters47"], ensure_ascii=False) == before_47, "chapters47 mutated!"
     assert json.dumps(verify_pol["xutao16"], ensure_ascii=False) == before_xt, "xutao16 mutated!"
@@ -637,7 +849,8 @@ def main():
 
     size_mb = POL_JS_PATH.stat().st_size / (1024 * 1024)
     total_cards = sum(len(m["points"]) for m in verify_pol["sprint5pages"])
-    print(f"\n✅ Merged {len(verify_pol['sprint5pages'])} modules ({total_cards} cards) into {POL_JS_PATH} ({size_mb:.2f} MB) with ZERO changes to chapters47/xutao16/tuijie11.")
+    total_body_sents = sum(len(seg["clauses"]) for m in verify_pol["sprint5pages"] for p in m["points"] for seg in p["segments"])
+    print(f"\n✅ Merged {len(verify_pol['sprint5pages'])} modules ({total_cards} cards, {total_body_sents} sentence clauses) into {POL_JS_PATH} ({size_mb:.2f} MB) with ZERO changes to chapters47/xutao16/tuijie11.")
 
 
 if __name__ == "__main__":
