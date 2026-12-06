@@ -26,7 +26,7 @@ const sizeMB = sizeBytes / (1024 * 1024);
 console.log(`  File size: ${sizeBytes} bytes (${sizeMB.toFixed(2)} MB)`);
 
 const MIN_MB = 3.5;
-const MAX_MB = 4.2;
+const MAX_MB = 4.6;
 assert(sizeMB >= MIN_MB && sizeMB <= MAX_MB, `File size ${sizeMB.toFixed(2)} MB out of range [${MIN_MB}, ${MAX_MB}] MB!`);
 console.log(`  ✓ Size check passed (${sizeMB.toFixed(2)} MB is within [${MIN_MB}, ${MAX_MB}] MB)`);
 
@@ -90,6 +90,31 @@ polData.xutao16.forEach(day => {
 });
 console.log(`  ✓ Checked ${totalCheckedPoints} points in xutao16: all timestamps strictly valid, zero chatter`);
 
+console.log('>>> [8/8] Validating sprint5pages (冲刺大题轨 · 5页底座)...');
+assert(Array.isArray(polData.sprint5pages), 'sprint5pages is not an array');
+assert.strictEqual(polData.sprint5pages.length, 5, `sprint5pages length expected 5, got ${polData.sprint5pages.length}`);
+const expectedSprintOrder = ['Sprint-Q34', 'Sprint-Q35', 'Sprint-Q36', 'Sprint-Q37', 'Sprint-Q38'];
+let totalSprintCards = 0;
+polData.sprint5pages.forEach((mod, idx) => {
+  assert.strictEqual(mod.module_id, expectedSprintOrder[idx], `Module order mismatch at ${idx}: ${mod.module_id}`);
+  assert(mod.audio && fs.existsSync(path.join(REPO_DIR, mod.audio)), `Missing sprint audio: ${mod.audio}`);
+  assert(Array.isArray(mod.points) && mod.points.length > 0, `Empty points in ${mod.module_id}`);
+  let prevEnd = -1;
+  mod.points.forEach((p, pIdx) => {
+    totalSprintCards++;
+    assert(typeof p.anlang_start === 'number' && typeof p.anlang_end === 'number', `${p.code} invalid anlang ts`);
+    assert(p.anlang_start >= 0 && p.anlang_end > p.anlang_start, `${p.code} bad ts span`);
+    assert(p.anlang_start >= prevEnd - 0.01, `${p.code} overlaps previous card`);
+    prevEnd = p.anlang_end;
+    assert(Array.isArray(p.segments) && p.segments.length > 0, `${p.code} missing segments`);
+    p.segments.forEach(seg => {
+      assert(!seg.html.includes('{{') && !seg.html.includes('}}'), `${p.code} has unconverted {{...}} cloze`);
+    });
+  });
+});
+assert(totalSprintCards >= 41, `Expected >= 41 sprint5pages cards, got ${totalSprintCards}`);
+console.log(`  ✓ Checked ${polData.sprint5pages.length} modules (${totalSprintCards} cards) in sprint5pages`);
+
 console.log('\n============================================================');
-console.log('🎉 ALL INTEGRITY AND REGRESSION TESTS PASSED (7/7)!');
+console.log('🎉 ALL INTEGRITY AND REGRESSION TESTS PASSED (8/8)!');
 console.log('============================================================');

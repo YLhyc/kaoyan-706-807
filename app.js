@@ -26,7 +26,7 @@
   const state = {
     allData: null,
     currentSubject: '807', // '807' | '706' | 'pol' | 'en'
-    polSubMode: localStorage.getItem('kaoyan_pol_submode') || 'recite47', // 'recite47' | 'xutao16' | 'tuijie11'
+    polSubMode: localStorage.getItem('kaoyan_pol_submode') || 'recite47', // 'recite47' | 'xutao16' | 'tuijie11' | 'sprint5'
     polCategory: localStorage.getItem('kaoyan_pol_cat') || 'all', // 'all' | 'my' | 'mzt' | 'xsx' | 'sg' | 'sx'
     polXtVoice: localStorage.getItem('kaoyan_pol_xt_voice') || 'anlang', // 'anlang' | 'voice'
     polSubCardId: localStorage.getItem('kaoyan_pol_subcard_id') || null,
@@ -257,7 +257,7 @@
         if (state.polSubMode === 'xutao16') {
           return state.polXtVoice === 'anlang' ? (nextItem.anlang_audio || '') : (nextItem.voice_audio || '');
         }
-        if (state.polSubMode === 'tuijie11') {
+        if (state.polSubMode === 'tuijie11' || state.polSubMode === 'sprint5') {
           return nextItem.audio || '';
         }
         if (state.currentTrack === 1) {
@@ -1087,6 +1087,9 @@
       }
       if (state.polSubMode === 'tuijie11') {
         return `${base}_tj`;
+      }
+      if (state.polSubMode === 'sprint5') {
+        return `${base}_sp`;
       }
     }
     return base;
@@ -2376,10 +2379,11 @@
       polItems = [
         ...(window.KAOYAN_POL_DATA.chapters47 || []),
         ...(window.KAOYAN_POL_DATA.xutao16 || []),
-        ...(window.KAOYAN_POL_DATA.tuijie11 || [])
+        ...(window.KAOYAN_POL_DATA.tuijie11 || []),
+        ...(window.KAOYAN_POL_DATA.sprint5pages || [])
       ];
     }
-    const polTotal = polItems.length || 84;
+    const polTotal = polItems.length || 89;
     const mPol = polItems.length
       ? polItems.filter(x => getMasteryStatus(x.id) === 'mastered').length
       : Object.keys(state.masteryState).filter(k => (k.startsWith('ch_') || k.startsWith('pol_')) && state.masteryState[k] === 'mastered').length;
@@ -2485,6 +2489,9 @@
       } else if (mode === 'tuijie11') {
         headerText = '腿姐 · 11天冲刺带背原声';
         pillText = '腿姐 · 冲刺';
+      } else if (mode === 'sprint5') {
+        headerText = '龙安朗 · 冲刺大题轨 · 5页底座';
+        pillText = '龙安朗 · 5页底座';
       } else {
         headerText = isT1 ? '龙安朗 · 整章原书清爽通读' : '龙安朗 · 名师微考点精析';
         pillText = isT1 ? '整章背诵' : '微考点精析';
@@ -2740,10 +2747,17 @@
       if (state.currentSubject === 'pol') {
         const isRecite47 = state.polSubMode === 'recite47';
         const isXt = state.polSubMode === 'xutao16';
+        const isSp5 = state.polSubMode === 'sprint5';
         const subCount = (item.track2 && item.track2.subCards) ? item.track2.subCards.length : 0;
-        const tagText = isRecite47 ? (item.importance || '必背') : (isXt ? '26天带背' : '冲刺背诵');
-        const scoreText = isRecite47 ? (item.chapterNum || `第${idx+1}章`) : `Day ${item.day}`;
-        const descText = isRecite47 ? `${item.categoryName || '考研政治'} · ${subCount}微考点` : (isXt ? `${item.points ? item.points.length : 0}个核心题眼` : '考前冲刺必背');
+        const tagText = isRecite47 ? (item.importance || '必背') : (isXt ? '26天带背' : (isSp5 ? '5页底座' : '冲刺背诵'));
+        const scoreText = isRecite47 ? (item.chapterNum || `第${idx+1}章`) : (isSp5 ? (item.module_id || `Sprint-Q${item.question_num}`) : `Day ${item.day}`);
+        const descText = isRecite47
+          ? `${item.categoryName || '考研政治'} · ${subCount}微考点`
+          : (isXt
+            ? `${item.points ? item.points.length : 0}个核心题眼`
+            : (isSp5
+              ? `${item.points ? item.points.length : 0}张微卡 · ${item.cadence || '考前轮刷'}`
+              : '考前冲刺必背'));
 
         card.innerHTML = `
           <div class="card-top-meta">
@@ -3101,7 +3115,8 @@
       ...(state.allData?.items_en || []),
       ...(window.KAOYAN_POL_DATA?.chapters47 || []),
       ...(window.KAOYAN_POL_DATA?.xutao16 || []),
-      ...(window.KAOYAN_POL_DATA?.tuijie11 || [])
+      ...(window.KAOYAN_POL_DATA?.tuijie11 || []),
+      ...(window.KAOYAN_POL_DATA?.sprint5pages || [])
     ];
     const hit = collections.find(it => it && it.id === itemId);
     return hit ? (hit.title || '') : '';
@@ -3802,7 +3817,8 @@
       polItems = [
         ...(window.KAOYAN_POL_DATA.chapters47 || []),
         ...(window.KAOYAN_POL_DATA.xutao16 || []),
-        ...(window.KAOYAN_POL_DATA.tuijie11 || [])
+        ...(window.KAOYAN_POL_DATA.tuijie11 || []),
+        ...(window.KAOYAN_POL_DATA.sprint5pages || [])
       ];
     }
     const allItems = [...items807, ...items706, ...itemsEn, ...polItems];
@@ -3881,6 +3897,7 @@
       });
       (window.KAOYAN_POL_DATA.xutao16 || []).forEach(x => t0Items.push(x));
       (window.KAOYAN_POL_DATA.tuijie11 || []).forEach(x => t0Items.push(x));
+      (window.KAOYAN_POL_DATA.sprint5pages || []).forEach(x => t0Items.push(x));
     }
 
     const t0Mastered = t0Items.filter(x => getMasteryStatus(x.id) === 'mastered').length;
@@ -3903,7 +3920,8 @@
       ...(window.KAOYAN_POL_DATA ? [
         ...(window.KAOYAN_POL_DATA.chapters47 || []).map(it => ({ ...it, subj: 'pol', polMode: 'recite47', subjLabel: '政治' })),
         ...(window.KAOYAN_POL_DATA.xutao16 || []).map(it => ({ ...it, subj: 'pol', polMode: 'xutao16', subjLabel: '政治' })),
-        ...(window.KAOYAN_POL_DATA.tuijie11 || []).map(it => ({ ...it, subj: 'pol', polMode: 'tuijie11', subjLabel: '政治' }))
+        ...(window.KAOYAN_POL_DATA.tuijie11 || []).map(it => ({ ...it, subj: 'pol', polMode: 'tuijie11', subjLabel: '政治' })),
+        ...(window.KAOYAN_POL_DATA.sprint5pages || []).map(it => ({ ...it, subj: 'pol', polMode: 'sprint5', subjLabel: '政治' }))
       ] : [])
     ];
     let totalListenPasses = 0;
@@ -4007,7 +4025,8 @@
       polItems = [
         ...(window.KAOYAN_POL_DATA.chapters47 || []).map(it => ({ ...it, subj: 'pol', polMode: 'recite47' })),
         ...(window.KAOYAN_POL_DATA.xutao16 || []).map(it => ({ ...it, subj: 'pol', polMode: 'xutao16' })),
-        ...(window.KAOYAN_POL_DATA.tuijie11 || []).map(it => ({ ...it, subj: 'pol', polMode: 'tuijie11' }))
+        ...(window.KAOYAN_POL_DATA.tuijie11 || []).map(it => ({ ...it, subj: 'pol', polMode: 'tuijie11' })),
+        ...(window.KAOYAN_POL_DATA.sprint5pages || []).map(it => ({ ...it, subj: 'pol', polMode: 'sprint5' }))
       ];
     }
     const allItems = [
@@ -4064,7 +4083,7 @@
       }
       selectItem(picked.id, true);
     }
-    showToast(`已为你抽查【${picked.level || picked.importance || (picked.polMode === 'xutao16' ? '徐涛26天' : '腿姐11天') || '必背'}】${picked.title}，立即开始磨耳背诵！`, 3000);
+    showToast(`已为你抽查【${picked.level || picked.importance || (picked.polMode === 'xutao16' ? '徐涛26天' : (picked.polMode === 'sprint5' ? '5页底座' : '腿姐11天')) || '必背'}】${picked.title}，立即开始磨耳背诵！`, 3000);
   }
 
   // 权威时间戳净化引擎：严格确保递增、数值合法、0-based连续idx，且每句 end 决不越过下句 start
@@ -5953,7 +5972,7 @@
     const t = Math.max(0, currentTime + effectiveOffset);
 
     const firstStart = typeof sents[0].start === 'number' ? sents[0].start : parseFloat(sents[0].start || 0);
-    const isXutaoBounded = state.currentSubject === 'pol' && state.polSubMode === 'xutao16';
+    const isXutaoBounded = state.currentSubject === 'pol' && (state.polSubMode === 'xutao16' || state.polSubMode === 'sprint5');
     if (t < firstStart) {
       if (isXutaoBounded && firstStart > 1.5 && t < firstStart - 0.1) return -1;
       return 0;
@@ -6229,6 +6248,9 @@
       } else if (state.polSubMode === 'tuijie11') {
         showToast('当前为腿姐冲刺讲义伴读模式', 2000);
         return;
+      } else if (state.polSubMode === 'sprint5') {
+        showToast('当前为冲刺大题轨 · 5页底座播音带背模式', 2000);
+        return;
       }
     }
     const nextTrack = (targetTrack === 1 || targetTrack === 2)
@@ -6263,7 +6285,7 @@
     const b2 = document.getElementById('btnFloatTrack2');
     if (!seg || !b1 || !b2) return;
 
-    if (state.currentSubject === 'pol' && state.polSubMode === 'tuijie11') {
+    if (state.currentSubject === 'pol' && (state.polSubMode === 'tuijie11' || state.polSubMode === 'sprint5')) {
       seg.style.display = 'none';
       return;
     }
@@ -6461,8 +6483,9 @@
         desc = titleEl ? titleEl.textContent.trim() : '';
       } else if (card.classList.contains('xt-day-point-card')) {
         const tagEl = card.querySelector('.xt-point-num-tag');
+        const spTitleEl = card.querySelector('.sp-card-title');
         badge = tagEl ? tagEl.textContent.trim() : `考点 ${idx + 1}`;
-        desc = '选择题核心题眼';
+        desc = spTitleEl ? spTitleEl.textContent.trim() : '选择题核心题眼';
       } else if (card.classList.contains('xt-section') || card.classList.contains('tj-handbook-card')) {
         const titleEl = card.querySelector('.tj-card-title, h3');
         const tagEl = card.querySelector('.tj-card-tag');
@@ -6560,7 +6583,7 @@
 
     let hostEl = null;
     if (showFinite && el.paperContent) {
-      if (state.playMode === 'loop3' && state.currentSubject === 'pol' && state.polSubMode === 'xutao16') {
+      if (state.playMode === 'loop3' && state.currentSubject === 'pol' && (state.polSubMode === 'xutao16' || state.polSubMode === 'sprint5')) {
         hostEl = el.paperContent.querySelector('.xt-day-point-card.active-spotlight .xt-day-point-header');
         if (!hostEl && state.currentSentIndex >= 0) {
           hostEl = el.paperContent.querySelector(`.xt-day-point-card[data-sent-idx="${state.currentSentIndex}"] .xt-day-point-header`);
@@ -6620,6 +6643,8 @@
           trackLabel = isT1 ? '轨一 · 原书背诵版' : '轨二 · 微考点伴读';
         } else if (state.polSubMode === 'xutao16') {
           trackLabel = state.polXtVoice === 'anlang' ? '龙安朗 · AI干货' : '徐涛 · 原声带背';
+        } else if (state.polSubMode === 'sprint5') {
+          trackLabel = '龙安朗 · 5页底座';
         } else {
           trackLabel = '腿姐 · 冲刺讲义';
         }
@@ -6751,6 +6776,7 @@
     if (state.currentSubject === 'pol') {
       if (state.polSubMode === 'recite47') trackLabel = isT1 ? '轨一·原书背诵' : '轨二·微考点伴读';
       else if (state.polSubMode === 'xutao16') trackLabel = state.polXtVoice === 'anlang' ? '龙安朗·AI干货' : '徐涛·原声带背';
+      else if (state.polSubMode === 'sprint5') trackLabel = '龙安朗·5页底座';
       else trackLabel = '腿姐·冲刺讲义';
     } else if (state.currentSubject === 'en') {
       trackLabel = isT1 ? '轨一·磨耳版' : '轨二·拓展版';
@@ -6953,6 +6979,8 @@
           el.drawerTrackBadge.textContent = isT1 ? '47章 · 原书背诵版' : '47章 · 微考点伴读';
         } else if (state.polSubMode === 'xutao16') {
           el.drawerTrackBadge.textContent = state.polXtVoice === 'anlang' ? '徐涛26天 · AI干货' : '徐涛26天 · 原声带背';
+        } else if (state.polSubMode === 'sprint5') {
+          el.drawerTrackBadge.textContent = '冲刺大题轨 · 5页底座';
         } else {
           el.drawerTrackBadge.textContent = '腿姐11天 · 冲刺讲义';
         }
@@ -9502,7 +9530,7 @@
   // ==========================================
   // PWA 自动热更新与版本检视服务
   // ==========================================
-  const APP_BUILD_ID = '3.5.18';
+  const APP_BUILD_ID = '3.5.19';
   let latestUpdatePayload = null;
 
   function showToast(msg, duration = 2500, actionOpt = null) {
@@ -10145,7 +10173,8 @@
     const ch47 = pol?.chapters47 || [];
     const xt16 = pol?.xutao16 || [];
     const tj11 = pol?.tuijie11 || [];
-    const sig = `${i807.length}:${i706.length}:${iEn.length}:${ch47.length}:${xt16.length}:${tj11.length}`;
+    const sp5 = pol?.sprint5pages || [];
+    const sig = `${i807.length}:${i706.length}:${iEn.length}:${ch47.length}:${xt16.length}:${tj11.length}:${sp5.length}:${sp5.reduce((n, m) => n + (m.points?.length || 0), 0)}`;
     if (kbSearchIndexCache && kbSearchIndexSignature === sig) {
       return kbSearchIndexCache;
     }
@@ -10235,6 +10264,29 @@
       const bodyText = bodyParts.filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
       index.push({
         id: String(tj.id),
+        title,
+        subject: 'pol',
+        category,
+        titleLower: title.toLowerCase(),
+        metaLower: metaText.toLowerCase(),
+        bodyText,
+        bodyLower: bodyText.toLowerCase()
+      });
+    });
+
+    sp5.forEach(sp => {
+      if (!sp || !sp.id) return;
+      const title = String(sp.title || sp.id);
+      const category = '冲刺大题轨 · 5页底座';
+      const pts = Array.isArray(sp.points) ? sp.points : [];
+      const notesText = (sp.module_notes || []).map(n => `${n.label || ''} ${n.text || ''}`).join(' ');
+      const metaText = [title, sp.module_id, sp.subject, sp.cadence, category, sp.iron_rule, notesText].filter(Boolean).join(' ');
+      const bodyText = pts.map(p => {
+        const segText = (p.segments || []).map(s => `${s.label || ''} ${stripHtmlToPlainText(s.html)}`).join(' ');
+        return `${p.code || ''} ${p.title || ''} ${p.priority || ''} ${p.triggers || ''} ${segText}`;
+      }).join(' ').replace(/\s+/g, ' ').trim();
+      index.push({
+        id: String(sp.id),
         title,
         subject: 'pol',
         category,
@@ -10344,6 +10396,7 @@
     pushList(pol?.chapters47, 'pol', '47题背诵');
     pushList(pol?.xutao16, 'pol', '徐涛26天');
     pushList(pol?.tuijie11, 'pol', '腿姐11页');
+    pushList(pol?.sprint5pages, 'pol', '冲刺大题轨 · 5页底座');
     return res;
   }
 
@@ -10407,6 +10460,8 @@
       if (hitXt) return { subject: 'pol', polSubMode: 'xutao16', item: hitXt };
       const hitTj = (pol.tuijie11 || []).find(x => x && String(x.id) === id);
       if (hitTj) return { subject: 'pol', polSubMode: 'tuijie11', item: hitTj };
+      const hitSp = (pol.sprint5pages || []).find(x => x && String(x.id) === id);
+      if (hitSp) return { subject: 'pol', polSubMode: 'sprint5', item: hitSp };
     }
     return null;
   }
@@ -10765,6 +10820,26 @@
         );
       }
       return list;
+    } else if (mode === 'sprint5') {
+      let list = state.polData.sprint5pages || [];
+      if (state.masteryFilter !== 'all') {
+        list = list.filter(sp => getMasteryStatus(sp.id) === state.masteryFilter);
+      }
+      if (state.searchQuery) {
+        const q = state.searchQuery.toLowerCase();
+        list = list.filter(sp =>
+          (sp.title && sp.title.toLowerCase().includes(q)) ||
+          (sp.module_id && sp.module_id.toLowerCase().includes(q)) ||
+          (sp.subject && sp.subject.toLowerCase().includes(q)) ||
+          (sp.points && sp.points.some(p =>
+            (p.code && p.code.toLowerCase().includes(q)) ||
+            (p.title && p.title.toLowerCase().includes(q)) ||
+            (p.triggers && p.triggers.toLowerCase().includes(q)) ||
+            (p.segments && p.segments.some(seg => seg.html && seg.html.toLowerCase().includes(q)))
+          ))
+        );
+      }
+      return list;
     }
     return [];
   }
@@ -10797,6 +10872,11 @@
       el.stageScore.textContent = `Day ${item.day}`;
       el.stageTier.textContent = '题眼';
       el.stageTier.className = 'tier-badge tier-T1';
+    } else if (state.polSubMode === 'sprint5') {
+      el.stageTopic.textContent = '冲刺大题轨 · 5页底座';
+      el.stageScore.textContent = item.module_id || `Sprint-Q${item.question_num}`;
+      el.stageTier.textContent = `${(item.points || []).length}卡`;
+      el.stageTier.className = 'tier-badge tier-T0';
     } else {
       el.stageTopic.textContent = '腿姐11天冲刺带背';
       el.stageScore.textContent = `Day ${item.day}`;
@@ -10852,6 +10932,10 @@
       if (el.trackTabs) el.trackTabs.style.display = '';
       if (tabBtnsRow) tabBtnsRow.style.display = 'none';
       renderPolTuijie11(state.activeItem, autoPlay, restoreTime);
+    } else if (mode === 'sprint5') {
+      if (el.trackTabs) el.trackTabs.style.display = '';
+      if (tabBtnsRow) tabBtnsRow.style.display = 'none';
+      renderPolSprint5Pages(state.activeItem, autoPlay, restoreTime);
     }
   }
 
@@ -11408,6 +11492,143 @@
     attachSealButtonListeners(dayItem.id);
     buildFrameworkIndex();
     enhanceClozeKeywords();
+    notifyPaperRendered();
+  }
+
+  function renderPolSprint5Pages(modItem, autoPlay = false, restoreTime = false) {
+    resetAudioTrackPlayback(autoPlay);
+    resetAudioProgressUI();
+    if (!el.paperContent || !modItem) return;
+    el.paperContent.classList.add('pol-scope');
+    applyClozeClassToPaper();
+
+    const points = Array.isArray(modItem.points) ? modItem.points : [];
+    const isMastered = getMasteryStatus(modItem.id) === 'mastered';
+    const topBarHtml = `
+      <div class="sp-top-header">
+        <div>
+          <div class="sp-track-title">
+            <svg class="pol-btn-svg" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            <span>冲刺大题轨 · 5页底座（${escapeHtml(modItem.module_id || '')} · ${points.length} 张微卡）</span>
+          </div>
+          <div class="sp-track-meta">${escapeHtml(modItem.cadence || modItem.subtitle || '')} · 龙安朗播音</div>
+        </div>
+        <button type="button" class="seal-btn ${isMastered ? 'sealed' : ''}" id="sealBtn_${modItem.id}">
+          <span class="seal-mark">研毕</span>
+          <span>${isMastered ? '已完成带背' : '打卡研毕'}</span>
+        </button>
+      </div>`;
+
+    const ironRuleText = modItem.iron_rule || '答题三铁律：①首句带题干限定词 ②并列词按分均分段落 ③每段规范语料揉进材料词';
+    const ironRuleHtml = `
+      <div class="sp-iron-banner">
+        <svg class="sp-iron-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        <span>${escapeHtml(ironRuleText)}</span>
+      </div>`;
+
+    const modNotes = Array.isArray(modItem.module_notes) ? modItem.module_notes : [];
+    const notesHtml = modNotes.length > 0
+      ? `<div class="sp-notes-box">${modNotes.map(n => `<div><span class="sp-note-label">${escapeHtml(n.label || '')}：</span><span>${escapeHtml(n.text || '')}</span></div>`).join('')}</div>`
+      : '';
+
+    const cardsHtml = `
+      <div class="xt-day-points-grid sp-cards-grid" id="spCardsGrid">
+        ${points.map((p, idx) => {
+          const isStar = String(p.priority || '').includes('★');
+          const segs = Array.isArray(p.segments) ? p.segments : [];
+          const bodyHtml = segs.map(seg => `
+            <div class="sp-seg-row">
+              <span class="sp-seg-label">${escapeHtml(seg.label || '')}</span>
+              <span class="sp-seg-text">${seg.html || ''}</span>
+            </div>`).join('');
+          return `
+          <div class="xt-day-point-card sp-micro-card" data-point-id="${escapeHtml(p.id)}" data-point-idx="${idx}" data-card-code="${escapeHtml(p.code || '')}">
+            <div class="xt-day-point-header">
+              <span class="xt-point-num-tag sp-code-tag">${escapeHtml(p.code || `#${idx + 1}`)}</span>
+              <span class="sp-card-title">${escapeHtml(p.title || '')}</span>
+              ${p.priority ? `<span class="sp-priority-pill ${isStar ? 'is-star' : ''}">${escapeHtml(p.priority)}</span>` : ''}
+              <span class="xt-point-jump-hint">点击跳播</span>
+            </div>
+            ${p.triggers ? `
+            <div class="sp-card-triggers">
+              <span class="sp-trigger-label">审题触发</span>
+              <span class="sp-trigger-text">${escapeHtml(p.triggers)}</span>
+            </div>` : ''}
+            <div class="xt-point-content sp-card-body">
+              ${bodyHtml}
+            </div>
+          </div>`;
+        }).join('')}
+      </div>`;
+
+    const reservedHtml = modItem.reserved_hot_note
+      ? `<div class="sp-reserved-hot-box"><span class="sp-reserved-hot-badge">预留增量位</span><span>${escapeHtml(modItem.reserved_hot_note)}</span></div>`
+      : '';
+
+    el.paperContent.innerHTML = `${topBarHtml}${ironRuleHtml}${notesHtml}${cardsHtml}${reservedHtml}`;
+
+    if (modItem.audio) {
+      assignAudioSource(modItem.audio, autoPlay);
+    } else {
+      clearAudioSource();
+    }
+
+    state.activeSentences = sanitizeSentences(points.map(p => ({
+      id: p.id,
+      start: typeof p.anlang_start === 'number' ? p.anlang_start : 0,
+      end: typeof p.anlang_end === 'number' ? p.anlang_end : 1,
+      text: `${p.code || ''} ${p.title || ''}`.trim()
+    })));
+    stampSentenceIndices();
+    renderRangeLoopUI();
+
+    if (modItem.audio) {
+      tryRestoreAudioTime(restoreTime, getPlaybackTimeKey());
+      if (autoPlay) {
+        playAudioWithStateSync('Sprint5 autoplay', true);
+      }
+    }
+    updatePlayBtnUI();
+
+    el.paperContent.querySelectorAll('.sp-micro-card').forEach(card => {
+      card.addEventListener('click', (e) => {
+        if (hasActiveTextSelection()) return;
+        if (e.target.closest('.card-ai-btn, .card-relay-btn, .relay-toolbar, .relay-t1-drawer, .relay-t1-chain-bar, .relay-origin-drawer')) return;
+        if (e.target.closest('.relay-sent.masked')) return;
+        if (e.target.closest('.relay-chain-bar') && !e.target.closest('.relay-narrative-hook .recite-sent')) return;
+        const pIdx = parseInt(card.dataset.pointIdx, 10);
+        if (state.rangeSelection && (state.rangeSelection.step === 'pick-start' || state.rangeSelection.step === 'pick-end')) {
+          if (!isNaN(pIdx)) handleRangeSentencePick(pIdx);
+          return;
+        }
+        if (state.clozeMode === 'keyword' && (e.target.closest('.cloze') || e.target.closest('.kw-red') || e.target.closest('.stream-kw'))) return;
+        if (state.clozeMode === 'body') {
+          const isAlreadyVisible = card.classList.contains('cloze-revealed') || card.classList.contains('active-spotlight');
+          if (!isAlreadyVisible) {
+            card.classList.add('cloze-revealed');
+            return;
+          }
+        }
+        let matched = null;
+        if (state.activeSentences && !isNaN(pIdx) && pIdx >= 0 && pIdx < state.activeSentences.length) {
+          matched = state.activeSentences[pIdx];
+        }
+        if (matched && typeof matched.start === 'number' && !isNaN(matched.start)) {
+          seekToSentence(matched.idx, matched.start);
+        } else {
+          const p = points[pIdx];
+          if (p && typeof p.anlang_start === 'number') {
+            seekToSentence(pIdx, p.anlang_start);
+          }
+        }
+      });
+    });
+
+    bindCardSectionClickHandlers(el.paperContent);
+    attachSealButtonListeners(modItem.id);
+    buildFrameworkIndex();
+    enhanceClozeKeywords();
+    syncVoiceBadges();
     notifyPaperRendered();
   }
 

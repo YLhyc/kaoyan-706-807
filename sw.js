@@ -1,14 +1,14 @@
 // 考研背诵手卷 · 离线 PWA Service Worker (v3.5.12)
-const CACHE_NAME = 'kaoyan-all-in-one-v3.5.18';
+const CACHE_NAME = 'kaoyan-all-in-one-v3.5.19';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
-  './app.css?v=3.5.18',
-  './app.js?v=3.5.18',
-  './listen_tracking.js?v=3.5.18',
-  './ai_sync.js?v=3.5.18',
-  './data/kaoyan_data.js?v=3.5.18',
-  './data/kaoyan_data_pol.js?v=3.5.18',
+  './app.css?v=3.5.19',
+  './app.js?v=3.5.19',
+  './listen_tracking.js?v=3.5.19',
+  './ai_sync.js?v=3.5.19',
+  './data/kaoyan_data.js?v=3.5.19',
+  './data/kaoyan_data_pol.js?v=3.5.19',
   './version.json',
   './manifest.json',
   './favicon.svg',
@@ -73,7 +73,8 @@ self.addEventListener('fetch', (event) => {
                   url.pathname.endsWith('.m4a') || 
                   url.pathname.includes('/audio_cards/') || 
                   url.pathname.includes('/audio_xutao/') || 
-                  url.pathname.includes('/audio_tuijie/');
+                  url.pathname.includes('/audio_tuijie/') ||
+                  url.pathname.includes('/audio_sprint/');
   const isRange = event.request.headers.has('range');
   if (isMedia || isRange) {
     return; // 直接由浏览器原生网络引擎处理，绝不拦截与缓存
