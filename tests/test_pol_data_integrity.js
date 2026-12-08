@@ -103,6 +103,8 @@ polData.sprint5pages.forEach((mod, idx) => {
   let prevEnd = -1;
   mod.points.forEach((p, pIdx) => {
     totalSprintCards++;
+    assert(!/[（(][上下][）)]/.test(p.title || ''), `${p.code} still split into (上)/(下): ${p.title}`);
+    assert(!/^Q\d+-S\d+-\d+[AB]$/.test(p.code || ''), `${p.code} still split A/B card code`);
     assert(typeof p.anlang_start === 'number' && typeof p.anlang_end === 'number', `${p.code} invalid anlang ts`);
     assert(p.anlang_start >= 0 && p.anlang_end > p.anlang_start, `${p.code} bad ts span`);
     assert(p.anlang_start >= prevEnd - 0.01, `${p.code} overlaps previous card`);

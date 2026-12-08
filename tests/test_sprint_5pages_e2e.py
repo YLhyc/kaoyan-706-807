@@ -143,8 +143,8 @@ def run():
         )
         check(
             data_check["spIds"] == ["Sprint-Q34", "Sprint-Q35", "Sprint-Q36", "Sprint-Q37", "Sprint-Q38"]
-            and data_check["spPts"] == 41,
-            f"sprint5pages has 5 modules in Q34..Q38 order & 41 cards ({data_check['spIds']} / {data_check['spPts']})",
+            and data_check["spPts"] == 45,
+            f"sprint5pages has 5 modules in Q34..Q38 order & 45 cards ({data_check['spIds']} / {data_check['spPts']})",
         )
         check(
             data_check["sidebarIds"] == ["pol_sp_q34", "pol_sp_q35", "pol_sp_q36", "pol_sp_q37", "pol_sp_q38"],
@@ -171,8 +171,8 @@ def run():
                 voicePill: document.querySelector('#trackVoicePill')?.textContent || ''
             };
         }""")
-        check(q34_info["cardCount"] == 17 and q34_info["firstCode"] == "Q34-S1-1A", f"Sprint-Q34 renders 17 cards starting with Q34-S1-1A (got {q34_info['cardCount']} / {q34_info['firstCode']})")
-        check(q34_info["sentSpans"] == 74 and q34_info["activeSentencesLen"] == 91, f"Sprint-Q34 has 74 clause spans & 91 total activeSentences (got {q34_info['sentSpans']} / {q34_info['activeSentencesLen']})")
+        check(q34_info["cardCount"] == 13 and q34_info["firstCode"] == "Q34-S1-1", f"Sprint-Q34 renders 13 unified cards starting with Q34-S1-1 (got {q34_info['cardCount']} / {q34_info['firstCode']})")
+        check(q34_info["sentSpans"] == 74 and q34_info["activeSentencesLen"] == 87, f"Sprint-Q34 has 74 clause spans & 87 total activeSentences (got {q34_info['sentSpans']} / {q34_info['activeSentencesLen']})")
         check(q34_info["hasIronRule"] and q34_info["hasTriggers"], "Iron rule banner & trigger row rendered")
         check(q34_info["clozes"] > 30, f"Cloze spans present in Q34 ({q34_info['clozes']})")
         check("龙安朗" in q34_info["voiceBadge"] and "5页底座" in q34_info["voicePill"], f"Voice badge & pill indicate 龙安朗 · 5页底座 ({q34_info['voiceBadge']!r} / {q34_info['voicePill']!r})")
@@ -233,18 +233,18 @@ def run():
             clause_seek["expStart"] > 5.0
             and abs(clause_seek["curTime"] - clause_seek["expStart"]) < 0.8
             and clause_seek["spotId"] == clause_seek["clId"]
-            and clause_seek["clId"] == "pol_sp_q34_s1_1a_s3",
-            f"Click 3rd clause in Q34-S1-1A seeks specifically to clause timestamp & spotlights it ({clause_seek})",
+            and clause_seek["clId"] == "pol_sp_q34_s1_1_s3",
+            f"Click 3rd clause in Q34-S1-1 seeks specifically to clause timestamp & spotlights it ({clause_seek})",
         )
 
-        # Test card-level header click jump on card #5 (Q34-S2-1)
-        page.locator('.sp-micro-card[data-point-idx="4"] .sp-micro-card-header .sp-code-tag').click()
+        # Test card-level header click jump on card #3 (Q34-S2-1)
+        page.locator('.sp-micro-card[data-point-idx="2"] .sp-micro-card-header .sp-code-tag').click()
         page.wait_for_timeout(350)
         seek_info = page.evaluate("""() => {
-            const p5 = window.KAOYAN_POL_DATA.sprint5pages[0].points[4];
+            const p3 = window.KAOYAN_POL_DATA.sprint5pages[0].points[2];
             return {
                 curTime: window.audio.currentTime,
-                expectedStart: p5.anlang_start,
+                expectedStart: p3.anlang_start,
                 spotSentId: document.querySelector('.recite-sent.active-spotlight')?.dataset.sentId
             };
         }""")
@@ -254,11 +254,51 @@ def run():
             f"Click Q34-S2-1 header seeks audio cleanly ({seek_info['curTime']:.2f}s vs {seek_info['expectedStart']:.2f}s, spot={seek_info['spotSentId']})",
         )
 
-        # Open Sprint-Q35 (reserved hot slot) and Sprint-Q38
+        # Open Sprint-Q35 (11 unified cards: Q35-S1-1..Q35-03, 68 body clauses), Sprint-Q36 (reserved hot slot), and Sprint-Q38
         page.click('#item-list .question-card-item[data-id="pol_sp_q35"]')
-        page.wait_for_function("() => window.state?.activeItemId === 'pol_sp_q35'", timeout=8000)
-        q35_has_hot = page.evaluate("() => Boolean(document.querySelector('.sp-reserved-hot-box'))")
-        check(q35_has_hot, "Sprint-Q35 displays reserved HOT incremental slot notice")
+        page.wait_for_function("() => window.state?.activeItemId === 'pol_sp_q35' && window.audio.readyState >= 1", timeout=12000)
+        q35_stats = page.evaluate("""() => {
+            const cards = Array.from(document.querySelectorAll('.sp-micro-card'));
+            return {
+                cards: cards.length,
+                firstCode: cards[0]?.dataset.cardCode,
+                lastCode: cards[cards.length - 1]?.dataset.cardCode,
+                clauses: document.querySelectorAll('.sp-micro-card .sp-sent-span').length,
+                activeSentencesLen: window.state?.activeSentences?.length || 0,
+                hasSplitCard: cards.some(c => /[（(][上下][）)]/.test(c.querySelector('.sp-card-title')?.textContent || ''))
+            };
+        }""")
+        check(
+            q35_stats["cards"] == 11
+            and q35_stats["firstCode"] == "Q35-S1-1"
+            and q35_stats["lastCode"] == "Q35-03"
+            and q35_stats["clauses"] == 68
+            and q35_stats["activeSentencesLen"] == 79
+            and not q35_stats["hasSplitCard"],
+            f"Sprint-Q35 renders 11 unified cards (Q35-S1-1..Q35-03) & 68 clauses ({q35_stats})",
+        )
+        page.locator('.sp-micro-card[data-point-idx="0"] .sp-sent-span').nth(1).click()
+        page.wait_for_timeout(350)
+        q35_seek = page.evaluate("""() => {
+            const cl2 = document.querySelectorAll('.sp-micro-card[data-point-idx="0"] .sp-sent-span')[1];
+            return {
+                curTime: window.audio.currentTime,
+                expStart: parseFloat(cl2?.dataset.start || '0'),
+                clId: cl2?.dataset.sentId,
+                spotId: document.querySelector('.sp-sent-span.active-spotlight')?.dataset.sentId
+            };
+        }""")
+        check(
+            q35_seek["expStart"] > 3.0
+            and abs(q35_seek["curTime"] - q35_seek["expStart"]) < 0.8
+            and q35_seek["spotId"] == "pol_sp_q35_s1_1_s2",
+            f"Click 2nd clause in Q35-S1-1 seeks cleanly & spotlights ({q35_seek})",
+        )
+
+        page.click('#item-list .question-card-item[data-id="pol_sp_q36"]')
+        page.wait_for_function("() => window.state?.activeItemId === 'pol_sp_q36'", timeout=8000)
+        q36_has_hot = page.evaluate("() => Boolean(document.querySelector('.sp-reserved-hot-box'))")
+        check(q36_has_hot, "Sprint-Q36 displays reserved HOT incremental slot notice")
 
         page.click('#item-list .question-card-item[data-id="pol_sp_q38"]')
         page.wait_for_function("() => window.state?.activeItemId === 'pol_sp_q38' && window.audio.readyState >= 1", timeout=12000)

@@ -43356,40 +43356,40 @@ window.KAOYAN_POL_DATA = {
       "day": 1,
       "question_num": 34,
       "subject": "马原",
-      "title": "第 34 题 · 肖四马原全 4 套 8 问逐字同源（12 卡）+ 真题防漏补丁",
+      "title": "第 34 题 · 肖四马原全 4 套 8 问逐字同源（8 卡）+ 真题防漏补丁",
       "subtitle": "首背 12.6，之后每 3 天快扫 1 轮",
       "cadence": "首背 12.6，之后每 3 天快扫 1 轮",
       "iron_rule": "答题三铁律：①首句带题干限定词 ②并列词按分均分段落 ③每段规范语料揉进材料词",
       "module_notes": [
         {
           "label": "同步说明（2026-12-08 更新）",
-          "text": "本模块前 12 张卡与纸质/PDF 版《27肖四马原全4套8问_三合一终极背诵版》100% 逐字同源，避免双版本措辞干扰；后 5 张卡保留肖四未直接押中但近 3 年真题高频的防漏补丁。"
+          "text": "本模块前 8 张卡（全4套8问均按完整一问合并）与纸质/PDF 版《27肖四马原全4套8问_三合一终极背诵版》100% 逐字同源，避免双版本措辞干扰；后 5 张卡保留肖四未直接押中但近 3 年真题高频的防漏补丁。"
         }
       ],
       "reserved_hot_note": "",
-      "duration_sec": 539,
+      "duration_sec": 526,
       "audio": "audio_sprint/sp_q34.mp3",
       "points": [
         {
-          "id": "pol_sp_q34_s1_1a",
-          "code": "Q34-S1-1A",
+          "id": "pol_sp_q34_s1_1",
+          "code": "Q34-S1-1",
           "num": 1,
-          "title": "套一问1（上）· 矛盾普遍性与特殊性及方法论",
+          "title": "套一问1 · 矛盾普遍性与特殊性及方法论、共性与个性辩证关系及义乌扣题",
           "priority": "★肖四套一",
-          "triggers": "借鉴外地经验 / 因地制宜 / 具体问题具体分析 / 一把钥匙开一把锁 · 口诀：普寓特、斗寓同",
+          "triggers": "借鉴外地经验 / 因地制宜 / 具体问题具体分析 / 一把钥匙开一把锁 · 口诀：普寓特、斗寓同；义乌经验 / 既遵循共同规律又形成区域特色",
           "lead_start": 0.16,
-          "lead_end": 5.12,
+          "lead_end": 7.2,
           "segments": [
             {
               "label": "【①普遍性】",
               "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾具有普遍性\" data-ghost=\"矛···\">矛盾具有普遍性</strong>，即矛盾<strong class=\"xt-keyword cloze\" data-cloze=\"无处不在、无时不有\" data-ghost=\"无···\">无处不在、无时不有</strong>。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s1_1a_s1",
+                  "id": "pol_sp_q34_s1_1_s1",
                   "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾具有普遍性\" data-ghost=\"矛···\">矛盾具有普遍性</strong>，即矛盾<strong class=\"xt-keyword cloze\" data-cloze=\"无处不在、无时不有\" data-ghost=\"无···\">无处不在、无时不有</strong>。",
                   "text": "矛盾具有普遍性，即矛盾无处不在、无时不有。",
-                  "start": 5.41,
-                  "end": 8.93
+                  "start": 7.57,
+                  "end": 11.09
                 }
               ]
             },
@@ -43398,18 +43398,18 @@ window.KAOYAN_POL_DATA = {
               "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾又具有特殊性\" data-ghost=\"矛···\">矛盾又具有特殊性</strong>，即各个具体事物的矛盾、每一个矛盾的各个方面在发展的不同阶段上各有其特点，矛盾的特殊性决定了事物的<strong class=\"xt-keyword cloze\" data-cloze=\"不同性质\" data-ghost=\"不···\">不同性质</strong>。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s1_1a_s2",
+                  "id": "pol_sp_q34_s1_1_s2",
                   "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾又具有特殊性\" data-ghost=\"矛···\">矛盾又具有特殊性</strong>，即各个具体事物的矛盾、每一个矛盾的各个方面在发展的不同阶段上各有其特点，",
                   "text": "矛盾又具有特殊性，即各个具体事物的矛盾、每一个矛盾的各个方面在发展的不同阶段上各有其特点，",
-                  "start": 9.22,
-                  "end": 16.82
+                  "start": 11.38,
+                  "end": 18.98
                 },
                 {
-                  "id": "pol_sp_q34_s1_1a_s3",
+                  "id": "pol_sp_q34_s1_1_s3",
                   "html": "矛盾的特殊性决定了事物的<strong class=\"xt-keyword cloze\" data-cloze=\"不同性质\" data-ghost=\"不···\">不同性质</strong>。",
                   "text": "矛盾的特殊性决定了事物的不同性质。",
-                  "start": 17.14,
-                  "end": 19.86
+                  "start": 19.3,
+                  "end": 22.02
                 }
               ]
             },
@@ -43418,52 +43418,38 @@ window.KAOYAN_POL_DATA = {
               "html": "只有具体分析矛盾的特殊性，才能认清事物的<strong class=\"xt-keyword cloze\" data-cloze=\"本质和发展规律\" data-ghost=\"本···\">本质和发展规律</strong>，从而采取正确的方法和措施去解决矛盾，推动事物发展。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s1_1a_s4",
+                  "id": "pol_sp_q34_s1_1_s4",
                   "html": "只有具体分析矛盾的特殊性，才能认清事物的<strong class=\"xt-keyword cloze\" data-cloze=\"本质和发展规律\" data-ghost=\"本···\">本质和发展规律</strong>，",
                   "text": "只有具体分析矛盾的特殊性，才能认清事物的本质和发展规律，",
-                  "start": 20.15,
-                  "end": 24.79
+                  "start": 22.31,
+                  "end": 26.95
                 },
                 {
-                  "id": "pol_sp_q34_s1_1a_s5",
+                  "id": "pol_sp_q34_s1_1_s5",
                   "html": "从而采取正确的方法和措施去解决矛盾，推动事物发展。",
                   "text": "从而采取正确的方法和措施去解决矛盾，推动事物发展。",
-                  "start": 24.95,
-                  "end": 29.51
+                  "start": 27.11,
+                  "end": 31.67
                 }
               ]
-            }
-          ],
-          "anlang_start": 0.16,
-          "anlang_end": 29.744
-        },
-        {
-          "id": "pol_sp_q34_s1_1b",
-          "code": "Q34-S1-1B",
-          "num": 2,
-          "title": "套一问1（下）· 共性与个性辩证关系及义乌扣题",
-          "priority": "★肖四套一",
-          "triggers": "义乌经验 / 既遵循共同规律又形成区域特色",
-          "lead_start": 30.424,
-          "lead_end": 35.864,
-          "segments": [
+            },
             {
               "label": "【④辩证关系】",
               "html": "任何现实存在的事物的矛盾都是共性和个性的有机统一，<strong class=\"xt-keyword cloze\" data-cloze=\"共性寓于个性之中\" data-ghost=\"共···\">共性寓于个性之中</strong>，没有离开个性的共性，也没有离开共性的个性。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s1_1b_s1",
+                  "id": "pol_sp_q34_s1_1_s6",
                   "html": "任何现实存在的事物的矛盾都是共性和个性的有机统一，",
                   "text": "任何现实存在的事物的矛盾都是共性和个性的有机统一，",
-                  "start": 36.154,
-                  "end": 40.394
+                  "start": 31.96,
+                  "end": 36.44
                 },
                 {
-                  "id": "pol_sp_q34_s1_1b_s2",
+                  "id": "pol_sp_q34_s1_1_s7",
                   "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"共性寓于个性之中\" data-ghost=\"共···\">共性寓于个性之中</strong>，没有离开个性的共性，也没有离开共性的个性。",
                   "text": "共性寓于个性之中，没有离开个性的共性，也没有离开共性的个性。",
-                  "start": 40.714,
-                  "end": 45.754
+                  "start": 36.84,
+                  "end": 41.88
                 }
               ]
             },
@@ -43472,45 +43458,45 @@ window.KAOYAN_POL_DATA = {
               "html": "义乌的“具体做法和独特之处”属于矛盾的特殊性，不一定适用于其他地区，学习义乌经验须考虑各地实际和特殊性，做到<strong class=\"xt-keyword cloze\" data-cloze=\"因地制宜\" data-ghost=\"因···\">因地制宜</strong>。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s1_1b_s3",
+                  "id": "pol_sp_q34_s1_1_s8",
                   "html": "义乌的“具体做法和独特之处”属于矛盾的特殊性，不一定适用于其他地区，",
                   "text": "义乌的“具体做法和独特之处”属于矛盾的特殊性，不一定适用于其他地区，",
-                  "start": 45.884,
-                  "end": 51.644
+                  "start": 42.01,
+                  "end": 47.61
                 },
                 {
-                  "id": "pol_sp_q34_s1_1b_s4",
+                  "id": "pol_sp_q34_s1_1_s9",
                   "html": "学习义乌经验须考虑各地实际和特殊性，做到<strong class=\"xt-keyword cloze\" data-cloze=\"因地制宜\" data-ghost=\"因···\">因地制宜</strong>。",
                   "text": "学习义乌经验须考虑各地实际和特殊性，做到因地制宜。",
-                  "start": 51.884,
-                  "end": 56.684
+                  "start": 47.93,
+                  "end": 52.73
                 }
               ]
             }
           ],
-          "anlang_start": 30.424,
-          "anlang_end": 57.008
+          "anlang_start": 0.16,
+          "anlang_end": 53.048
         },
         {
-          "id": "pol_sp_q34_s1_2a",
-          "code": "Q34-S1-2A",
-          "num": 3,
-          "title": "套一问2（上）· 普遍联系与系统观念",
+          "id": "pol_sp_q34_s1_2",
+          "code": "Q34-S1-2",
+          "num": 2,
+          "title": "套一问2 · 普遍联系与系统观念、人民群众的历史作用与群众路线",
           "priority": "★肖四套一",
-          "triggers": "全局与局部 / 全国一盘棋 / 东西部协作 / 统筹推进 · 助记：系统 3 关系（总-分 / 分-分 / 总-外）",
-          "lead_start": 57.688,
-          "lead_end": 61.688,
+          "triggers": "全局与局部 / 全国一盘棋 / 东西部协作 / 统筹推进 · 助记：系统 3 关系（总-分 / 分-分 / 总-外）；尊重群众首创精神 / 基层首创 / 问计于民 · 助记：群众 3 作用",
+          "lead_start": 53.728,
+          "lead_end": 59.728,
           "segments": [
             {
               "label": "【①普遍联系】",
               "html": "只有用<strong class=\"xt-keyword cloze\" data-cloze=\"普遍联系的\" data-ghost=\"普···\">普遍联系的</strong>、全面系统的、发展变化的观点观察事物，才能把握事物发展规律。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s1_2a_s1",
+                  "id": "pol_sp_q34_s1_2_s1",
                   "html": "只有用<strong class=\"xt-keyword cloze\" data-cloze=\"普遍联系的\" data-ghost=\"普···\">普遍联系的</strong>、全面系统的、发展变化的观点观察事物，才能把握事物发展规律。",
                   "text": "只有用普遍联系的、全面系统的、发展变化的观点观察事物，才能把握事物发展规律。",
-                  "start": 62.058,
-                  "end": 69.018
+                  "start": 60.098,
+                  "end": 67.138
                 }
               ]
             },
@@ -43519,18 +43505,18 @@ window.KAOYAN_POL_DATA = {
               "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"系统观念\" data-ghost=\"系···\">系统观念</strong>是运用事物普遍联系的观点，把握万事万物（<strong class=\"xt-keyword cloze\" data-cloze=\"系统与要素、要素与要素、结构与层次、系统与环境\" data-ghost=\"系···\">系统与要素、要素与要素、结构与层次、系统与环境</strong>）之间相互作用的动态过程。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s1_2a_s2",
+                  "id": "pol_sp_q34_s1_2_s2",
                   "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"系统观念\" data-ghost=\"系···\">系统观念</strong>是运用事物普遍联系的观点，",
                   "text": "系统观念是运用事物普遍联系的观点，",
-                  "start": 69.388,
-                  "end": 72.108
+                  "start": 67.508,
+                  "end": 70.228
                 },
                 {
-                  "id": "pol_sp_q34_s1_2a_s3",
+                  "id": "pol_sp_q34_s1_2_s3",
                   "html": "把握万事万物（<strong class=\"xt-keyword cloze\" data-cloze=\"系统与要素、要素与要素、结构与层次、系统与环境\" data-ghost=\"系···\">系统与要素、要素与要素、结构与层次、系统与环境</strong>）之间相互作用的动态过程。",
                   "text": "把握万事万物（系统与要素、要素与要素、结构与层次、系统与环境）之间相互作用的动态过程。",
-                  "start": 72.188,
-                  "end": 79.788
+                  "start": 70.308,
+                  "end": 77.908
                 }
               ]
             },
@@ -43539,45 +43525,31 @@ window.KAOYAN_POL_DATA = {
               "html": "坚持系统观念，要把握好<strong class=\"xt-keyword cloze\" data-cloze=\"全局与局部的关系\" data-ghost=\"全···\">全局与局部的关系</strong>，加强<strong class=\"xt-keyword cloze\" data-cloze=\"全局性谋划\" data-ghost=\"全···\">全局性谋划</strong>、战略性布局和整体性推进。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s1_2a_s4",
+                  "id": "pol_sp_q34_s1_2_s4",
                   "html": "坚持系统观念，要把握好<strong class=\"xt-keyword cloze\" data-cloze=\"全局与局部的关系\" data-ghost=\"全···\">全局与局部的关系</strong>，加强<strong class=\"xt-keyword cloze\" data-cloze=\"全局性谋划\" data-ghost=\"全···\">全局性谋划</strong>、战略性布局和整体性推进。",
                   "text": "坚持系统观念，要把握好全局与局部的关系，加强全局性谋划、战略性布局和整体性推进。",
-                  "start": 80.078,
-                  "end": 88.238
+                  "start": 78.198,
+                  "end": 86.358
                 }
               ]
-            }
-          ],
-          "anlang_start": 57.688,
-          "anlang_end": 88.472
-        },
-        {
-          "id": "pol_sp_q34_s1_2b",
-          "code": "Q34-S1-2B",
-          "num": 4,
-          "title": "套一问2（下）· 人民群众的历史作用与群众路线",
-          "priority": "★肖四套一",
-          "triggers": "尊重群众首创精神 / 基层首创 / 问计于民 · 助记：群众 3 作用",
-          "lead_start": 89.152,
-          "lead_end": 94.032,
-          "segments": [
+            },
             {
               "label": "【④群众作用】",
               "html": "在社会历史发展过程中，人民群众起着<strong class=\"xt-keyword cloze\" data-cloze=\"决定性的作用\" data-ghost=\"决···\">决定性的作用</strong>，人民群众是<strong class=\"xt-keyword cloze\" data-cloze=\"社会物质财富\" data-ghost=\"社···\">社会物质财富</strong>的创造者、社会精神财富的创造者、<strong class=\"xt-keyword cloze\" data-cloze=\"社会变革的决定力量\" data-ghost=\"社···\">社会变革的决定力量</strong>。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s1_2b_s1",
+                  "id": "pol_sp_q34_s1_2_s5",
                   "html": "在社会历史发展过程中，人民群众起着<strong class=\"xt-keyword cloze\" data-cloze=\"决定性的作用\" data-ghost=\"决···\">决定性的作用</strong>，",
                   "text": "在社会历史发展过程中，人民群众起着决定性的作用，",
-                  "start": 94.402,
-                  "end": 98.642
+                  "start": 86.728,
+                  "end": 90.648
                 },
                 {
-                  "id": "pol_sp_q34_s1_2b_s2",
+                  "id": "pol_sp_q34_s1_2_s6",
                   "html": "人民群众是<strong class=\"xt-keyword cloze\" data-cloze=\"社会物质财富\" data-ghost=\"社···\">社会物质财富</strong>的创造者、社会精神财富的创造者、<strong class=\"xt-keyword cloze\" data-cloze=\"社会变革的决定力量\" data-ghost=\"社···\">社会变革的决定力量</strong>。",
                   "text": "人民群众是社会物质财富的创造者、社会精神财富的创造者、社会变革的决定力量。",
-                  "start": 98.65,
-                  "end": 105.042
+                  "start": 90.968,
+                  "end": 97.128
                 }
               ]
             },
@@ -43586,27 +43558,27 @@ window.KAOYAN_POL_DATA = {
               "html": "我们必须<strong class=\"xt-keyword cloze\" data-cloze=\"贯彻群众路线\" data-ghost=\"贯···\">贯彻群众路线</strong>，虚心向人民群众学习，尊重群众首创精神。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s1_2b_s3",
+                  "id": "pol_sp_q34_s1_2_s7",
                   "html": "我们必须<strong class=\"xt-keyword cloze\" data-cloze=\"贯彻群众路线\" data-ghost=\"贯···\">贯彻群众路线</strong>，虚心向人民群众学习，尊重群众首创精神。",
                   "text": "我们必须贯彻群众路线，虚心向人民群众学习，尊重群众首创精神。",
-                  "start": 105.092,
-                  "end": 110.932
+                  "start": 97.178,
+                  "end": 102.938
                 }
               ]
             }
           ],
-          "anlang_start": 89.152,
-          "anlang_end": 111.008
+          "anlang_start": 53.728,
+          "anlang_end": 103.016
         },
         {
           "id": "pol_sp_q34_s2_1",
           "code": "Q34-S2-1",
-          "num": 5,
+          "num": 3,
           "title": "套二问1 · 主观能动性与客观规律性统一（需要与可能）",
           "priority": "★肖四套二",
           "triggers": "既要…又要… / 尽力而为、量力而行 / 实事求是 / 愿望与现实 / 按规律办事",
-          "lead_start": 111.688,
-          "lead_end": 116.728,
+          "lead_start": 103.696,
+          "lead_end": 109.776,
           "segments": [
             {
               "label": "【①扣题解释】",
@@ -43616,15 +43588,15 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_s2_1_s1",
                   "html": "“需要”体现着发展所需与群众所盼，“可能”反映着现实因素与客观条件，",
                   "text": "“需要”体现着发展所需与群众所盼，“可能”反映着现实因素与客观条件，",
-                  "start": 117.178,
-                  "end": 122.778
+                  "start": 110.226,
+                  "end": 115.826
                 },
                 {
                   "id": "pol_sp_q34_s2_1_s2",
                   "html": "“把需要和可能统一起来”就是要在实践中处理好<strong class=\"xt-keyword cloze\" data-cloze=\"主观能动性和客观规律性\" data-ghost=\"主···\">主观能动性和客观规律性</strong>的关系。",
                   "text": "“把需要和可能统一起来”就是要在实践中处理好主观能动性和客观规律性的关系。",
-                  "start": 123.178,
-                  "end": 129.578
+                  "start": 116.226,
+                  "end": 122.626
                 }
               ]
             },
@@ -43636,15 +43608,15 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_s2_1_s3",
                   "html": "一方面，<strong class=\"xt-keyword cloze\" data-cloze=\"尊重客观规律\" data-ghost=\"尊···\">尊重客观规律</strong>是正确发挥主观能动性的<strong class=\"xt-keyword cloze\" data-cloze=\"前提\" data-ghost=\"前···\">前提</strong>；",
                   "text": "一方面，尊重客观规律是正确发挥主观能动性的前提；",
-                  "start": 129.868,
-                  "end": 133.708
+                  "start": 122.916,
+                  "end": 127.316
                 },
                 {
                   "id": "pol_sp_q34_s2_1_s4",
                   "html": "另一方面，只有<strong class=\"xt-keyword cloze\" data-cloze=\"充分发挥主观能动性\" data-ghost=\"充···\">充分发挥主观能动性</strong>，才能正确认识和利用客观规律。",
                   "text": "另一方面，只有充分发挥主观能动性，才能正确认识和利用客观规律。",
-                  "start": 134.078,
-                  "end": 139.438
+                  "start": 127.606,
+                  "end": 132.966
                 }
               ]
             },
@@ -43656,15 +43628,15 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_s2_1_s5",
                   "html": "只有<strong class=\"xt-keyword cloze\" data-cloze=\"从实际出发\" data-ghost=\"从···\">从实际出发</strong>、充分反映客观规律的认识，才是正确的认识；",
                   "text": "只有从实际出发、充分反映客观规律的认识，才是正确的认识；",
-                  "start": 139.728,
-                  "end": 144.368
+                  "start": 133.256,
+                  "end": 137.896
                 },
                 {
                   "id": "pol_sp_q34_s2_1_s6",
                   "html": "只有以正确的认识为指导，才能形成正确的行动。",
                   "text": "只有以正确的认识为指导，才能形成正确的行动。",
-                  "start": 144.818,
-                  "end": 148.258
+                  "start": 138.346,
+                  "end": 141.786
                 }
               ]
             },
@@ -43676,49 +43648,49 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_s2_1_s7",
                   "html": "“可能”向现实的转化，离不开发挥主观能动性，<strong class=\"xt-keyword cloze\" data-cloze=\"实践是正确发挥人的主观能动性的根本途径\" data-ghost=\"实···\">实践是正确发挥人的主观能动性的根本途径</strong>。",
                   "text": "“可能”向现实的转化，离不开发挥主观能动性，实践是正确发挥人的主观能动性的根本途径。",
-                  "start": 148.578,
-                  "end": 156.098
+                  "start": 142.106,
+                  "end": 149.626
                 }
               ]
             }
           ],
-          "anlang_start": 111.688,
-          "anlang_end": 156.296
+          "anlang_start": 103.696,
+          "anlang_end": 149.816
         },
         {
-          "id": "pol_sp_q34_s2_2a",
-          "code": "Q34-S2-2A",
-          "num": 6,
-          "title": "套二问2（上）· 实践对认识的决定作用与有字/无字书",
+          "id": "pol_sp_q34_s2_2",
+          "code": "Q34-S2-2",
+          "num": 4,
+          "title": "套二问2 · 实践对认识的决定作用与有字/无字书、认识的两次飞跃与双创新互动",
           "priority": "★肖四套二",
-          "triggers": "读书与实践 / 理论学习与实际工作 / 知行合一 / 调查研究 / 把论文写在祖国大地上",
-          "lead_start": 156.976,
-          "lead_end": 162.256,
+          "triggers": "读书与实践 / 理论学习与实际工作 / 知行合一 / 调查研究 / 把论文写在祖国大地上；反复探索 / 理论指导实践、实践深化理论",
+          "lead_start": 150.496,
+          "lead_end": 158.016,
           "segments": [
             {
               "label": "【①辩证关系】",
               "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"实践是认识的基础\" data-ghost=\"实···\">实践是认识的基础</strong>，在认识活动中起着决定性的作用，实践是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"来源、发展动力、目的、检验认识真理性的唯一标准\" data-ghost=\"来···\">来源、发展动力、目的、检验认识真理性的唯一标准</strong>；认识的本质是<strong class=\"xt-keyword cloze\" data-cloze=\"主体在实践基础上对客体的能动反映\" data-ghost=\"主···\">主体在实践基础上对客体的能动反映</strong>，理论来自实践，又指导实践，并在实践中接受检验、得到发展。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s2_2a_s1",
+                  "id": "pol_sp_q34_s2_2_s1",
                   "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"实践是认识的基础\" data-ghost=\"实···\">实践是认识的基础</strong>，在认识活动中起着决定性的作用，",
                   "text": "实践是认识的基础，在认识活动中起着决定性的作用，",
-                  "start": 162.626,
-                  "end": 166.706
+                  "start": 158.306,
+                  "end": 162.386
                 },
                 {
-                  "id": "pol_sp_q34_s2_2a_s2",
+                  "id": "pol_sp_q34_s2_2_s2",
                   "html": "实践是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"来源、发展动力、目的、检验认识真理性的唯一标准\" data-ghost=\"来···\">来源、发展动力、目的、检验认识真理性的唯一标准</strong>；",
                   "text": "实践是认识的来源、发展动力、目的、检验认识真理性的唯一标准；",
-                  "start": 167.026,
-                  "end": 172.626
+                  "start": 162.706,
+                  "end": 168.306
                 },
                 {
-                  "id": "pol_sp_q34_s2_2a_s3",
+                  "id": "pol_sp_q34_s2_2_s3",
                   "html": "认识的本质是<strong class=\"xt-keyword cloze\" data-cloze=\"主体在实践基础上对客体的能动反映\" data-ghost=\"主···\">主体在实践基础上对客体的能动反映</strong>，理论来自实践，又指导实践，并在实践中接受检验、得到发展。",
                   "text": "认识的本质是主体在实践基础上对客体的能动反映，理论来自实践，又指导实践，并在实践中接受检验、得到发展。",
-                  "start": 172.916,
-                  "end": 181.316
+                  "start": 168.596,
+                  "end": 176.996
                 }
               ]
             },
@@ -43727,52 +43699,38 @@ window.KAOYAN_POL_DATA = {
               "html": "“有字书”是科学理论和专业知识，“无字书”是具体的社会现实和群众实践，“有字书”来自实践，发挥指导作用还须回到实践中经受检验并发展完善。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s2_2a_s4",
+                  "id": "pol_sp_q34_s2_2_s4",
                   "html": "“有字书”是科学理论和专业知识，“无字书”是具体的社会现实和群众实践，",
                   "text": "“有字书”是科学理论和专业知识，“无字书”是具体的社会现实和群众实践，",
-                  "start": 181.526,
-                  "end": 187.486
+                  "start": 177.206,
+                  "end": 183.166
                 },
                 {
-                  "id": "pol_sp_q34_s2_2a_s5",
+                  "id": "pol_sp_q34_s2_2_s5",
                   "html": "“有字书”来自实践，发挥指导作用还须回到实践中经受检验并发展完善。",
                   "text": "“有字书”来自实践，发挥指导作用还须回到实践中经受检验并发展完善。",
-                  "start": 187.494,
-                  "end": 193.446
+                  "start": 183.174,
+                  "end": 189.126
                 }
               ]
-            }
-          ],
-          "anlang_start": 156.976,
-          "anlang_end": 193.472
-        },
-        {
-          "id": "pol_sp_q34_s2_2b",
-          "code": "Q34-S2-2B",
-          "num": 7,
-          "title": "套二问2（下）· 认识的两次飞跃与双创新互动",
-          "priority": "★肖四套二",
-          "triggers": "反复探索 / 理论指导实践、实践深化理论",
-          "lead_start": 194.152,
-          "lead_end": 198.632,
-          "segments": [
+            },
             {
               "label": "【③辩证运动】",
               "html": "实践与认识的辩证运动，是一个<strong class=\"xt-keyword cloze\" data-cloze=\"由感性认识到理性认识\" data-ghost=\"由···\">由感性认识到理性认识</strong>、又<strong class=\"xt-keyword cloze\" data-cloze=\"由理性认识到实践\" data-ghost=\"由···\">由理性认识到实践</strong>的飞跃，是实践、认识、再实践、再认识，<strong class=\"xt-keyword cloze\" data-cloze=\"循环往复以至无穷\" data-ghost=\"循···\">循环往复以至无穷</strong>的辩证发展过程。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s2_2b_s1",
+                  "id": "pol_sp_q34_s2_2_s6",
                   "html": "实践与认识的辩证运动，是一个<strong class=\"xt-keyword cloze\" data-cloze=\"由感性认识到理性认识\" data-ghost=\"由···\">由感性认识到理性认识</strong>、又<strong class=\"xt-keyword cloze\" data-cloze=\"由理性认识到实践\" data-ghost=\"由···\">由理性认识到实践</strong>的飞跃，",
                   "text": "实践与认识的辩证运动，是一个由感性认识到理性认识、又由理性认识到实践的飞跃，",
-                  "start": 199.002,
-                  "end": 205.802
+                  "start": 189.336,
+                  "end": 196.136
                 },
                 {
-                  "id": "pol_sp_q34_s2_2b_s2",
+                  "id": "pol_sp_q34_s2_2_s7",
                   "html": "是实践、认识、再实践、再认识，<strong class=\"xt-keyword cloze\" data-cloze=\"循环往复以至无穷\" data-ghost=\"循···\">循环往复以至无穷</strong>的辩证发展过程。",
                   "text": "是实践、认识、再实践、再认识，循环往复以至无穷的辩证发展过程。",
-                  "start": 206.202,
-                  "end": 212.282
+                  "start": 196.536,
+                  "end": 202.616
                 }
               ]
             },
@@ -43781,34 +43739,34 @@ window.KAOYAN_POL_DATA = {
               "html": "读“有字书”可以更好地指导读“无字书”，读“无字书”又深化了对“有字书”的理解，<strong class=\"xt-keyword cloze\" data-cloze=\"理论创新和实践创新相互促进、辩证统一\" data-ghost=\"理···\">理论创新和实践创新相互促进、辩证统一</strong>。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s2_2b_s3",
+                  "id": "pol_sp_q34_s2_2_s8",
                   "html": "读“有字书”可以更好地指导读“无字书”，读“无字书”又深化了对“有字书”的理解，",
                   "text": "读“有字书”可以更好地指导读“无字书”，读“无字书”又深化了对“有字书”的理解，",
-                  "start": 212.572,
-                  "end": 219.052
+                  "start": 202.906,
+                  "end": 209.386
                 },
                 {
-                  "id": "pol_sp_q34_s2_2b_s4",
+                  "id": "pol_sp_q34_s2_2_s9",
                   "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"理论创新和实践创新相互促进、辩证统一\" data-ghost=\"理···\">理论创新和实践创新相互促进、辩证统一</strong>。",
                   "text": "理论创新和实践创新相互促进、辩证统一。",
-                  "start": 219.372,
-                  "end": 223.132
+                  "start": 209.706,
+                  "end": 213.466
                 }
               ]
             }
           ],
-          "anlang_start": 194.152,
-          "anlang_end": 223.448
+          "anlang_start": 150.496,
+          "anlang_end": 213.752
         },
         {
           "id": "pol_sp_q34_s3_1",
           "code": "Q34-S3-1",
-          "num": 8,
+          "num": 5,
           "title": "套三问1 · 自然地理环境、实践基础与物质变换",
           "priority": "★肖四套三",
           "triggers": "绿水青山与金山银山 / 生态保护与经济发展 / 保护与开发 / 人与自然和谐共生",
-          "lead_start": 224.128,
-          "lead_end": 229.168,
+          "lead_start": 214.432,
+          "lead_end": 219.392,
           "segments": [
             {
               "label": "【①生存条件】",
@@ -43818,8 +43776,8 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_s3_1_s1",
                   "html": "自然地理环境是人类社会生存和发展<strong class=\"xt-keyword cloze\" data-cloze=\"永恒的、必要的条件\" data-ghost=\"永···\">永恒的、必要的条件</strong>，是人们生活和生产的自然基础。",
                   "text": "自然地理环境是人类社会生存和发展永恒的、必要的条件，是人们生活和生产的自然基础。",
-                  "start": 229.458,
-                  "end": 236.738
+                  "start": 219.682,
+                  "end": 226.962
                 }
               ]
             },
@@ -43831,15 +43789,15 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_s3_1_s2",
                   "html": "实践是人类生存和发展最基本的活动，是自然界与人类社会<strong class=\"xt-keyword cloze\" data-cloze=\"分化与统一的基础\" data-ghost=\"分···\">分化与统一的基础</strong>，",
                   "text": "实践是人类生存和发展最基本的活动，是自然界与人类社会分化与统一的基础，",
-                  "start": 237.108,
-                  "end": 243.188
+                  "start": 227.332,
+                  "end": 233.652
                 },
                 {
                   "id": "pol_sp_q34_s3_1_s3",
                   "html": "如何处理开发与保护的关系反映了人们实践活动的方式和水平。",
                   "text": "如何处理开发与保护的关系反映了人们实践活动的方式和水平。",
-                  "start": 243.428,
-                  "end": 248.148
+                  "start": 234.052,
+                  "end": 239.092
                 }
               ]
             },
@@ -43851,8 +43809,8 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_s3_1_s4",
                   "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"自然生态平衡\" data-ghost=\"自···\">自然生态平衡</strong>对社会生活起着重要作用，合理地利用自然资源，保护生态平衡，是社会得以正常发展的必要条件。",
                   "text": "自然生态平衡对社会生活起着重要作用，合理地利用自然资源，保护生态平衡，是社会得以正常发展的必要条件。",
-                  "start": 248.518,
-                  "end": 256.678
+                  "start": 239.462,
+                  "end": 248.262
                 }
               ]
             },
@@ -43864,8 +43822,8 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_s3_1_s5",
                   "html": "人类在实践活动中按照自己的意愿改造世界的同时<strong class=\"xt-keyword cloze\" data-cloze=\"必须遵循自然规律\" data-ghost=\"必···\">必须遵循自然规律</strong>，否则将会导致人与自然关系的失衡。",
                   "text": "人类在实践活动中按照自己的意愿改造世界的同时必须遵循自然规律，否则将会导致人与自然关系的失衡。",
-                  "start": 257.048,
-                  "end": 265.448
+                  "start": 248.552,
+                  "end": 256.312
                 }
               ]
             },
@@ -43877,31 +43835,31 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_s3_1_s6",
                   "html": "马克思认为，应当<strong class=\"xt-keyword cloze\" data-cloze=\"合理地调节人与自然之间的物质变换\" data-ghost=\"合···\">合理地调节人与自然之间的物质变换</strong>，",
                   "text": "马克思认为，应当合理地调节人与自然之间的物质变换，",
-                  "start": 265.818,
-                  "end": 270.538
+                  "start": 256.682,
+                  "end": 261.162
                 },
                 {
                   "id": "pol_sp_q34_s3_1_s7",
                   "html": "在最无愧于和最适合人类本性的条件下进行这种物质变换。",
                   "text": "在最无愧于和最适合人类本性的条件下进行这种物质变换。",
-                  "start": 270.546,
-                  "end": 275.178
+                  "start": 261.17,
+                  "end": 265.562
                 }
               ]
             }
           ],
-          "anlang_start": 224.128,
-          "anlang_end": 275.504
+          "anlang_start": 214.432,
+          "anlang_end": 265.88
         },
         {
           "id": "pol_sp_q34_s3_2",
           "code": "Q34-S3-2",
-          "num": 9,
+          "num": 6,
           "title": "套三问2 · 联系的普遍性条件性与创新思维能力（光伏羊）",
           "priority": "★肖四套三",
           "triggers": "创新思维 / 新业态新模式 / 循环利用 / 变废为宝 / 无中生有 · 口诀：开破超市 + 2求2问",
-          "lead_start": 276.184,
-          "lead_end": 281.864,
+          "lead_start": 266.56,
+          "lead_end": 272.8,
           "segments": [
             {
               "label": "【①联系观点】",
@@ -43911,15 +43869,15 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_s3_2_s1",
                   "html": "联系的观点是唯物辩证法的<strong class=\"xt-keyword cloze\" data-cloze=\"总观点和总特征之一\" data-ghost=\"总···\">总观点和总特征之一</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"联系具有普遍性\" data-ghost=\"联···\">联系具有普遍性</strong>，整个世界是相互联系的统一整体；",
                   "text": "联系的观点是唯物辩证法的总观点和总特征之一，联系具有普遍性，整个世界是相互联系的统一整体；",
-                  "start": 282.234,
-                  "end": 290.314
+                  "start": 273.17,
+                  "end": 281.25
                 },
                 {
                   "id": "pol_sp_q34_s3_2_s2",
                   "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"联系具有条件性\" data-ghost=\"联···\">联系具有条件性</strong>，在尊重客观规律的前提下，人可以<strong class=\"xt-keyword cloze\" data-cloze=\"改变和创造条件\" data-ghost=\"改···\">改变和创造条件</strong>，推动事物朝着有利于自身的方向发展。",
                   "text": "联系具有条件性，在尊重客观规律的前提下，人可以改变和创造条件，推动事物朝着有利于自身的方向发展。",
-                  "start": 290.604,
-                  "end": 299.244
+                  "start": 281.54,
+                  "end": 290.02
                 }
               ]
             },
@@ -43931,15 +43889,15 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_s3_2_s3",
                   "html": "创新思维能力是<strong class=\"xt-keyword cloze\" data-cloze=\"对常规思维的突破\" data-ghost=\"对···\">对常规思维的突破</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"开拓创新、破除迷信、超越陈规、因时制宜\" data-ghost=\"开···\">开拓创新、破除迷信、超越陈规、因时制宜</strong>的能力，",
                   "text": "创新思维能力是对常规思维的突破，是开拓创新、破除迷信、超越陈规、因时制宜的能力，",
-                  "start": 299.614,
-                  "end": 307.294
+                  "start": 290.39,
+                  "end": 298.07
                 },
                 {
                   "id": "pol_sp_q34_s3_2_s4",
                   "html": "意味着在求新、求变中创造性地提出问题和解决问题。",
                   "text": "意味着在求新、求变中创造性地提出问题和解决问题。",
-                  "start": 307.534,
-                  "end": 311.934
+                  "start": 298.31,
+                  "end": 302.71
                 }
               ]
             },
@@ -43951,49 +43909,49 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_s3_2_s5",
                   "html": "“光伏羊”生态闭环的创新之处在于，人们能够敏锐地<strong class=\"xt-keyword cloze\" data-cloze=\"发现事物固有的联系\" data-ghost=\"发···\">发现事物固有的联系</strong>，",
                   "text": "“光伏羊”生态闭环的创新之处在于，人们能够敏锐地发现事物固有的联系，",
-                  "start": 312.224,
-                  "end": 317.744
+                  "start": 303.0,
+                  "end": 308.52
                 },
                 {
                   "id": "pol_sp_q34_s3_2_s6",
                   "html": "并<strong class=\"xt-keyword cloze\" data-cloze=\"能动地建立新的联系\" data-ghost=\"能···\">能动地建立新的联系</strong>，促进事物的良性发展。",
                   "text": "并能动地建立新的联系，促进事物的良性发展。",
-                  "start": 317.752,
-                  "end": 321.424
+                  "start": 308.528,
+                  "end": 312.2
                 }
               ]
             }
           ],
-          "anlang_start": 276.184,
-          "anlang_end": 321.608
+          "anlang_start": 266.56,
+          "anlang_end": 312.392
         },
         {
-          "id": "pol_sp_q34_s4_1a",
-          "code": "Q34-S4-1A",
-          "num": 10,
-          "title": "套四问1（上）· 科学技术的社会作用与制度保障",
+          "id": "pol_sp_q34_s4_1",
+          "code": "Q34-S4-1",
+          "num": 7,
+          "title": "套四问1 · 科学技术的社会作用与制度保障、实践的真理尺度与价值尺度",
           "priority": "★肖四套四",
-          "triggers": "人工智能/AI / 科技双刃剑 / 技术发展与风险治理",
-          "lead_start": 322.288,
-          "lead_end": 327.008,
+          "triggers": "人工智能/AI / 科技双刃剑 / 技术发展与风险治理；科技向善 / 创新与伦理 / 工具理性与价值理性",
+          "lead_start": 313.072,
+          "lead_end": 320.272,
           "segments": [
             {
               "label": "【①推动与双重】",
               "html": "科学技术是<strong class=\"xt-keyword cloze\" data-cloze=\"推动社会文明进步的重要力量\" data-ghost=\"推···\">推动社会文明进步的重要力量</strong>，能够通过促进经济社会发展<strong class=\"xt-keyword cloze\" data-cloze=\"造福于人类\" data-ghost=\"造···\">造福于人类</strong>，同时也可能在一定条件下给人类的生存和发展带来<strong class=\"xt-keyword cloze\" data-cloze=\"消极后果\" data-ghost=\"消···\">消极后果</strong>。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s4_1a_s1",
+                  "id": "pol_sp_q34_s4_1_s1",
                   "html": "科学技术是<strong class=\"xt-keyword cloze\" data-cloze=\"推动社会文明进步的重要力量\" data-ghost=\"推···\">推动社会文明进步的重要力量</strong>，能够通过促进经济社会发展<strong class=\"xt-keyword cloze\" data-cloze=\"造福于人类\" data-ghost=\"造···\">造福于人类</strong>，",
                   "text": "科学技术是推动社会文明进步的重要力量，能够通过促进经济社会发展造福于人类，",
-                  "start": 327.298,
-                  "end": 333.378
+                  "start": 320.562,
+                  "end": 326.642
                 },
                 {
-                  "id": "pol_sp_q34_s4_1a_s2",
+                  "id": "pol_sp_q34_s4_1_s2",
                   "html": "同时也可能在一定条件下给人类的生存和发展带来<strong class=\"xt-keyword cloze\" data-cloze=\"消极后果\" data-ghost=\"消···\">消极后果</strong>。",
                   "text": "同时也可能在一定条件下给人类的生存和发展带来消极后果。",
-                  "start": 333.698,
-                  "end": 338.178
+                  "start": 326.962,
+                  "end": 331.442
                 }
               ]
             },
@@ -44002,11 +43960,11 @@ window.KAOYAN_POL_DATA = {
               "html": "科学技术的作用既受到一定<strong class=\"xt-keyword cloze\" data-cloze=\"客观条件\" data-ghost=\"客···\">客观条件</strong>（社会制度、利益关系）的影响，也受到一定<strong class=\"xt-keyword cloze\" data-cloze=\"主观条件\" data-ghost=\"主···\">主观条件</strong>（观念、认识水平）的影响。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s4_1a_s3",
+                  "id": "pol_sp_q34_s4_1_s3",
                   "html": "科学技术的作用既受到一定<strong class=\"xt-keyword cloze\" data-cloze=\"客观条件\" data-ghost=\"客···\">客观条件</strong>（社会制度、利益关系）的影响，也受到一定<strong class=\"xt-keyword cloze\" data-cloze=\"主观条件\" data-ghost=\"主···\">主观条件</strong>（观念、认识水平）的影响。",
                   "text": "科学技术的作用既受到一定客观条件（社会制度、利益关系）的影响，也受到一定主观条件（观念、认识水平）的影响。",
-                  "start": 338.468,
-                  "end": 346.388
+                  "start": 331.732,
+                  "end": 339.652
                 }
               ]
             },
@@ -44015,52 +43973,38 @@ window.KAOYAN_POL_DATA = {
               "html": "正确认识和运用科学技术，首要的就是有<strong class=\"xt-keyword cloze\" data-cloze=\"合理的社会制度保障\" data-ghost=\"合···\">合理的社会制度保障</strong>，始终坚持使科学技术为人类社会的健康发展服务，造福人类。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s4_1a_s4",
+                  "id": "pol_sp_q34_s4_1_s4",
                   "html": "正确认识和运用科学技术，首要的就是有<strong class=\"xt-keyword cloze\" data-cloze=\"合理的社会制度保障\" data-ghost=\"合···\">合理的社会制度保障</strong>，",
                   "text": "正确认识和运用科学技术，首要的就是有合理的社会制度保障，",
-                  "start": 346.758,
-                  "end": 351.238
+                  "start": 340.022,
+                  "end": 344.742
                 },
                 {
-                  "id": "pol_sp_q34_s4_1a_s5",
+                  "id": "pol_sp_q34_s4_1_s5",
                   "html": "始终坚持使科学技术为人类社会的健康发展服务，造福人类。",
                   "text": "始终坚持使科学技术为人类社会的健康发展服务，造福人类。",
-                  "start": 351.478,
-                  "end": 356.118
+                  "start": 345.062,
+                  "end": 349.942
                 }
               ]
-            }
-          ],
-          "anlang_start": 322.288,
-          "anlang_end": 356.36
-        },
-        {
-          "id": "pol_sp_q34_s4_1b",
-          "code": "Q34-S4-1B",
-          "num": 11,
-          "title": "套四问1（下）· 实践的真理尺度与价值尺度",
-          "priority": "★肖四套四",
-          "triggers": "科技向善 / 创新与伦理 / 工具理性与价值理性",
-          "lead_start": 357.04,
-          "lead_end": 361.92,
-          "segments": [
+            },
             {
               "label": "【④两种尺度】",
               "html": "人们的实践活动总是受着真理尺度和价值尺度的制约，任何成功的实践都是<strong class=\"xt-keyword cloze\" data-cloze=\"真理尺度和价值尺度的统一\" data-ghost=\"真···\">真理尺度和价值尺度的统一</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"合规律性和合目的性的统一\" data-ghost=\"合···\">合规律性和合目的性的统一</strong>。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s4_1b_s1",
+                  "id": "pol_sp_q34_s4_1_s6",
                   "html": "人们的实践活动总是受着真理尺度和价值尺度的制约，",
                   "text": "人们的实践活动总是受着真理尺度和价值尺度的制约，",
-                  "start": 362.29,
-                  "end": 366.37
+                  "start": 350.232,
+                  "end": 354.232
                 },
                 {
-                  "id": "pol_sp_q34_s4_1b_s2",
+                  "id": "pol_sp_q34_s4_1_s7",
                   "html": "任何成功的实践都是<strong class=\"xt-keyword cloze\" data-cloze=\"真理尺度和价值尺度的统一\" data-ghost=\"真···\">真理尺度和价值尺度的统一</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"合规律性和合目的性的统一\" data-ghost=\"合···\">合规律性和合目的性的统一</strong>。",
                   "text": "任何成功的实践都是真理尺度和价值尺度的统一，是合规律性和合目的性的统一。",
-                  "start": 366.69,
-                  "end": 373.65
+                  "start": 354.552,
+                  "end": 361.192
                 }
               ]
             },
@@ -44069,27 +44013,27 @@ window.KAOYAN_POL_DATA = {
               "html": "人工智能发展要锚定向上向善、造福人类的方向，才能符合价值尺度，从而达到<strong class=\"xt-keyword cloze\" data-cloze=\"真理尺度和价值尺度的统一\" data-ghost=\"真···\">真理尺度和价值尺度的统一</strong>。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_s4_1b_s3",
+                  "id": "pol_sp_q34_s4_1_s8",
                   "html": "人工智能发展要锚定向上向善、造福人类的方向，才能符合价值尺度，从而达到<strong class=\"xt-keyword cloze\" data-cloze=\"真理尺度和价值尺度的统一\" data-ghost=\"真···\">真理尺度和价值尺度的统一</strong>。",
                   "text": "人工智能发展要锚定向上向善、造福人类的方向，才能符合价值尺度，从而达到真理尺度和价值尺度的统一。",
-                  "start": 374.1,
-                  "end": 382.5
+                  "start": 361.642,
+                  "end": 370.042
                 }
               ]
             }
           ],
-          "anlang_start": 357.04,
-          "anlang_end": 382.832
+          "anlang_start": 313.072,
+          "anlang_end": 370.376
         },
         {
           "id": "pol_sp_q34_s4_2",
           "code": "Q34-S4-2",
-          "num": 12,
+          "num": 8,
           "title": "套四问2 · 对立统一规律与辩证思维（新与旧）",
           "priority": "★肖四套四",
           "triggers": "新旧 / 扬弃 / 传统产业与新兴产业 / 破与立 / 相反相成、相辅相成",
-          "lead_start": 383.512,
-          "lead_end": 388.952,
+          "lead_start": 371.056,
+          "lead_end": 376.176,
           "segments": [
             {
               "label": "【①核心地位】",
@@ -44099,8 +44043,8 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_s4_2_s1",
                   "html": "对立统一规律是<strong class=\"xt-keyword cloze\" data-cloze=\"唯物辩证法的实质和核心\" data-ghost=\"唯···\">唯物辩证法的实质和核心</strong>，它揭示了事物普遍联系的根本内容和变化发展的内在动力。",
                   "text": "对立统一规律是唯物辩证法的实质和核心，它揭示了事物普遍联系的根本内容和变化发展的内在动力。",
-                  "start": 389.242,
-                  "end": 397.322
+                  "start": 376.546,
+                  "end": 384.706
                 }
               ]
             },
@@ -44112,15 +44056,15 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_s4_2_s2",
                   "html": "传统产业和新产业既对立又统一，矛盾的同一性和斗争性<strong class=\"xt-keyword cloze\" data-cloze=\"相互联结、相辅相成\" data-ghost=\"相···\">相互联结、相辅相成</strong>，构成了事物的矛盾运动；",
                   "text": "传统产业和新产业既对立又统一，矛盾的同一性和斗争性相互联结、相辅相成，构成了事物的矛盾运动；",
-                  "start": 397.692,
-                  "end": 406.092
+                  "start": 384.996,
+                  "end": 393.396
                 },
                 {
                   "id": "pol_sp_q34_s4_2_s3",
                   "html": "矛盾双方可以<strong class=\"xt-keyword cloze\" data-cloze=\"相互吸取有利于自身的因素\" data-ghost=\"相···\">相互吸取有利于自身的因素</strong>，在相互作用中各自得到发展。",
                   "text": "矛盾双方可以相互吸取有利于自身的因素，在相互作用中各自得到发展。",
-                  "start": 406.462,
-                  "end": 412.062
+                  "start": 393.766,
+                  "end": 399.366
                 }
               ]
             },
@@ -44132,31 +44076,31 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_s4_2_s4",
                   "html": "辩证思维要求我们用联系、发展、全面的观点看问题，<strong class=\"xt-keyword cloze\" data-cloze=\"从对立中把握统一，从统一中把握对立\" data-ghost=\"从···\">从对立中把握统一，从统一中把握对立</strong>，",
                   "text": "辩证思维要求我们用联系、发展、全面的观点看问题，从对立中把握统一，从统一中把握对立，",
-                  "start": 412.352,
-                  "end": 419.792
+                  "start": 399.736,
+                  "end": 407.176
                 },
                 {
                   "id": "pol_sp_q34_s4_2_s5",
                   "html": "事物的发展既表现为“<strong class=\"xt-keyword cloze\" data-cloze=\"相反相成\" data-ghost=\"相···\">相反相成</strong>”，也表现为“<strong class=\"xt-keyword cloze\" data-cloze=\"相辅相成\" data-ghost=\"相···\">相辅相成</strong>”，新旧动能可以相互支撑、协同发力。",
                   "text": "事物的发展既表现为“相反相成”，也表现为“相辅相成”，新旧动能可以相互支撑、协同发力。",
-                  "start": 420.032,
-                  "end": 427.232
+                  "start": 407.416,
+                  "end": 414.616
                 }
               ]
             }
           ],
-          "anlang_start": 383.512,
-          "anlang_end": 427.424
+          "anlang_start": 371.056,
+          "anlang_end": 414.8
         },
         {
           "id": "pol_sp_q34_p1",
           "code": "Q34-P1",
-          "num": 13,
+          "num": 9,
           "title": "事物发展的前进性与曲折性",
           "priority": "防漏补丁",
           "triggers": "历经坎坷最终突破 / 新旧动能转换 / 曲折中前行 / 新生事物",
-          "lead_start": 428.104,
-          "lead_end": 431.704,
+          "lead_start": 415.48,
+          "lead_end": 419.0,
           "segments": [
             {
               "label": "【理】",
@@ -44166,15 +44110,15 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_p1_s1",
                   "html": "发展是<strong class=\"xt-keyword cloze\" data-cloze=\"前进的上升的\" data-ghost=\"前···\">前进的上升的</strong>运动，实质是<strong class=\"xt-keyword cloze\" data-cloze=\"新事物的产生和旧事物的灭亡\" data-ghost=\"新···\">新事物的产生和旧事物的灭亡</strong>；",
                   "text": "发展是前进的上升的运动，实质是新事物的产生和旧事物的灭亡；",
-                  "start": 431.994,
-                  "end": 436.954
+                  "start": 419.29,
+                  "end": 424.25
                 },
                 {
                   "id": "pol_sp_q34_p1_s2",
                   "html": "事物发展是<strong class=\"xt-keyword cloze\" data-cloze=\"前进性与曲折性\" data-ghost=\"前···\">前进性与曲折性</strong>的统一（<strong class=\"xt-keyword cloze\" data-cloze=\"波浪式前进、螺旋式上升\" data-ghost=\"波···\">波浪式前进、螺旋式上升</strong>）。",
                   "text": "事物发展是前进性与曲折性的统一（波浪式前进、螺旋式上升）。",
-                  "start": 437.404,
-                  "end": 442.284
+                  "start": 424.7,
+                  "end": 429.5
                 }
               ]
             },
@@ -44186,24 +44130,24 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_p1_s3",
                   "html": "要求我们用<strong class=\"xt-keyword cloze\" data-cloze=\"发展的眼光\" data-ghost=\"发···\">发展的眼光</strong>看问题，支持<strong class=\"xt-keyword cloze\" data-cloze=\"新事物成长\" data-ghost=\"新···\">新事物成长</strong>，既<strong class=\"xt-keyword cloze\" data-cloze=\"坚定信心\" data-ghost=\"坚···\">坚定信心</strong>又准备走<strong class=\"xt-keyword cloze\" data-cloze=\"曲折道路\" data-ghost=\"曲···\">曲折道路</strong>。",
                   "text": "要求我们用发展的眼光看问题，支持新事物成长，既坚定信心又准备走曲折道路。",
-                  "start": 442.734,
-                  "end": 449.214
+                  "start": 429.87,
+                  "end": 436.35
                 }
               ]
             }
           ],
-          "anlang_start": 428.104,
-          "anlang_end": 449.408
+          "anlang_start": 415.48,
+          "anlang_end": 436.544
         },
         {
           "id": "pol_sp_q34_p2",
           "code": "Q34-P2",
-          "num": 14,
+          "num": 10,
           "title": "主要矛盾与次要矛盾 / 矛盾主次方面",
           "priority": "防漏补丁",
           "triggers": "抓住关键/牛鼻子 / 牵一发而动全身 / 主流与支流 / 既看成绩又看问题",
-          "lead_start": 450.088,
-          "lead_end": 453.848,
+          "lead_start": 437.224,
+          "lead_end": 440.904,
           "segments": [
             {
               "label": "【理】",
@@ -44213,15 +44157,15 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_p2_s1",
                   "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"主要矛盾\" data-ghost=\"主···\">主要矛盾</strong>居支配地位、起决定作用；",
                   "text": "主要矛盾居支配地位、起决定作用；",
-                  "start": 454.218,
-                  "end": 457.018
+                  "start": 441.194,
+                  "end": 443.994
                 },
                 {
                   "id": "pol_sp_q34_p2_s2",
                   "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾的主要方面\" data-ghost=\"矛···\">矛盾的主要方面</strong>决定事物的性质。",
                   "text": "矛盾的主要方面决定事物的性质。",
-                  "start": 457.308,
-                  "end": 459.628
+                  "start": 444.284,
+                  "end": 446.764
                 }
               ]
             },
@@ -44233,24 +44177,24 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_p2_s3",
                   "html": "要求我们坚持<strong class=\"xt-keyword cloze\" data-cloze=\"两点论与重点论\" data-ghost=\"两···\">两点论与重点论</strong>的统一，抓<strong class=\"xt-keyword cloze\" data-cloze=\"主要矛盾\" data-ghost=\"主···\">主要矛盾</strong>、抓<strong class=\"xt-keyword cloze\" data-cloze=\"主流\" data-ghost=\"主···\">主流</strong>，同时兼顾次要方面。",
                   "text": "要求我们坚持两点论与重点论的统一，抓主要矛盾、抓主流，同时兼顾次要方面。",
-                  "start": 459.918,
-                  "end": 466.478
+                  "start": 447.054,
+                  "end": 453.774
                 }
               ]
             }
           ],
-          "anlang_start": 450.088,
-          "anlang_end": 466.664
+          "anlang_start": 437.224,
+          "anlang_end": 453.968
         },
         {
           "id": "pol_sp_q34_p3",
           "code": "Q34-P3",
-          "num": 15,
+          "num": 11,
           "title": "感性认识与理性认识",
           "priority": "防漏补丁",
           "triggers": "透过现象看本质 / 从直观感受上升到规律把握 / 经验主义与教条主义",
-          "lead_start": 467.344,
-          "lead_end": 470.384,
+          "lead_start": 454.648,
+          "lead_end": 457.208,
           "segments": [
             {
               "label": "【理】",
@@ -44260,15 +44204,15 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_p3_s1",
                   "html": "感性认识是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"初级阶段\" data-ghost=\"初···\">初级阶段</strong>（具有<strong class=\"xt-keyword cloze\" data-cloze=\"直接性、具体性\" data-ghost=\"直···\">直接性、具体性</strong>），理性认识是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"高级阶段\" data-ghost=\"高···\">高级阶段</strong>（具有<strong class=\"xt-keyword cloze\" data-cloze=\"间接性、抽象性\" data-ghost=\"间···\">间接性、抽象性</strong>）；",
                   "text": "感性认识是认识的初级阶段（具有直接性、具体性），理性认识是认识的高级阶段（具有间接性、抽象性）；",
-                  "start": 470.674,
-                  "end": 479.234
+                  "start": 457.578,
+                  "end": 466.138
                 },
                 {
                   "id": "pol_sp_q34_p3_s2",
                   "html": "理性认识<strong class=\"xt-keyword cloze\" data-cloze=\"依赖于\" data-ghost=\"依···\">依赖于</strong>感性认识，感性认识有待于<strong class=\"xt-keyword cloze\" data-cloze=\"深化发展为\" data-ghost=\"深···\">深化发展为</strong>理性认识。",
                   "text": "理性认识依赖于感性认识，感性认识有待于深化发展为理性认识。",
-                  "start": 479.364,
-                  "end": 484.484
+                  "start": 466.268,
+                  "end": 471.388
                 }
               ]
             },
@@ -44280,24 +44224,24 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_p3_s3",
                   "html": "上升条件：深入实践获取丰富合乎实际的感性材料，经<strong class=\"xt-keyword cloze\" data-cloze=\"去粗取精、去伪存真、由此及彼、由表及里\" data-ghost=\"去···\">去粗取精、去伪存真、由此及彼、由表及里</strong>的思考加工。",
                   "text": "上升条件：深入实践获取丰富合乎实际的感性材料，经去粗取精、去伪存真、由此及彼、由表及里的思考加工。",
-                  "start": 484.854,
-                  "end": 494.614
+                  "start": 471.758,
+                  "end": 481.518
                 }
               ]
             }
           ],
-          "anlang_start": 467.344,
-          "anlang_end": 494.816
+          "anlang_start": 454.648,
+          "anlang_end": 481.712
         },
         {
           "id": "pol_sp_q34_p4",
           "code": "Q34-P4",
-          "num": 16,
+          "num": 12,
           "title": "真理的绝对性与相对性",
           "priority": "防漏补丁·2025真题",
           "triggers": "认识不断深化 / 既有确定性又有局限性 / 没有终极真理",
-          "lead_start": 495.496,
-          "lead_end": 498.696,
+          "lead_start": 482.392,
+          "lead_end": 485.512,
           "segments": [
             {
               "label": "【理】",
@@ -44307,22 +44251,22 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_p4_s1",
                   "html": "真理的<strong class=\"xt-keyword cloze\" data-cloze=\"绝对性\" data-ghost=\"绝···\">绝对性</strong>指主客观统一的<strong class=\"xt-keyword cloze\" data-cloze=\"确定性\" data-ghost=\"确···\">确定性</strong>和发展的<strong class=\"xt-keyword cloze\" data-cloze=\"无限性\" data-ghost=\"无···\">无限性</strong>；",
                   "text": "真理的绝对性指主客观统一的确定性和发展的无限性；",
-                  "start": 498.986,
-                  "end": 503.546
+                  "start": 485.802,
+                  "end": 490.362
                 },
                 {
                   "id": "pol_sp_q34_p4_s2",
                   "html": "真理的<strong class=\"xt-keyword cloze\" data-cloze=\"相对性\" data-ghost=\"相···\">相对性</strong>指一定条件下正确认识的<strong class=\"xt-keyword cloze\" data-cloze=\"有限度和不完善性\" data-ghost=\"有···\">有限度和不完善性</strong>；",
                   "text": "真理的相对性指一定条件下正确认识的有限度和不完善性；",
-                  "start": 503.916,
-                  "end": 508.716
+                  "start": 490.732,
+                  "end": 495.532
                 },
                 {
                   "id": "pol_sp_q34_p4_s3",
                   "html": "二者相互依存、相互渗透。",
                   "text": "二者相互依存、相互渗透。",
-                  "start": 509.006,
-                  "end": 510.926
+                  "start": 495.822,
+                  "end": 497.742
                 }
               ]
             },
@@ -44334,24 +44278,24 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_p4_s4",
                   "html": "人类认识是从<strong class=\"xt-keyword cloze\" data-cloze=\"相对走向绝对\" data-ghost=\"相···\">相对走向绝对</strong>的永无止境的过程，要求我们反对<strong class=\"xt-keyword cloze\" data-cloze=\"绝对主义和相对主义\" data-ghost=\"绝···\">绝对主义和相对主义</strong>，在实践中发展真理。",
                   "text": "人类认识是从相对走向绝对的永无止境的过程，要求我们反对绝对主义和相对主义，在实践中发展真理。",
-                  "start": 511.246,
-                  "end": 519.566
+                  "start": 498.062,
+                  "end": 506.382
                 }
               ]
             }
           ],
-          "anlang_start": 495.496,
-          "anlang_end": 519.848
+          "anlang_start": 482.392,
+          "anlang_end": 506.648
         },
         {
           "id": "pol_sp_q34_p5",
           "code": "Q34-P5",
-          "num": 17,
+          "num": 13,
           "title": "真理与谬误的辩证关系",
           "priority": "防漏补丁·2025真题",
           "triggers": "试错 / 从失败中吸取教训 / 吃一堑长一智 / 突破认知误区",
-          "lead_start": 520.528,
-          "lead_end": 523.728,
+          "lead_start": 507.328,
+          "lead_end": 510.608,
           "segments": [
             {
               "label": "【理】",
@@ -44361,15 +44305,15 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_p5_s1",
                   "html": "真理与谬误在<strong class=\"xt-keyword cloze\" data-cloze=\"一定范围内的对立是绝对的\" data-ghost=\"一···\">一定范围内的对立是绝对的</strong>，超出一定范围就会<strong class=\"xt-keyword cloze\" data-cloze=\"相互转化\" data-ghost=\"相···\">相互转化</strong>；",
                   "text": "真理与谬误在一定范围内的对立是绝对的，超出一定范围就会相互转化；",
-                  "start": 524.018,
-                  "end": 529.378
+                  "start": 510.898,
+                  "end": 516.258
                 },
                 {
                   "id": "pol_sp_q34_p5_s2",
                   "html": "真理总是在同谬误作斗争中发展的。",
                   "text": "真理总是在同谬误作斗争中发展的。",
-                  "start": 529.668,
-                  "end": 532.228
+                  "start": 516.548,
+                  "end": 519.108
                 }
               ]
             },
@@ -44381,14 +44325,14 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q34_p5_s3",
                   "html": "要求我们坚持和发展真理，善于从<strong class=\"xt-keyword cloze\" data-cloze=\"错误中吸取教训\" data-ghost=\"错···\">错误中吸取教训</strong>、实现向真理的转化。",
                   "text": "要求我们坚持和发展真理，善于从错误中吸取教训、实现向真理的转化。",
-                  "start": 532.518,
-                  "end": 538.198
+                  "start": 519.398,
+                  "end": 525.078
                 }
               ]
             }
           ],
-          "anlang_start": 520.528,
-          "anlang_end": 538.4
+          "anlang_start": 507.328,
+          "anlang_end": 525.272
         }
       ]
     },
@@ -44398,29 +44342,705 @@ window.KAOYAN_POL_DATA = {
       "day": 2,
       "question_num": 35,
       "subject": "新思想",
-      "title": "第 35 题 · 新思想因果桥与 2026 兜底",
-      "subtitle": "12.9 后叠加小谭 35 题热点",
-      "cadence": "12.9 后叠加小谭 35 题热点",
+      "title": "第 35 题 · 肖四新思想全 4 套 8 问逐字同源（8 卡）+ 2026 兜底",
+      "subtitle": "12.8–12.14 重点滚熟套一/二，补齐套三/四",
+      "cadence": "12.8–12.14 重点滚熟套一/二，补齐套三/四",
       "iron_rule": "答题三铁律：①首句带题干限定词 ②并列词按分均分段落 ③每段规范语料揉进材料词",
       "module_notes": [
         {
-          "label": "模块定位",
-          "text": "35 题主体用 12.9 到货的小谭《肖四速背版》套一/二 + 原书【逻辑关系提示】；本模块先把“防跑题因果桥 + 2 段 2026 万能兜底句”背熟。"
+          "label": "同步说明（2026-12-08 更新）",
+          "text": "本模块前 8 张卡（全4套8问均按完整一问合并）与纸质/PDF 版《27肖四新思想全4套8问_三合一终极背诵版》100% 逐字同源（已核对《27版肖四》原书扫描页，核心踩分要点齐全）；后 3 张卡保留跨专题因果桥与 2026 万能兜底句。"
         }
       ],
-      "reserved_hot_note": "待 12.9 小谭《肖四速背版》35 题到货后，于本模块后平滑追加 `Q35-HOT-01` 至 `Q35-HOT-06`（聚焦肖四套一/二主线 + 套三/四新增母题）。",
-      "duration_sec": 64,
+      "reserved_hot_note": "",
+      "duration_sec": 516,
       "audio": "audio_sprint/sp_q35.mp3",
       "points": [
         {
+          "id": "pol_sp_q35_s1_1",
+          "code": "Q35-S1-1",
+          "num": 1,
+          "title": "套一问1 · 全面从严治党：形势、三艰巨与四挑战与三个必然要求",
+          "priority": "★肖四套一",
+          "triggers": "全面从严治党 / 党的自我革命 / 永远在路上 / 大党独有难题 / 长期执政 · 口诀：3艰巨（外/内/党）+ 水能速变；持之以恒推进全面从严治党的重大意义 / 为什么正当其时",
+          "lead_start": 0.16,
+          "lead_end": 6.96,
+          "segments": [
+            {
+              "label": "【①总起形势】",
+              "html": "党的建设事关党的前途命运、党和国家事业兴衰成败，随着<strong class=\"xt-keyword cloze\" data-cloze=\"世情国情党情发生深刻变化\" data-ghost=\"世···\">世情国情党情发生深刻变化</strong>，全面从严治党也面临许多新情况新问题。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s1_1_s1",
+                  "html": "党的建设事关党的前途命运、党和国家事业兴衰成败，",
+                  "text": "党的建设事关党的前途命运、党和国家事业兴衰成败，",
+                  "start": 7.33,
+                  "end": 11.57
+                },
+                {
+                  "id": "pol_sp_q35_s1_1_s2",
+                  "html": "随着<strong class=\"xt-keyword cloze\" data-cloze=\"世情国情党情发生深刻变化\" data-ghost=\"世···\">世情国情党情发生深刻变化</strong>，全面从严治党也面临许多新情况新问题。",
+                  "text": "随着世情国情党情发生深刻变化，全面从严治党也面临许多新情况新问题。",
+                  "start": 11.97,
+                  "end": 18.53
+                }
+              ]
+            },
+            {
+              "label": "【②三艰巨】",
+              "html": "党团结带领人民维护国家主权、安全、发展利益<strong class=\"xt-keyword cloze\" data-cloze=\"任务更加艰巨\" data-ghost=\"任···\">任务更加艰巨</strong>，推动改革发展、维护社会和谐稳定任务更加艰巨，党保持先进性和纯洁性任务更加艰巨。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s1_1_s3",
+                  "html": "党团结带领人民维护国家主权、安全、发展利益<strong class=\"xt-keyword cloze\" data-cloze=\"任务更加艰巨\" data-ghost=\"任···\">任务更加艰巨</strong>，",
+                  "text": "党团结带领人民维护国家主权、安全、发展利益任务更加艰巨，",
+                  "start": 18.82,
+                  "end": 23.815
+                },
+                {
+                  "id": "pol_sp_q35_s1_1_s4",
+                  "html": "推动改革发展、维护社会和谐稳定任务更加艰巨，党保持先进性和纯洁性任务更加艰巨。",
+                  "text": "推动改革发展、维护社会和谐稳定任务更加艰巨，党保持先进性和纯洁性任务更加艰巨。",
+                  "start": 23.823,
+                  "end": 30.98
+                }
+              ]
+            },
+            {
+              "label": "【③四挑战】",
+              "html": "这对党在新形势下的<strong class=\"xt-keyword cloze\" data-cloze=\"执政能力、领导水平、队伍素质、拒腐防变\" data-ghost=\"执···\">执政能力、领导水平、队伍素质、拒腐防变</strong>带来重大挑战。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s1_1_s5",
+                  "html": "这对党在新形势下的<strong class=\"xt-keyword cloze\" data-cloze=\"执政能力、领导水平、队伍素质、拒腐防变\" data-ghost=\"执···\">执政能力、领导水平、队伍素质、拒腐防变</strong>带来重大挑战。",
+                  "text": "这对党在新形势下的执政能力、领导水平、队伍素质、拒腐防变带来重大挑战。",
+                  "start": 31.11,
+                  "end": 37.51
+                }
+              ]
+            },
+            {
+              "label": "【④三必然要求】",
+              "html": "持之以恒推进全面从严治党，是保持党的先进性和纯洁性、巩固党的<strong class=\"xt-keyword cloze\" data-cloze=\"长期执政地位\" data-ghost=\"长···\">长期执政地位</strong>的<strong class=\"xt-keyword cloze\" data-cloze=\"必然要求\" data-ghost=\"必···\">必然要求</strong>；是巩固和发展全党高度团结统一、<strong class=\"xt-keyword cloze\" data-cloze=\"党心军心民心高度凝聚\" data-ghost=\"党···\">党心军心民心高度凝聚</strong>良好政治局面的必然要求；是实现党的历史使命、推动党和国家事业<strong class=\"xt-keyword cloze\" data-cloze=\"行稳致远\" data-ghost=\"行···\">行稳致远</strong>的必然要求。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s1_1_s6",
+                  "html": "持之以恒推进全面从严治党，是保持党的先进性和纯洁性、巩固党的<strong class=\"xt-keyword cloze\" data-cloze=\"长期执政地位\" data-ghost=\"长···\">长期执政地位</strong>的<strong class=\"xt-keyword cloze\" data-cloze=\"必然要求\" data-ghost=\"必···\">必然要求</strong>；",
+                  "text": "持之以恒推进全面从严治党，是保持党的先进性和纯洁性、巩固党的长期执政地位的必然要求；",
+                  "start": 37.88,
+                  "end": 45.56
+                },
+                {
+                  "id": "pol_sp_q35_s1_1_s7",
+                  "html": "是巩固和发展全党高度团结统一、<strong class=\"xt-keyword cloze\" data-cloze=\"党心军心民心高度凝聚\" data-ghost=\"党···\">党心军心民心高度凝聚</strong>良好政治局面的必然要求；",
+                  "text": "是巩固和发展全党高度团结统一、党心军心民心高度凝聚良好政治局面的必然要求；",
+                  "start": 45.77,
+                  "end": 52.977
+                },
+                {
+                  "id": "pol_sp_q35_s1_1_s8",
+                  "html": "是实现党的历史使命、推动党和国家事业<strong class=\"xt-keyword cloze\" data-cloze=\"行稳致远\" data-ghost=\"行···\">行稳致远</strong>的必然要求。",
+                  "text": "是实现党的历史使命、推动党和国家事业行稳致远的必然要求。",
+                  "start": 52.985,
+                  "end": 58.33
+                }
+              ]
+            }
+          ],
+          "anlang_start": 0.16,
+          "anlang_end": 58.376
+        },
+        {
+          "id": "pol_sp_q35_s1_2",
+          "code": "Q35-S1-2",
+          "num": 2,
+          "title": "套一问2 · 全面从严治党坚持服务使命任务",
+          "priority": "★肖四套一",
+          "triggers": "服务使命任务 / 围绕中心、服务大局 / 党建引领高质量发展 / 管党治党与经济社会发展 · 逻辑：史现为何 → 思践何为",
+          "lead_start": 59.056,
+          "lead_end": 63.376,
+          "segments": [
+            {
+              "label": "【①历史与现实】",
+              "html": "中国共产党一经诞生，就把为中国人民谋幸福、为中华民族谋复兴确立为自己的<strong class=\"xt-keyword cloze\" data-cloze=\"初心使命\" data-ghost=\"初···\">初心使命</strong>，服从服务于党和国家事业发展，历来是党的建设的<strong class=\"xt-keyword cloze\" data-cloze=\"重要原则\" data-ghost=\"重···\">重要原则</strong>；新征程上，<strong class=\"xt-keyword cloze\" data-cloze=\"管党治党越有效\" data-ghost=\"管···\">管党治党越有效</strong>，经济社会发展的<strong class=\"xt-keyword cloze\" data-cloze=\"保障就越有力\" data-ghost=\"保···\">保障就越有力</strong>。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s1_2_s1",
+                  "html": "中国共产党一经诞生，就把为中国人民谋幸福、为中华民族谋复兴确立为自己的<strong class=\"xt-keyword cloze\" data-cloze=\"初心使命\" data-ghost=\"初···\">初心使命</strong>，",
+                  "text": "中国共产党一经诞生，就把为中国人民谋幸福、为中华民族谋复兴确立为自己的初心使命，",
+                  "start": 63.586,
+                  "end": 70.546
+                },
+                {
+                  "id": "pol_sp_q35_s1_2_s2",
+                  "html": "服从服务于党和国家事业发展，历来是党的建设的<strong class=\"xt-keyword cloze\" data-cloze=\"重要原则\" data-ghost=\"重···\">重要原则</strong>；",
+                  "text": "服从服务于党和国家事业发展，历来是党的建设的重要原则；",
+                  "start": 70.866,
+                  "end": 75.266
+                },
+                {
+                  "id": "pol_sp_q35_s1_2_s3",
+                  "html": "新征程上，<strong class=\"xt-keyword cloze\" data-cloze=\"管党治党越有效\" data-ghost=\"管···\">管党治党越有效</strong>，经济社会发展的<strong class=\"xt-keyword cloze\" data-cloze=\"保障就越有力\" data-ghost=\"保···\">保障就越有力</strong>。",
+                  "text": "新征程上，管党治党越有效，经济社会发展的保障就越有力。",
+                  "start": 75.716,
+                  "end": 80.756
+                }
+              ]
+            },
+            {
+              "label": "【②思想与实践】",
+              "html": "持之以恒推进全面从严治党，必须着眼于实现新时代新征程党的使命任务，注重把握管党治党、兴党强党和强国建设、民族复兴的<strong class=\"xt-keyword cloze\" data-cloze=\"内在联系\" data-ghost=\"内···\">内在联系</strong>；谋划提出各项政策举措都要<strong class=\"xt-keyword cloze\" data-cloze=\"紧扣党和国家事业发展需要\" data-ghost=\"紧···\">紧扣党和国家事业发展需要</strong>，确保持之以恒推进全面从严治党各方面部署都<strong class=\"xt-keyword cloze\" data-cloze=\"围绕中心、服务大局\" data-ghost=\"围···\">围绕中心、服务大局</strong>。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s1_2_s4",
+                  "html": "持之以恒推进全面从严治党，必须着眼于实现新时代新征程党的使命任务，",
+                  "text": "持之以恒推进全面从严治党，必须着眼于实现新时代新征程党的使命任务，",
+                  "start": 81.126,
+                  "end": 87.126
+                },
+                {
+                  "id": "pol_sp_q35_s1_2_s5",
+                  "html": "注重把握管党治党、兴党强党和强国建设、民族复兴的<strong class=\"xt-keyword cloze\" data-cloze=\"内在联系\" data-ghost=\"内···\">内在联系</strong>；",
+                  "text": "注重把握管党治党、兴党强党和强国建设、民族复兴的内在联系；",
+                  "start": 87.526,
+                  "end": 93.286
+                },
+                {
+                  "id": "pol_sp_q35_s1_2_s6",
+                  "html": "谋划提出各项政策举措都要<strong class=\"xt-keyword cloze\" data-cloze=\"紧扣党和国家事业发展需要\" data-ghost=\"紧···\">紧扣党和国家事业发展需要</strong>，",
+                  "text": "谋划提出各项政策举措都要紧扣党和国家事业发展需要，",
+                  "start": 93.526,
+                  "end": 98.166
+                },
+                {
+                  "id": "pol_sp_q35_s1_2_s7",
+                  "html": "确保持之以恒推进全面从严治党各方面部署都<strong class=\"xt-keyword cloze\" data-cloze=\"围绕中心、服务大局\" data-ghost=\"围···\">围绕中心、服务大局</strong>。",
+                  "text": "确保持之以恒推进全面从严治党各方面部署都围绕中心、服务大局。",
+                  "start": 98.406,
+                  "end": 104.246
+                }
+              ]
+            }
+          ],
+          "anlang_start": 59.056,
+          "anlang_end": 104.528
+        },
+        {
+          "id": "pol_sp_q35_s2_1",
+          "code": "Q35-S2-1",
+          "num": 3,
+          "title": "套二问1 · 新质生产力定义与高质量发展因果桥、新质生产力五重意义与十五五做法",
+          "priority": "★肖四套二",
+          "triggers": "新质生产力 / 高质量发展 / 全要素生产率 / 经济竞争力 · 口诀：创倒两坨府里绩效纸；因地制宜发展新质生产力 / 科技创新与实体经济 / 现代化产业体系 · 口诀：人强国发 + 科技-实体-产业",
+          "lead_start": 105.208,
+          "lead_end": 112.888,
+          "segments": [
+            {
+              "label": "【①新质定义】",
+              "html": "新质生产力是<strong class=\"xt-keyword cloze\" data-cloze=\"创新起主导作用\" data-ghost=\"创···\">创新起主导作用</strong>，摆脱传统经济增长方式、生产力发展路径，具有<strong class=\"xt-keyword cloze\" data-cloze=\"高科技、高效能、高质量\" data-ghost=\"高···\">高科技、高效能、高质量</strong>特征，符合新发展理念的先进生产力质态，<strong class=\"xt-keyword cloze\" data-cloze=\"特点是创新，关键在质优，本质是先进生产力\" data-ghost=\"特···\">特点是创新，关键在质优，本质是先进生产力</strong>。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s2_1_s1",
+                  "html": "新质生产力是<strong class=\"xt-keyword cloze\" data-cloze=\"创新起主导作用\" data-ghost=\"创···\">创新起主导作用</strong>，摆脱传统经济增长方式、生产力发展路径，具有<strong class=\"xt-keyword cloze\" data-cloze=\"高科技、高效能、高质量\" data-ghost=\"高···\">高科技、高效能、高质量</strong>特征，",
+                  "text": "新质生产力是创新起主导作用，摆脱传统经济增长方式、生产力发展路径，具有高科技、高效能、高质量特征，",
+                  "start": 113.258,
+                  "end": 122.298
+                },
+                {
+                  "id": "pol_sp_q35_s2_1_s2",
+                  "html": "符合新发展理念的先进生产力质态，<strong class=\"xt-keyword cloze\" data-cloze=\"特点是创新，关键在质优，本质是先进生产力\" data-ghost=\"特···\">特点是创新，关键在质优，本质是先进生产力</strong>。",
+                  "text": "符合新发展理念的先进生产力质态，特点是创新，关键在质优，本质是先进生产力。",
+                  "start": 122.538,
+                  "end": 129.498
+                }
+              ]
+            },
+            {
+              "label": "【②高质与桥梁】",
+              "html": "高质量发展是全面建设社会主义现代化国家的<strong class=\"xt-keyword cloze\" data-cloze=\"首要任务\" data-ghost=\"首···\">首要任务</strong>，是遵循经济规律发展的必然要求，推动高质量发展，要不断提高全要素生产率；新质生产力以<strong class=\"xt-keyword cloze\" data-cloze=\"全要素生产率大幅提升\" data-ghost=\"全···\">全要素生产率大幅提升</strong>为核心标志，因地制宜发展新质生产力，能够有力推动全要素生产率提高，是增强我国经济竞争力、塑造长期发展优势的必然选择。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s2_1_s3",
+                  "html": "高质量发展是全面建设社会主义现代化国家的<strong class=\"xt-keyword cloze\" data-cloze=\"首要任务\" data-ghost=\"首···\">首要任务</strong>，",
+                  "text": "高质量发展是全面建设社会主义现代化国家的首要任务，",
+                  "start": 129.788,
+                  "end": 134.028
+                },
+                {
+                  "id": "pol_sp_q35_s2_1_s4",
+                  "html": "是遵循经济规律发展的必然要求，推动高质量发展，要不断提高全要素生产率；",
+                  "text": "是遵循经济规律发展的必然要求，推动高质量发展，要不断提高全要素生产率；",
+                  "start": 134.268,
+                  "end": 140.828
+                },
+                {
+                  "id": "pol_sp_q35_s2_1_s5",
+                  "html": "新质生产力以<strong class=\"xt-keyword cloze\" data-cloze=\"全要素生产率大幅提升\" data-ghost=\"全···\">全要素生产率大幅提升</strong>为核心标志，因地制宜发展新质生产力，",
+                  "text": "新质生产力以全要素生产率大幅提升为核心标志，因地制宜发展新质生产力，",
+                  "start": 141.198,
+                  "end": 147.438
+                },
+                {
+                  "id": "pol_sp_q35_s2_1_s6",
+                  "html": "能够有力推动全要素生产率提高，是增强我国经济竞争力、塑造长期发展优势的必然选择。",
+                  "text": "能够有力推动全要素生产率提高，是增强我国经济竞争力、塑造长期发展优势的必然选择。",
+                  "start": 147.758,
+                  "end": 154.958
+                }
+              ]
+            },
+            {
+              "label": "【③五重意义】",
+              "html": "发展新质生产力是推动高质量发展的<strong class=\"xt-keyword cloze\" data-cloze=\"内在要求和重要着力点\" data-ghost=\"内···\">内在要求和重要着力点</strong>，是建设社会主义现代化强国的坚实支撑，是持续提升国际竞争力的战略举措，是满足人民群众对美好生活向往的现实需要，是牢牢把握发展主动权的制胜法宝。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s2_1_s7",
+                  "html": "发展新质生产力是推动高质量发展的<strong class=\"xt-keyword cloze\" data-cloze=\"内在要求和重要着力点\" data-ghost=\"内···\">内在要求和重要着力点</strong>，是建设社会主义现代化强国的坚实支撑，",
+                  "text": "发展新质生产力是推动高质量发展的内在要求和重要着力点，是建设社会主义现代化强国的坚实支撑，",
+                  "start": 155.328,
+                  "end": 163.888
+                },
+                {
+                  "id": "pol_sp_q35_s2_1_s8",
+                  "html": "是持续提升国际竞争力的战略举措，是满足人民群众对美好生活向往的现实需要，是牢牢把握发展主动权的制胜法宝。",
+                  "text": "是持续提升国际竞争力的战略举措，是满足人民群众对美好生活向往的现实需要，是牢牢把握发展主动权的制胜法宝。",
+                  "start": 164.288,
+                  "end": 174.128
+                }
+              ]
+            },
+            {
+              "label": "【④十五五做法】",
+              "html": "“十五五”时期，必须把因地制宜发展新质生产力摆在更加突出的战略位置，<strong class=\"xt-keyword cloze\" data-cloze=\"以科技创新为引领，以实体经济为根基\" data-ghost=\"以···\">以科技创新为引领，以实体经济为根基</strong>，加快建设<strong class=\"xt-keyword cloze\" data-cloze=\"现代化产业体系\" data-ghost=\"现···\">现代化产业体系</strong>，为推进中国式现代化注入不竭动力。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s2_1_s9",
+                  "html": "“十五五”时期，必须把因地制宜发展新质生产力摆在更加突出的战略位置，",
+                  "text": "“十五五”时期，必须把因地制宜发展新质生产力摆在更加突出的战略位置，",
+                  "start": 174.418,
+                  "end": 180.498
+                },
+                {
+                  "id": "pol_sp_q35_s2_1_s10",
+                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"以科技创新为引领，以实体经济为根基\" data-ghost=\"以···\">以科技创新为引领，以实体经济为根基</strong>，加快建设<strong class=\"xt-keyword cloze\" data-cloze=\"现代化产业体系\" data-ghost=\"现···\">现代化产业体系</strong>，为推进中国式现代化注入不竭动力。",
+                  "text": "以科技创新为引领，以实体经济为根基，加快建设现代化产业体系，为推进中国式现代化注入不竭动力。",
+                  "start": 180.818,
+                  "end": 189.138
+                }
+              ]
+            }
+          ],
+          "anlang_start": 105.208,
+          "anlang_end": 189.416
+        },
+        {
+          "id": "pol_sp_q35_s2_2",
+          "code": "Q35-S2-2",
+          "num": 4,
+          "title": "套二问2 · 以文化赋能经济社会：内涵与引领方向与注入动能与两文明协调",
+          "priority": "★肖四套二",
+          "triggers": "文化赋能 / 人文经济学 / 文化自信 / 文化软实力 · 串记：基广深支点 → 引领方向（价/法/环）；物质文明与精神文明协调 / 文化创新创造 / 共同富裕精神需求 · 串记：注入动能（意/资/环）→ 两文明",
+          "lead_start": 190.096,
+          "lead_end": 197.536,
+          "segments": [
+            {
+              "label": "【①命题内涵】",
+              "html": "文化是一个国家、一个民族的灵魂，文化自信是<strong class=\"xt-keyword cloze\" data-cloze=\"更基础、更广泛、更深厚的自信\" data-ghost=\"更···\">更基础、更广泛、更深厚的自信</strong>，“以文化赋能经济社会发展”的核心是把文化深度融入经济社会发展各环节，让文化不仅满足精神需求，而且成为推动高质量发展的<strong class=\"xt-keyword cloze\" data-cloze=\"重要支点\" data-ghost=\"重···\">重要支点</strong>。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s2_2_s1",
+                  "html": "文化是一个国家、一个民族的灵魂，文化自信是<strong class=\"xt-keyword cloze\" data-cloze=\"更基础、更广泛、更深厚的自信\" data-ghost=\"更···\">更基础、更广泛、更深厚的自信</strong>，",
+                  "text": "文化是一个国家、一个民族的灵魂，文化自信是更基础、更广泛、更深厚的自信，",
+                  "start": 197.906,
+                  "end": 203.906
+                },
+                {
+                  "id": "pol_sp_q35_s2_2_s2",
+                  "html": "“以文化赋能经济社会发展”的核心是把文化深度融入经济社会发展各环节，让文化不仅满足精神需求，而且成为推动高质量发展的<strong class=\"xt-keyword cloze\" data-cloze=\"重要支点\" data-ghost=\"重···\">重要支点</strong>。",
+                  "text": "“以文化赋能经济社会发展”的核心是把文化深度融入经济社会发展各环节，让文化不仅满足精神需求，而且成为推动高质量发展的重要支点。",
+                  "start": 204.146,
+                  "end": 214.226
+                }
+              ]
+            },
+            {
+              "label": "【②引领方向】",
+              "html": "第一，文化能够<strong class=\"xt-keyword cloze\" data-cloze=\"引领经济社会高质量发展的方向\" data-ghost=\"引···\">引领经济社会高质量发展的方向</strong>：培育共同价值基础，<strong class=\"xt-keyword cloze\" data-cloze=\"明确价值取向\" data-ghost=\"明···\">明确价值取向</strong>；滋养新发展理念，提供<strong class=\"xt-keyword cloze\" data-cloze=\"科学方法论指引\" data-ghost=\"科···\">科学方法论指引</strong>；提升社会文明程度和治理效能，营造良好社会环境。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s2_2_s3",
+                  "html": "第一，文化能够<strong class=\"xt-keyword cloze\" data-cloze=\"引领经济社会高质量发展的方向\" data-ghost=\"引···\">引领经济社会高质量发展的方向</strong>：培育共同价值基础，<strong class=\"xt-keyword cloze\" data-cloze=\"明确价值取向\" data-ghost=\"明···\">明确价值取向</strong>；",
+                  "text": "第一，文化能够引领经济社会高质量发展的方向：培育共同价值基础，明确价值取向；",
+                  "start": 214.516,
+                  "end": 220.756
+                },
+                {
+                  "id": "pol_sp_q35_s2_2_s4",
+                  "html": "滋养新发展理念，提供<strong class=\"xt-keyword cloze\" data-cloze=\"科学方法论指引\" data-ghost=\"科···\">科学方法论指引</strong>；",
+                  "text": "滋养新发展理念，提供科学方法论指引；",
+                  "start": 221.126,
+                  "end": 224.166
+                },
+                {
+                  "id": "pol_sp_q35_s2_2_s5",
+                  "html": "提升社会文明程度和治理效能，营造良好社会环境。",
+                  "text": "提升社会文明程度和治理效能，营造良好社会环境。",
+                  "start": 224.536,
+                  "end": 228.616
+                }
+              ]
+            },
+            {
+              "label": "【③注入动能】",
+              "html": "第二，文化是创新创造的精神源泉，能够为高质量发展<strong class=\"xt-keyword cloze\" data-cloze=\"注入动能\" data-ghost=\"注···\">注入动能</strong>：涵育创新意识，激活并<strong class=\"xt-keyword cloze\" data-cloze=\"释放创造潜能\" data-ghost=\"释···\">释放创造潜能</strong>；蕴含丰厚创新资源，注入创造活力；营造创新生态，提供创造环境。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s2_2_s6",
+                  "html": "第二，文化是创新创造的精神源泉，能够为高质量发展<strong class=\"xt-keyword cloze\" data-cloze=\"注入动能\" data-ghost=\"注···\">注入动能</strong>：涵育创新意识，激活并<strong class=\"xt-keyword cloze\" data-cloze=\"释放创造潜能\" data-ghost=\"释···\">释放创造潜能</strong>；",
+                  "text": "第二，文化是创新创造的精神源泉，能够为高质量发展注入动能：涵育创新意识，激活并释放创造潜能；",
+                  "start": 228.906,
+                  "end": 237.066
+                },
+                {
+                  "id": "pol_sp_q35_s2_2_s7",
+                  "html": "蕴含丰厚创新资源，注入创造活力；",
+                  "text": "蕴含丰厚创新资源，注入创造活力；",
+                  "start": 237.226,
+                  "end": 239.866
+                },
+                {
+                  "id": "pol_sp_q35_s2_2_s8",
+                  "html": "营造创新生态，提供创造环境。",
+                  "text": "营造创新生态，提供创造环境。",
+                  "start": 240.186,
+                  "end": 242.666
+                }
+              ]
+            },
+            {
+              "label": "【④两文明协调】",
+              "html": "第三，中国式现代化是<strong class=\"xt-keyword cloze\" data-cloze=\"物质文明和精神文明相协调\" data-ghost=\"物···\">物质文明和精神文明相协调</strong>的现代化，以文化赋能经济社会发展，有助于发展社会主义先进文化、传承中华文明，<strong class=\"xt-keyword cloze\" data-cloze=\"促进物的全面丰富和人的全面发展\" data-ghost=\"促···\">促进物的全面丰富和人的全面发展</strong>。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s2_2_s9",
+                  "html": "第三，中国式现代化是<strong class=\"xt-keyword cloze\" data-cloze=\"物质文明和精神文明相协调\" data-ghost=\"物···\">物质文明和精神文明相协调</strong>的现代化，以文化赋能经济社会发展，",
+                  "text": "第三，中国式现代化是物质文明和精神文明相协调的现代化，以文化赋能经济社会发展，",
+                  "start": 242.906,
+                  "end": 249.066
+                },
+                {
+                  "id": "pol_sp_q35_s2_2_s10",
+                  "html": "有助于发展社会主义先进文化、传承中华文明，<strong class=\"xt-keyword cloze\" data-cloze=\"促进物的全面丰富和人的全面发展\" data-ghost=\"促···\">促进物的全面丰富和人的全面发展</strong>。",
+                  "text": "有助于发展社会主义先进文化、传承中华文明，促进物的全面丰富和人的全面发展。",
+                  "start": 249.306,
+                  "end": 255.306
+                }
+              ]
+            }
+          ],
+          "anlang_start": 190.096,
+          "anlang_end": 255.512
+        },
+        {
+          "id": "pol_sp_q35_s3_1",
+          "code": "Q35-S3-1",
+          "num": 5,
+          "title": "套三问1 · 全过程人民民主：地位与四个统一与三全三最与制度实践",
+          "priority": "★肖四套三",
+          "triggers": "全过程人民民主 / 人民当家作主 / 民主不民主 · 口诀：两成果 + 过程直国；人大代表 / 有事好商量 / 基层立法联系点 / 基层民主 · 口诀：三全三最 + 人大载体/协商形式/基层体现",
+          "lead_start": 256.192,
+          "lead_end": 262.672,
+          "segments": [
+            {
+              "label": "【①历史地位】",
+              "html": "全过程人民民主植根于我国社会主义民主的长期实践，是中国特色社会主义民主政治理论和实践的<strong class=\"xt-keyword cloze\" data-cloze=\"重大成果\" data-ghost=\"重···\">重大成果</strong>，是新时代我国民主政治领域具有重大创新意义的<strong class=\"xt-keyword cloze\" data-cloze=\"标志性成果\" data-ghost=\"标···\">标志性成果</strong>。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s3_1_s1",
+                  "html": "全过程人民民主植根于我国社会主义民主的长期实践，是中国特色社会主义民主政治理论和实践的<strong class=\"xt-keyword cloze\" data-cloze=\"重大成果\" data-ghost=\"重···\">重大成果</strong>，",
+                  "text": "全过程人民民主植根于我国社会主义民主的长期实践，是中国特色社会主义民主政治理论和实践的重大成果，",
+                  "start": 263.122,
+                  "end": 271.842
+                },
+                {
+                  "id": "pol_sp_q35_s3_1_s2",
+                  "html": "是新时代我国民主政治领域具有重大创新意义的<strong class=\"xt-keyword cloze\" data-cloze=\"标志性成果\" data-ghost=\"标···\">标志性成果</strong>。",
+                  "text": "是新时代我国民主政治领域具有重大创新意义的标志性成果。",
+                  "start": 272.242,
+                  "end": 277.282
+                }
+              ]
+            },
+            {
+              "label": "【②四个统一】",
+              "html": "全过程人民民主，是<strong class=\"xt-keyword cloze\" data-cloze=\"过程民主和成果民主\" data-ghost=\"过···\">过程民主和成果民主</strong>的统一、<strong class=\"xt-keyword cloze\" data-cloze=\"程序民主和实质民主\" data-ghost=\"程···\">程序民主和实质民主</strong>的统一、<strong class=\"xt-keyword cloze\" data-cloze=\"直接民主和间接民主\" data-ghost=\"直···\">直接民主和间接民主</strong>的统一、<strong class=\"xt-keyword cloze\" data-cloze=\"人民民主和国家意志\" data-ghost=\"人···\">人民民主和国家意志</strong>的统一。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s3_1_s3",
+                  "html": "全过程人民民主，是<strong class=\"xt-keyword cloze\" data-cloze=\"过程民主和成果民主\" data-ghost=\"过···\">过程民主和成果民主</strong>的统一、<strong class=\"xt-keyword cloze\" data-cloze=\"程序民主和实质民主\" data-ghost=\"程···\">程序民主和实质民主</strong>的统一、<strong class=\"xt-keyword cloze\" data-cloze=\"直接民主和间接民主\" data-ghost=\"直···\">直接民主和间接民主</strong>的统一、<strong class=\"xt-keyword cloze\" data-cloze=\"人民民主和国家意志\" data-ghost=\"人···\">人民民主和国家意志</strong>的统一。",
+                  "text": "全过程人民民主，是过程民主和成果民主的统一、程序民主和实质民主的统一、直接民主和间接民主的统一、人民民主和国家意志的统一。",
+                  "start": 277.652,
+                  "end": 288.612
+                }
+              ]
+            },
+            {
+              "label": "【③三全三最】",
+              "html": "是<strong class=\"xt-keyword cloze\" data-cloze=\"全链条、全方位、全覆盖\" data-ghost=\"全···\">全链条、全方位、全覆盖</strong>的民主，是<strong class=\"xt-keyword cloze\" data-cloze=\"最广泛、最真实、最管用\" data-ghost=\"最···\">最广泛、最真实、最管用</strong>的民主，始终将实现最广大人民根本利益作为民主政治建设的出发点和落脚点。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s3_1_s4",
+                  "html": "是<strong class=\"xt-keyword cloze\" data-cloze=\"全链条、全方位、全覆盖\" data-ghost=\"全···\">全链条、全方位、全覆盖</strong>的民主，是<strong class=\"xt-keyword cloze\" data-cloze=\"最广泛、最真实、最管用\" data-ghost=\"最···\">最广泛、最真实、最管用</strong>的民主，",
+                  "text": "是全链条、全方位、全覆盖的民主，是最广泛、最真实、最管用的民主，",
+                  "start": 288.902,
+                  "end": 294.511
+                },
+                {
+                  "id": "pol_sp_q35_s3_1_s5",
+                  "html": "始终将实现最广大人民根本利益作为民主政治建设的出发点和落脚点。",
+                  "text": "始终将实现最广大人民根本利益作为民主政治建设的出发点和落脚点。",
+                  "start": 294.519,
+                  "end": 300.982
+                }
+              ]
+            },
+            {
+              "label": "【④制度实践】",
+              "html": "全过程人民民主既有完整的制度程序，也有完整的参与实践，人民代表大会制度是实现全过程人民民主的<strong class=\"xt-keyword cloze\" data-cloze=\"重要制度载体\" data-ghost=\"重···\">重要制度载体</strong>，协商民主是其<strong class=\"xt-keyword cloze\" data-cloze=\"重要形式\" data-ghost=\"重···\">重要形式</strong>，基层民主是其<strong class=\"xt-keyword cloze\" data-cloze=\"重要体现\" data-ghost=\"重···\">重要体现</strong>。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s3_1_s6",
+                  "html": "全过程人民民主既有完整的制度程序，也有完整的参与实践，",
+                  "text": "全过程人民民主既有完整的制度程序，也有完整的参与实践，",
+                  "start": 301.192,
+                  "end": 306.058
+                },
+                {
+                  "id": "pol_sp_q35_s3_1_s7",
+                  "html": "人民代表大会制度是实现全过程人民民主的<strong class=\"xt-keyword cloze\" data-cloze=\"重要制度载体\" data-ghost=\"重···\">重要制度载体</strong>，协商民主是其<strong class=\"xt-keyword cloze\" data-cloze=\"重要形式\" data-ghost=\"重···\">重要形式</strong>，基层民主是其<strong class=\"xt-keyword cloze\" data-cloze=\"重要体现\" data-ghost=\"重···\">重要体现</strong>。",
+                  "text": "人民代表大会制度是实现全过程人民民主的重要制度载体，协商民主是其重要形式，基层民主是其重要体现。",
+                  "start": 306.066,
+                  "end": 314.952
+                }
+              ]
+            }
+          ],
+          "anlang_start": 256.192,
+          "anlang_end": 315.032
+        },
+        {
+          "id": "pol_sp_q35_s3_2",
+          "code": "Q35-S3-2",
+          "num": 6,
+          "title": "套三问2 · 把党的领导落实到经济社会发展全过程",
+          "priority": "★肖四套三",
+          "triggers": "党的全面领导 / 党中央集中统一领导 / 中国之治 / 党对一切工作的领导 · 口诀：两最两高两在 + 全面系统整体",
+          "lead_start": 315.712,
+          "lead_end": 320.592,
+          "segments": [
+            {
+              "label": "【①两最两高】",
+              "html": "坚持党的全面领导是坚持和发展中国特色社会主义的必由之路，中国特色社会主义<strong class=\"xt-keyword cloze\" data-cloze=\"最本质的特征\" data-ghost=\"最···\">最本质的特征</strong>是中国共产党领导，中国特色社会主义制度的<strong class=\"xt-keyword cloze\" data-cloze=\"最大优势\" data-ghost=\"最···\">最大优势</strong>是中国共产党领导；中国共产党是<strong class=\"xt-keyword cloze\" data-cloze=\"最高政治领导力量\" data-ghost=\"最···\">最高政治领导力量</strong>，坚持党中央集中统一领导是<strong class=\"xt-keyword cloze\" data-cloze=\"最高政治原则\" data-ghost=\"最···\">最高政治原则</strong>，党在应对各种风险挑战中发挥了<strong class=\"xt-keyword cloze\" data-cloze=\"中流砥柱\" data-ghost=\"中···\">中流砥柱</strong>的作用。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s3_2_s1",
+                  "html": "坚持党的全面领导是坚持和发展中国特色社会主义的必由之路，",
+                  "text": "坚持党的全面领导是坚持和发展中国特色社会主义的必由之路，",
+                  "start": 320.962,
+                  "end": 326.082
+                },
+                {
+                  "id": "pol_sp_q35_s3_2_s2",
+                  "html": "中国特色社会主义<strong class=\"xt-keyword cloze\" data-cloze=\"最本质的特征\" data-ghost=\"最···\">最本质的特征</strong>是中国共产党领导，中国特色社会主义制度的<strong class=\"xt-keyword cloze\" data-cloze=\"最大优势\" data-ghost=\"最···\">最大优势</strong>是中国共产党领导；",
+                  "text": "中国特色社会主义最本质的特征是中国共产党领导，中国特色社会主义制度的最大优势是中国共产党领导；",
+                  "start": 326.482,
+                  "end": 335.122
+                },
+                {
+                  "id": "pol_sp_q35_s3_2_s3",
+                  "html": "中国共产党是<strong class=\"xt-keyword cloze\" data-cloze=\"最高政治领导力量\" data-ghost=\"最···\">最高政治领导力量</strong>，坚持党中央集中统一领导是<strong class=\"xt-keyword cloze\" data-cloze=\"最高政治原则\" data-ghost=\"最···\">最高政治原则</strong>，",
+                  "text": "中国共产党是最高政治领导力量，坚持党中央集中统一领导是最高政治原则，",
+                  "start": 335.412,
+                  "end": 342.052
+                },
+                {
+                  "id": "pol_sp_q35_s3_2_s4",
+                  "html": "党在应对各种风险挑战中发挥了<strong class=\"xt-keyword cloze\" data-cloze=\"中流砥柱\" data-ghost=\"中···\">中流砥柱</strong>的作用。",
+                  "text": "党在应对各种风险挑战中发挥了中流砥柱的作用。",
+                  "start": 342.452,
+                  "end": 346.372
+                }
+              ]
+            },
+            {
+              "label": "【②两在落实】",
+              "html": "党的领导是党和国家的<strong class=\"xt-keyword cloze\" data-cloze=\"根本所在、命脉所在\" data-ghost=\"根···\">根本所在、命脉所在</strong>，是全国各族人民的利益所系、命运所系，必须坚持党对一切工作的领导；党的领导是<strong class=\"xt-keyword cloze\" data-cloze=\"全面的、系统的、整体的\" data-ghost=\"全···\">全面的、系统的、整体的</strong>，必须落实到国家治理<strong class=\"xt-keyword cloze\" data-cloze=\"各领域各方面各环节\" data-ghost=\"各···\">各领域各方面各环节</strong>。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s3_2_s5",
+                  "html": "党的领导是党和国家的<strong class=\"xt-keyword cloze\" data-cloze=\"根本所在、命脉所在\" data-ghost=\"根···\">根本所在、命脉所在</strong>，",
+                  "text": "党的领导是党和国家的根本所在、命脉所在，",
+                  "start": 346.742,
+                  "end": 350.102
+                },
+                {
+                  "id": "pol_sp_q35_s3_2_s6",
+                  "html": "是全国各族人民的利益所系、命运所系，必须坚持党对一切工作的领导；",
+                  "text": "是全国各族人民的利益所系、命运所系，必须坚持党对一切工作的领导；",
+                  "start": 350.502,
+                  "end": 356.182
+                },
+                {
+                  "id": "pol_sp_q35_s3_2_s7",
+                  "html": "党的领导是<strong class=\"xt-keyword cloze\" data-cloze=\"全面的、系统的、整体的\" data-ghost=\"全···\">全面的、系统的、整体的</strong>，必须落实到国家治理<strong class=\"xt-keyword cloze\" data-cloze=\"各领域各方面各环节\" data-ghost=\"各···\">各领域各方面各环节</strong>。",
+                  "text": "党的领导是全面的、系统的、整体的，必须落实到国家治理各领域各方面各环节。",
+                  "start": 356.422,
+                  "end": 363.062
+                }
+              ]
+            }
+          ],
+          "anlang_start": 315.712,
+          "anlang_end": 363.344
+        },
+        {
+          "id": "pol_sp_q35_s4_1",
+          "code": "Q35-S4-1",
+          "num": 7,
+          "title": "套四问1 · 东西部协作：党的政治优势与社会主义制度优势",
+          "priority": "★肖四套四",
+          "triggers": "中国之治 / 制度优势转化为治理效能 / 党的政治优势 / 区域协调与共同富裕 · 角度：党领导 + 一盘棋 + 办大事",
+          "lead_start": 364.024,
+          "lead_end": 369.384,
+          "segments": [
+            {
+              "label": "【①政治优势】",
+              "html": "党的领导是东西部协作<strong class=\"xt-keyword cloze\" data-cloze=\"最根本的政治保障和最显著的政治优势\" data-ghost=\"最···\">最根本的政治保障和最显著的政治优势</strong>，确保工作始终沿着<strong class=\"xt-keyword cloze\" data-cloze=\"正确的方向\" data-ghost=\"正···\">正确的方向</strong>前进；党的政治引领指明方向目标任务，强大的组织优势和工作体系统筹调配资源人才，践行群众路线确保成果惠及群众。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s4_1_s1",
+                  "html": "党的领导是东西部协作<strong class=\"xt-keyword cloze\" data-cloze=\"最根本的政治保障和最显著的政治优势\" data-ghost=\"最···\">最根本的政治保障和最显著的政治优势</strong>，确保工作始终沿着<strong class=\"xt-keyword cloze\" data-cloze=\"正确的方向\" data-ghost=\"正···\">正确的方向</strong>前进；",
+                  "text": "党的领导是东西部协作最根本的政治保障和最显著的政治优势，确保工作始终沿着正确的方向前进；",
+                  "start": 369.754,
+                  "end": 377.754
+                },
+                {
+                  "id": "pol_sp_q35_s4_1_s2",
+                  "html": "党的政治引领指明方向目标任务，强大的组织优势和工作体系统筹调配资源人才，践行群众路线确保成果惠及群众。",
+                  "text": "党的政治引领指明方向目标任务，强大的组织优势和工作体系统筹调配资源人才，践行群众路线确保成果惠及群众。",
+                  "start": 378.044,
+                  "end": 388.364
+                }
+              ]
+            },
+            {
+              "label": "【②制度优势】",
+              "html": "制度优势是一个国家的最大优势，东西部协作充分彰显了中国特色社会主义制度具有<strong class=\"xt-keyword cloze\" data-cloze=\"显著优势\" data-ghost=\"显···\">显著优势</strong>，是把我国制度优势更好转化为<strong class=\"xt-keyword cloze\" data-cloze=\"国家治理效能\" data-ghost=\"国···\">国家治理效能</strong>的生动体现；集中体现了中国特色社会主义制度坚持<strong class=\"xt-keyword cloze\" data-cloze=\"全国一盘棋\" data-ghost=\"全···\">全国一盘棋</strong>和<strong class=\"xt-keyword cloze\" data-cloze=\"集中力量办大事\" data-ghost=\"集···\">集中力量办大事</strong>的制度优势。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s4_1_s3",
+                  "html": "制度优势是一个国家的最大优势，东西部协作充分彰显了中国特色社会主义制度具有<strong class=\"xt-keyword cloze\" data-cloze=\"显著优势\" data-ghost=\"显···\">显著优势</strong>，",
+                  "text": "制度优势是一个国家的最大优势，东西部协作充分彰显了中国特色社会主义制度具有显著优势，",
+                  "start": 388.734,
+                  "end": 396.174
+                },
+                {
+                  "id": "pol_sp_q35_s4_1_s4",
+                  "html": "是把我国制度优势更好转化为<strong class=\"xt-keyword cloze\" data-cloze=\"国家治理效能\" data-ghost=\"国···\">国家治理效能</strong>的生动体现；",
+                  "text": "是把我国制度优势更好转化为国家治理效能的生动体现；",
+                  "start": 396.414,
+                  "end": 400.494
+                },
+                {
+                  "id": "pol_sp_q35_s4_1_s5",
+                  "html": "集中体现了中国特色社会主义制度坚持<strong class=\"xt-keyword cloze\" data-cloze=\"全国一盘棋\" data-ghost=\"全···\">全国一盘棋</strong>和<strong class=\"xt-keyword cloze\" data-cloze=\"集中力量办大事\" data-ghost=\"集···\">集中力量办大事</strong>的制度优势。",
+                  "text": "集中体现了中国特色社会主义制度坚持全国一盘棋和集中力量办大事的制度优势。",
+                  "start": 400.734,
+                  "end": 407.134
+                }
+              ]
+            }
+          ],
+          "anlang_start": 364.024,
+          "anlang_end": 407.408
+        },
+        {
+          "id": "pol_sp_q35_s4_2",
+          "code": "Q35-S4-2",
+          "num": 8,
+          "title": "套四问2 · 发展经济改善民生与人民立场（为民造福）",
+          "priority": "★肖四套四",
+          "triggers": "发展经济与改善民生 / 增进民生福祉 / 以人民为中心 / 正确政绩观 · 记忆：民生三角度（党/生产/现代化）+ 人民立场",
+          "lead_start": 408.088,
+          "lead_end": 413.448,
+          "segments": [
+            {
+              "label": "【①民生福祉】",
+              "html": "全面建设社会主义现代化国家，<strong class=\"xt-keyword cloze\" data-cloze=\"出发点和落脚点\" data-ghost=\"出···\">出发点和落脚点</strong>是让人民生活越过越好，要<strong class=\"xt-keyword cloze\" data-cloze=\"在发展中增进民生福祉\" data-ghost=\"在···\">在发展中增进民生福祉</strong>；增进民生福祉是坚持立党为公、执政为民的<strong class=\"xt-keyword cloze\" data-cloze=\"本质要求\" data-ghost=\"本···\">本质要求</strong>，是社会主义生产的<strong class=\"xt-keyword cloze\" data-cloze=\"根本目的\" data-ghost=\"根···\">根本目的</strong>，是全面建设社会主义现代化国家的<strong class=\"xt-keyword cloze\" data-cloze=\"应有之义\" data-ghost=\"应···\">应有之义</strong>。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s4_2_s1",
+                  "html": "全面建设社会主义现代化国家，<strong class=\"xt-keyword cloze\" data-cloze=\"出发点和落脚点\" data-ghost=\"出···\">出发点和落脚点</strong>是让人民生活越过越好，要<strong class=\"xt-keyword cloze\" data-cloze=\"在发展中增进民生福祉\" data-ghost=\"在···\">在发展中增进民生福祉</strong>；",
+                  "text": "全面建设社会主义现代化国家，出发点和落脚点是让人民生活越过越好，要在发展中增进民生福祉；",
+                  "start": 413.898,
+                  "end": 422.058
+                },
+                {
+                  "id": "pol_sp_q35_s4_2_s2",
+                  "html": "增进民生福祉是坚持立党为公、执政为民的<strong class=\"xt-keyword cloze\" data-cloze=\"本质要求\" data-ghost=\"本···\">本质要求</strong>，",
+                  "text": "增进民生福祉是坚持立党为公、执政为民的本质要求，",
+                  "start": 422.348,
+                  "end": 426.588
+                },
+                {
+                  "id": "pol_sp_q35_s4_2_s3",
+                  "html": "是社会主义生产的<strong class=\"xt-keyword cloze\" data-cloze=\"根本目的\" data-ghost=\"根···\">根本目的</strong>，是全面建设社会主义现代化国家的<strong class=\"xt-keyword cloze\" data-cloze=\"应有之义\" data-ghost=\"应···\">应有之义</strong>。",
+                  "text": "是社会主义生产的根本目的，是全面建设社会主义现代化国家的应有之义。",
+                  "start": 427.068,
+                  "end": 432.588
+                }
+              ]
+            },
+            {
+              "label": "【②人民立场】",
+              "html": "人民性是马克思主义的本质属性，人民立场是中国共产党的<strong class=\"xt-keyword cloze\" data-cloze=\"根本政治立场\" data-ghost=\"根···\">根本政治立场</strong>，让群众满意是我们党做好一切工作的<strong class=\"xt-keyword cloze\" data-cloze=\"价值取向和根本标准\" data-ghost=\"价···\">价值取向和根本标准</strong>；坚持以人民为中心是贯穿党治国理政全部活动的<strong class=\"xt-keyword cloze\" data-cloze=\"一条红线\" data-ghost=\"一···\">一条红线</strong>，要贯彻群众路线，把<strong class=\"xt-keyword cloze\" data-cloze=\"为民造福作为最大政绩\" data-ghost=\"为···\">为民造福作为最大政绩</strong>。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q35_s4_2_s4",
+                  "html": "人民性是马克思主义的本质属性，人民立场是中国共产党的<strong class=\"xt-keyword cloze\" data-cloze=\"根本政治立场\" data-ghost=\"根···\">根本政治立场</strong>，",
+                  "text": "人民性是马克思主义的本质属性，人民立场是中国共产党的根本政治立场，",
+                  "start": 432.958,
+                  "end": 438.158
+                },
+                {
+                  "id": "pol_sp_q35_s4_2_s5",
+                  "html": "让群众满意是我们党做好一切工作的<strong class=\"xt-keyword cloze\" data-cloze=\"价值取向和根本标准\" data-ghost=\"价···\">价值取向和根本标准</strong>；",
+                  "text": "让群众满意是我们党做好一切工作的价值取向和根本标准；",
+                  "start": 438.478,
+                  "end": 442.958
+                },
+                {
+                  "id": "pol_sp_q35_s4_2_s6",
+                  "html": "坚持以人民为中心是贯穿党治国理政全部活动的<strong class=\"xt-keyword cloze\" data-cloze=\"一条红线\" data-ghost=\"一···\">一条红线</strong>，要贯彻群众路线，把<strong class=\"xt-keyword cloze\" data-cloze=\"为民造福作为最大政绩\" data-ghost=\"为···\">为民造福作为最大政绩</strong>。",
+                  "text": "坚持以人民为中心是贯穿党治国理政全部活动的一条红线，要贯彻群众路线，把为民造福作为最大政绩。",
+                  "start": 443.198,
+                  "end": 451.198
+                }
+              ]
+            }
+          ],
+          "anlang_start": 408.088,
+          "anlang_end": 451.472
+        },
+        {
           "id": "pol_sp_q35_01",
           "code": "Q35-01",
-          "num": 1,
+          "num": 9,
           "title": "跨专题“A 如何推动 B”因果桥",
-          "priority": "考场保命公式",
+          "priority": "兜底补丁",
           "triggers": "35 题出现跨专题因果设问（如“为什么说 A 能推动 B”/“A 与 B 的内在关系”）",
-          "lead_start": 0.16,
-          "lead_end": 3.28,
+          "lead_start": 452.152,
+          "lead_end": 455.192,
           "segments": [
             {
               "label": "【理】",
@@ -44428,40 +45048,33 @@ window.KAOYAN_POL_DATA = {
               "clauses": [
                 {
                   "id": "pol_sp_q35_01_s1",
-                  "html": "遇跨专题问法“A 如何推动 B”，",
-                  "text": "遇跨专题问法“A 如何推动 B”，",
-                  "start": 3.73,
-                  "end": 6.13
+                  "html": "遇跨专题问法“A 如何推动 B”，先写 <strong class=\"xt-keyword cloze\" data-cloze=\"A 是核心支撑与前提\" data-ghost=\"A ···\">A 是核心支撑与前提</strong>，",
+                  "text": "遇跨专题问法“A 如何推动 B”，先写 A 是核心支撑与前提，",
+                  "start": 455.722,
+                  "end": 460.682
                 },
                 {
                   "id": "pol_sp_q35_01_s2",
-                  "html": "先写 <strong class=\"xt-keyword cloze\" data-cloze=\"A 是核心支撑与前提\" data-ghost=\"A ···\">A 是核心支撑与前提</strong>，",
-                  "text": "先写 A 是核心支撑与前提，",
-                  "start": 6.29,
-                  "end": 8.29
-                },
-                {
-                  "id": "pol_sp_q35_01_s3",
                   "html": "再按<strong class=\"xt-keyword cloze\" data-cloze=\"制度保障（党的领导）\" data-ghost=\"制···\">制度保障（党的领导）</strong> + <strong class=\"xt-keyword cloze\" data-cloze=\"发展动力（改革创新/新质生产力）\" data-ghost=\"发···\">发展动力（改革创新/新质生产力）</strong> + <strong class=\"xt-keyword cloze\" data-cloze=\"价值立场（人民至上）\" data-ghost=\"价···\">价值立场（人民至上）</strong>三层搭因果桥。",
                   "text": "再按制度保障（党的领导） + 发展动力（改革创新/新质生产力） + 价值立场（人民至上）三层搭因果桥。",
-                  "start": 8.53,
-                  "end": 16.29
+                  "start": 461.002,
+                  "end": 469.482
                 }
               ]
             }
           ],
-          "anlang_start": 0.16,
-          "anlang_end": 16.616
+          "anlang_start": 452.152,
+          "anlang_end": 469.808
         },
         {
           "id": "pol_sp_q35_02",
           "code": "Q35-02",
-          "num": 2,
+          "num": 10,
           "title": "2026 开局成就与制度优势兜底句",
-          "priority": "2026兜底",
+          "priority": "兜底补丁",
           "triggers": "问“取得历史性成就的原因 / 中国之治的密码 / 制度优势”",
-          "lead_start": 17.296,
-          "lead_end": 21.056,
+          "lead_start": 470.488,
+          "lead_end": 474.248,
           "segments": [
             {
               "label": "【理】",
@@ -44471,45 +45084,38 @@ window.KAOYAN_POL_DATA = {
                   "id": "pol_sp_q35_02_s1",
                   "html": "2026 年是<strong class=\"xt-keyword cloze\" data-cloze=\"建党 105 周年\" data-ghost=\"建···\">建党 105 周年</strong>，也是“<strong class=\"xt-keyword cloze\" data-cloze=\"十五五\" data-ghost=\"十···\">十五五</strong>”规划开局之年。",
                   "text": "2026 年是建党 105 周年，也是“十五五”规划开局之年。",
-                  "start": 21.346,
-                  "end": 26.146
+                  "start": 474.458,
+                  "end": 479.338
                 },
                 {
                   "id": "pol_sp_q35_02_s2",
                   "html": "新时代伟大成就是党和人民一道拼出来、干出来、奋斗出来的，",
                   "text": "新时代伟大成就是党和人民一道拼出来、干出来、奋斗出来的，",
-                  "start": 26.596,
-                  "end": 31.156
+                  "start": 479.788,
+                  "end": 484.348
                 },
                 {
                   "id": "pol_sp_q35_02_s3",
-                  "html": "彰显了<strong class=\"xt-keyword cloze\" data-cloze=\"党的集中统一领导\" data-ghost=\"党···\">党的集中统一领导</strong>、<strong class=\"xt-keyword cloze\" data-cloze=\"全国一盘棋\" data-ghost=\"全···\">全国一盘棋</strong>、",
-                  "text": "彰显了党的集中统一领导、全国一盘棋、",
-                  "start": 31.396,
-                  "end": 34.276
-                },
-                {
-                  "id": "pol_sp_q35_02_s4",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"集中力量办大事\" data-ghost=\"集···\">集中力量办大事</strong>和<strong class=\"xt-keyword cloze\" data-cloze=\"以人民为中心\" data-ghost=\"以···\">以人民为中心</strong>的显著制度优势。",
-                  "text": "集中力量办大事和以人民为中心的显著制度优势。",
-                  "start": 34.516,
-                  "end": 38.436
+                  "html": "彰显了<strong class=\"xt-keyword cloze\" data-cloze=\"党的集中统一领导\" data-ghost=\"党···\">党的集中统一领导</strong>、<strong class=\"xt-keyword cloze\" data-cloze=\"全国一盘棋\" data-ghost=\"全···\">全国一盘棋</strong>、<strong class=\"xt-keyword cloze\" data-cloze=\"集中力量办大事\" data-ghost=\"集···\">集中力量办大事</strong>和<strong class=\"xt-keyword cloze\" data-cloze=\"以人民为中心\" data-ghost=\"以···\">以人民为中心</strong>的显著制度优势。",
+                  "text": "彰显了党的集中统一领导、全国一盘棋、集中力量办大事和以人民为中心的显著制度优势。",
+                  "start": 484.588,
+                  "end": 491.628
                 }
               ]
             }
           ],
-          "anlang_start": 17.296,
-          "anlang_end": 38.72
+          "anlang_start": 470.488,
+          "anlang_end": 491.816
         },
         {
           "id": "pol_sp_q35_03",
           "code": "Q35-03",
-          "num": 3,
+          "num": 11,
           "title": "新征程通用收尾兜底句",
-          "priority": "2026兜底",
+          "priority": "兜底补丁",
           "triggers": "35 题第二问“如何推进 / 启示 / 展望”通用收尾",
-          "lead_start": 39.4,
-          "lead_end": 42.36,
+          "lead_start": 492.496,
+          "lead_end": 495.536,
           "segments": [
             {
               "label": "【理】",
@@ -44517,44 +45123,30 @@ window.KAOYAN_POL_DATA = {
               "clauses": [
                 {
                   "id": "pol_sp_q35_03_s1",
-                  "html": "新征程上，我们要深刻领悟“<strong class=\"xt-keyword cloze\" data-cloze=\"两个确立\" data-ghost=\"两···\">两个确立</strong>”的决定性意义，",
-                  "text": "新征程上，我们要深刻领悟“两个确立”的决定性意义，",
-                  "start": 42.73,
-                  "end": 46.49
+                  "html": "新征程上，我们要深刻领悟“<strong class=\"xt-keyword cloze\" data-cloze=\"两个确立\" data-ghost=\"两···\">两个确立</strong>”的决定性意义，牢牢把握<strong class=\"xt-keyword cloze\" data-cloze=\"高质量发展\" data-ghost=\"高···\">高质量发展</strong>这一首要任务，",
+                  "text": "新征程上，我们要深刻领悟“两个确立”的决定性意义，牢牢把握高质量发展这一首要任务，",
+                  "start": 495.906,
+                  "end": 502.626
                 },
                 {
                   "id": "pol_sp_q35_03_s2",
-                  "html": "牢牢把握<strong class=\"xt-keyword cloze\" data-cloze=\"高质量发展\" data-ghost=\"高···\">高质量发展</strong>这一首要任务，",
-                  "text": "牢牢把握高质量发展这一首要任务，",
-                  "start": 46.89,
-                  "end": 49.77
+                  "html": "因地制宜发展<strong class=\"xt-keyword cloze\" data-cloze=\"新质生产力\" data-ghost=\"新···\">新质生产力</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"统筹发展和安全\" data-ghost=\"统···\">统筹发展和安全</strong>，进一步全面深化改革、扩大高水平对外开放，",
+                  "text": "因地制宜发展新质生产力，统筹发展和安全，进一步全面深化改革、扩大高水平对外开放，",
+                  "start": 502.866,
+                  "end": 510.386
                 },
                 {
                   "id": "pol_sp_q35_03_s3",
-                  "html": "因地制宜发展<strong class=\"xt-keyword cloze\" data-cloze=\"新质生产力\" data-ghost=\"新···\">新质生产力</strong>，",
-                  "text": "因地制宜发展新质生产力，",
-                  "start": 50.17,
-                  "end": 52.49
-                },
-                {
-                  "id": "pol_sp_q35_03_s4",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"统筹发展和安全\" data-ghost=\"统···\">统筹发展和安全</strong>，进一步全面深化改革、扩大高水平对外开放，",
-                  "text": "统筹发展和安全，进一步全面深化改革、扩大高水平对外开放，",
-                  "start": 52.81,
-                  "end": 58.33
-                },
-                {
-                  "id": "pol_sp_q35_03_s5",
                   "html": "以<strong class=\"xt-keyword cloze\" data-cloze=\"中国式现代化\" data-ghost=\"中···\">中国式现代化</strong>全面推进强国建设、民族复兴伟业。",
                   "text": "以中国式现代化全面推进强国建设、民族复兴伟业。",
-                  "start": 58.73,
-                  "end": 63.21
+                  "start": 510.706,
+                  "end": 515.186
                 }
               ]
             }
           ],
-          "anlang_start": 39.4,
-          "anlang_end": 63.464
+          "anlang_start": 492.496,
+          "anlang_end": 515.432
         }
       ]
     },

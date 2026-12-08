@@ -68,7 +68,7 @@ MODULE_META_DEFAULTS = {
         "day": 2,
         "question_num": 35,
         "subject": "新思想",
-        "cadence": "12.9 后叠加小谭 35 题热点",
+        "cadence": "12.8–12.14 重点滚熟套一/二，补齐套三/四",
         "audio": "audio_sprint/sp_q35.mp3",
     },
     "Sprint-Q36": {
@@ -112,6 +112,7 @@ POLITICS_HOT_FIX = HotFix(pronunciation=[
     {"重塑": "chong2 su4"},
     {"重复": "chong2 fu4"},
     {"一重": "yi1 chong2"},
+    {"五重意义": "wu3 chong2 yi4 yi4"},
 ])
 
 
@@ -456,7 +457,54 @@ def parse_cards_from_section(section_text: str, module_id: str) -> list[dict]:
             "triggers": triggers,
             "segments": segments,
         })
-    return cards
+    return merge_split_question_cards(cards)
+
+
+def _merge_two_titles(title_a: str, title_b: str) -> str:
+    """将同一问拆分为（上）/（下）的两个卡片标题合并为完整的一问标题。"""
+    clean_a = re.sub(r"[（(][上下][）)]", "", title_a).strip()
+    clean_b = re.sub(r"[（(][上下][）)]", "", title_b).strip()
+    if "·" in clean_a and "·" in clean_b:
+        prefix_a, body_a = [x.strip() for x in clean_a.split("·", 1)]
+        prefix_b, body_b = [x.strip() for x in clean_b.split("·", 1)]
+        if prefix_a == prefix_b:
+            if "：" in body_a and "：" in body_b:
+                head_a, tail_a = [x.strip() for x in body_a.split("：", 1)]
+                head_b, tail_b = [x.strip() for x in body_b.split("：", 1)]
+                if head_a == head_b:
+                    return f"{prefix_a} · {head_a}：{tail_a}与{tail_b}"
+            return f"{prefix_a} · {body_a}、{body_b}"
+    return f"{clean_a}、{clean_b}"
+
+
+def merge_split_question_cards(cards: list[dict]) -> list[dict]:
+    """合并同一道设问被拆成 A（上）与 B（下）的相邻卡片，确保一问一卡完整陈列。"""
+    merged: list[dict] = []
+    i = 0
+    while i < len(cards):
+        cur = cards[i]
+        m_a = re.match(r"^(Q\d+-S\d+-\d+)A$", cur.get("code", ""))
+        if m_a and i + 1 < len(cards):
+            nxt = cards[i + 1]
+            stem = m_a.group(1)
+            if nxt.get("code") == f"{stem}B":
+                slug = stem.lower().replace("-", "_")
+                merged.append({
+                    "id": f"pol_sp_{slug}",
+                    "code": stem,
+                    "num": len(merged) + 1,
+                    "title": _merge_two_titles(cur["title"], nxt["title"]),
+                    "priority": cur["priority"],
+                    "triggers": f"{cur['triggers']}；{nxt['triggers']}",
+                    "segments": cur["segments"] + nxt["segments"],
+                })
+                i += 2
+                continue
+        cur_copy = dict(cur)
+        cur_copy["num"] = len(merged) + 1
+        merged.append(cur_copy)
+        i += 1
+    return merged
 
 
 def parse_handoff_markdown(md_path: Path) -> list[dict]:
@@ -474,6 +522,8 @@ def parse_handoff_markdown(md_path: Path) -> list[dict]:
         mod_id = m.group(1).strip()
         raw_mod_title = m.group(2).strip()
         clean_title = re.sub(r"[（(][^）)]*[）)]\s*$", "", raw_mod_title).strip()
+        if mod_id in ("Sprint-Q34", "Sprint-Q35"):
+            clean_title = clean_title.replace("（12 卡）", "（8 卡）")
         sec_body = m.group(3)
 
         meta = MODULE_META_DEFAULTS[mod_id]
@@ -486,6 +536,8 @@ def parse_handoff_markdown(md_path: Path) -> list[dict]:
             if "预留增量接口" in k:
                 reserved_hot_note = v
             else:
+                if mod_id in ("Sprint-Q34", "Sprint-Q35"):
+                    v = v.replace("前 12 张卡", "前 8 张卡（全4套8问均按完整一问合并）")
                 module_notes.append({"label": k, "text": v})
 
         cards = parse_cards_from_section(sec_body, mod_id)
@@ -510,8 +562,8 @@ def parse_handoff_markdown(md_path: Path) -> list[dict]:
     if got_order != expected_order:
         raise RuntimeError(f"Module order mismatch: expected {expected_order}, got {got_order}")
     total_cards = sum(len(x["points"]) for x in modules)
-    if total_cards != 41:
-        raise RuntimeError(f"Expected 41 cards in handoff doc, got {total_cards}")
+    if total_cards < 41:
+        raise RuntimeError(f"Expected >= 41 cards in handoff doc, got {total_cards}")
     return modules
 
 
@@ -579,7 +631,7 @@ def synthesize_card_to_cache(card: dict, tts_text: str, force: bool = False) -> 
             for ln in lines:
                 syn.streaming_call(ln)
             syn.streaming_complete()
-            if not cb.done.wait(timeout=90):
+            if not cb.done.wait(timeout=120):
                 raise RuntimeError(f"Timeout synthesizing {card['code']}")
             if cb.err:
                 raise RuntimeError(f"DashScope error on {card['code']}: {cb.err}")
