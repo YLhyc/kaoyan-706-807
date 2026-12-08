@@ -192,10 +192,10 @@ def _plain_char_len(s: str) -> int:
 
 def split_raw_cloze_to_clauses(raw_text: str) -> list[str]:
     """
-    将带 {{...}} 标注的官方原句无损切分为自然呼吸分句：
-    - 绝不在 {{...}}、括号（...）或双引号“...”内部切断；
-    - 一级按 。！？； 切分；
-    - 长复合句（> 26 字）二级按 ，： 切分；仍 > 36 字的并列项按 、 切分；
+    将带 {{...}} 标注的官方原句按“分点 / 完整句意”无损切分为背诵分句（防过度碎裂）：
+    - 绝不在 {{...}}、括号（...）或双引号“...”内部切断，也绝不按顿号 `、` 切分并列项；
+    - 一级按分点/句界（。！？；）切分；
+    - 仅当单一分句纯字数 > 42 字时，才在逗号/冒号（，：）处按均衡句意适度切分（每段尽量 ≥ 15 字，不拆成 8~10 字碎片）；
     - 严格保证 "".join(clauses) == raw_text，零字符增删。
     """
     n = len(raw_text)
@@ -204,7 +204,6 @@ def split_raw_cloze_to_clauses(raw_text: str) -> list[str]:
     in_quote = False
     hard_breaks = []
     soft_breaks = []
-    enum_breaks = []
 
     i = 0
     while i < n:
@@ -234,8 +233,6 @@ def split_raw_cloze_to_clauses(raw_text: str) -> list[str]:
                     hard_breaks.append(j)
                 elif ch in "，：":
                     soft_breaks.append(i + 1)
-                elif ch == "、":
-                    enum_breaks.append(i + 1)
         i += 1
 
     hard_bounds = [0]
@@ -245,40 +242,90 @@ def split_raw_cloze_to_clauses(raw_text: str) -> list[str]:
     if hard_bounds[-1] < n:
         hard_bounds.append(n)
 
-    stage1 = []
+    final_spans = []
+    HARD_MAX_CHARS = 46
+    MIN_CLAUSE_CHARS = 15
+
     for k in range(len(hard_bounds) - 1):
         s_idx, e_idx = hard_bounds[k], hard_bounds[k + 1]
-        chunk = raw_text[s_idx:e_idx]
-        if _plain_char_len(chunk) <= 26:
-            stage1.append((s_idx, e_idx))
-            continue
-        local_softs = [b for b in soft_breaks if s_idx < b < e_idx]
-        cur = s_idx
-        for sb in local_softs:
-            left = raw_text[cur:sb]
-            right = raw_text[sb:e_idx]
-            if _plain_char_len(left) >= 10 and _plain_char_len(right) >= 7:
-                stage1.append((cur, sb))
-                cur = sb
-        if cur < e_idx:
-            stage1.append((cur, e_idx))
-
-    final_spans = []
-    for s_idx, e_idx in stage1:
-        chunk = raw_text[s_idx:e_idx]
-        if _plain_char_len(chunk) <= 36:
+        chunk_len = _plain_char_len(raw_text[s_idx:e_idx])
+        if chunk_len <= HARD_MAX_CHARS:
             final_spans.append((s_idx, e_idx))
             continue
-        local_enums = [b for b in enum_breaks if s_idx < b < e_idx]
-        cur = s_idx
-        for eb in local_enums:
-            left = raw_text[cur:eb]
-            right = raw_text[eb:e_idx]
-            if _plain_char_len(left) >= 12 and _plain_char_len(right) >= 10:
-                final_spans.append((cur, eb))
-                cur = eb
-        if cur < e_idx:
-            final_spans.append((cur, e_idx))
+
+        local_softs = [b for b in soft_breaks if s_idx < b < e_idx]
+        if not local_softs:
+            final_spans.append((s_idx, e_idx))
+            continue
+
+        # 按均衡意群数量 k_parts = ceil(chunk_len / 42) 寻找最平衡且满足最小字数的逗号切点
+        target_parts = max(2, (chunk_len + HARD_MAX_CHARS - 1) // HARD_MAX_CHARS)
+        target_len = chunk_len / float(target_parts)
+
+        # 用动态规划在 [s_idx, *local_softs, e_idx] 中挑选 k_parts-1 个最优切分点
+        pts = [s_idx] + local_softs + [e_idx]
+        m = len(pts)
+        # dp[(idx, parts_used)] = (cost, prev_idx)
+        dp: dict[tuple[int, int], tuple[float, int]] = {(0, 0): (0.0, -1)}
+        for p_i in range(1, m):
+            is_end = (p_i == m - 1)
+            for parts_used in range(1, target_parts + 1):
+                if is_end and parts_used != target_parts:
+                    continue
+                if not is_end and parts_used >= target_parts:
+                    continue
+                best_cost = None
+                best_prev = -1
+                for prev_i in range(0, p_i):
+                    if (prev_i, parts_used - 1) not in dp:
+                        continue
+                    seg_str = raw_text[pts[prev_i]:pts[p_i]]
+                    seg_len = _plain_char_len(seg_str)
+                    if seg_len < MIN_CLAUSE_CHARS:
+                        continue
+                    # 轻微奖励冒号及承接转折（从而/因此/必须/只有/一方面）后的切分，惩罚过长段落
+                    bonus = 0.0
+                    tail_punct = raw_text[pts[p_i] - 1:pts[p_i]]
+                    next_head = raw_text[pts[p_i]:pts[p_i] + 4]
+                    if tail_punct == "：":
+                        bonus -= 80.0
+                    if any(next_head.startswith(kw) for kw in ("从而", "进而", "因此", "否则", "同时")):
+                        bonus -= 60.0
+                    overflow_pen = ((seg_len - 46) ** 2) * 3.0 if seg_len > 46 else 0.0
+                    cost = dp[(prev_i, parts_used - 1)][0] + (seg_len - target_len) ** 2 + overflow_pen + bonus
+                    if best_cost is None or cost < best_cost:
+                        best_cost = cost
+                        best_prev = prev_i
+                if best_cost is not None:
+                    dp[(p_i, parts_used)] = (best_cost, best_prev)
+
+        if (m - 1, target_parts) in dp:
+            chosen = []
+            cur_i, cur_p = m - 1, target_parts
+            while cur_i > 0:
+                prev_i = dp[(cur_i, cur_p)][1]
+                chosen.append((pts[prev_i], pts[cur_i]))
+                cur_i = prev_i
+                cur_p -= 1
+            chosen.reverse()
+            final_spans.extend(chosen)
+        else:
+            # 若 3 段过严无法满足每段 ≥ 15 字，退化寻找最优一刀对半切
+            best_sb = None
+            best_score = None
+            for sb in local_softs:
+                l_len = _plain_char_len(raw_text[s_idx:sb])
+                r_len = _plain_char_len(raw_text[sb:e_idx])
+                if l_len >= MIN_CLAUSE_CHARS and r_len >= MIN_CLAUSE_CHARS:
+                    score = abs(l_len - r_len)
+                    if best_score is None or score < best_score:
+                        best_score = score
+                        best_sb = sb
+            if best_sb is not None:
+                final_spans.append((s_idx, best_sb))
+                final_spans.append((best_sb, e_idx))
+            else:
+                final_spans.append((s_idx, e_idx))
 
     clauses = [raw_text[a:b] for a, b in final_spans if a < b]
     if "".join(clauses) != raw_text:
@@ -435,7 +482,7 @@ def parse_handoff_markdown(md_path: Path) -> list[dict]:
         reserved_hot_note = ""
         for qm in re.finditer(r"^>\s*\*\*([^*]+)\*\*[：:]\s*(.+)$", sec_body, re.M):
             k = qm.group(1).strip()
-            v = qm.group(2).strip()
+            v = re.sub(r"\*\*([^*]+)\*\*", r"\1", qm.group(2).strip())
             if "预留增量接口" in k:
                 reserved_hot_note = v
             else:
@@ -679,10 +726,13 @@ def main():
     parser.add_argument("--handoff", type=Path, default=DEFAULT_HANDOFF_MD, help="Path to handoff markdown")
     parser.add_argument("--append-md", type=Path, default=None, help="Optional HOT cards markdown to append to Q35/Q36")
     parser.add_argument("--from-source", action="store_true", help="Read existing data/sprint_5pages_source.json instead of reparsing handoff md")
+    parser.add_argument("--only-module", action="append", default=[], help="Restrict update/synthesis to specific module_id(s), e.g. Sprint-Q34, leaving all other modules untouched")
     parser.add_argument("--dry-run", action="store_true", help="Parse & validate Cloze/clause splitting without calling TTS API")
     parser.add_argument("--force-tts", action="store_true", help="Ignore card WAV cache and re-synthesize")
     parser.add_argument("--workers", type=int, default=3, help="Parallel DashScope synthesis workers")
     args = parser.parse_args()
+
+    only_mods = {m.strip() for m in (args.only_module or []) if m.strip()}
 
     if args.from_source and SOURCE_JSON.exists():
         modules = json.loads(SOURCE_JSON.read_text(encoding="utf-8"))
@@ -694,8 +744,12 @@ def main():
     if args.append_md:
         modules = append_hot_cards_from_md(modules, args.append_md)
 
+    target_modules = [m for m in modules if not only_mods or m["module_id"] in only_mods]
+    if only_mods and not target_modules:
+        raise ValueError(f"--only-module {sorted(only_mods)} matched zero modules!")
+
     total_clauses = 0
-    for mod in modules:
+    for mod in target_modules:
         for idx, card in enumerate(mod["points"], 1):
             card["num"] = idx
             for seg in card["segments"]:
@@ -709,20 +763,28 @@ def main():
             card["_clause_plan"] = clause_plan
 
     if args.dry_run:
-        for mod in modules:
+        for mod in target_modules:
             mod_cl = sum(len(seg["raw_clauses"]) for c in mod["points"] for seg in c["segments"])
             print(f"\n=== {mod['module_id']}: {mod['title']} ({len(mod['points'])} cards, {mod_cl} body clauses) ===")
             for c in mod["points"]:
                 print(f"  [{c['code']}] {c['title']} | {c['priority']}")
                 for seg in c["segments"]:
                     for ci, rc in enumerate(seg["raw_clauses"], 1):
-                        print(f"    {seg['label']}-{ci}: {rc}")
-        print(f"\n[DRY RUN] Verified {total_clauses} body clauses across 41 cards with 100% verbatim round-trip.")
+                        print(f"    {seg['label']}-{ci} ({_plain_char_len(rc)}字): {rc}")
+        print(f"\n[DRY RUN] Verified {total_clauses} body clauses across {sum(len(m['points']) for m in target_modules)} cards with 100% verbatim round-trip.")
         return
 
-    # Save clean source JSON (omit transient _clause_plan & clause_htmls)
+    # Save clean source JSON: when --only-module is set, preserve untouched modules verbatim from existing SOURCE_JSON
+    existing_source_by_id = {}
+    if only_mods and SOURCE_JSON.exists():
+        for em in json.loads(SOURCE_JSON.read_text(encoding="utf-8")):
+            existing_source_by_id[em["module_id"]] = em
+
     clean_source = []
     for mod in modules:
+        if only_mods and mod["module_id"] not in only_mods and mod["module_id"] in existing_source_by_id:
+            clean_source.append(existing_source_by_id[mod["module_id"]])
+            continue
         m_copy = dict(mod)
         m_copy["points"] = []
         for c in mod["points"]:
@@ -738,8 +800,8 @@ def main():
     SOURCE_JSON.write_text(json.dumps(clean_source, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Saved source definition -> {SOURCE_JSON}")
 
-    # Synthesize cards in parallel (with cache hit when words already exist)
-    all_cards = [c for mod in modules for c in mod["points"]]
+    # Synthesize cards in parallel only for target_modules (with cache hit when words already exist)
+    all_cards = [c for mod in target_modules for c in mod["points"]]
     synth_map: dict[str, tuple[Path, float, list[dict]]] = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
         fut_to_code = {
@@ -752,9 +814,18 @@ def main():
             synth_map[code] = (wpath, dur, words)
             print(f"  [OK] {code} ({dur:.2f}s, {len(words)} words)", flush=True)
 
-    # Stitch each module & align every clause
+    cur_pol = load_pol_js_via_node()
+    existing_pol_sprint_by_id = {m["module_id"]: m for m in (cur_pol.get("sprint5pages") or [])}
+
+    # Stitch each target module & align every clause; preserve non-target modules verbatim
     sprint_out_modules = []
     for mod in modules:
+        if only_mods and mod["module_id"] not in only_mods:
+            if mod["module_id"] not in existing_pol_sprint_by_id:
+                raise RuntimeError(f"Missing existing module {mod['module_id']} in kaoyan_data_pol.js")
+            sprint_out_modules.append(existing_pol_sprint_by_id[mod["module_id"]])
+            continue
+
         card_assets = []
         for c in mod["points"]:
             wpath, dur, words = synth_map[c["code"]]
@@ -826,10 +897,14 @@ def main():
         })
 
     # Lossless merge into data/kaoyan_data_pol.js
-    cur_pol = load_pol_js_via_node()
     before_47 = json.dumps(cur_pol["chapters47"], ensure_ascii=False)
     before_xt = json.dumps(cur_pol["xutao16"], ensure_ascii=False)
     before_tj = json.dumps(cur_pol["tuijie11"], ensure_ascii=False)
+    before_untouched = {
+        mid: json.dumps(existing_pol_sprint_by_id[mid], ensure_ascii=False)
+        for mid in existing_pol_sprint_by_id
+        if only_mods and mid not in only_mods
+    }
 
     next_pol = {
         "version": cur_pol.get("version", "3.0.4"),
@@ -846,6 +921,9 @@ def main():
     assert json.dumps(verify_pol["chapters47"], ensure_ascii=False) == before_47, "chapters47 mutated!"
     assert json.dumps(verify_pol["xutao16"], ensure_ascii=False) == before_xt, "xutao16 mutated!"
     assert json.dumps(verify_pol["tuijie11"], ensure_ascii=False) == before_tj, "tuijie11 mutated!"
+    verify_by_id = {m["module_id"]: m for m in verify_pol["sprint5pages"]}
+    for mid, before_str in before_untouched.items():
+        assert json.dumps(verify_by_id[mid], ensure_ascii=False) == before_str, f"{mid} mutated!"
 
     size_mb = POL_JS_PATH.stat().st_size / (1024 * 1024)
     total_cards = sum(len(m["points"]) for m in verify_pol["sprint5pages"])

@@ -43356,173 +43356,825 @@ window.KAOYAN_POL_DATA = {
       "day": 1,
       "question_num": 34,
       "subject": "马原",
-      "title": "第 34 题 · 马原 17 条核心原理",
+      "title": "第 34 题 · 肖四马原全 4 套 8 问逐字同源（12 卡）+ 真题防漏补丁",
       "subtitle": "首背 12.6，之后每 3 天快扫 1 轮",
       "cadence": "首背 12.6，之后每 3 天快扫 1 轮",
       "iron_rule": "答题三铁律：①首句带题干限定词 ②并列词按分均分段落 ③每段规范语料揉进材料词",
       "module_notes": [
         {
-          "label": "模块答题公式",
-          "text": "点题句（材料事件 + 原理名）→ 拆环节“标准原理定义与方法论 + 扣材料关键词”一一咬合 → 简短结论。"
-        },
-        {
-          "label": "马原 8 字审题速记口诀",
-          "text": "`开破超市`（开创新局面 / 破除旧观念 / 超越现有认识 / 审时度势顺势而为 → 优先查创新思维、认识反复性、尊重规律与主观能动性）。"
+          "label": "同步说明（2026-12-08 更新）",
+          "text": "本模块前 12 张卡与纸质/PDF 版《27肖四马原全4套8问_三合一终极背诵版》100% 逐字同源，避免双版本措辞干扰；后 5 张卡保留肖四未直接押中但近 3 年真题高频的防漏补丁。"
         }
       ],
       "reserved_hot_note": "",
-      "duration_sec": 353,
+      "duration_sec": 539,
       "audio": "audio_sprint/sp_q34.mp3",
       "points": [
         {
-          "id": "pol_sp_q34_01",
-          "code": "Q34-01",
+          "id": "pol_sp_q34_s1_1a",
+          "code": "Q34-S1-1A",
           "num": 1,
-          "title": "主观能动性与客观规律性统一",
-          "priority": "★肖四押中",
-          "triggers": "生态治理、遵循规律又积极作为、把蓝图变为现实、顺势而为",
+          "title": "套一问1（上）· 矛盾普遍性与特殊性及方法论",
+          "priority": "★肖四套一",
+          "triggers": "借鉴外地经验 / 因地制宜 / 具体问题具体分析 / 一把钥匙开一把锁 · 口诀：普寓特、斗寓同",
           "lead_start": 0.16,
-          "lead_end": 3.2,
+          "lead_end": 5.12,
           "segments": [
             {
-              "label": "【理】",
-              "html": "规律是<strong class=\"xt-keyword cloze\" data-cloze=\"客观的\" data-ghost=\"客···\">客观的</strong>，不以人的意志为转移；<strong class=\"xt-keyword cloze\" data-cloze=\"尊重客观规律\" data-ghost=\"尊···\">尊重客观规律</strong>是正确发挥主观能动性的<strong class=\"xt-keyword cloze\" data-cloze=\"前提\" data-ghost=\"前···\">前提</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"发挥主观能动性\" data-ghost=\"发···\">发挥主观能动性</strong>是认识和利用规律的<strong class=\"xt-keyword cloze\" data-cloze=\"必要条件\" data-ghost=\"必···\">必要条件</strong>。",
+              "label": "【①普遍性】",
+              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾具有普遍性\" data-ghost=\"矛···\">矛盾具有普遍性</strong>，即矛盾<strong class=\"xt-keyword cloze\" data-cloze=\"无处不在、无时不有\" data-ghost=\"无···\">无处不在、无时不有</strong>。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_01_s1",
-                  "html": "规律是<strong class=\"xt-keyword cloze\" data-cloze=\"客观的\" data-ghost=\"客···\">客观的</strong>，不以人的意志为转移；",
-                  "text": "规律是客观的，不以人的意志为转移；",
-                  "start": 3.57,
-                  "end": 6.21
-                },
-                {
-                  "id": "pol_sp_q34_01_s2",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"尊重客观规律\" data-ghost=\"尊···\">尊重客观规律</strong>是正确发挥主观能动性的<strong class=\"xt-keyword cloze\" data-cloze=\"前提\" data-ghost=\"前···\">前提</strong>，",
-                  "text": "尊重客观规律是正确发挥主观能动性的前提，",
-                  "start": 6.66,
-                  "end": 10.18
-                },
-                {
-                  "id": "pol_sp_q34_01_s3",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"发挥主观能动性\" data-ghost=\"发···\">发挥主观能动性</strong>是认识和利用规律的<strong class=\"xt-keyword cloze\" data-cloze=\"必要条件\" data-ghost=\"必···\">必要条件</strong>。",
-                  "text": "发挥主观能动性是认识和利用规律的必要条件。",
-                  "start": 10.42,
-                  "end": 14.1
+                  "id": "pol_sp_q34_s1_1a_s1",
+                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾具有普遍性\" data-ghost=\"矛···\">矛盾具有普遍性</strong>，即矛盾<strong class=\"xt-keyword cloze\" data-cloze=\"无处不在、无时不有\" data-ghost=\"无···\">无处不在、无时不有</strong>。",
+                  "text": "矛盾具有普遍性，即矛盾无处不在、无时不有。",
+                  "start": 5.41,
+                  "end": 8.93
                 }
               ]
             },
             {
-              "label": "【法】",
-              "html": "要求我们把<strong class=\"xt-keyword cloze\" data-cloze=\"尊重客观规律\" data-ghost=\"尊···\">尊重客观规律</strong>与<strong class=\"xt-keyword cloze\" data-cloze=\"发挥主观能动性\" data-ghost=\"发···\">发挥主观能动性</strong>结合起来，<strong class=\"xt-keyword cloze\" data-cloze=\"一切从实际出发\" data-ghost=\"一···\">一切从实际出发</strong>。",
+              "label": "【②特殊性】",
+              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾又具有特殊性\" data-ghost=\"矛···\">矛盾又具有特殊性</strong>，即各个具体事物的矛盾、每一个矛盾的各个方面在发展的不同阶段上各有其特点，矛盾的特殊性决定了事物的<strong class=\"xt-keyword cloze\" data-cloze=\"不同性质\" data-ghost=\"不···\">不同性质</strong>。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_01_s4",
-                  "html": "要求我们把<strong class=\"xt-keyword cloze\" data-cloze=\"尊重客观规律\" data-ghost=\"尊···\">尊重客观规律</strong>与<strong class=\"xt-keyword cloze\" data-cloze=\"发挥主观能动性\" data-ghost=\"发···\">发挥主观能动性</strong>结合起来，",
-                  "text": "要求我们把尊重客观规律与发挥主观能动性结合起来，",
-                  "start": 14.47,
-                  "end": 18.55
+                  "id": "pol_sp_q34_s1_1a_s2",
+                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾又具有特殊性\" data-ghost=\"矛···\">矛盾又具有特殊性</strong>，即各个具体事物的矛盾、每一个矛盾的各个方面在发展的不同阶段上各有其特点，",
+                  "text": "矛盾又具有特殊性，即各个具体事物的矛盾、每一个矛盾的各个方面在发展的不同阶段上各有其特点，",
+                  "start": 9.22,
+                  "end": 16.82
                 },
                 {
-                  "id": "pol_sp_q34_01_s5",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"一切从实际出发\" data-ghost=\"一···\">一切从实际出发</strong>。",
-                  "text": "一切从实际出发。",
-                  "start": 18.87,
-                  "end": 20.31
+                  "id": "pol_sp_q34_s1_1a_s3",
+                  "html": "矛盾的特殊性决定了事物的<strong class=\"xt-keyword cloze\" data-cloze=\"不同性质\" data-ghost=\"不···\">不同性质</strong>。",
+                  "text": "矛盾的特殊性决定了事物的不同性质。",
+                  "start": 17.14,
+                  "end": 19.86
+                }
+              ]
+            },
+            {
+              "label": "【③方法论】",
+              "html": "只有具体分析矛盾的特殊性，才能认清事物的<strong class=\"xt-keyword cloze\" data-cloze=\"本质和发展规律\" data-ghost=\"本···\">本质和发展规律</strong>，从而采取正确的方法和措施去解决矛盾，推动事物发展。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s1_1a_s4",
+                  "html": "只有具体分析矛盾的特殊性，才能认清事物的<strong class=\"xt-keyword cloze\" data-cloze=\"本质和发展规律\" data-ghost=\"本···\">本质和发展规律</strong>，",
+                  "text": "只有具体分析矛盾的特殊性，才能认清事物的本质和发展规律，",
+                  "start": 20.15,
+                  "end": 24.79
+                },
+                {
+                  "id": "pol_sp_q34_s1_1a_s5",
+                  "html": "从而采取正确的方法和措施去解决矛盾，推动事物发展。",
+                  "text": "从而采取正确的方法和措施去解决矛盾，推动事物发展。",
+                  "start": 24.95,
+                  "end": 29.51
                 }
               ]
             }
           ],
           "anlang_start": 0.16,
-          "anlang_end": 20.504
+          "anlang_end": 29.744
         },
         {
-          "id": "pol_sp_q34_02",
-          "code": "Q34-02",
+          "id": "pol_sp_q34_s1_1b",
+          "code": "Q34-S1-1B",
           "num": 2,
-          "title": "联系的普遍性与系统观念",
-          "priority": "★肖四押中",
-          "triggers": "一盘棋、协同推进、全链条、统筹兼顾、产业链联动",
-          "lead_start": 21.184,
-          "lead_end": 24.144,
+          "title": "套一问1（下）· 共性与个性辩证关系及义乌扣题",
+          "priority": "★肖四套一",
+          "triggers": "义乌经验 / 既遵循共同规律又形成区域特色",
+          "lead_start": 30.424,
+          "lead_end": 35.864,
           "segments": [
             {
-              "label": "【理】",
-              "html": "联系具有<strong class=\"xt-keyword cloze\" data-cloze=\"普遍性、客观性、多样性和条件性\" data-ghost=\"普···\">普遍性、客观性、多样性和条件性</strong>；系统由相互联系的要素构成，具有<strong class=\"xt-keyword cloze\" data-cloze=\"整体性、结构性、层次性和开放性\" data-ghost=\"整···\">整体性、结构性、层次性和开放性</strong>。",
+              "label": "【④辩证关系】",
+              "html": "任何现实存在的事物的矛盾都是共性和个性的有机统一，<strong class=\"xt-keyword cloze\" data-cloze=\"共性寓于个性之中\" data-ghost=\"共···\">共性寓于个性之中</strong>，没有离开个性的共性，也没有离开共性的个性。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_02_s1",
-                  "html": "联系具有<strong class=\"xt-keyword cloze\" data-cloze=\"普遍性、客观性、多样性和条件性\" data-ghost=\"普···\">普遍性、客观性、多样性和条件性</strong>；",
-                  "text": "联系具有普遍性、客观性、多样性和条件性；",
-                  "start": 24.434,
-                  "end": 27.954
+                  "id": "pol_sp_q34_s1_1b_s1",
+                  "html": "任何现实存在的事物的矛盾都是共性和个性的有机统一，",
+                  "text": "任何现实存在的事物的矛盾都是共性和个性的有机统一，",
+                  "start": 36.154,
+                  "end": 40.394
                 },
                 {
-                  "id": "pol_sp_q34_02_s2",
-                  "html": "系统由相互联系的要素构成，",
-                  "text": "系统由相互联系的要素构成，",
-                  "start": 28.324,
-                  "end": 30.404
-                },
-                {
-                  "id": "pol_sp_q34_02_s3",
-                  "html": "具有<strong class=\"xt-keyword cloze\" data-cloze=\"整体性、结构性、层次性和开放性\" data-ghost=\"整···\">整体性、结构性、层次性和开放性</strong>。",
-                  "text": "具有整体性、结构性、层次性和开放性。",
-                  "start": 30.724,
-                  "end": 33.764
+                  "id": "pol_sp_q34_s1_1b_s2",
+                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"共性寓于个性之中\" data-ghost=\"共···\">共性寓于个性之中</strong>，没有离开个性的共性，也没有离开共性的个性。",
+                  "text": "共性寓于个性之中，没有离开个性的共性，也没有离开共性的个性。",
+                  "start": 40.714,
+                  "end": 45.754
                 }
               ]
             },
             {
-              "label": "【法】",
-              "html": "要求我们用<strong class=\"xt-keyword cloze\" data-cloze=\"联系的、全面的\" data-ghost=\"联···\">联系的、全面的</strong>观点看问题，坚持<strong class=\"xt-keyword cloze\" data-cloze=\"系统观念\" data-ghost=\"系···\">系统观念</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"统筹兼顾\" data-ghost=\"统···\">统筹兼顾</strong>。",
+              "label": "【⑤扣题示范】",
+              "html": "义乌的“具体做法和独特之处”属于矛盾的特殊性，不一定适用于其他地区，学习义乌经验须考虑各地实际和特殊性，做到<strong class=\"xt-keyword cloze\" data-cloze=\"因地制宜\" data-ghost=\"因···\">因地制宜</strong>。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_02_s4",
-                  "html": "要求我们用<strong class=\"xt-keyword cloze\" data-cloze=\"联系的、全面的\" data-ghost=\"联···\">联系的、全面的</strong>观点看问题，坚持<strong class=\"xt-keyword cloze\" data-cloze=\"系统观念\" data-ghost=\"系···\">系统观念</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"统筹兼顾\" data-ghost=\"统···\">统筹兼顾</strong>。",
-                  "text": "要求我们用联系的、全面的观点看问题，坚持系统观念，统筹兼顾。",
-                  "start": 34.214,
-                  "end": 39.254
+                  "id": "pol_sp_q34_s1_1b_s3",
+                  "html": "义乌的“具体做法和独特之处”属于矛盾的特殊性，不一定适用于其他地区，",
+                  "text": "义乌的“具体做法和独特之处”属于矛盾的特殊性，不一定适用于其他地区，",
+                  "start": 45.884,
+                  "end": 51.644
+                },
+                {
+                  "id": "pol_sp_q34_s1_1b_s4",
+                  "html": "学习义乌经验须考虑各地实际和特殊性，做到<strong class=\"xt-keyword cloze\" data-cloze=\"因地制宜\" data-ghost=\"因···\">因地制宜</strong>。",
+                  "text": "学习义乌经验须考虑各地实际和特殊性，做到因地制宜。",
+                  "start": 51.884,
+                  "end": 56.684
                 }
               ]
             }
           ],
-          "anlang_start": 21.184,
-          "anlang_end": 39.536
+          "anlang_start": 30.424,
+          "anlang_end": 57.008
         },
         {
-          "id": "pol_sp_q34_03",
-          "code": "Q34-03",
+          "id": "pol_sp_q34_s1_2a",
+          "code": "Q34-S1-2A",
           "num": 3,
-          "title": "事物发展的过程性与前进性曲折性",
-          "priority": "底座必备",
-          "triggers": "历经坎坷最终突破、新旧动能转换、曲折中前行、新生事物",
-          "lead_start": 40.216,
-          "lead_end": 44.216,
+          "title": "套一问2（上）· 普遍联系与系统观念",
+          "priority": "★肖四套一",
+          "triggers": "全局与局部 / 全国一盘棋 / 东西部协作 / 统筹推进 · 助记：系统 3 关系（总-分 / 分-分 / 总-外）",
+          "lead_start": 57.688,
+          "lead_end": 61.688,
+          "segments": [
+            {
+              "label": "【①普遍联系】",
+              "html": "只有用<strong class=\"xt-keyword cloze\" data-cloze=\"普遍联系的\" data-ghost=\"普···\">普遍联系的</strong>、全面系统的、发展变化的观点观察事物，才能把握事物发展规律。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s1_2a_s1",
+                  "html": "只有用<strong class=\"xt-keyword cloze\" data-cloze=\"普遍联系的\" data-ghost=\"普···\">普遍联系的</strong>、全面系统的、发展变化的观点观察事物，才能把握事物发展规律。",
+                  "text": "只有用普遍联系的、全面系统的、发展变化的观点观察事物，才能把握事物发展规律。",
+                  "start": 62.058,
+                  "end": 69.018
+                }
+              ]
+            },
+            {
+              "label": "【②系统观念】",
+              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"系统观念\" data-ghost=\"系···\">系统观念</strong>是运用事物普遍联系的观点，把握万事万物（<strong class=\"xt-keyword cloze\" data-cloze=\"系统与要素、要素与要素、结构与层次、系统与环境\" data-ghost=\"系···\">系统与要素、要素与要素、结构与层次、系统与环境</strong>）之间相互作用的动态过程。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s1_2a_s2",
+                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"系统观念\" data-ghost=\"系···\">系统观念</strong>是运用事物普遍联系的观点，",
+                  "text": "系统观念是运用事物普遍联系的观点，",
+                  "start": 69.388,
+                  "end": 72.108
+                },
+                {
+                  "id": "pol_sp_q34_s1_2a_s3",
+                  "html": "把握万事万物（<strong class=\"xt-keyword cloze\" data-cloze=\"系统与要素、要素与要素、结构与层次、系统与环境\" data-ghost=\"系···\">系统与要素、要素与要素、结构与层次、系统与环境</strong>）之间相互作用的动态过程。",
+                  "text": "把握万事万物（系统与要素、要素与要素、结构与层次、系统与环境）之间相互作用的动态过程。",
+                  "start": 72.188,
+                  "end": 79.788
+                }
+              ]
+            },
+            {
+              "label": "【③实践要求】",
+              "html": "坚持系统观念，要把握好<strong class=\"xt-keyword cloze\" data-cloze=\"全局与局部的关系\" data-ghost=\"全···\">全局与局部的关系</strong>，加强<strong class=\"xt-keyword cloze\" data-cloze=\"全局性谋划\" data-ghost=\"全···\">全局性谋划</strong>、战略性布局和整体性推进。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s1_2a_s4",
+                  "html": "坚持系统观念，要把握好<strong class=\"xt-keyword cloze\" data-cloze=\"全局与局部的关系\" data-ghost=\"全···\">全局与局部的关系</strong>，加强<strong class=\"xt-keyword cloze\" data-cloze=\"全局性谋划\" data-ghost=\"全···\">全局性谋划</strong>、战略性布局和整体性推进。",
+                  "text": "坚持系统观念，要把握好全局与局部的关系，加强全局性谋划、战略性布局和整体性推进。",
+                  "start": 80.078,
+                  "end": 88.238
+                }
+              ]
+            }
+          ],
+          "anlang_start": 57.688,
+          "anlang_end": 88.472
+        },
+        {
+          "id": "pol_sp_q34_s1_2b",
+          "code": "Q34-S1-2B",
+          "num": 4,
+          "title": "套一问2（下）· 人民群众的历史作用与群众路线",
+          "priority": "★肖四套一",
+          "triggers": "尊重群众首创精神 / 基层首创 / 问计于民 · 助记：群众 3 作用",
+          "lead_start": 89.152,
+          "lead_end": 94.032,
+          "segments": [
+            {
+              "label": "【④群众作用】",
+              "html": "在社会历史发展过程中，人民群众起着<strong class=\"xt-keyword cloze\" data-cloze=\"决定性的作用\" data-ghost=\"决···\">决定性的作用</strong>，人民群众是<strong class=\"xt-keyword cloze\" data-cloze=\"社会物质财富\" data-ghost=\"社···\">社会物质财富</strong>的创造者、社会精神财富的创造者、<strong class=\"xt-keyword cloze\" data-cloze=\"社会变革的决定力量\" data-ghost=\"社···\">社会变革的决定力量</strong>。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s1_2b_s1",
+                  "html": "在社会历史发展过程中，人民群众起着<strong class=\"xt-keyword cloze\" data-cloze=\"决定性的作用\" data-ghost=\"决···\">决定性的作用</strong>，",
+                  "text": "在社会历史发展过程中，人民群众起着决定性的作用，",
+                  "start": 94.402,
+                  "end": 98.642
+                },
+                {
+                  "id": "pol_sp_q34_s1_2b_s2",
+                  "html": "人民群众是<strong class=\"xt-keyword cloze\" data-cloze=\"社会物质财富\" data-ghost=\"社···\">社会物质财富</strong>的创造者、社会精神财富的创造者、<strong class=\"xt-keyword cloze\" data-cloze=\"社会变革的决定力量\" data-ghost=\"社···\">社会变革的决定力量</strong>。",
+                  "text": "人民群众是社会物质财富的创造者、社会精神财富的创造者、社会变革的决定力量。",
+                  "start": 98.65,
+                  "end": 105.042
+                }
+              ]
+            },
+            {
+              "label": "【⑤群众路线】",
+              "html": "我们必须<strong class=\"xt-keyword cloze\" data-cloze=\"贯彻群众路线\" data-ghost=\"贯···\">贯彻群众路线</strong>，虚心向人民群众学习，尊重群众首创精神。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s1_2b_s3",
+                  "html": "我们必须<strong class=\"xt-keyword cloze\" data-cloze=\"贯彻群众路线\" data-ghost=\"贯···\">贯彻群众路线</strong>，虚心向人民群众学习，尊重群众首创精神。",
+                  "text": "我们必须贯彻群众路线，虚心向人民群众学习，尊重群众首创精神。",
+                  "start": 105.092,
+                  "end": 110.932
+                }
+              ]
+            }
+          ],
+          "anlang_start": 89.152,
+          "anlang_end": 111.008
+        },
+        {
+          "id": "pol_sp_q34_s2_1",
+          "code": "Q34-S2-1",
+          "num": 5,
+          "title": "套二问1 · 主观能动性与客观规律性统一（需要与可能）",
+          "priority": "★肖四套二",
+          "triggers": "既要…又要… / 尽力而为、量力而行 / 实事求是 / 愿望与现实 / 按规律办事",
+          "lead_start": 111.688,
+          "lead_end": 116.728,
+          "segments": [
+            {
+              "label": "【①扣题解释】",
+              "html": "“需要”体现着发展所需与群众所盼，“可能”反映着现实因素与客观条件，“把需要和可能统一起来”就是要在实践中处理好<strong class=\"xt-keyword cloze\" data-cloze=\"主观能动性和客观规律性\" data-ghost=\"主···\">主观能动性和客观规律性</strong>的关系。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s2_1_s1",
+                  "html": "“需要”体现着发展所需与群众所盼，“可能”反映着现实因素与客观条件，",
+                  "text": "“需要”体现着发展所需与群众所盼，“可能”反映着现实因素与客观条件，",
+                  "start": 117.178,
+                  "end": 122.778
+                },
+                {
+                  "id": "pol_sp_q34_s2_1_s2",
+                  "html": "“把需要和可能统一起来”就是要在实践中处理好<strong class=\"xt-keyword cloze\" data-cloze=\"主观能动性和客观规律性\" data-ghost=\"主···\">主观能动性和客观规律性</strong>的关系。",
+                  "text": "“把需要和可能统一起来”就是要在实践中处理好主观能动性和客观规律性的关系。",
+                  "start": 123.178,
+                  "end": 129.578
+                }
+              ]
+            },
+            {
+              "label": "【②辩证关系】",
+              "html": "一方面，<strong class=\"xt-keyword cloze\" data-cloze=\"尊重客观规律\" data-ghost=\"尊···\">尊重客观规律</strong>是正确发挥主观能动性的<strong class=\"xt-keyword cloze\" data-cloze=\"前提\" data-ghost=\"前···\">前提</strong>；另一方面，只有<strong class=\"xt-keyword cloze\" data-cloze=\"充分发挥主观能动性\" data-ghost=\"充···\">充分发挥主观能动性</strong>，才能正确认识和利用客观规律。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s2_1_s3",
+                  "html": "一方面，<strong class=\"xt-keyword cloze\" data-cloze=\"尊重客观规律\" data-ghost=\"尊···\">尊重客观规律</strong>是正确发挥主观能动性的<strong class=\"xt-keyword cloze\" data-cloze=\"前提\" data-ghost=\"前···\">前提</strong>；",
+                  "text": "一方面，尊重客观规律是正确发挥主观能动性的前提；",
+                  "start": 129.868,
+                  "end": 133.708
+                },
+                {
+                  "id": "pol_sp_q34_s2_1_s4",
+                  "html": "另一方面，只有<strong class=\"xt-keyword cloze\" data-cloze=\"充分发挥主观能动性\" data-ghost=\"充···\">充分发挥主观能动性</strong>，才能正确认识和利用客观规律。",
+                  "text": "另一方面，只有充分发挥主观能动性，才能正确认识和利用客观规律。",
+                  "start": 134.078,
+                  "end": 139.438
+                }
+              ]
+            },
+            {
+              "label": "【③尊重规律】",
+              "html": "只有<strong class=\"xt-keyword cloze\" data-cloze=\"从实际出发\" data-ghost=\"从···\">从实际出发</strong>、充分反映客观规律的认识，才是正确的认识；只有以正确的认识为指导，才能形成正确的行动。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s2_1_s5",
+                  "html": "只有<strong class=\"xt-keyword cloze\" data-cloze=\"从实际出发\" data-ghost=\"从···\">从实际出发</strong>、充分反映客观规律的认识，才是正确的认识；",
+                  "text": "只有从实际出发、充分反映客观规律的认识，才是正确的认识；",
+                  "start": 139.728,
+                  "end": 144.368
+                },
+                {
+                  "id": "pol_sp_q34_s2_1_s6",
+                  "html": "只有以正确的认识为指导，才能形成正确的行动。",
+                  "text": "只有以正确的认识为指导，才能形成正确的行动。",
+                  "start": 144.818,
+                  "end": 148.258
+                }
+              ]
+            },
+            {
+              "label": "【④发挥能动】",
+              "html": "“可能”向现实的转化，离不开发挥主观能动性，<strong class=\"xt-keyword cloze\" data-cloze=\"实践是正确发挥人的主观能动性的根本途径\" data-ghost=\"实···\">实践是正确发挥人的主观能动性的根本途径</strong>。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s2_1_s7",
+                  "html": "“可能”向现实的转化，离不开发挥主观能动性，<strong class=\"xt-keyword cloze\" data-cloze=\"实践是正确发挥人的主观能动性的根本途径\" data-ghost=\"实···\">实践是正确发挥人的主观能动性的根本途径</strong>。",
+                  "text": "“可能”向现实的转化，离不开发挥主观能动性，实践是正确发挥人的主观能动性的根本途径。",
+                  "start": 148.578,
+                  "end": 156.098
+                }
+              ]
+            }
+          ],
+          "anlang_start": 111.688,
+          "anlang_end": 156.296
+        },
+        {
+          "id": "pol_sp_q34_s2_2a",
+          "code": "Q34-S2-2A",
+          "num": 6,
+          "title": "套二问2（上）· 实践对认识的决定作用与有字/无字书",
+          "priority": "★肖四套二",
+          "triggers": "读书与实践 / 理论学习与实际工作 / 知行合一 / 调查研究 / 把论文写在祖国大地上",
+          "lead_start": 156.976,
+          "lead_end": 162.256,
+          "segments": [
+            {
+              "label": "【①辩证关系】",
+              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"实践是认识的基础\" data-ghost=\"实···\">实践是认识的基础</strong>，在认识活动中起着决定性的作用，实践是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"来源、发展动力、目的、检验认识真理性的唯一标准\" data-ghost=\"来···\">来源、发展动力、目的、检验认识真理性的唯一标准</strong>；认识的本质是<strong class=\"xt-keyword cloze\" data-cloze=\"主体在实践基础上对客体的能动反映\" data-ghost=\"主···\">主体在实践基础上对客体的能动反映</strong>，理论来自实践，又指导实践，并在实践中接受检验、得到发展。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s2_2a_s1",
+                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"实践是认识的基础\" data-ghost=\"实···\">实践是认识的基础</strong>，在认识活动中起着决定性的作用，",
+                  "text": "实践是认识的基础，在认识活动中起着决定性的作用，",
+                  "start": 162.626,
+                  "end": 166.706
+                },
+                {
+                  "id": "pol_sp_q34_s2_2a_s2",
+                  "html": "实践是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"来源、发展动力、目的、检验认识真理性的唯一标准\" data-ghost=\"来···\">来源、发展动力、目的、检验认识真理性的唯一标准</strong>；",
+                  "text": "实践是认识的来源、发展动力、目的、检验认识真理性的唯一标准；",
+                  "start": 167.026,
+                  "end": 172.626
+                },
+                {
+                  "id": "pol_sp_q34_s2_2a_s3",
+                  "html": "认识的本质是<strong class=\"xt-keyword cloze\" data-cloze=\"主体在实践基础上对客体的能动反映\" data-ghost=\"主···\">主体在实践基础上对客体的能动反映</strong>，理论来自实践，又指导实践，并在实践中接受检验、得到发展。",
+                  "text": "认识的本质是主体在实践基础上对客体的能动反映，理论来自实践，又指导实践，并在实践中接受检验、得到发展。",
+                  "start": 172.916,
+                  "end": 181.316
+                }
+              ]
+            },
+            {
+              "label": "【②扣题解释】",
+              "html": "“有字书”是科学理论和专业知识，“无字书”是具体的社会现实和群众实践，“有字书”来自实践，发挥指导作用还须回到实践中经受检验并发展完善。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s2_2a_s4",
+                  "html": "“有字书”是科学理论和专业知识，“无字书”是具体的社会现实和群众实践，",
+                  "text": "“有字书”是科学理论和专业知识，“无字书”是具体的社会现实和群众实践，",
+                  "start": 181.526,
+                  "end": 187.486
+                },
+                {
+                  "id": "pol_sp_q34_s2_2a_s5",
+                  "html": "“有字书”来自实践，发挥指导作用还须回到实践中经受检验并发展完善。",
+                  "text": "“有字书”来自实践，发挥指导作用还须回到实践中经受检验并发展完善。",
+                  "start": 187.494,
+                  "end": 193.446
+                }
+              ]
+            }
+          ],
+          "anlang_start": 156.976,
+          "anlang_end": 193.472
+        },
+        {
+          "id": "pol_sp_q34_s2_2b",
+          "code": "Q34-S2-2B",
+          "num": 7,
+          "title": "套二问2（下）· 认识的两次飞跃与双创新互动",
+          "priority": "★肖四套二",
+          "triggers": "反复探索 / 理论指导实践、实践深化理论",
+          "lead_start": 194.152,
+          "lead_end": 198.632,
+          "segments": [
+            {
+              "label": "【③辩证运动】",
+              "html": "实践与认识的辩证运动，是一个<strong class=\"xt-keyword cloze\" data-cloze=\"由感性认识到理性认识\" data-ghost=\"由···\">由感性认识到理性认识</strong>、又<strong class=\"xt-keyword cloze\" data-cloze=\"由理性认识到实践\" data-ghost=\"由···\">由理性认识到实践</strong>的飞跃，是实践、认识、再实践、再认识，<strong class=\"xt-keyword cloze\" data-cloze=\"循环往复以至无穷\" data-ghost=\"循···\">循环往复以至无穷</strong>的辩证发展过程。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s2_2b_s1",
+                  "html": "实践与认识的辩证运动，是一个<strong class=\"xt-keyword cloze\" data-cloze=\"由感性认识到理性认识\" data-ghost=\"由···\">由感性认识到理性认识</strong>、又<strong class=\"xt-keyword cloze\" data-cloze=\"由理性认识到实践\" data-ghost=\"由···\">由理性认识到实践</strong>的飞跃，",
+                  "text": "实践与认识的辩证运动，是一个由感性认识到理性认识、又由理性认识到实践的飞跃，",
+                  "start": 199.002,
+                  "end": 205.802
+                },
+                {
+                  "id": "pol_sp_q34_s2_2b_s2",
+                  "html": "是实践、认识、再实践、再认识，<strong class=\"xt-keyword cloze\" data-cloze=\"循环往复以至无穷\" data-ghost=\"循···\">循环往复以至无穷</strong>的辩证发展过程。",
+                  "text": "是实践、认识、再实践、再认识，循环往复以至无穷的辩证发展过程。",
+                  "start": 206.202,
+                  "end": 212.282
+                }
+              ]
+            },
+            {
+              "label": "【④双创新】",
+              "html": "读“有字书”可以更好地指导读“无字书”，读“无字书”又深化了对“有字书”的理解，<strong class=\"xt-keyword cloze\" data-cloze=\"理论创新和实践创新相互促进、辩证统一\" data-ghost=\"理···\">理论创新和实践创新相互促进、辩证统一</strong>。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s2_2b_s3",
+                  "html": "读“有字书”可以更好地指导读“无字书”，读“无字书”又深化了对“有字书”的理解，",
+                  "text": "读“有字书”可以更好地指导读“无字书”，读“无字书”又深化了对“有字书”的理解，",
+                  "start": 212.572,
+                  "end": 219.052
+                },
+                {
+                  "id": "pol_sp_q34_s2_2b_s4",
+                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"理论创新和实践创新相互促进、辩证统一\" data-ghost=\"理···\">理论创新和实践创新相互促进、辩证统一</strong>。",
+                  "text": "理论创新和实践创新相互促进、辩证统一。",
+                  "start": 219.372,
+                  "end": 223.132
+                }
+              ]
+            }
+          ],
+          "anlang_start": 194.152,
+          "anlang_end": 223.448
+        },
+        {
+          "id": "pol_sp_q34_s3_1",
+          "code": "Q34-S3-1",
+          "num": 8,
+          "title": "套三问1 · 自然地理环境、实践基础与物质变换",
+          "priority": "★肖四套三",
+          "triggers": "绿水青山与金山银山 / 生态保护与经济发展 / 保护与开发 / 人与自然和谐共生",
+          "lead_start": 224.128,
+          "lead_end": 229.168,
+          "segments": [
+            {
+              "label": "【①生存条件】",
+              "html": "自然地理环境是人类社会生存和发展<strong class=\"xt-keyword cloze\" data-cloze=\"永恒的、必要的条件\" data-ghost=\"永···\">永恒的、必要的条件</strong>，是人们生活和生产的自然基础。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s3_1_s1",
+                  "html": "自然地理环境是人类社会生存和发展<strong class=\"xt-keyword cloze\" data-cloze=\"永恒的、必要的条件\" data-ghost=\"永···\">永恒的、必要的条件</strong>，是人们生活和生产的自然基础。",
+                  "text": "自然地理环境是人类社会生存和发展永恒的、必要的条件，是人们生活和生产的自然基础。",
+                  "start": 229.458,
+                  "end": 236.738
+                }
+              ]
+            },
+            {
+              "label": "【②实践基础】",
+              "html": "实践是人类生存和发展最基本的活动，是自然界与人类社会<strong class=\"xt-keyword cloze\" data-cloze=\"分化与统一的基础\" data-ghost=\"分···\">分化与统一的基础</strong>，如何处理开发与保护的关系反映了人们实践活动的方式和水平。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s3_1_s2",
+                  "html": "实践是人类生存和发展最基本的活动，是自然界与人类社会<strong class=\"xt-keyword cloze\" data-cloze=\"分化与统一的基础\" data-ghost=\"分···\">分化与统一的基础</strong>，",
+                  "text": "实践是人类生存和发展最基本的活动，是自然界与人类社会分化与统一的基础，",
+                  "start": 237.108,
+                  "end": 243.188
+                },
+                {
+                  "id": "pol_sp_q34_s3_1_s3",
+                  "html": "如何处理开发与保护的关系反映了人们实践活动的方式和水平。",
+                  "text": "如何处理开发与保护的关系反映了人们实践活动的方式和水平。",
+                  "start": 243.428,
+                  "end": 248.148
+                }
+              ]
+            },
+            {
+              "label": "【③生态平衡】",
+              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"自然生态平衡\" data-ghost=\"自···\">自然生态平衡</strong>对社会生活起着重要作用，合理地利用自然资源，保护生态平衡，是社会得以正常发展的必要条件。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s3_1_s4",
+                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"自然生态平衡\" data-ghost=\"自···\">自然生态平衡</strong>对社会生活起着重要作用，合理地利用自然资源，保护生态平衡，是社会得以正常发展的必要条件。",
+                  "text": "自然生态平衡对社会生活起着重要作用，合理地利用自然资源，保护生态平衡，是社会得以正常发展的必要条件。",
+                  "start": 248.518,
+                  "end": 256.678
+                }
+              ]
+            },
+            {
+              "label": "【④遵循规律】",
+              "html": "人类在实践活动中按照自己的意愿改造世界的同时<strong class=\"xt-keyword cloze\" data-cloze=\"必须遵循自然规律\" data-ghost=\"必···\">必须遵循自然规律</strong>，否则将会导致人与自然关系的失衡。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s3_1_s5",
+                  "html": "人类在实践活动中按照自己的意愿改造世界的同时<strong class=\"xt-keyword cloze\" data-cloze=\"必须遵循自然规律\" data-ghost=\"必···\">必须遵循自然规律</strong>，否则将会导致人与自然关系的失衡。",
+                  "text": "人类在实践活动中按照自己的意愿改造世界的同时必须遵循自然规律，否则将会导致人与自然关系的失衡。",
+                  "start": 257.048,
+                  "end": 265.448
+                }
+              ]
+            },
+            {
+              "label": "【⑤物质变换】",
+              "html": "马克思认为，应当<strong class=\"xt-keyword cloze\" data-cloze=\"合理地调节人与自然之间的物质变换\" data-ghost=\"合···\">合理地调节人与自然之间的物质变换</strong>，在最无愧于和最适合人类本性的条件下进行这种物质变换。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s3_1_s6",
+                  "html": "马克思认为，应当<strong class=\"xt-keyword cloze\" data-cloze=\"合理地调节人与自然之间的物质变换\" data-ghost=\"合···\">合理地调节人与自然之间的物质变换</strong>，",
+                  "text": "马克思认为，应当合理地调节人与自然之间的物质变换，",
+                  "start": 265.818,
+                  "end": 270.538
+                },
+                {
+                  "id": "pol_sp_q34_s3_1_s7",
+                  "html": "在最无愧于和最适合人类本性的条件下进行这种物质变换。",
+                  "text": "在最无愧于和最适合人类本性的条件下进行这种物质变换。",
+                  "start": 270.546,
+                  "end": 275.178
+                }
+              ]
+            }
+          ],
+          "anlang_start": 224.128,
+          "anlang_end": 275.504
+        },
+        {
+          "id": "pol_sp_q34_s3_2",
+          "code": "Q34-S3-2",
+          "num": 9,
+          "title": "套三问2 · 联系的普遍性条件性与创新思维能力（光伏羊）",
+          "priority": "★肖四套三",
+          "triggers": "创新思维 / 新业态新模式 / 循环利用 / 变废为宝 / 无中生有 · 口诀：开破超市 + 2求2问",
+          "lead_start": 276.184,
+          "lead_end": 281.864,
+          "segments": [
+            {
+              "label": "【①联系观点】",
+              "html": "联系的观点是唯物辩证法的<strong class=\"xt-keyword cloze\" data-cloze=\"总观点和总特征之一\" data-ghost=\"总···\">总观点和总特征之一</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"联系具有普遍性\" data-ghost=\"联···\">联系具有普遍性</strong>，整个世界是相互联系的统一整体；<strong class=\"xt-keyword cloze\" data-cloze=\"联系具有条件性\" data-ghost=\"联···\">联系具有条件性</strong>，在尊重客观规律的前提下，人可以<strong class=\"xt-keyword cloze\" data-cloze=\"改变和创造条件\" data-ghost=\"改···\">改变和创造条件</strong>，推动事物朝着有利于自身的方向发展。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s3_2_s1",
+                  "html": "联系的观点是唯物辩证法的<strong class=\"xt-keyword cloze\" data-cloze=\"总观点和总特征之一\" data-ghost=\"总···\">总观点和总特征之一</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"联系具有普遍性\" data-ghost=\"联···\">联系具有普遍性</strong>，整个世界是相互联系的统一整体；",
+                  "text": "联系的观点是唯物辩证法的总观点和总特征之一，联系具有普遍性，整个世界是相互联系的统一整体；",
+                  "start": 282.234,
+                  "end": 290.314
+                },
+                {
+                  "id": "pol_sp_q34_s3_2_s2",
+                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"联系具有条件性\" data-ghost=\"联···\">联系具有条件性</strong>，在尊重客观规律的前提下，人可以<strong class=\"xt-keyword cloze\" data-cloze=\"改变和创造条件\" data-ghost=\"改···\">改变和创造条件</strong>，推动事物朝着有利于自身的方向发展。",
+                  "text": "联系具有条件性，在尊重客观规律的前提下，人可以改变和创造条件，推动事物朝着有利于自身的方向发展。",
+                  "start": 290.604,
+                  "end": 299.244
+                }
+              ]
+            },
+            {
+              "label": "【②创新思维】",
+              "html": "创新思维能力是<strong class=\"xt-keyword cloze\" data-cloze=\"对常规思维的突破\" data-ghost=\"对···\">对常规思维的突破</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"开拓创新、破除迷信、超越陈规、因时制宜\" data-ghost=\"开···\">开拓创新、破除迷信、超越陈规、因时制宜</strong>的能力，意味着在求新、求变中创造性地提出问题和解决问题。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s3_2_s3",
+                  "html": "创新思维能力是<strong class=\"xt-keyword cloze\" data-cloze=\"对常规思维的突破\" data-ghost=\"对···\">对常规思维的突破</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"开拓创新、破除迷信、超越陈规、因时制宜\" data-ghost=\"开···\">开拓创新、破除迷信、超越陈规、因时制宜</strong>的能力，",
+                  "text": "创新思维能力是对常规思维的突破，是开拓创新、破除迷信、超越陈规、因时制宜的能力，",
+                  "start": 299.614,
+                  "end": 307.294
+                },
+                {
+                  "id": "pol_sp_q34_s3_2_s4",
+                  "html": "意味着在求新、求变中创造性地提出问题和解决问题。",
+                  "text": "意味着在求新、求变中创造性地提出问题和解决问题。",
+                  "start": 307.534,
+                  "end": 311.934
+                }
+              ]
+            },
+            {
+              "label": "【③扣题解释】",
+              "html": "“光伏羊”生态闭环的创新之处在于，人们能够敏锐地<strong class=\"xt-keyword cloze\" data-cloze=\"发现事物固有的联系\" data-ghost=\"发···\">发现事物固有的联系</strong>，并<strong class=\"xt-keyword cloze\" data-cloze=\"能动地建立新的联系\" data-ghost=\"能···\">能动地建立新的联系</strong>，促进事物的良性发展。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s3_2_s5",
+                  "html": "“光伏羊”生态闭环的创新之处在于，人们能够敏锐地<strong class=\"xt-keyword cloze\" data-cloze=\"发现事物固有的联系\" data-ghost=\"发···\">发现事物固有的联系</strong>，",
+                  "text": "“光伏羊”生态闭环的创新之处在于，人们能够敏锐地发现事物固有的联系，",
+                  "start": 312.224,
+                  "end": 317.744
+                },
+                {
+                  "id": "pol_sp_q34_s3_2_s6",
+                  "html": "并<strong class=\"xt-keyword cloze\" data-cloze=\"能动地建立新的联系\" data-ghost=\"能···\">能动地建立新的联系</strong>，促进事物的良性发展。",
+                  "text": "并能动地建立新的联系，促进事物的良性发展。",
+                  "start": 317.752,
+                  "end": 321.424
+                }
+              ]
+            }
+          ],
+          "anlang_start": 276.184,
+          "anlang_end": 321.608
+        },
+        {
+          "id": "pol_sp_q34_s4_1a",
+          "code": "Q34-S4-1A",
+          "num": 10,
+          "title": "套四问1（上）· 科学技术的社会作用与制度保障",
+          "priority": "★肖四套四",
+          "triggers": "人工智能/AI / 科技双刃剑 / 技术发展与风险治理",
+          "lead_start": 322.288,
+          "lead_end": 327.008,
+          "segments": [
+            {
+              "label": "【①推动与双重】",
+              "html": "科学技术是<strong class=\"xt-keyword cloze\" data-cloze=\"推动社会文明进步的重要力量\" data-ghost=\"推···\">推动社会文明进步的重要力量</strong>，能够通过促进经济社会发展<strong class=\"xt-keyword cloze\" data-cloze=\"造福于人类\" data-ghost=\"造···\">造福于人类</strong>，同时也可能在一定条件下给人类的生存和发展带来<strong class=\"xt-keyword cloze\" data-cloze=\"消极后果\" data-ghost=\"消···\">消极后果</strong>。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s4_1a_s1",
+                  "html": "科学技术是<strong class=\"xt-keyword cloze\" data-cloze=\"推动社会文明进步的重要力量\" data-ghost=\"推···\">推动社会文明进步的重要力量</strong>，能够通过促进经济社会发展<strong class=\"xt-keyword cloze\" data-cloze=\"造福于人类\" data-ghost=\"造···\">造福于人类</strong>，",
+                  "text": "科学技术是推动社会文明进步的重要力量，能够通过促进经济社会发展造福于人类，",
+                  "start": 327.298,
+                  "end": 333.378
+                },
+                {
+                  "id": "pol_sp_q34_s4_1a_s2",
+                  "html": "同时也可能在一定条件下给人类的生存和发展带来<strong class=\"xt-keyword cloze\" data-cloze=\"消极后果\" data-ghost=\"消···\">消极后果</strong>。",
+                  "text": "同时也可能在一定条件下给人类的生存和发展带来消极后果。",
+                  "start": 333.698,
+                  "end": 338.178
+                }
+              ]
+            },
+            {
+              "label": "【②主客观条件】",
+              "html": "科学技术的作用既受到一定<strong class=\"xt-keyword cloze\" data-cloze=\"客观条件\" data-ghost=\"客···\">客观条件</strong>（社会制度、利益关系）的影响，也受到一定<strong class=\"xt-keyword cloze\" data-cloze=\"主观条件\" data-ghost=\"主···\">主观条件</strong>（观念、认识水平）的影响。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s4_1a_s3",
+                  "html": "科学技术的作用既受到一定<strong class=\"xt-keyword cloze\" data-cloze=\"客观条件\" data-ghost=\"客···\">客观条件</strong>（社会制度、利益关系）的影响，也受到一定<strong class=\"xt-keyword cloze\" data-cloze=\"主观条件\" data-ghost=\"主···\">主观条件</strong>（观念、认识水平）的影响。",
+                  "text": "科学技术的作用既受到一定客观条件（社会制度、利益关系）的影响，也受到一定主观条件（观念、认识水平）的影响。",
+                  "start": 338.468,
+                  "end": 346.388
+                }
+              ]
+            },
+            {
+              "label": "【③正确运用】",
+              "html": "正确认识和运用科学技术，首要的就是有<strong class=\"xt-keyword cloze\" data-cloze=\"合理的社会制度保障\" data-ghost=\"合···\">合理的社会制度保障</strong>，始终坚持使科学技术为人类社会的健康发展服务，造福人类。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s4_1a_s4",
+                  "html": "正确认识和运用科学技术，首要的就是有<strong class=\"xt-keyword cloze\" data-cloze=\"合理的社会制度保障\" data-ghost=\"合···\">合理的社会制度保障</strong>，",
+                  "text": "正确认识和运用科学技术，首要的就是有合理的社会制度保障，",
+                  "start": 346.758,
+                  "end": 351.238
+                },
+                {
+                  "id": "pol_sp_q34_s4_1a_s5",
+                  "html": "始终坚持使科学技术为人类社会的健康发展服务，造福人类。",
+                  "text": "始终坚持使科学技术为人类社会的健康发展服务，造福人类。",
+                  "start": 351.478,
+                  "end": 356.118
+                }
+              ]
+            }
+          ],
+          "anlang_start": 322.288,
+          "anlang_end": 356.36
+        },
+        {
+          "id": "pol_sp_q34_s4_1b",
+          "code": "Q34-S4-1B",
+          "num": 11,
+          "title": "套四问1（下）· 实践的真理尺度与价值尺度",
+          "priority": "★肖四套四",
+          "triggers": "科技向善 / 创新与伦理 / 工具理性与价值理性",
+          "lead_start": 357.04,
+          "lead_end": 361.92,
+          "segments": [
+            {
+              "label": "【④两种尺度】",
+              "html": "人们的实践活动总是受着真理尺度和价值尺度的制约，任何成功的实践都是<strong class=\"xt-keyword cloze\" data-cloze=\"真理尺度和价值尺度的统一\" data-ghost=\"真···\">真理尺度和价值尺度的统一</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"合规律性和合目的性的统一\" data-ghost=\"合···\">合规律性和合目的性的统一</strong>。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s4_1b_s1",
+                  "html": "人们的实践活动总是受着真理尺度和价值尺度的制约，",
+                  "text": "人们的实践活动总是受着真理尺度和价值尺度的制约，",
+                  "start": 362.29,
+                  "end": 366.37
+                },
+                {
+                  "id": "pol_sp_q34_s4_1b_s2",
+                  "html": "任何成功的实践都是<strong class=\"xt-keyword cloze\" data-cloze=\"真理尺度和价值尺度的统一\" data-ghost=\"真···\">真理尺度和价值尺度的统一</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"合规律性和合目的性的统一\" data-ghost=\"合···\">合规律性和合目的性的统一</strong>。",
+                  "text": "任何成功的实践都是真理尺度和价值尺度的统一，是合规律性和合目的性的统一。",
+                  "start": 366.69,
+                  "end": 373.65
+                }
+              ]
+            },
+            {
+              "label": "【⑤价值方向】",
+              "html": "人工智能发展要锚定向上向善、造福人类的方向，才能符合价值尺度，从而达到<strong class=\"xt-keyword cloze\" data-cloze=\"真理尺度和价值尺度的统一\" data-ghost=\"真···\">真理尺度和价值尺度的统一</strong>。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s4_1b_s3",
+                  "html": "人工智能发展要锚定向上向善、造福人类的方向，才能符合价值尺度，从而达到<strong class=\"xt-keyword cloze\" data-cloze=\"真理尺度和价值尺度的统一\" data-ghost=\"真···\">真理尺度和价值尺度的统一</strong>。",
+                  "text": "人工智能发展要锚定向上向善、造福人类的方向，才能符合价值尺度，从而达到真理尺度和价值尺度的统一。",
+                  "start": 374.1,
+                  "end": 382.5
+                }
+              ]
+            }
+          ],
+          "anlang_start": 357.04,
+          "anlang_end": 382.832
+        },
+        {
+          "id": "pol_sp_q34_s4_2",
+          "code": "Q34-S4-2",
+          "num": 12,
+          "title": "套四问2 · 对立统一规律与辩证思维（新与旧）",
+          "priority": "★肖四套四",
+          "triggers": "新旧 / 扬弃 / 传统产业与新兴产业 / 破与立 / 相反相成、相辅相成",
+          "lead_start": 383.512,
+          "lead_end": 388.952,
+          "segments": [
+            {
+              "label": "【①核心地位】",
+              "html": "对立统一规律是<strong class=\"xt-keyword cloze\" data-cloze=\"唯物辩证法的实质和核心\" data-ghost=\"唯···\">唯物辩证法的实质和核心</strong>，它揭示了事物普遍联系的根本内容和变化发展的内在动力。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s4_2_s1",
+                  "html": "对立统一规律是<strong class=\"xt-keyword cloze\" data-cloze=\"唯物辩证法的实质和核心\" data-ghost=\"唯···\">唯物辩证法的实质和核心</strong>，它揭示了事物普遍联系的根本内容和变化发展的内在动力。",
+                  "text": "对立统一规律是唯物辩证法的实质和核心，它揭示了事物普遍联系的根本内容和变化发展的内在动力。",
+                  "start": 389.242,
+                  "end": 397.322
+                }
+              ]
+            },
+            {
+              "label": "【②同斗与同一】",
+              "html": "传统产业和新产业既对立又统一，矛盾的同一性和斗争性<strong class=\"xt-keyword cloze\" data-cloze=\"相互联结、相辅相成\" data-ghost=\"相···\">相互联结、相辅相成</strong>，构成了事物的矛盾运动；矛盾双方可以<strong class=\"xt-keyword cloze\" data-cloze=\"相互吸取有利于自身的因素\" data-ghost=\"相···\">相互吸取有利于自身的因素</strong>，在相互作用中各自得到发展。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s4_2_s2",
+                  "html": "传统产业和新产业既对立又统一，矛盾的同一性和斗争性<strong class=\"xt-keyword cloze\" data-cloze=\"相互联结、相辅相成\" data-ghost=\"相···\">相互联结、相辅相成</strong>，构成了事物的矛盾运动；",
+                  "text": "传统产业和新产业既对立又统一，矛盾的同一性和斗争性相互联结、相辅相成，构成了事物的矛盾运动；",
+                  "start": 397.692,
+                  "end": 406.092
+                },
+                {
+                  "id": "pol_sp_q34_s4_2_s3",
+                  "html": "矛盾双方可以<strong class=\"xt-keyword cloze\" data-cloze=\"相互吸取有利于自身的因素\" data-ghost=\"相···\">相互吸取有利于自身的因素</strong>，在相互作用中各自得到发展。",
+                  "text": "矛盾双方可以相互吸取有利于自身的因素，在相互作用中各自得到发展。",
+                  "start": 406.462,
+                  "end": 412.062
+                }
+              ]
+            },
+            {
+              "label": "【③辩证思维】",
+              "html": "辩证思维要求我们用联系、发展、全面的观点看问题，<strong class=\"xt-keyword cloze\" data-cloze=\"从对立中把握统一，从统一中把握对立\" data-ghost=\"从···\">从对立中把握统一，从统一中把握对立</strong>，事物的发展既表现为“<strong class=\"xt-keyword cloze\" data-cloze=\"相反相成\" data-ghost=\"相···\">相反相成</strong>”，也表现为“<strong class=\"xt-keyword cloze\" data-cloze=\"相辅相成\" data-ghost=\"相···\">相辅相成</strong>”，新旧动能可以相互支撑、协同发力。",
+              "clauses": [
+                {
+                  "id": "pol_sp_q34_s4_2_s4",
+                  "html": "辩证思维要求我们用联系、发展、全面的观点看问题，<strong class=\"xt-keyword cloze\" data-cloze=\"从对立中把握统一，从统一中把握对立\" data-ghost=\"从···\">从对立中把握统一，从统一中把握对立</strong>，",
+                  "text": "辩证思维要求我们用联系、发展、全面的观点看问题，从对立中把握统一，从统一中把握对立，",
+                  "start": 412.352,
+                  "end": 419.792
+                },
+                {
+                  "id": "pol_sp_q34_s4_2_s5",
+                  "html": "事物的发展既表现为“<strong class=\"xt-keyword cloze\" data-cloze=\"相反相成\" data-ghost=\"相···\">相反相成</strong>”，也表现为“<strong class=\"xt-keyword cloze\" data-cloze=\"相辅相成\" data-ghost=\"相···\">相辅相成</strong>”，新旧动能可以相互支撑、协同发力。",
+                  "text": "事物的发展既表现为“相反相成”，也表现为“相辅相成”，新旧动能可以相互支撑、协同发力。",
+                  "start": 420.032,
+                  "end": 427.232
+                }
+              ]
+            }
+          ],
+          "anlang_start": 383.512,
+          "anlang_end": 427.424
+        },
+        {
+          "id": "pol_sp_q34_p1",
+          "code": "Q34-P1",
+          "num": 13,
+          "title": "事物发展的前进性与曲折性",
+          "priority": "防漏补丁",
+          "triggers": "历经坎坷最终突破 / 新旧动能转换 / 曲折中前行 / 新生事物",
+          "lead_start": 428.104,
+          "lead_end": 431.704,
           "segments": [
             {
               "label": "【理】",
               "html": "发展是<strong class=\"xt-keyword cloze\" data-cloze=\"前进的上升的\" data-ghost=\"前···\">前进的上升的</strong>运动，实质是<strong class=\"xt-keyword cloze\" data-cloze=\"新事物的产生和旧事物的灭亡\" data-ghost=\"新···\">新事物的产生和旧事物的灭亡</strong>；事物发展是<strong class=\"xt-keyword cloze\" data-cloze=\"前进性与曲折性\" data-ghost=\"前···\">前进性与曲折性</strong>的统一（<strong class=\"xt-keyword cloze\" data-cloze=\"波浪式前进、螺旋式上升\" data-ghost=\"波···\">波浪式前进、螺旋式上升</strong>）。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_03_s1",
-                  "html": "发展是<strong class=\"xt-keyword cloze\" data-cloze=\"前进的上升的\" data-ghost=\"前···\">前进的上升的</strong>运动，",
-                  "text": "发展是前进的上升的运动，",
-                  "start": 44.586,
-                  "end": 46.586
+                  "id": "pol_sp_q34_p1_s1",
+                  "html": "发展是<strong class=\"xt-keyword cloze\" data-cloze=\"前进的上升的\" data-ghost=\"前···\">前进的上升的</strong>运动，实质是<strong class=\"xt-keyword cloze\" data-cloze=\"新事物的产生和旧事物的灭亡\" data-ghost=\"新···\">新事物的产生和旧事物的灭亡</strong>；",
+                  "text": "发展是前进的上升的运动，实质是新事物的产生和旧事物的灭亡；",
+                  "start": 431.994,
+                  "end": 436.954
                 },
                 {
-                  "id": "pol_sp_q34_03_s2",
-                  "html": "实质是<strong class=\"xt-keyword cloze\" data-cloze=\"新事物的产生和旧事物的灭亡\" data-ghost=\"新···\">新事物的产生和旧事物的灭亡</strong>；",
-                  "text": "实质是新事物的产生和旧事物的灭亡；",
-                  "start": 46.826,
-                  "end": 49.866
-                },
-                {
-                  "id": "pol_sp_q34_03_s3",
+                  "id": "pol_sp_q34_p1_s2",
                   "html": "事物发展是<strong class=\"xt-keyword cloze\" data-cloze=\"前进性与曲折性\" data-ghost=\"前···\">前进性与曲折性</strong>的统一（<strong class=\"xt-keyword cloze\" data-cloze=\"波浪式前进、螺旋式上升\" data-ghost=\"波···\">波浪式前进、螺旋式上升</strong>）。",
                   "text": "事物发展是前进性与曲折性的统一（波浪式前进、螺旋式上升）。",
-                  "start": 50.316,
-                  "end": 56.076
+                  "start": 437.404,
+                  "end": 442.284
                 }
               ]
             },
@@ -43531,167 +44183,45 @@ window.KAOYAN_POL_DATA = {
               "html": "要求我们用<strong class=\"xt-keyword cloze\" data-cloze=\"发展的眼光\" data-ghost=\"发···\">发展的眼光</strong>看问题，支持<strong class=\"xt-keyword cloze\" data-cloze=\"新事物成长\" data-ghost=\"新···\">新事物成长</strong>，既<strong class=\"xt-keyword cloze\" data-cloze=\"坚定信心\" data-ghost=\"坚···\">坚定信心</strong>又准备走<strong class=\"xt-keyword cloze\" data-cloze=\"曲折道路\" data-ghost=\"曲···\">曲折道路</strong>。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_03_s4",
-                  "html": "要求我们用<strong class=\"xt-keyword cloze\" data-cloze=\"发展的眼光\" data-ghost=\"发···\">发展的眼光</strong>看问题，",
-                  "text": "要求我们用发展的眼光看问题，",
-                  "start": 56.526,
-                  "end": 58.526
-                },
-                {
-                  "id": "pol_sp_q34_03_s5",
-                  "html": "支持<strong class=\"xt-keyword cloze\" data-cloze=\"新事物成长\" data-ghost=\"新···\">新事物成长</strong>，既<strong class=\"xt-keyword cloze\" data-cloze=\"坚定信心\" data-ghost=\"坚···\">坚定信心</strong>又准备走<strong class=\"xt-keyword cloze\" data-cloze=\"曲折道路\" data-ghost=\"曲···\">曲折道路</strong>。",
-                  "text": "支持新事物成长，既坚定信心又准备走曲折道路。",
-                  "start": 58.846,
-                  "end": 63.006
+                  "id": "pol_sp_q34_p1_s3",
+                  "html": "要求我们用<strong class=\"xt-keyword cloze\" data-cloze=\"发展的眼光\" data-ghost=\"发···\">发展的眼光</strong>看问题，支持<strong class=\"xt-keyword cloze\" data-cloze=\"新事物成长\" data-ghost=\"新···\">新事物成长</strong>，既<strong class=\"xt-keyword cloze\" data-cloze=\"坚定信心\" data-ghost=\"坚···\">坚定信心</strong>又准备走<strong class=\"xt-keyword cloze\" data-cloze=\"曲折道路\" data-ghost=\"曲···\">曲折道路</strong>。",
+                  "text": "要求我们用发展的眼光看问题，支持新事物成长，既坚定信心又准备走曲折道路。",
+                  "start": 442.734,
+                  "end": 449.214
                 }
               ]
             }
           ],
-          "anlang_start": 40.216,
-          "anlang_end": 63.2
+          "anlang_start": 428.104,
+          "anlang_end": 449.408
         },
         {
-          "id": "pol_sp_q34_04",
-          "code": "Q34-04",
-          "num": 4,
-          "title": "矛盾的普遍性与特殊性（共性与个性）",
-          "priority": "★肖四押中",
-          "triggers": "试点推广、解剖麻雀、因地制宜、解决一个问题推动解决一类问题、既有共性又有特色",
-          "lead_start": 63.88,
-          "lead_end": 67.72,
-          "segments": [
-            {
-              "label": "【理】",
-              "html": "矛盾的普遍性（共性）<strong class=\"xt-keyword cloze\" data-cloze=\"寓于特殊性（个性）之中\" data-ghost=\"寓···\">寓于特殊性（个性）之中</strong>，并通过<strong class=\"xt-keyword cloze\" data-cloze=\"特殊性\" data-ghost=\"特···\">特殊性</strong>表现出来；没有离开个性的共性，也没有离开共性的个性。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_04_s1",
-                  "html": "矛盾的普遍性（共性）<strong class=\"xt-keyword cloze\" data-cloze=\"寓于特殊性（个性）之中\" data-ghost=\"寓···\">寓于特殊性（个性）之中</strong>，",
-                  "text": "矛盾的普遍性（共性）寓于特殊性（个性）之中，",
-                  "start": 68.01,
-                  "end": 71.77
-                },
-                {
-                  "id": "pol_sp_q34_04_s2",
-                  "html": "并通过<strong class=\"xt-keyword cloze\" data-cloze=\"特殊性\" data-ghost=\"特···\">特殊性</strong>表现出来；",
-                  "text": "并通过特殊性表现出来；",
-                  "start": 72.01,
-                  "end": 73.69
-                },
-                {
-                  "id": "pol_sp_q34_04_s3",
-                  "html": "没有离开个性的共性，也没有离开共性的个性。",
-                  "text": "没有离开个性的共性，也没有离开共性的个性。",
-                  "start": 73.98,
-                  "end": 77.42
-                }
-              ]
-            },
-            {
-              "label": "【法】",
-              "html": "要求我们既正视矛盾，又坚持<strong class=\"xt-keyword cloze\" data-cloze=\"具体问题具体分析\" data-ghost=\"具···\">具体问题具体分析</strong>，从个性中把握共性（“<strong class=\"xt-keyword cloze\" data-cloze=\"解决一个问题推动解决一类问题\" data-ghost=\"解···\">解决一个问题推动解决一类问题</strong>”）。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_04_s4",
-                  "html": "要求我们既正视矛盾，又坚持<strong class=\"xt-keyword cloze\" data-cloze=\"具体问题具体分析\" data-ghost=\"具···\">具体问题具体分析</strong>，",
-                  "text": "要求我们既正视矛盾，又坚持具体问题具体分析，",
-                  "start": 77.55,
-                  "end": 81.15
-                },
-                {
-                  "id": "pol_sp_q34_04_s5",
-                  "html": "从个性中把握共性（“<strong class=\"xt-keyword cloze\" data-cloze=\"解决一个问题推动解决一类问题\" data-ghost=\"解···\">解决一个问题推动解决一类问题</strong>”）。",
-                  "text": "从个性中把握共性（“解决一个问题推动解决一类问题”）。",
-                  "start": 81.63,
-                  "end": 85.79
-                }
-              ]
-            }
-          ],
-          "anlang_start": 63.88,
-          "anlang_end": 86.072
-        },
-        {
-          "id": "pol_sp_q34_05",
-          "code": "Q34-05",
-          "num": 5,
-          "title": "对立统一规律（同一性与斗争性）",
-          "priority": "★肖四押中",
-          "triggers": "变废为宝、化危为机、双向奔赴、既竞争又合作、相辅相成",
-          "lead_start": 86.752,
-          "lead_end": 90.032,
-          "segments": [
-            {
-              "label": "【理】",
-              "html": "矛盾是事物发展的<strong class=\"xt-keyword cloze\" data-cloze=\"源泉和动力\" data-ghost=\"源···\">源泉和动力</strong>，矛盾的<strong class=\"xt-keyword cloze\" data-cloze=\"同一性和斗争性\" data-ghost=\"同···\">同一性和斗争性</strong>相互联结、相辅相成。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_05_s1",
-                  "html": "矛盾是事物发展的<strong class=\"xt-keyword cloze\" data-cloze=\"源泉和动力\" data-ghost=\"源···\">源泉和动力</strong>，",
-                  "text": "矛盾是事物发展的源泉和动力，",
-                  "start": 90.322,
-                  "end": 92.722
-                },
-                {
-                  "id": "pol_sp_q34_05_s2",
-                  "html": "矛盾的<strong class=\"xt-keyword cloze\" data-cloze=\"同一性和斗争性\" data-ghost=\"同···\">同一性和斗争性</strong>相互联结、相辅相成。",
-                  "text": "矛盾的同一性和斗争性相互联结、相辅相成。",
-                  "start": 93.122,
-                  "end": 97.042
-                }
-              ]
-            },
-            {
-              "label": "【法】",
-              "html": "要求我们在<strong class=\"xt-keyword cloze\" data-cloze=\"对立中把握统一\" data-ghost=\"对···\">对立中把握统一</strong>，在<strong class=\"xt-keyword cloze\" data-cloze=\"统一中把握对立\" data-ghost=\"统···\">统一中把握对立</strong>，善于创造条件促进矛盾向<strong class=\"xt-keyword cloze\" data-cloze=\"有利方向转化\" data-ghost=\"有···\">有利方向转化</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_05_s3",
-                  "html": "要求我们在<strong class=\"xt-keyword cloze\" data-cloze=\"对立中把握统一\" data-ghost=\"对···\">对立中把握统一</strong>，",
-                  "text": "要求我们在对立中把握统一，",
-                  "start": 97.412,
-                  "end": 99.572
-                },
-                {
-                  "id": "pol_sp_q34_05_s4",
-                  "html": "在<strong class=\"xt-keyword cloze\" data-cloze=\"统一中把握对立\" data-ghost=\"统···\">统一中把握对立</strong>，善于创造条件促进矛盾向<strong class=\"xt-keyword cloze\" data-cloze=\"有利方向转化\" data-ghost=\"有···\">有利方向转化</strong>。",
-                  "text": "在统一中把握对立，善于创造条件促进矛盾向有利方向转化。",
-                  "start": 99.58,
-                  "end": 104.452
-                }
-              ]
-            }
-          ],
-          "anlang_start": 86.752,
-          "anlang_end": 104.768
-        },
-        {
-          "id": "pol_sp_q34_06",
-          "code": "Q34-06",
-          "num": 6,
+          "id": "pol_sp_q34_p2",
+          "code": "Q34-P2",
+          "num": 14,
           "title": "主要矛盾与次要矛盾 / 矛盾主次方面",
-          "priority": "底座必备",
-          "triggers": "抓住关键/牛鼻子、牵一发而动全身、主流与支流、既看成绩又看问题",
-          "lead_start": 105.448,
-          "lead_end": 109.288,
+          "priority": "防漏补丁",
+          "triggers": "抓住关键/牛鼻子 / 牵一发而动全身 / 主流与支流 / 既看成绩又看问题",
+          "lead_start": 450.088,
+          "lead_end": 453.848,
           "segments": [
             {
               "label": "【理】",
               "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"主要矛盾\" data-ghost=\"主···\">主要矛盾</strong>居支配地位、起决定作用；<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾的主要方面\" data-ghost=\"矛···\">矛盾的主要方面</strong>决定事物的性质。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_06_s1",
+                  "id": "pol_sp_q34_p2_s1",
                   "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"主要矛盾\" data-ghost=\"主···\">主要矛盾</strong>居支配地位、起决定作用；",
                   "text": "主要矛盾居支配地位、起决定作用；",
-                  "start": 109.658,
-                  "end": 112.458
+                  "start": 454.218,
+                  "end": 457.018
                 },
                 {
-                  "id": "pol_sp_q34_06_s2",
+                  "id": "pol_sp_q34_p2_s2",
                   "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾的主要方面\" data-ghost=\"矛···\">矛盾的主要方面</strong>决定事物的性质。",
                   "text": "矛盾的主要方面决定事物的性质。",
-                  "start": 112.748,
-                  "end": 115.228
+                  "start": 457.308,
+                  "end": 459.628
                 }
               ]
             },
@@ -43700,369 +44230,99 @@ window.KAOYAN_POL_DATA = {
               "html": "要求我们坚持<strong class=\"xt-keyword cloze\" data-cloze=\"两点论与重点论\" data-ghost=\"两···\">两点论与重点论</strong>的统一，抓<strong class=\"xt-keyword cloze\" data-cloze=\"主要矛盾\" data-ghost=\"主···\">主要矛盾</strong>、抓<strong class=\"xt-keyword cloze\" data-cloze=\"主流\" data-ghost=\"主···\">主流</strong>，同时兼顾次要方面。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_06_s3",
-                  "html": "要求我们坚持<strong class=\"xt-keyword cloze\" data-cloze=\"两点论与重点论\" data-ghost=\"两···\">两点论与重点论</strong>的统一，",
-                  "text": "要求我们坚持两点论与重点论的统一，",
-                  "start": 115.518,
-                  "end": 118.478
-                },
-                {
-                  "id": "pol_sp_q34_06_s4",
-                  "html": "抓<strong class=\"xt-keyword cloze\" data-cloze=\"主要矛盾\" data-ghost=\"主···\">主要矛盾</strong>、抓<strong class=\"xt-keyword cloze\" data-cloze=\"主流\" data-ghost=\"主···\">主流</strong>，同时兼顾次要方面。",
-                  "text": "抓主要矛盾、抓主流，同时兼顾次要方面。",
-                  "start": 118.798,
-                  "end": 122.238
+                  "id": "pol_sp_q34_p2_s3",
+                  "html": "要求我们坚持<strong class=\"xt-keyword cloze\" data-cloze=\"两点论与重点论\" data-ghost=\"两···\">两点论与重点论</strong>的统一，抓<strong class=\"xt-keyword cloze\" data-cloze=\"主要矛盾\" data-ghost=\"主···\">主要矛盾</strong>、抓<strong class=\"xt-keyword cloze\" data-cloze=\"主流\" data-ghost=\"主···\">主流</strong>，同时兼顾次要方面。",
+                  "text": "要求我们坚持两点论与重点论的统一，抓主要矛盾、抓主流，同时兼顾次要方面。",
+                  "start": 459.918,
+                  "end": 466.478
                 }
               ]
             }
           ],
-          "anlang_start": 105.448,
-          "anlang_end": 122.432
+          "anlang_start": 450.088,
+          "anlang_end": 466.664
         },
         {
-          "id": "pol_sp_q34_07",
-          "code": "Q34-07",
-          "num": 7,
-          "title": "可能与现实",
-          "priority": "★肖四套二补齐",
-          "triggers": "把愿景/蓝图变为现实、前瞻布局、创造条件实现突破",
-          "lead_start": 123.112,
-          "lead_end": 124.872,
-          "segments": [
-            {
-              "label": "【理】",
-              "html": "现实是相互联系着的<strong class=\"xt-keyword cloze\" data-cloze=\"实际存在的事物的综合\" data-ghost=\"实···\">实际存在的事物的综合</strong>，可能是包含在事物中、<strong class=\"xt-keyword cloze\" data-cloze=\"预示事物发展前途的种种趋势\" data-ghost=\"预···\">预示事物发展前途的种种趋势</strong>；二者在<strong class=\"xt-keyword cloze\" data-cloze=\"一定条件下相互转化\" data-ghost=\"一···\">一定条件下相互转化</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_07_s1",
-                  "html": "现实是相互联系着的<strong class=\"xt-keyword cloze\" data-cloze=\"实际存在的事物的综合\" data-ghost=\"实···\">实际存在的事物的综合</strong>，",
-                  "text": "现实是相互联系着的实际存在的事物的综合，",
-                  "start": 125.322,
-                  "end": 128.842
-                },
-                {
-                  "id": "pol_sp_q34_07_s2",
-                  "html": "可能是包含在事物中、<strong class=\"xt-keyword cloze\" data-cloze=\"预示事物发展前途的种种趋势\" data-ghost=\"预···\">预示事物发展前途的种种趋势</strong>；",
-                  "text": "可能是包含在事物中、预示事物发展前途的种种趋势；",
-                  "start": 129.082,
-                  "end": 133.002
-                },
-                {
-                  "id": "pol_sp_q34_07_s3",
-                  "html": "二者在<strong class=\"xt-keyword cloze\" data-cloze=\"一定条件下相互转化\" data-ghost=\"一···\">一定条件下相互转化</strong>。",
-                  "text": "二者在一定条件下相互转化。",
-                  "start": 133.452,
-                  "end": 135.372
-                }
-              ]
-            },
-            {
-              "label": "【法】",
-              "html": "要求我们立足现实、剖析条件，发挥主观能动性，<strong class=\"xt-keyword cloze\" data-cloze=\"创造有利条件\" data-ghost=\"创···\">创造有利条件</strong>促使<strong class=\"xt-keyword cloze\" data-cloze=\"好的可能转化为现实\" data-ghost=\"好···\">好的可能转化为现实</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_07_s4",
-                  "html": "要求我们立足现实、剖析条件，",
-                  "text": "要求我们立足现实、剖析条件，",
-                  "start": 135.692,
-                  "end": 137.772
-                },
-                {
-                  "id": "pol_sp_q34_07_s5",
-                  "html": "发挥主观能动性，<strong class=\"xt-keyword cloze\" data-cloze=\"创造有利条件\" data-ghost=\"创···\">创造有利条件</strong>促使<strong class=\"xt-keyword cloze\" data-cloze=\"好的可能转化为现实\" data-ghost=\"好···\">好的可能转化为现实</strong>。",
-                  "text": "发挥主观能动性，创造有利条件促使好的可能转化为现实。",
-                  "start": 138.092,
-                  "end": 142.732
-                }
-              ]
-            }
-          ],
-          "anlang_start": 123.112,
-          "anlang_end": 143.144
-        },
-        {
-          "id": "pol_sp_q34_08",
-          "code": "Q34-08",
-          "num": 8,
-          "title": "科学思维方法（六大思维）",
-          "priority": "★肖四押中",
-          "triggers": "战略眼光、居安思危、以史为鉴、打破常规/因时制宜（口诀：开破超市）",
-          "lead_start": 143.824,
-          "lead_end": 146.384,
-          "segments": [
-            {
-              "label": "【理】",
-              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"辩证思维\" data-ghost=\"辩···\">辩证思维</strong>（联系发展全面看问题）、<strong class=\"xt-keyword cloze\" data-cloze=\"历史思维\" data-ghost=\"历···\">历史思维</strong>（以史鉴今、把握大势）、<strong class=\"xt-keyword cloze\" data-cloze=\"系统思维\" data-ghost=\"系···\">系统思维</strong>（整体统筹）、<strong class=\"xt-keyword cloze\" data-cloze=\"战略思维\" data-ghost=\"战···\">战略思维</strong>（高瞻远瞩、全局谋划）。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_08_s1",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"辩证思维\" data-ghost=\"辩···\">辩证思维</strong>（联系发展全面看问题）、",
-                  "text": "辩证思维（联系发展全面看问题）、",
-                  "start": 146.754,
-                  "end": 149.394
-                },
-                {
-                  "id": "pol_sp_q34_08_s2",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"历史思维\" data-ghost=\"历···\">历史思维</strong>（以史鉴今、把握大势）、",
-                  "text": "历史思维（以史鉴今、把握大势）、",
-                  "start": 149.714,
-                  "end": 152.194
-                },
-                {
-                  "id": "pol_sp_q34_08_s3",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"系统思维\" data-ghost=\"系···\">系统思维</strong>（整体统筹）、<strong class=\"xt-keyword cloze\" data-cloze=\"战略思维\" data-ghost=\"战···\">战略思维</strong>（高瞻远瞩、全局谋划）。",
-                  "text": "系统思维（整体统筹）、战略思维（高瞻远瞩、全局谋划）。",
-                  "start": 152.594,
-                  "end": 156.994
-                }
-              ]
-            },
-            {
-              "label": "【法】",
-              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"底线思维\" data-ghost=\"底···\">底线思维</strong>（居安思危、防范风险）与<strong class=\"xt-keyword cloze\" data-cloze=\"创新思维\" data-ghost=\"创···\">创新思维</strong>（<strong class=\"xt-keyword cloze\" data-cloze=\"破除迷信、因时制宜、敢为人先\" data-ghost=\"破···\">破除迷信、因时制宜、敢为人先</strong>）。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_08_s4",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"底线思维\" data-ghost=\"底···\">底线思维</strong>（居安思危、防范风险）与<strong class=\"xt-keyword cloze\" data-cloze=\"创新思维\" data-ghost=\"创···\">创新思维</strong>（<strong class=\"xt-keyword cloze\" data-cloze=\"破除迷信、因时制宜、敢为人先\" data-ghost=\"破···\">破除迷信、因时制宜、敢为人先</strong>）。",
-                  "text": "底线思维（居安思危、防范风险）与创新思维（破除迷信、因时制宜、敢为人先）。",
-                  "start": 157.284,
-                  "end": 164.324
-                }
-              ]
-            }
-          ],
-          "anlang_start": 143.824,
-          "anlang_end": 164.576
-        },
-        {
-          "id": "pol_sp_q34_09",
-          "code": "Q34-09",
-          "num": 9,
-          "title": "实践与认识的辩证关系",
-          "priority": "★肖四押中",
-          "triggers": "调研探索、从实践中来、经实践检验、科学理论指导实践成功",
-          "lead_start": 165.256,
-          "lead_end": 167.896,
-          "segments": [
-            {
-              "label": "【理】",
-              "html": "实践是认识的基础，是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"来源、发展动力、目的和检验真理的唯一标准\" data-ghost=\"来···\">来源、发展动力、目的和检验真理的唯一标准</strong>；认识对实践具有<strong class=\"xt-keyword cloze\" data-cloze=\"反作用\" data-ghost=\"反···\">反作用</strong>，正确认识指导实践取得成功。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_09_s1",
-                  "html": "实践是认识的基础，是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"来源、发展动力、目的和检验真理的唯一标准\" data-ghost=\"来···\">来源、发展动力、目的和检验真理的唯一标准</strong>；",
-                  "text": "实践是认识的基础，是认识的来源、发展动力、目的和检验真理的唯一标准；",
-                  "start": 168.266,
-                  "end": 174.346
-                },
-                {
-                  "id": "pol_sp_q34_09_s2",
-                  "html": "认识对实践具有<strong class=\"xt-keyword cloze\" data-cloze=\"反作用\" data-ghost=\"反···\">反作用</strong>，正确认识指导实践取得成功。",
-                  "text": "认识对实践具有反作用，正确认识指导实践取得成功。",
-                  "start": 174.716,
-                  "end": 179.036
-                }
-              ]
-            },
-            {
-              "label": "【法】",
-              "html": "要求我们坚持<strong class=\"xt-keyword cloze\" data-cloze=\"实践第一\" data-ghost=\"实···\">实践第一</strong>的观点，在实践中<strong class=\"xt-keyword cloze\" data-cloze=\"检验和发展真理\" data-ghost=\"检···\">检验和发展真理</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_09_s3",
-                  "html": "要求我们坚持<strong class=\"xt-keyword cloze\" data-cloze=\"实践第一\" data-ghost=\"实···\">实践第一</strong>的观点，在实践中<strong class=\"xt-keyword cloze\" data-cloze=\"检验和发展真理\" data-ghost=\"检···\">检验和发展真理</strong>。",
-                  "text": "要求我们坚持实践第一的观点，在实践中检验和发展真理。",
-                  "start": 179.326,
-                  "end": 184.046
-                }
-              ]
-            }
-          ],
-          "anlang_start": 165.256,
-          "anlang_end": 184.16
-        },
-        {
-          "id": "pol_sp_q34_10",
-          "code": "Q34-10",
-          "num": 10,
-          "title": "认识的辩证运动过程（两次飞跃）",
-          "priority": "★肖四押中",
-          "triggers": "多次实验、反复探索、总结提炼规律再用于指导实践",
-          "lead_start": 184.84,
-          "lead_end": 188.28,
-          "segments": [
-            {
-              "label": "【理】",
-              "html": "认识要经历从<strong class=\"xt-keyword cloze\" data-cloze=\"实践到认识\" data-ghost=\"实···\">实践到认识</strong>（占有丰富感性材料，经<strong class=\"xt-keyword cloze\" data-cloze=\"去粗取精、去伪存真、由此及彼、由表及里\" data-ghost=\"去···\">去粗取精、去伪存真、由此及彼、由表及里</strong>上升为理性认识）和从<strong class=\"xt-keyword cloze\" data-cloze=\"理性认识到实践\" data-ghost=\"理···\">理性认识到实践</strong>（更重要）两次飞跃。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_10_s1",
-                  "html": "认识要经历从<strong class=\"xt-keyword cloze\" data-cloze=\"实践到认识\" data-ghost=\"实···\">实践到认识</strong>（占有丰富感性材料，经<strong class=\"xt-keyword cloze\" data-cloze=\"去粗取精、去伪存真、由此及彼、由表及里\" data-ghost=\"去···\">去粗取精、去伪存真、由此及彼、由表及里</strong>上升为理性认识）和从<strong class=\"xt-keyword cloze\" data-cloze=\"理性认识到实践\" data-ghost=\"理···\">理性认识到实践</strong>（更重要）两次飞跃。",
-                  "text": "认识要经历从实践到认识（占有丰富感性材料，经去粗取精、去伪存真、由此及彼、由表及里上升为理性认识）和从理性认识到实践（更重要）两次飞跃。",
-                  "start": 188.65,
-                  "end": 202.01
-                }
-              ]
-            },
-            {
-              "label": "【法】",
-              "html": "认识具有<strong class=\"xt-keyword cloze\" data-cloze=\"反复性和无限性\" data-ghost=\"反···\">反复性和无限性</strong>，呈现“<strong class=\"xt-keyword cloze\" data-cloze=\"实践—认识—再实践—再认识\" data-ghost=\"实···\">实践—认识—再实践—再认识</strong>”循环往复、波浪式前进、螺旋式上升。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_10_s2",
-                  "html": "认识具有<strong class=\"xt-keyword cloze\" data-cloze=\"反复性和无限性\" data-ghost=\"反···\">反复性和无限性</strong>，",
-                  "text": "认识具有反复性和无限性，",
-                  "start": 202.3,
-                  "end": 204.38
-                },
-                {
-                  "id": "pol_sp_q34_10_s3",
-                  "html": "呈现“<strong class=\"xt-keyword cloze\" data-cloze=\"实践—认识—再实践—再认识\" data-ghost=\"实···\">实践—认识—再实践—再认识</strong>”循环往复、波浪式前进、螺旋式上升。",
-                  "text": "呈现“实践—认识—再实践—再认识”循环往复、波浪式前进、螺旋式上升。",
-                  "start": 204.54,
-                  "end": 210.7
-                }
-              ]
-            }
-          ],
-          "anlang_start": 184.84,
-          "anlang_end": 211.016
-        },
-        {
-          "id": "pol_sp_q34_11",
-          "code": "Q34-11",
-          "num": 11,
+          "id": "pol_sp_q34_p3",
+          "code": "Q34-P3",
+          "num": 15,
           "title": "感性认识与理性认识",
-          "priority": "底座必备",
-          "triggers": "透过现象看本质、从直观感受上升到规律把握",
-          "lead_start": 211.696,
-          "lead_end": 214.256,
+          "priority": "防漏补丁",
+          "triggers": "透过现象看本质 / 从直观感受上升到规律把握 / 经验主义与教条主义",
+          "lead_start": 467.344,
+          "lead_end": 470.384,
           "segments": [
             {
               "label": "【理】",
-              "html": "感性认识是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"初级阶段\" data-ghost=\"初···\">初级阶段</strong>（具有<strong class=\"xt-keyword cloze\" data-cloze=\"直接性、具体性\" data-ghost=\"直···\">直接性、具体性</strong>），理性认识是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"高级阶段\" data-ghost=\"高···\">高级阶段</strong>（具有<strong class=\"xt-keyword cloze\" data-cloze=\"间接性、抽象性\" data-ghost=\"间···\">间接性、抽象性</strong>）。",
+              "html": "感性认识是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"初级阶段\" data-ghost=\"初···\">初级阶段</strong>（具有<strong class=\"xt-keyword cloze\" data-cloze=\"直接性、具体性\" data-ghost=\"直···\">直接性、具体性</strong>），理性认识是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"高级阶段\" data-ghost=\"高···\">高级阶段</strong>（具有<strong class=\"xt-keyword cloze\" data-cloze=\"间接性、抽象性\" data-ghost=\"间···\">间接性、抽象性</strong>）；理性认识<strong class=\"xt-keyword cloze\" data-cloze=\"依赖于\" data-ghost=\"依···\">依赖于</strong>感性认识，感性认识有待于<strong class=\"xt-keyword cloze\" data-cloze=\"深化发展为\" data-ghost=\"深···\">深化发展为</strong>理性认识。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_11_s1",
-                  "html": "感性认识是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"初级阶段\" data-ghost=\"初···\">初级阶段</strong>（具有<strong class=\"xt-keyword cloze\" data-cloze=\"直接性、具体性\" data-ghost=\"直···\">直接性、具体性</strong>），",
-                  "text": "感性认识是认识的初级阶段（具有直接性、具体性），",
-                  "start": 214.626,
-                  "end": 218.647
+                  "id": "pol_sp_q34_p3_s1",
+                  "html": "感性认识是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"初级阶段\" data-ghost=\"初···\">初级阶段</strong>（具有<strong class=\"xt-keyword cloze\" data-cloze=\"直接性、具体性\" data-ghost=\"直···\">直接性、具体性</strong>），理性认识是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"高级阶段\" data-ghost=\"高···\">高级阶段</strong>（具有<strong class=\"xt-keyword cloze\" data-cloze=\"间接性、抽象性\" data-ghost=\"间···\">间接性、抽象性</strong>）；",
+                  "text": "感性认识是认识的初级阶段（具有直接性、具体性），理性认识是认识的高级阶段（具有间接性、抽象性）；",
+                  "start": 470.674,
+                  "end": 479.234
                 },
                 {
-                  "id": "pol_sp_q34_11_s2",
-                  "html": "理性认识是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"高级阶段\" data-ghost=\"高···\">高级阶段</strong>（具有<strong class=\"xt-keyword cloze\" data-cloze=\"间接性、抽象性\" data-ghost=\"间···\">间接性、抽象性</strong>）。",
-                  "text": "理性认识是认识的高级阶段（具有间接性、抽象性）。",
-                  "start": 218.655,
-                  "end": 222.626
+                  "id": "pol_sp_q34_p3_s2",
+                  "html": "理性认识<strong class=\"xt-keyword cloze\" data-cloze=\"依赖于\" data-ghost=\"依···\">依赖于</strong>感性认识，感性认识有待于<strong class=\"xt-keyword cloze\" data-cloze=\"深化发展为\" data-ghost=\"深···\">深化发展为</strong>理性认识。",
+                  "text": "理性认识依赖于感性认识，感性认识有待于深化发展为理性认识。",
+                  "start": 479.364,
+                  "end": 484.484
                 }
               ]
             },
             {
               "label": "【法】",
-              "html": "辩证关系：理性认识<strong class=\"xt-keyword cloze\" data-cloze=\"依赖于\" data-ghost=\"依···\">依赖于</strong>感性认识，感性认识有待于<strong class=\"xt-keyword cloze\" data-cloze=\"深化发展为\" data-ghost=\"深···\">深化发展为</strong>理性认识。",
+              "html": "上升条件：深入实践获取丰富合乎实际的感性材料，经<strong class=\"xt-keyword cloze\" data-cloze=\"去粗取精、去伪存真、由此及彼、由表及里\" data-ghost=\"去···\">去粗取精、去伪存真、由此及彼、由表及里</strong>的思考加工。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_11_s3",
-                  "html": "辩证关系：理性认识<strong class=\"xt-keyword cloze\" data-cloze=\"依赖于\" data-ghost=\"依···\">依赖于</strong>感性认识，",
-                  "text": "辩证关系：理性认识依赖于感性认识，",
-                  "start": 222.756,
-                  "end": 225.876
-                },
-                {
-                  "id": "pol_sp_q34_11_s4",
-                  "html": "感性认识有待于<strong class=\"xt-keyword cloze\" data-cloze=\"深化发展为\" data-ghost=\"深···\">深化发展为</strong>理性认识。",
-                  "text": "感性认识有待于深化发展为理性认识。",
-                  "start": 226.116,
-                  "end": 229.076
+                  "id": "pol_sp_q34_p3_s3",
+                  "html": "上升条件：深入实践获取丰富合乎实际的感性材料，经<strong class=\"xt-keyword cloze\" data-cloze=\"去粗取精、去伪存真、由此及彼、由表及里\" data-ghost=\"去···\">去粗取精、去伪存真、由此及彼、由表及里</strong>的思考加工。",
+                  "text": "上升条件：深入实践获取丰富合乎实际的感性材料，经去粗取精、去伪存真、由此及彼、由表及里的思考加工。",
+                  "start": 484.854,
+                  "end": 494.614
                 }
               ]
             }
           ],
-          "anlang_start": 211.696,
-          "anlang_end": 229.328
+          "anlang_start": 467.344,
+          "anlang_end": 494.816
         },
         {
-          "id": "pol_sp_q34_12",
-          "code": "Q34-12",
-          "num": 12,
-          "title": "理论创新与实践创新",
-          "priority": "底座必备",
-          "triggers": "实践推进理论发展、新理念引领新实践、二者良性互动",
-          "lead_start": 230.008,
-          "lead_end": 233.048,
-          "segments": [
-            {
-              "label": "【理】",
-              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"实践创新\" data-ghost=\"实···\">实践创新</strong>为理论创新提供<strong class=\"xt-keyword cloze\" data-cloze=\"不竭的动力源泉\" data-ghost=\"不···\">不竭的动力源泉</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"理论创新\" data-ghost=\"理···\">理论创新</strong>为实践创新提供<strong class=\"xt-keyword cloze\" data-cloze=\"科学的行动指南\" data-ghost=\"科···\">科学的行动指南</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_12_s1",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"实践创新\" data-ghost=\"实···\">实践创新</strong>为理论创新提供<strong class=\"xt-keyword cloze\" data-cloze=\"不竭的动力源泉\" data-ghost=\"不···\">不竭的动力源泉</strong>，",
-                  "text": "实践创新为理论创新提供不竭的动力源泉，",
-                  "start": 233.418,
-                  "end": 236.778
-                },
-                {
-                  "id": "pol_sp_q34_12_s2",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"理论创新\" data-ghost=\"理···\">理论创新</strong>为实践创新提供<strong class=\"xt-keyword cloze\" data-cloze=\"科学的行动指南\" data-ghost=\"科···\">科学的行动指南</strong>。",
-                  "text": "理论创新为实践创新提供科学的行动指南。",
-                  "start": 237.178,
-                  "end": 241.018
-                }
-              ]
-            },
-            {
-              "label": "【法】",
-              "html": "要求我们努力实现理论创新与实践创新的<strong class=\"xt-keyword cloze\" data-cloze=\"良性互动\" data-ghost=\"良···\">良性互动</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_12_s3",
-                  "html": "要求我们努力实现理论创新与实践创新的<strong class=\"xt-keyword cloze\" data-cloze=\"良性互动\" data-ghost=\"良···\">良性互动</strong>。",
-                  "text": "要求我们努力实现理论创新与实践创新的良性互动。",
-                  "start": 241.388,
-                  "end": 245.788
-                }
-              ]
-            }
-          ],
-          "anlang_start": 230.008,
-          "anlang_end": 246.032
-        },
-        {
-          "id": "pol_sp_q34_13",
-          "code": "Q34-13",
-          "num": 13,
+          "id": "pol_sp_q34_p4",
+          "code": "Q34-P4",
+          "num": 16,
           "title": "真理的绝对性与相对性",
-          "priority": "2025真题补齐",
-          "triggers": "认识不断深化、既有确定性又有局限性、没有终极真理",
-          "lead_start": 246.712,
-          "lead_end": 249.672,
+          "priority": "防漏补丁·2025真题",
+          "triggers": "认识不断深化 / 既有确定性又有局限性 / 没有终极真理",
+          "lead_start": 495.496,
+          "lead_end": 498.696,
           "segments": [
             {
               "label": "【理】",
               "html": "真理的<strong class=\"xt-keyword cloze\" data-cloze=\"绝对性\" data-ghost=\"绝···\">绝对性</strong>指主客观统一的<strong class=\"xt-keyword cloze\" data-cloze=\"确定性\" data-ghost=\"确···\">确定性</strong>和发展的<strong class=\"xt-keyword cloze\" data-cloze=\"无限性\" data-ghost=\"无···\">无限性</strong>；真理的<strong class=\"xt-keyword cloze\" data-cloze=\"相对性\" data-ghost=\"相···\">相对性</strong>指一定条件下正确认识的<strong class=\"xt-keyword cloze\" data-cloze=\"有限度和不完善性\" data-ghost=\"有···\">有限度和不完善性</strong>；二者相互依存、相互渗透。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_13_s1",
+                  "id": "pol_sp_q34_p4_s1",
                   "html": "真理的<strong class=\"xt-keyword cloze\" data-cloze=\"绝对性\" data-ghost=\"绝···\">绝对性</strong>指主客观统一的<strong class=\"xt-keyword cloze\" data-cloze=\"确定性\" data-ghost=\"确···\">确定性</strong>和发展的<strong class=\"xt-keyword cloze\" data-cloze=\"无限性\" data-ghost=\"无···\">无限性</strong>；",
                   "text": "真理的绝对性指主客观统一的确定性和发展的无限性；",
-                  "start": 249.962,
-                  "end": 254.362
+                  "start": 498.986,
+                  "end": 503.546
                 },
                 {
-                  "id": "pol_sp_q34_13_s2",
+                  "id": "pol_sp_q34_p4_s2",
                   "html": "真理的<strong class=\"xt-keyword cloze\" data-cloze=\"相对性\" data-ghost=\"相···\">相对性</strong>指一定条件下正确认识的<strong class=\"xt-keyword cloze\" data-cloze=\"有限度和不完善性\" data-ghost=\"有···\">有限度和不完善性</strong>；",
                   "text": "真理的相对性指一定条件下正确认识的有限度和不完善性；",
-                  "start": 254.652,
-                  "end": 259.452
+                  "start": 503.916,
+                  "end": 508.716
                 },
                 {
-                  "id": "pol_sp_q34_13_s3",
+                  "id": "pol_sp_q34_p4_s3",
                   "html": "二者相互依存、相互渗透。",
                   "text": "二者相互依存、相互渗透。",
-                  "start": 259.742,
-                  "end": 261.662
+                  "start": 509.006,
+                  "end": 510.926
                 }
               ]
             },
@@ -44071,66 +44331,45 @@ window.KAOYAN_POL_DATA = {
               "html": "人类认识是从<strong class=\"xt-keyword cloze\" data-cloze=\"相对走向绝对\" data-ghost=\"相···\">相对走向绝对</strong>的永无止境的过程，要求我们反对<strong class=\"xt-keyword cloze\" data-cloze=\"绝对主义和相对主义\" data-ghost=\"绝···\">绝对主义和相对主义</strong>，在实践中发展真理。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_13_s4",
-                  "html": "人类认识是从<strong class=\"xt-keyword cloze\" data-cloze=\"相对走向绝对\" data-ghost=\"相···\">相对走向绝对</strong>的永无止境的过程，",
-                  "text": "人类认识是从相对走向绝对的永无止境的过程，",
-                  "start": 261.982,
-                  "end": 265.662
-                },
-                {
-                  "id": "pol_sp_q34_13_s5",
-                  "html": "要求我们反对<strong class=\"xt-keyword cloze\" data-cloze=\"绝对主义和相对主义\" data-ghost=\"绝···\">绝对主义和相对主义</strong>，",
-                  "text": "要求我们反对绝对主义和相对主义，",
-                  "start": 265.982,
-                  "end": 268.782
-                },
-                {
-                  "id": "pol_sp_q34_13_s6",
-                  "html": "在实践中发展真理。",
-                  "text": "在实践中发展真理。",
-                  "start": 268.79,
-                  "end": 270.382
+                  "id": "pol_sp_q34_p4_s4",
+                  "html": "人类认识是从<strong class=\"xt-keyword cloze\" data-cloze=\"相对走向绝对\" data-ghost=\"相···\">相对走向绝对</strong>的永无止境的过程，要求我们反对<strong class=\"xt-keyword cloze\" data-cloze=\"绝对主义和相对主义\" data-ghost=\"绝···\">绝对主义和相对主义</strong>，在实践中发展真理。",
+                  "text": "人类认识是从相对走向绝对的永无止境的过程，要求我们反对绝对主义和相对主义，在实践中发展真理。",
+                  "start": 511.246,
+                  "end": 519.566
                 }
               ]
             }
           ],
-          "anlang_start": 246.712,
-          "anlang_end": 270.584
+          "anlang_start": 495.496,
+          "anlang_end": 519.848
         },
         {
-          "id": "pol_sp_q34_14",
-          "code": "Q34-14",
-          "num": 14,
+          "id": "pol_sp_q34_p5",
+          "code": "Q34-P5",
+          "num": 17,
           "title": "真理与谬误的辩证关系",
-          "priority": "2025真题补齐",
-          "triggers": "试错、从失败中吸取教训、吃一堑长一智、突破认知误区",
-          "lead_start": 271.264,
-          "lead_end": 274.304,
+          "priority": "防漏补丁·2025真题",
+          "triggers": "试错 / 从失败中吸取教训 / 吃一堑长一智 / 突破认知误区",
+          "lead_start": 520.528,
+          "lead_end": 523.728,
           "segments": [
             {
               "label": "【理】",
               "html": "真理与谬误在<strong class=\"xt-keyword cloze\" data-cloze=\"一定范围内的对立是绝对的\" data-ghost=\"一···\">一定范围内的对立是绝对的</strong>，超出一定范围就会<strong class=\"xt-keyword cloze\" data-cloze=\"相互转化\" data-ghost=\"相···\">相互转化</strong>；真理总是在同谬误作斗争中发展的。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_14_s1",
-                  "html": "真理与谬误在<strong class=\"xt-keyword cloze\" data-cloze=\"一定范围内的对立是绝对的\" data-ghost=\"一···\">一定范围内的对立是绝对的</strong>，",
-                  "text": "真理与谬误在一定范围内的对立是绝对的，",
-                  "start": 274.594,
-                  "end": 277.474
+                  "id": "pol_sp_q34_p5_s1",
+                  "html": "真理与谬误在<strong class=\"xt-keyword cloze\" data-cloze=\"一定范围内的对立是绝对的\" data-ghost=\"一···\">一定范围内的对立是绝对的</strong>，超出一定范围就会<strong class=\"xt-keyword cloze\" data-cloze=\"相互转化\" data-ghost=\"相···\">相互转化</strong>；",
+                  "text": "真理与谬误在一定范围内的对立是绝对的，超出一定范围就会相互转化；",
+                  "start": 524.018,
+                  "end": 529.378
                 },
                 {
-                  "id": "pol_sp_q34_14_s2",
-                  "html": "超出一定范围就会<strong class=\"xt-keyword cloze\" data-cloze=\"相互转化\" data-ghost=\"相···\">相互转化</strong>；",
-                  "text": "超出一定范围就会相互转化；",
-                  "start": 277.874,
-                  "end": 279.954
-                },
-                {
-                  "id": "pol_sp_q34_14_s3",
+                  "id": "pol_sp_q34_p5_s2",
                   "html": "真理总是在同谬误作斗争中发展的。",
                   "text": "真理总是在同谬误作斗争中发展的。",
-                  "start": 280.244,
-                  "end": 282.804
+                  "start": 529.668,
+                  "end": 532.228
                 }
               ]
             },
@@ -44139,200 +44378,17 @@ window.KAOYAN_POL_DATA = {
               "html": "要求我们坚持和发展真理，善于从<strong class=\"xt-keyword cloze\" data-cloze=\"错误中吸取教训\" data-ghost=\"错···\">错误中吸取教训</strong>、实现向真理的转化。",
               "clauses": [
                 {
-                  "id": "pol_sp_q34_14_s4",
-                  "html": "要求我们坚持和发展真理，",
-                  "text": "要求我们坚持和发展真理，",
-                  "start": 283.094,
-                  "end": 284.934
-                },
-                {
-                  "id": "pol_sp_q34_14_s5",
-                  "html": "善于从<strong class=\"xt-keyword cloze\" data-cloze=\"错误中吸取教训\" data-ghost=\"错···\">错误中吸取教训</strong>、实现向真理的转化。",
-                  "text": "善于从错误中吸取教训、实现向真理的转化。",
-                  "start": 285.174,
-                  "end": 288.774
+                  "id": "pol_sp_q34_p5_s3",
+                  "html": "要求我们坚持和发展真理，善于从<strong class=\"xt-keyword cloze\" data-cloze=\"错误中吸取教训\" data-ghost=\"错···\">错误中吸取教训</strong>、实现向真理的转化。",
+                  "text": "要求我们坚持和发展真理，善于从错误中吸取教训、实现向真理的转化。",
+                  "start": 532.518,
+                  "end": 538.198
                 }
               ]
             }
           ],
-          "anlang_start": 271.264,
-          "anlang_end": 288.968
-        },
-        {
-          "id": "pol_sp_q34_15",
-          "code": "Q34-15",
-          "num": 15,
-          "title": "真理尺度与价值尺度",
-          "priority": "★肖四套四补齐",
-          "triggers": "既遵循科学规律又造福人民/以人为本、科技向善、合规律性与合目的性",
-          "lead_start": 289.648,
-          "lead_end": 292.528,
-          "segments": [
-            {
-              "label": "【理】",
-              "html": "实践必须同时遵循<strong class=\"xt-keyword cloze\" data-cloze=\"真理尺度\" data-ghost=\"真···\">真理尺度</strong>（按客观规律办事）和<strong class=\"xt-keyword cloze\" data-cloze=\"价值尺度\" data-ghost=\"价···\">价值尺度</strong>（满足人的需要）；二者在实践基础上<strong class=\"xt-keyword cloze\" data-cloze=\"辩证统一\" data-ghost=\"辩···\">辩证统一</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_15_s1",
-                  "html": "实践必须同时遵循<strong class=\"xt-keyword cloze\" data-cloze=\"真理尺度\" data-ghost=\"真···\">真理尺度</strong>（按客观规律办事）和<strong class=\"xt-keyword cloze\" data-cloze=\"价值尺度\" data-ghost=\"价···\">价值尺度</strong>（满足人的需要）；",
-                  "text": "实践必须同时遵循真理尺度（按客观规律办事）和价值尺度（满足人的需要）；",
-                  "start": 292.898,
-                  "end": 299.218
-                },
-                {
-                  "id": "pol_sp_q34_15_s2",
-                  "html": "二者在实践基础上<strong class=\"xt-keyword cloze\" data-cloze=\"辩证统一\" data-ghost=\"辩···\">辩证统一</strong>。",
-                  "text": "二者在实践基础上辩证统一。",
-                  "start": 299.508,
-                  "end": 301.588
-                }
-              ]
-            },
-            {
-              "label": "【法】",
-              "html": "要求我们在实践中坚持<strong class=\"xt-keyword cloze\" data-cloze=\"真理与价值的辩证统一\" data-ghost=\"真···\">真理与价值的辩证统一</strong>，实现<strong class=\"xt-keyword cloze\" data-cloze=\"合规律性与合目的性\" data-ghost=\"合···\">合规律性与合目的性</strong>的统一。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_15_s3",
-                  "html": "要求我们在实践中坚持<strong class=\"xt-keyword cloze\" data-cloze=\"真理与价值的辩证统一\" data-ghost=\"真···\">真理与价值的辩证统一</strong>，",
-                  "text": "要求我们在实践中坚持真理与价值的辩证统一，",
-                  "start": 301.958,
-                  "end": 305.718
-                },
-                {
-                  "id": "pol_sp_q34_15_s4",
-                  "html": "实现<strong class=\"xt-keyword cloze\" data-cloze=\"合规律性与合目的性\" data-ghost=\"合···\">合规律性与合目的性</strong>的统一。",
-                  "text": "实现合规律性与合目的性的统一。",
-                  "start": 306.038,
-                  "end": 308.838
-                }
-              ]
-            }
-          ],
-          "anlang_start": 289.648,
-          "anlang_end": 309.104
-        },
-        {
-          "id": "pol_sp_q34_16",
-          "code": "Q34-16",
-          "num": 16,
-          "title": "人民群众是历史的创造者",
-          "priority": "★肖四押中",
-          "triggers": "群众首创精神、依靠人民、基层群众智慧、民生福祉",
-          "lead_start": 309.784,
-          "lead_end": 312.984,
-          "segments": [
-            {
-              "label": "【理】",
-              "html": "人民群众是社会<strong class=\"xt-keyword cloze\" data-cloze=\"物质财富\" data-ghost=\"物···\">物质财富</strong>、<strong class=\"xt-keyword cloze\" data-cloze=\"精神财富\" data-ghost=\"精···\">精神财富</strong>的创造者，是社会变革的<strong class=\"xt-keyword cloze\" data-cloze=\"决定力量\" data-ghost=\"决···\">决定力量</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_16_s1",
-                  "html": "人民群众是社会<strong class=\"xt-keyword cloze\" data-cloze=\"物质财富\" data-ghost=\"物···\">物质财富</strong>、<strong class=\"xt-keyword cloze\" data-cloze=\"精神财富\" data-ghost=\"精···\">精神财富</strong>的创造者，",
-                  "text": "人民群众是社会物质财富、精神财富的创造者，",
-                  "start": 313.274,
-                  "end": 316.954
-                },
-                {
-                  "id": "pol_sp_q34_16_s2",
-                  "html": "是社会变革的<strong class=\"xt-keyword cloze\" data-cloze=\"决定力量\" data-ghost=\"决···\">决定力量</strong>。",
-                  "text": "是社会变革的决定力量。",
-                  "start": 317.434,
-                  "end": 319.194
-                }
-              ]
-            },
-            {
-              "label": "【法】",
-              "html": "要求我们坚持<strong class=\"xt-keyword cloze\" data-cloze=\"群众观点和群众路线\" data-ghost=\"群···\">群众观点和群众路线</strong>，尊重<strong class=\"xt-keyword cloze\" data-cloze=\"人民首创精神\" data-ghost=\"人···\">人民首创精神</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"一切为了群众、一切依靠群众\" data-ghost=\"一···\">一切为了群众、一切依靠群众</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_16_s3",
-                  "html": "要求我们坚持<strong class=\"xt-keyword cloze\" data-cloze=\"群众观点和群众路线\" data-ghost=\"群···\">群众观点和群众路线</strong>，",
-                  "text": "要求我们坚持群众观点和群众路线，",
-                  "start": 319.484,
-                  "end": 322.204
-                },
-                {
-                  "id": "pol_sp_q34_16_s4",
-                  "html": "尊重<strong class=\"xt-keyword cloze\" data-cloze=\"人民首创精神\" data-ghost=\"人···\">人民首创精神</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"一切为了群众、一切依靠群众\" data-ghost=\"一···\">一切为了群众、一切依靠群众</strong>。",
-                  "text": "尊重人民首创精神，一切为了群众、一切依靠群众。",
-                  "start": 322.444,
-                  "end": 326.364
-                }
-              ]
-            }
-          ],
-          "anlang_start": 309.784,
-          "anlang_end": 326.696
-        },
-        {
-          "id": "pol_sp_q34_17",
-          "code": "Q34-17",
-          "num": 17,
-          "title": "科学技术与人与自然",
-          "priority": "★肖四押中",
-          "triggers": "人工智能/AI 伦理、科技双刃剑、绿水青山、生态保护",
-          "lead_start": 327.376,
-          "lead_end": 330.416,
-          "segments": [
-            {
-              "label": "【理】",
-              "html": "科学技术是<strong class=\"xt-keyword cloze\" data-cloze=\"先进生产力的集中体现和主要标志\" data-ghost=\"先···\">先进生产力的集中体现和主要标志</strong>，但其作用受社会制度和人类实践制约（是一把<strong class=\"xt-keyword cloze\" data-cloze=\"双刃剑\" data-ghost=\"双···\">双刃剑</strong>）；人与自然是<strong class=\"xt-keyword cloze\" data-cloze=\"生命共同体\" data-ghost=\"生···\">生命共同体</strong>，自然界是人类社会存在发展的前提。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_17_s1",
-                  "html": "科学技术是<strong class=\"xt-keyword cloze\" data-cloze=\"先进生产力的集中体现和主要标志\" data-ghost=\"先···\">先进生产力的集中体现和主要标志</strong>，",
-                  "text": "科学技术是先进生产力的集中体现和主要标志，",
-                  "start": 330.706,
-                  "end": 334.306
-                },
-                {
-                  "id": "pol_sp_q34_17_s2",
-                  "html": "但其作用受社会制度和人类实践制约（是一把<strong class=\"xt-keyword cloze\" data-cloze=\"双刃剑\" data-ghost=\"双···\">双刃剑</strong>）；",
-                  "text": "但其作用受社会制度和人类实践制约（是一把双刃剑）；",
-                  "start": 334.626,
-                  "end": 338.866
-                },
-                {
-                  "id": "pol_sp_q34_17_s3",
-                  "html": "人与自然是<strong class=\"xt-keyword cloze\" data-cloze=\"生命共同体\" data-ghost=\"生···\">生命共同体</strong>，自然界是人类社会存在发展的前提。",
-                  "text": "人与自然是生命共同体，自然界是人类社会存在发展的前提。",
-                  "start": 339.156,
-                  "end": 343.796
-                }
-              ]
-            },
-            {
-              "label": "【法】",
-              "html": "要求我们坚持<strong class=\"xt-keyword cloze\" data-cloze=\"科技向善、安全可控\" data-ghost=\"科···\">科技向善、安全可控</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"尊重自然、顺应自然、保护自然\" data-ghost=\"尊···\">尊重自然、顺应自然、保护自然</strong>，走<strong class=\"xt-keyword cloze\" data-cloze=\"人与自然和谐共生\" data-ghost=\"人···\">人与自然和谐共生</strong>之路。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_17_s4",
-                  "html": "要求我们坚持<strong class=\"xt-keyword cloze\" data-cloze=\"科技向善、安全可控\" data-ghost=\"科···\">科技向善、安全可控</strong>，",
-                  "text": "要求我们坚持科技向善、安全可控，",
-                  "start": 344.246,
-                  "end": 346.966
-                },
-                {
-                  "id": "pol_sp_q34_17_s5",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"尊重自然、顺应自然、保护自然\" data-ghost=\"尊···\">尊重自然、顺应自然、保护自然</strong>，",
-                  "text": "尊重自然、顺应自然、保护自然，",
-                  "start": 347.366,
-                  "end": 350.006
-                },
-                {
-                  "id": "pol_sp_q34_17_s6",
-                  "html": "走<strong class=\"xt-keyword cloze\" data-cloze=\"人与自然和谐共生\" data-ghost=\"人···\">人与自然和谐共生</strong>之路。",
-                  "text": "走人与自然和谐共生之路。",
-                  "start": 350.326,
-                  "end": 352.406
-                }
-              ]
-            }
-          ],
-          "anlang_start": 327.376,
-          "anlang_end": 352.592
+          "anlang_start": 520.528,
+          "anlang_end": 538.4
         }
       ]
     },
@@ -45547,7 +45603,7 @@ window.KAOYAN_POL_DATA = {
             }
           ],
           "anlang_start": 108.688,
-          "anlang_end": 134.0
+          "anlang_end": 134
         },
         {
           "id": "pol_sp_q38_07",

@@ -171,7 +171,7 @@ def run():
                 voicePill: document.querySelector('#trackVoicePill')?.textContent || ''
             };
         }""")
-        check(q34_info["cardCount"] == 17, f"Sprint-Q34 renders 17 cards (got {q34_info['cardCount']})")
+        check(q34_info["cardCount"] == 17 and q34_info["firstCode"] == "Q34-S1-1A", f"Sprint-Q34 renders 17 cards starting with Q34-S1-1A (got {q34_info['cardCount']} / {q34_info['firstCode']})")
         check(q34_info["sentSpans"] == 74 and q34_info["activeSentencesLen"] == 91, f"Sprint-Q34 has 74 clause spans & 91 total activeSentences (got {q34_info['sentSpans']} / {q34_info['activeSentencesLen']})")
         check(q34_info["hasIronRule"] and q34_info["hasTriggers"], "Iron rule banner & trigger row rendered")
         check(q34_info["clozes"] > 30, f"Cloze spans present in Q34 ({q34_info['clozes']})")
@@ -232,11 +232,12 @@ def run():
         check(
             clause_seek["expStart"] > 5.0
             and abs(clause_seek["curTime"] - clause_seek["expStart"]) < 0.8
-            and clause_seek["spotId"] == clause_seek["clId"],
-            f"Click 3rd clause in Q34-01 seeks specifically to clause timestamp & spotlights it ({clause_seek})",
+            and clause_seek["spotId"] == clause_seek["clId"]
+            and clause_seek["clId"] == "pol_sp_q34_s1_1a_s3",
+            f"Click 3rd clause in Q34-S1-1A seeks specifically to clause timestamp & spotlights it ({clause_seek})",
         )
 
-        # Test card-level header click jump on card #5
+        # Test card-level header click jump on card #5 (Q34-S2-1)
         page.locator('.sp-micro-card[data-point-idx="4"] .sp-micro-card-header .sp-code-tag').click()
         page.wait_for_timeout(350)
         seek_info = page.evaluate("""() => {
@@ -248,8 +249,9 @@ def run():
             };
         }""")
         check(
-            abs(seek_info["curTime"] - seek_info["expectedStart"]) < 0.8,
-            f"Click Q34-05 header seeks audio cleanly ({seek_info['curTime']:.2f}s vs {seek_info['expectedStart']:.2f}s, spot={seek_info['spotSentId']})",
+            abs(seek_info["curTime"] - seek_info["expectedStart"]) < 0.8
+            and seek_info["spotSentId"] == "pol_sp_q34_s2_1_lead",
+            f"Click Q34-S2-1 header seeks audio cleanly ({seek_info['curTime']:.2f}s vs {seek_info['expectedStart']:.2f}s, spot={seek_info['spotSentId']})",
         )
 
         # Open Sprint-Q35 (reserved hot slot) and Sprint-Q38
