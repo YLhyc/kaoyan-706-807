@@ -90,59 +90,73 @@ polData.xutao16.forEach(day => {
 });
 console.log(`  ✓ Checked ${totalCheckedPoints} points in xutao16: all timestamps strictly valid, zero chatter`);
 
-console.log('>>> [8/8] Validating sprint5pages (冲刺大题轨 · 苏一肖四导图版)...');
+console.log('>>> [8/8] Validating sprint5pages (冲刺大题轨 · 苏一助记小图图 B 版)...');
 assert(Array.isArray(polData.sprint5pages), 'sprint5pages is not an array');
 assert.strictEqual(polData.sprint5pages.length, 5, `sprint5pages length expected 5, got ${polData.sprint5pages.length}`);
 const expectedSprintOrder = ['Sprint-Q34', 'Sprint-Q35', 'Sprint-Q36', 'Sprint-Q37', 'Sprint-Q38'];
 let totalSprintCards = 0;
-let totalSprintBranches = 0;
-let totalSprintClauses = 0;
+let totalL1Nodes = 0;
+let totalL2Nodes = 0;
+let totalLeafNodes = 0;
 polData.sprint5pages.forEach((mod, idx) => {
   assert.strictEqual(mod.module_id, expectedSprintOrder[idx], `Module order mismatch at ${idx}: ${mod.module_id}`);
   assert(mod.audio && fs.existsSync(path.join(REPO_DIR, mod.audio)), `Missing sprint audio: ${mod.audio}`);
   assert(Array.isArray(mod.points) && mod.points.length === 8, `Expected 8 cards in ${mod.module_id}, got ${mod.points?.length}`);
-  let prevEnd = -1;
-  mod.points.forEach((p, pIdx) => {
+  let prevCardEnd = -1;
+  mod.points.forEach((p) => {
     totalSprintCards++;
     assert(/^Q\d+-S[1-4]-[12]$/.test(p.code || ''), `Unexpected Su Yi card code: ${p.code}`);
     assert(!/[（(][上下][）)]/.test(p.title || ''), `${p.code} still split into (上)/(下): ${p.title}`);
     assert(p.question && p.approach, `${p.code} missing question or approach`);
     assert(typeof p.anlang_start === 'number' && typeof p.anlang_end === 'number', `${p.code} invalid anlang ts`);
     assert(p.anlang_start >= 0 && p.anlang_end > p.anlang_start, `${p.code} bad ts span`);
-    assert(p.anlang_start >= prevEnd - 0.01, `${p.code} overlaps previous card`);
+    assert(p.anlang_start >= prevCardEnd - 0.01, `${p.code} overlaps previous card`);
     assert(typeof p.lead_start === 'number' && typeof p.lead_end === 'number' && p.lead_end > p.lead_start, `${p.code} invalid lead ts`);
-    prevEnd = p.anlang_end;
-    assert(Array.isArray(p.segments) && p.segments.length > 0, `${p.code} missing segments`);
-    let prevUnitEnd = p.lead_end;
-    p.segments.forEach((seg, sIdx) => {
-      totalSprintBranches++;
-      assert(Array.isArray(seg.levels) && seg.levels.length > 0, `${p.code} branch ${sIdx} missing levels`);
-      assert(typeof seg.depth === 'number' && seg.depth >= 0 && seg.depth <= 3, `${p.code} branch ${sIdx} invalid depth`);
-      assert(typeof seg.label_start === 'number' && typeof seg.label_end === 'number' && seg.label_end > seg.label_start, `${p.code} branch ${sIdx} invalid label ts`);
-      const minGap = sIdx === 0 ? 0.45 : 0.45;
-      assert(seg.label_start >= prevUnitEnd + minGap - 0.02, `${p.code} branch ${sIdx} pause too short (${seg.label_start - prevUnitEnd})`);
-      assert(!seg.html.includes('{{') && !seg.html.includes('}}'), `${p.code} has unconverted {{...}} cloze`);
-      assert(Array.isArray(seg.clauses) && seg.clauses.length > 0, `${p.code} ${seg.label} missing clauses`);
-      let prevClEnd = seg.label_end;
-      seg.clauses.forEach((cl, cIdx) => {
-        totalSprintClauses++;
-        assert(typeof cl.start === 'number' && typeof cl.end === 'number' && cl.end > cl.start, `${cl.id} bad clause ts`);
-        if (cIdx === 0) {
-          assert(cl.start >= prevClEnd + 0.25 || cl.start > prevClEnd, `${cl.id} starts before branch label pause`);
+    prevCardEnd = p.anlang_end;
+    assert(Array.isArray(p.branches) && p.branches.length > 0, `${p.code} missing B-version branches tree`);
+
+    let prevTs = p.lead_end;
+    const checkTs = (obj, label) => {
+      assert(typeof obj.start === 'number' && typeof obj.end === 'number' && obj.end > obj.start, `${p.code} ${label} bad ts`);
+      assert(obj.start >= prevTs - 0.02, `${p.code} ${label} overlaps prev (${obj.start} < ${prevTs})`);
+      prevTs = obj.end;
+    };
+    const checkLeaf = (lf, label) => {
+      totalLeafNodes++;
+      assert(lf.text_html && !lf.text_html.includes('{{') && !lf.text_html.includes('}}'), `${p.code} ${label} unconverted {{...}}`);
+      checkTs(lf, label);
+    };
+
+    p.branches.forEach((b, bi) => {
+      totalL1Nodes++;
+      assert(!b.title_html.includes('{{') && !b.title_html.includes('}}'), `${p.code} L1 ${bi} unconverted {{...}}`);
+      checkTs(b, `L1-${bi}`);
+      assert(Array.isArray(b.items) && b.items.length > 0, `${p.code} L1-${bi} empty items`);
+      b.items.forEach((it, ii) => {
+        if (it.kind === 'l2_box') {
+          totalL2Nodes++;
+          assert(!it.title_html.includes('{{') && !it.title_html.includes('}}'), `${p.code} L2 ${bi}.${ii} unconverted {{...}}`);
+          checkTs(it, `L2-${bi}-${ii}`);
+          assert(Array.isArray(it.items) && it.items.length > 0, `${p.code} L2 ${bi}.${ii} empty items`);
+          it.items.forEach((sub, si) => {
+            if (sub.kind === 'l3_group') {
+              checkTs(sub, `L3-${bi}-${ii}-${si}`);
+              assert(Array.isArray(sub.leaves) && sub.leaves.length > 0, `${p.code} L3 empty leaves`);
+              sub.leaves.forEach((lf, li) => checkLeaf(lf, `L3-leaf-${bi}-${ii}-${si}-${li}`));
+            } else {
+              checkLeaf(sub, `leaf-${bi}-${ii}-${si}`);
+            }
+          });
         } else {
-          assert(cl.start >= prevClEnd - 0.02, `${cl.id} overlaps previous clause (${cl.start} < ${prevClEnd})`);
+          checkLeaf(it, `direct-leaf-${bi}-${ii}`);
         }
-        assert(!cl.html.includes('{{') && !cl.html.includes('}}'), `${cl.id} has unconverted {{...}} cloze`);
-        prevClEnd = cl.end;
       });
-      prevUnitEnd = prevClEnd;
     });
   });
 });
-assert.strictEqual(totalSprintCards, 40, `Expected exactly 40 Su Yi cards, got ${totalSprintCards}`);
-assert(totalSprintBranches >= 200, `Expected >= 200 mindmap branches, got ${totalSprintBranches}`);
-assert(totalSprintClauses >= 300, `Expected >= 300 body clauses, got ${totalSprintClauses}`);
-console.log(`  ✓ Checked ${polData.sprint5pages.length} modules (${totalSprintCards} cards, ${totalSprintBranches} branches, ${totalSprintClauses} clauses) in sprint5pages`);
+assert.strictEqual(totalSprintCards, 40, `Expected exactly 40 B-version cards, got ${totalSprintCards}`);
+assert(totalL1Nodes >= 90 && totalL2Nodes >= 80 && totalLeafNodes >= 380, `Tree counts too low: L1=${totalL1Nodes}, L2=${totalL2Nodes}, Leaves=${totalLeafNodes}`);
+console.log(`  ✓ Checked ${polData.sprint5pages.length} modules (${totalSprintCards} cards, ${totalL1Nodes} L1, ${totalL2Nodes} L2, ${totalLeafNodes} leaves) in sprint5pages`);
 
 console.log('\n============================================================');
 console.log('🎉 ALL INTEGRITY AND REGRESSION TESTS PASSED (8/8)!');

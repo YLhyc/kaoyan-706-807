@@ -3,15 +3,13 @@
 """
 tools/build_sprint_5pages.py
 
-将《双轨背诵接入交接包_苏一肖四导图版_全5科40问.md》无损解析为结构化数据源 data/sprint_5pages_source.json：
-- 严格保留 Sprint-Q34 至 Sprint-Q38（每科 8 张卡，共 40 张卡）与全部【导图层级 → 完整原句】；
-- 将 {{关键词}} 无损转换为 <strong class="xt-keyword cloze" ...> 挖空标记，原文一字不改；
-- 听觉轨（qwen-audio-3.1-tts-flash + longanlang_v3.1）严格按苏一思维导图层级合成与精准拼接：
-  ① 先读卡片标题 → 精确停顿 0.50s
-  ② 逐分支播报：分支路径名（过滤【】、→ 转短停顿）→ 精确停顿 0.30s → 该分支完整原句（忽略 {{ }}）
-  ③ 相邻分支之间精确停顿 0.50s，卡片之间停顿 0.80s
-- 全部音频片段按 SHA256 缓存于 tts_cache/sprint_suyi/，借助词级 SequenceMatcher 对齐每条分句毫秒时间戳，
-  无损合入 data/kaoyan_data_pol.js（严禁触碰 chapters47 / xutao16 / tuijie11）。
+将《双轨背诵接入交接包_苏一助记小图图_B版全5科40问.md》无损解析为「版本 B · 纵向分层导图卡」数据源 data/sprint_5pages_source.json：
+- 严格保留 Sprint-Q34 至 Sprint-Q38（每科 8 张卡，共 40 张纯【助记小图图】卡片）；
+- 严格保留「1 级主干 → 2 级分支 → 3 级叶子（含可选小分组）」多级嵌套树，绝不拍平、绝不改写原文、绝不掺入长篇参考答案；
+- 将 {{关键词}} 无损转换为 <strong class="xt-keyword cloze" ...> 挖空标记；
+- 听觉轨使用阿里云通义语音大模型播音腔 (qwen-audio-3.1-tts-flash + longanlang_v3.1)，
+  按【助记小图图】树状顺序（标题 → 一级主干 → 二级分支与引导词 → 叶子短句，自动过滤 {{}} 与 【】）逐卡缓存合成并对齐每个节点的毫秒级时间戳，
+  无损合入 data/kaoyan_data_pol.js（严禁改动 chapters47 / xutao16 / tuijie11）。
 """
 
 import argparse
@@ -41,59 +39,55 @@ REPO_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_DIR / "tools"))
 from batch_synth_micro_audio import _align_batch_words_to_clauses  # noqa: E402
 
-DEFAULT_HANDOFF_MD = Path(r"D:\AAA考研\政治复习助手\outputs\知识框架\双轨背诵接入交接包_苏一肖四导图版_全5科40问.md")
+DEFAULT_HANDOFF_MD = Path(r"D:\AAA考研\政治复习助手\outputs\知识框架\双轨背诵接入交接包_苏一助记小图图_B版全5科40问.md")
 SOURCE_JSON = REPO_DIR / "data" / "sprint_5pages_source.json"
 POL_JS_PATH = REPO_DIR / "data" / "kaoyan_data_pol.js"
 AUDIO_OUT_DIR = REPO_DIR / "audio_sprint"
-CARD_CACHE_DIR = REPO_DIR / "tts_cache" / "sprint_suyi"
+CARD_CACHE_DIR = REPO_DIR / "tts_cache" / "sprint_b_cards"
 
 MODEL_NAME = "qwen-audio-3.1-tts-flash"
 VOICE_NAME = "longanlang_v3.1"
 SAMPLE_RATE = 44100
-
 LEAD_PAD_SEC = 0.08
-TITLE_AFTER_PAUSE_SEC = 0.50
-BRANCH_LABEL_AFTER_PAUSE_SEC = 0.30
-INTER_BRANCH_PAUSE_SEC = 0.50
-INTER_CARD_GAP_SEC = 0.80
+INTER_CARD_GAP_SEC = 0.75
 TAIL_PAD_SEC = 0.25
 
-IRON_RULE_DEFAULT = "苏一《27肖四》导图听背法：先记导图层级树（【一级→二级】），再默核心红字采分点，闭眼磨耳朵同步复现全图骨架。"
+IRON_RULE_DEFAULT = "苏一【助记小图图】B版纵向分层导图卡：先看设问与思路，再按 1/2/3/4 主干卡折叠自测、点击红字挖空、极速导图听背。"
 
 MODULE_META_DEFAULTS = {
     "Sprint-Q34": {
         "day": 1,
         "question_num": 34,
         "subject": "马原",
-        "cadence": "12.11–12.15 优先滚熟套一/二，12.16–12.18 补套三/四",
+        "cadence": "优先滚熟套一/二，再过套三/四",
         "audio": "audio_sprint/sp_q34.mp3",
     },
     "Sprint-Q35": {
         "day": 2,
         "question_num": 35,
         "subject": "新思想",
-        "cadence": "12.11–12.15 优先滚熟套一/二，12.16–12.18 补套三/四",
+        "cadence": "优先滚熟套一/二，再过套三/四",
         "audio": "audio_sprint/sp_q35.mp3",
     },
     "Sprint-Q36": {
         "day": 3,
         "question_num": 36,
         "subject": "史纲",
-        "cadence": "12.11–12.15 优先滚熟套一/二，12.16–12.18 补套三/四",
+        "cadence": "优先滚熟套一/二，再过套三/四",
         "audio": "audio_sprint/sp_q36.mp3",
     },
     "Sprint-Q37": {
         "day": 4,
         "question_num": 37,
         "subject": "思法",
-        "cadence": "12.11–12.15 优先滚熟套一/二，12.16–12.18 补套三/四",
+        "cadence": "优先滚熟套一/二，再过套三/四",
         "audio": "audio_sprint/sp_q37.mp3",
     },
     "Sprint-Q38": {
         "day": 5,
         "question_num": 38,
         "subject": "当代",
-        "cadence": "12.11–12.15 优先滚熟套一/二，12.16–12.18 补套三/四",
+        "cadence": "优先滚熟套一/二，再过套三/四",
         "audio": "audio_sprint/sp_q38.mp3",
     },
 }
@@ -115,15 +109,15 @@ POLITICS_HOT_FIX = HotFix(pronunciation=[
     {"重磅": "zhong4 bang4"},
     {"重塑": "chong2 su4"},
     {"重复": "chong2 fu4"},
-    {"一重": "yi1 chong2"},
-    {"五重意义": "wu3 chong2 yi4 yi4"},
     {"有啥作用": "you3 sha2 zuo4 yong4"},
     {"做了啥": "zuo4 le5 sha2"},
     {"干了啥": "gan4 le5 sha2"},
 ])
 
+CN_ORD = ["", "一", "二", "三", "四", "五", "六", "七", "八", "九", "十"]
 
-class ClipCollector(ResultCallback):
+
+class CardCollector(ResultCallback):
     def __init__(self):
         self.audio = bytearray()
         self.words: list[dict] = []
@@ -167,7 +161,7 @@ def make_ghost_hint(keyword: str) -> str:
 
 
 def convert_cloze_to_html(raw_text: str) -> str:
-    """将 {{关键词}} 无损转换为本项目的 <strong class="xt-keyword cloze" ...> 格式，并校验纯文本 100% 一致。"""
+    """将 {{关键词}} 无损转换为 <strong class="xt-keyword cloze" ...>，并处理行内 **加粗**，校验纯文本 100% 一致。"""
     pattern = re.compile(r"\{\{(.+?)\}\}")
     out_parts = []
     pos = 0
@@ -186,252 +180,240 @@ def convert_cloze_to_html(raw_text: str) -> str:
         out_parts.append(html_lib.escape(raw_text[pos:], quote=False))
 
     result_html = "".join(out_parts)
+    # 校验无 {{...}} 时的纯文本一致性
     expected_plain = pattern.sub(r"\1", raw_text)
     actual_plain = html_lib.unescape(re.sub(r"<[^>]+>", "", result_html))
     if actual_plain != expected_plain:
         raise ValueError(f"Cloze round-trip mismatch:\n  expected: {expected_plain}\n  actual:   {actual_plain}")
+    # 清理标题或《**中俄美元首和平宣言**》残留的成对 Markdown **
+    result_html = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", result_html)
     return result_html
 
 
-def _plain_char_len(s: str) -> int:
-    t = re.sub(r"\{\{|\}\}", "", s)
-    return len(re.sub(r"[\s，。！？；：、（）()“”\"\"《》]", "", t))
+def _plain_no_cloze(raw_text: str) -> str:
+    s = re.sub(r"\{\{(.+?)\}\}", r"\1", raw_text)
+    s = re.sub(r"\*\*([^*]+)\*\*", r"\1", s)
+    return s.strip()
 
 
-def split_branch_levels(label: str) -> list[str]:
-    """将【一级 → 二级 → 三级】解析为层级数组，忽略括号内部箭头。"""
-    s = label.strip()
-    if s.startswith("【") and s.endswith("】"):
-        s = s[1:-1].strip()
-    parts = []
-    buf = []
-    paren = 0
-    i = 0
-    n = len(s)
-    while i < n:
-        ch = s[i]
-        if ch in "（(":
-            paren += 1
-        elif ch in "）)" and paren > 0:
-            paren -= 1
-        if paren == 0 and ch == "→":
-            item = "".join(buf).strip()
-            if item:
-                parts.append(item)
-            buf = []
-            i += 1
-            continue
-        buf.append(ch)
-        i += 1
-    tail = "".join(buf).strip()
+def _extract_heading_and_annotations(raw_line: str) -> dict:
+    """
+    解析 `- **标题**（引导词：...）/（联动：...）/（右侧大括号汇总：...）`：
+    保留完整正文不改写，拆出主标题 text、引导词/备注 bridge、以及联动徽章 link。
+    """
+    s = raw_line.strip()
+    is_italic_note = False
+    if s.startswith("*(") and s.endswith(")*"):
+        is_italic_note = True
+        s = s[2:-2].strip()
+
+    # 提取主体加粗（如 **1. 相互区别** 或 **签订**《**中俄美元首和平宣言**》）
+    head_raw = s
+    suffix_notes = []
+
+    m_head = re.match(r"^\*\*(.+?)\*\*(.*)$", s)
+    if m_head and "《**" not in s:
+        head_raw = m_head.group(1).strip()
+        tail = m_head.group(2).strip()
+    else:
+        head_raw = re.sub(r"\*\*([^*]+)\*\*", r"\1", s).strip()
+        tail = ""
+
+    bridge_parts = []
+    link_parts = []
+
     if tail:
-        parts.append(tail)
-    return parts if parts else [s]
-
-
-def split_raw_cloze_to_clauses(raw_text: str) -> list[str]:
-    """
-    将带 {{...}} 标注的官方原句按“分点 / 完整句意”无损切分为背诵分句（防过度碎裂）：
-    - 绝不在 {{...}}、括号（...）或双引号“...”内部切断，也绝不按顿号 `、` 切分并列项；
-    - 一级按分点/句界（。！？；）切分；
-    - 仅当单一分句纯字数 > 46 字时，才在逗号/冒号（，：）处按均衡句意适度切分（每段尽量 ≥ 15 字）；
-    - 严格保证 "".join(clauses) == raw_text，零字符增删。
-    """
-    n = len(raw_text)
-    in_cloze = False
-    paren_depth = 0
-    in_quote = False
-    hard_breaks = []
-    soft_breaks = []
-
-    i = 0
-    while i < n:
-        if raw_text[i:i + 2] == "{{":
-            in_cloze = True
-            i += 2
-            continue
-        if raw_text[i:i + 2] == "}}":
-            in_cloze = False
-            i += 2
-            continue
-        ch = raw_text[i]
-        if not in_cloze:
-            if ch in "（(":
-                paren_depth += 1
-            elif ch in "）)" and paren_depth > 0:
-                paren_depth -= 1
-            elif ch == "“":
-                in_quote = True
-            elif ch == "”":
-                in_quote = False
-            elif paren_depth == 0 and not in_quote:
-                if ch in "。！？；":
-                    j = i + 1
-                    while j < n and raw_text[j] in "”’）)》":
-                        j += 1
-                    hard_breaks.append(j)
-                elif ch in "，：":
-                    soft_breaks.append(i + 1)
-        i += 1
-
-    hard_bounds = [0]
-    for b in hard_breaks:
-        if b > hard_bounds[-1]:
-            hard_bounds.append(b)
-    if hard_bounds[-1] < n:
-        hard_bounds.append(n)
-
-    final_spans = []
-    HARD_MAX_CHARS = 46
-    MIN_CLAUSE_CHARS = 15
-
-    for k in range(len(hard_bounds) - 1):
-        s_idx, e_idx = hard_bounds[k], hard_bounds[k + 1]
-        chunk_len = _plain_char_len(raw_text[s_idx:e_idx])
-        if chunk_len <= HARD_MAX_CHARS:
-            final_spans.append((s_idx, e_idx))
-            continue
-
-        local_softs = [b for b in soft_breaks if s_idx < b < e_idx]
-        if not local_softs:
-            final_spans.append((s_idx, e_idx))
-            continue
-
-        target_parts = max(2, (chunk_len + HARD_MAX_CHARS - 1) // HARD_MAX_CHARS)
-        target_len = chunk_len / float(target_parts)
-        pts = [s_idx] + local_softs + [e_idx]
-        m = len(pts)
-        dp: dict[tuple[int, int], tuple[float, int]] = {(0, 0): (0.0, -1)}
-        for p_i in range(1, m):
-            is_end = (p_i == m - 1)
-            for parts_used in range(1, target_parts + 1):
-                if is_end and parts_used != target_parts:
-                    continue
-                if not is_end and parts_used >= target_parts:
-                    continue
-                best_cost = None
-                best_prev = -1
-                for prev_i in range(0, p_i):
-                    if (prev_i, parts_used - 1) not in dp:
-                        continue
-                    seg_len = _plain_char_len(raw_text[pts[prev_i]:pts[p_i]])
-                    if seg_len < MIN_CLAUSE_CHARS:
-                        continue
-                    bonus = 0.0
-                    tail_punct = raw_text[pts[p_i] - 1:pts[p_i]]
-                    next_head = raw_text[pts[p_i]:pts[p_i] + 4]
-                    if tail_punct == "：":
-                        bonus -= 80.0
-                    if any(next_head.startswith(kw) for kw in ("从而", "进而", "因此", "否则", "同时")):
-                        bonus -= 60.0
-                    overflow_pen = ((seg_len - 48) ** 2) * 3.0 if seg_len > 48 else 0.0
-                    cost = dp[(prev_i, parts_used - 1)][0] + (seg_len - target_len) ** 2 + overflow_pen + bonus
-                    if best_cost is None or cost < best_cost:
-                        best_cost = cost
-                        best_prev = prev_i
-                if best_cost is not None:
-                    dp[(p_i, parts_used)] = (best_cost, best_prev)
-
-        if (m - 1, target_parts) in dp:
-            chosen = []
-            cur_i, cur_p = m - 1, target_parts
-            while cur_i > 0:
-                prev_i = dp[(cur_i, cur_p)][1]
-                chosen.append((pts[prev_i], pts[cur_i]))
-                cur_i = prev_i
-                cur_p -= 1
-            chosen.reverse()
-            final_spans.extend(chosen)
-        else:
-            best_sb = None
-            best_score = None
-            for sb in local_softs:
-                l_len = _plain_char_len(raw_text[s_idx:sb])
-                r_len = _plain_char_len(raw_text[sb:e_idx])
-                if l_len >= MIN_CLAUSE_CHARS and r_len >= MIN_CLAUSE_CHARS:
-                    score = abs(l_len - r_len)
-                    if best_score is None or score < best_score:
-                        best_score = score
-                        best_sb = sb
-            if best_sb is not None:
-                final_spans.append((s_idx, best_sb))
-                final_spans.append((best_sb, e_idx))
+        # 遍历尾部的括号标注（可能含 1~2 个中文括号块）
+        pos = 0
+        n = len(tail)
+        while pos < n:
+            if tail[pos] in "（(":
+                depth = 1
+                j = pos + 1
+                while j < n and depth > 0:
+                    if tail[j] in "（(":
+                        depth += 1
+                    elif tail[j] in "）)":
+                        depth -= 1
+                    j += 1
+                inner = tail[pos + 1:j - 1].strip() if depth == 0 else tail[pos + 1:].strip()
+                inner = inner.replace("`", "")
+                if inner.startswith("联动箭头：") or inner.startswith("联动："):
+                    link_parts.append(re.sub(r"^联动(?:箭头)?[：:]\s*", "", inner))
+                elif inner.startswith("引导词："):
+                    bridge_parts.append(re.sub(r"^引导词[：:]\s*", "", inner))
+                elif inner.startswith("右侧大括号汇总标注：") or inner.startswith("右大括号汇总："):
+                    val = re.sub(r"^右(?:侧)?大括号汇总(?:标注)?[：:]\s*", "", inner)
+                    bridge_parts.append(f"汇总：{val}")
+                elif inner.startswith("上方提示："):
+                    bridge_parts.append(re.sub(r"^上方提示[：:]\s*", "", inner))
+                elif inner.startswith("总括：") or inner.startswith("助记："):
+                    bridge_parts.append(inner)
+                else:
+                    # 普通语义后缀仍属于标题本身（如 助记 等）
+                    head_raw = f"{head_raw}（{inner}）"
+                pos = j
             else:
-                final_spans.append((s_idx, e_idx))
+                rest_ch = tail[pos]
+                if rest_ch not in " ：:":
+                    head_raw += rest_ch
+                pos += 1
 
-    clauses = [raw_text[a:b] for a, b in final_spans if a < b]
-    if "".join(clauses) != raw_text:
-        raise ValueError(f"Clause split round-trip mismatch on: {raw_text}")
-    return clauses
+    # 清理标题末尾多余冒号（保留如“是什么？”的问号）
+    head_display = head_raw.strip()
+    bridge_raw = " · ".join(bridge_parts)
+    link_raw = " · ".join(link_parts)
+    return {
+        "raw": head_display,
+        "html": convert_cloze_to_html(head_display),
+        "plain": _plain_no_cloze(head_display),
+        "bridge_raw": bridge_raw,
+        "bridge_html": convert_cloze_to_html(bridge_raw) if bridge_raw else "",
+        "link_raw": link_raw,
+        "link_html": convert_cloze_to_html(link_raw) if link_raw else "",
+        "is_italic_note": is_italic_note,
+    }
 
 
-def normalize_title_spoken(title: str) -> str:
-    """按要求播报标题：如“套一问一，持之以恒全面从严治党”。"""
-    t = re.sub(r"\*\*([^*]+)\*\*", r"\1", title).strip()
-    t = t.replace("问1", "问一").replace("问2", "问二").replace("问3", "问三").replace("问4", "问四")
-    t = re.sub(r"\s*·\s*", "，", t)
-    t = re.sub(r"\s*/\s*", "，", t)
-    t = re.sub(r"[（(]([^）)]+)[）)]", r"\1", t)
-    t = re.sub(r"[“”`]", "", t)
-    t = re.sub(r"\s+", " ", t)
-    t = re.sub(r"[，,]{2,}", "，", t).strip("，。、 ")
-    return f"{t}。" if t else ""
-
-
-def normalize_branch_label_spoken(label: str) -> str:
+def _parse_leaf(raw_line: str) -> dict:
     """
-    按导图层级朗读规则清理分支路径名（仅用于 TTS，绝不影响界面原文展示）：
-    - 去掉全部 【】 符号；
-    - 将 → 转为自然短停顿（，）；
-    - 清理省略号 …… 与标点拼接，确保播音清晰连贯。
+    解析叶子短句，分离：
+    - cue: 开头的 【...】 加粗提示词（含 ①【注入确定性】 中的【...】）
+    - link: 末尾的 （联动：可以接...） 绿色虚线徽章
+    - text: 完整保留的原文短句（含 {{...}}）
     """
-    t = label.strip()
-    if t.startswith("【") and t.endswith("】"):
-        t = t[1:-1].strip()
-    # 内嵌【总】【外部】等方括号转为自然逗号停顿
-    t = re.sub(r"【([^】]+)】", r"，\1，", t)
-    t = t.replace("【", "").replace("】", "")
-    # 常见导图占位省略号语境规整
-    t = re.sub(r"党建事关…+上一题", "党建事关什么，见上一题", t)
-    t = re.sub(r"([了过])…+的", r"\1", t)
-    t = re.sub(r"对…+(认识|研究|规律)", r"对相关\1", t)
-    t = re.sub(r"…+", "，", t)
-    # → / + - 等导图连词符号转为自然停顿
-    t = re.sub(r"\s*→\s*", "，", t)
-    t = re.sub(r"\s*/\s*", "，", t)
-    t = re.sub(r"\s*\+\s*", "，", t)
-    t = re.sub(r"\s*-\s*", "，", t)
-    t = re.sub(r"[？?]", "，", t)
-    t = t.replace("：", "，").replace(":", "，")
-    t = t.replace("①", "，第一，").replace("②", "，第二，").replace("③", "，第三，").replace("④", "，第四，").replace("⑤", "，第五，")
-    t = re.sub(r"[（(](\d+)[）)]", lambda m: f"，第{m.group(1)}，", t)
-    t = re.sub(r"[（(]([^）)]+)[）)]", r"，\1，", t)
-    t = re.sub(r"[“”\"'`]", "", t)
-    t = t.replace("·", "，")
-    t = re.sub(r"[，,、]{2,}", "，", t)
-    t = re.sub(r"\s+", " ", t).strip("，。、 ")
-    return f"{t}。" if t else ""
+    s = raw_line.strip()
+    is_note = False
+    if s.startswith("*(") and s.endswith(")*"):
+        is_note = True
+        s = s[2:-2].strip()
+
+    s = re.sub(r"\*\*([^*]+)\*\*", r"\1", s)
+    link_raw = ""
+    m_link = re.search(r"（联动[：:]\s*(.+?)）\s*$", s)
+    if m_link:
+        link_raw = m_link.group(1).strip()
+        s = s[:m_link.start()].strip()
+
+    cue = ""
+    text_body = s
+    # 情况1：【发展】①高质量发展
+    m_cue1 = re.match(r"^(【[^】]+】)\s*(.+)$", s)
+    if m_cue1:
+        cue = m_cue1.group(1).strip()
+        text_body = m_cue1.group(2).strip()
+    else:
+        # 情况2：①【注入确定性】中国始终践行...
+        m_cue2 = re.match(r"^([①②③④⑤]\s*【[^】]+】)\s*(.+)$", s)
+        if m_cue2:
+            cue = m_cue2.group(1).strip()
+            text_body = m_cue2.group(2).strip()
+
+    return {
+        "cue": cue,
+        "text_raw": text_body,
+        "text_html": convert_cloze_to_html(text_body),
+        "text_plain": _plain_no_cloze(f"{cue} {text_body}".strip() if cue else text_body),
+        "link_raw": link_raw,
+        "link_html": convert_cloze_to_html(link_raw) if link_raw else "",
+        "is_note": is_note,
+    }
 
 
-def normalize_spoken_fragment(text: str) -> str:
-    """仅用于 TTS 朗读的完整原句规整（忽略 {{ }} 符号，绝不修改界面展示正文）。"""
-    t = re.sub(r"\{\{(.+?)\}\}", r"\1", text).strip()
-    t = re.sub(r"\*\*([^*]+)\*\*", r"\1", t)
-    t = t.replace("`", "")
-    t = t.replace("①", "第一，").replace("②", "第二，").replace("③", "第三，").replace("④", "第四，").replace("⑤", "第五，")
-    t = re.sub(r"[（(](\d+)[）)]", lambda m: f"第{m.group(1)}，", t)
-    # 导图无正文提示行去除方括号符号以便自然播报
-    t = t.replace("【", "").replace("】", "")
-    t = re.sub(r"(\d{4})–(\d{4})", r"\1至\2年", t)
-    t = t.replace("2.0", "二点零")
-    t = re.sub(r"\s*/\s*", "、", t)
-    t = t.replace("—", "、")
-    t = re.sub(r"[“”]", "", t)
-    t = re.sub(r"[，,]{2,}", "，", t)
-    return t
+def _build_nested_tree_from_lines(tree_lines: list[tuple[int, str]]) -> tuple[list[dict], list[dict]]:
+    """
+    从带缩进的 `- ...` 树行构造严格的 1级(L1) -> 2级(L2) -> 3级(L3/Leaf) 树。
+    """
+    root = {"indent": -1, "raw": "", "children": []}
+    stack = [root]
+    for indent, content in tree_lines:
+        node = {"indent": indent, "raw": content, "children": []}
+        while len(stack) > 1 and stack[-1]["indent"] >= indent:
+            stack.pop()
+        stack[-1]["children"].append(node)
+        stack.append(node)
+
+    pre_links = []
+    l1_branches = []
+
+    for top in root["children"]:
+        raw_top = top["raw"]
+        if "（前置联动）" in raw_top:
+            clean_pre = re.sub(r"\*\*（前置联动）\*\*[：:]\s*", "", raw_top).strip()
+            pre_links.append({
+                "raw": clean_pre,
+                "html": convert_cloze_to_html(clean_pre),
+                "plain": _plain_no_cloze(clean_pre),
+            })
+            continue
+
+        parsed_l1 = _extract_heading_and_annotations(raw_top)
+        m_num = re.match(r"^(\d+)\.\s*(.+)$", parsed_l1["raw"])
+        if m_num:
+            l1_idx = int(m_num.group(1))
+            l1_title_raw = m_num.group(2).strip()
+        else:
+            l1_idx = len(l1_branches) + 1
+            l1_title_raw = parsed_l1["raw"]
+
+        l1_items = []
+        for child in top["children"]:
+            if child["children"]:
+                # 二级分支子分区 (.l2-box)
+                parsed_l2 = _extract_heading_and_annotations(child["raw"])
+                sub_items = []
+                for gchild in child["children"]:
+                    if gchild["children"]:
+                        # 三级嵌套小分组 (.l3-group) — 绝不拍平
+                        parsed_l3 = _extract_heading_and_annotations(gchild["raw"])
+                        l3_leaves = [_parse_leaf(gg["raw"]) for gg in gchild["children"]]
+                        sub_items.append({
+                            "kind": "l3_group",
+                            "title_raw": parsed_l3["raw"],
+                            "title_html": parsed_l3["html"],
+                            "title_plain": parsed_l3["plain"],
+                            "bridge_raw": parsed_l3["bridge_raw"],
+                            "bridge_html": parsed_l3["bridge_html"],
+                            "link_raw": parsed_l3["link_raw"],
+                            "link_html": parsed_l3["link_html"],
+                            "leaves": l3_leaves,
+                        })
+                    else:
+                        leaf = _parse_leaf(gchild["raw"])
+                        leaf["kind"] = "leaf"
+                        sub_items.append(leaf)
+                l1_items.append({
+                    "kind": "l2_box",
+                    "title_raw": parsed_l2["raw"],
+                    "title_html": parsed_l2["html"],
+                    "title_plain": parsed_l2["plain"],
+                    "bridge_raw": parsed_l2["bridge_raw"],
+                    "bridge_html": parsed_l2["bridge_html"],
+                    "link_raw": parsed_l2["link_raw"],
+                    "link_html": parsed_l2["link_html"],
+                    "items": sub_items,
+                })
+            else:
+                leaf = _parse_leaf(child["raw"])
+                leaf["kind"] = "leaf"
+                l1_items.append(leaf)
+
+        l1_branches.append({
+            "idx": l1_idx,
+            "title_raw": l1_title_raw,
+            "title_html": convert_cloze_to_html(l1_title_raw),
+            "title_plain": _plain_no_cloze(l1_title_raw),
+            "bridge_raw": parsed_l1["bridge_raw"],
+            "bridge_html": parsed_l1["bridge_html"],
+            "link_raw": parsed_l1["link_raw"],
+            "link_html": parsed_l1["link_html"],
+            "items": l1_items,
+        })
+
+    return pre_links, l1_branches
 
 
-def parse_cards_from_section(section_text: str, module_id: str) -> list[dict]:
+def parse_cards_from_section(section_text: str) -> list[dict]:
     card_pat = re.compile(
         r"^####\s+`([A-Z0-9-]+)`\s+(.+?)\s+`\[(.+?)\]`\s*$([\s\S]*?)(?=^####\s+`|^###\s+模块|\Z)",
         re.M,
@@ -441,54 +423,45 @@ def parse_cards_from_section(section_text: str, module_id: str) -> list[dict]:
         code = m.group(1).strip()
         title = m.group(2).strip()
         priority = m.group(3).strip()
-        body = m.group(4).strip()
+        body = m.group(4)
 
         question = ""
         approach = ""
-        triggers = ""
-        segments = []
-        in_mindmap_list = False
+        tree_lines: list[tuple[int, str]] = []
+        in_tree = False
 
         for raw_line in body.splitlines():
-            line = raw_line.strip()
-            if not line or line.startswith(">") or line == "---":
+            stripped = raw_line.strip()
+            if not stripped or stripped.startswith(">") or stripped == "---":
                 continue
-            q_m = re.match(r"^-\s+\*\*原题设问\*\*[：:]\s*(.+)$", line)
-            if q_m:
-                question = q_m.group(1).strip()
-                continue
-            a_m = re.match(r"^-\s+\*\*解题思路\*\*[：:]\s*(.+)$", line)
-            if a_m:
-                approach = a_m.group(1).strip()
-                continue
-            trig_m = re.match(r"^-\s+\*\*审题触发词\*\*[：:]\s*(.+)$", line)
-            if trig_m:
-                triggers = trig_m.group(1).strip()
-                continue
-            if re.match(r"^-\s+\*\*导图层级与原句\*\*[：:]\s*$", line):
-                in_mindmap_list = True
-                continue
-            # 注意标签内部可能嵌套【外部】等方括号，必须匹配到 **：
-            seg_m = re.match(r"^-\s+\*\*(.+?)\*\*[：:]\s*(.+)$", line)
-            if seg_m:
-                seg_label = seg_m.group(1).strip()
-                seg_raw = seg_m.group(2).strip()
-                levels = split_branch_levels(seg_label)
-                segments.append({
-                    "label": seg_label,
-                    "levels": levels,
-                    "depth": min(3, max(0, len(levels) - 1)),
-                    "raw_text": seg_raw,
-                })
-                continue
-            raise ValueError(f"Unrecognized line inside card {code}: {line}")
+            if not in_tree:
+                q_m = re.match(r"^-\s+\*\*原题设问\*\*[：:]\s*(.+)$", stripped)
+                if q_m:
+                    question = q_m.group(1).strip()
+                    continue
+                a_m = re.match(r"^-\s+\*\*解题思路\*\*[：:]\s*(.+)$", stripped)
+                if a_m:
+                    approach = a_m.group(1).strip()
+                    continue
+                if re.match(r"^-\s+\*\*导图主干\*\*[：:]\s*$", stripped):
+                    in_tree = True
+                    continue
+                raise ValueError(f"Unrecognized header line inside card {code}: {stripped}")
+            else:
+                lead_spaces = len(raw_line) - len(raw_line.lstrip(" "))
+                item_m = re.match(r"^-\s+(.+)$", stripped)
+                if not item_m:
+                    raise ValueError(f"Expected bullet inside 导图主干 of {code}: {raw_line}")
+                tree_lines.append((lead_spaces, item_m.group(1).strip()))
 
-        if not question and not triggers:
-            raise ValueError(f"Missing 原题设问 in card {code}")
-        if not approach and not triggers:
-            raise ValueError(f"Missing 解题思路 in card {code}")
-        if not segments:
-            raise ValueError(f"Missing 导图层级与原句 branches in card {code} (in_mindmap_list={in_mindmap_list})")
+        if not question or not approach:
+            raise ValueError(f"Missing question or approach in card {code}")
+        if not tree_lines:
+            raise ValueError(f"Missing 导图主干 in card {code}")
+
+        pre_links, branches = _build_nested_tree_from_lines(tree_lines)
+        if not branches:
+            raise ValueError(f"No L1 branches parsed in card {code}")
 
         slug = code.lower().replace("-", "_")
         cards.append({
@@ -499,17 +472,14 @@ def parse_cards_from_section(section_text: str, module_id: str) -> list[dict]:
             "priority": priority,
             "question": question,
             "approach": approach,
-            "triggers": triggers or approach,
-            "segments": segments,
+            "pre_links": pre_links,
+            "branches": branches,
         })
     return cards
 
 
 def parse_handoff_markdown(md_path: Path) -> list[dict]:
     md = md_path.read_text(encoding="utf-8").replace("\r\n", "\n")
-
-    iron_m = re.search(r"`(答题三铁律：[^`]+)`", md)
-    iron_rule = iron_m.group(1).strip() if iron_m else IRON_RULE_DEFAULT
 
     mod_pat = re.compile(
         r"^###\s+模块[一二三四五]+：`?(Sprint-Q\d{2})`?\s+(.+?)\s*$([\s\S]*?)(?=^###\s+模块|\Z)",
@@ -523,17 +493,7 @@ def parse_handoff_markdown(md_path: Path) -> list[dict]:
         sec_body = m.group(3)
 
         meta = MODULE_META_DEFAULTS[mod_id]
-        module_notes = []
-        reserved_hot_note = ""
-        for qm in re.finditer(r"^>\s*\*\*([^*]+)\*\*[：:]\s*(.+)$", sec_body, re.M):
-            k = qm.group(1).strip()
-            v = re.sub(r"\*\*([^*]+)\*\*", r"\1", qm.group(2).strip())
-            if "预留增量接口" in k:
-                reserved_hot_note = v
-            else:
-                module_notes.append({"label": k, "text": v})
-
-        cards = parse_cards_from_section(sec_body, mod_id)
+        cards = parse_cards_from_section(sec_body)
         modules.append({
             "id": f"pol_sp_q{meta['question_num']}",
             "module_id": mod_id,
@@ -543,9 +503,7 @@ def parse_handoff_markdown(md_path: Path) -> list[dict]:
             "title": clean_title,
             "subtitle": meta["cadence"],
             "cadence": meta["cadence"],
-            "iron_rule": iron_rule,
-            "module_notes": module_notes,
-            "reserved_hot_note": reserved_hot_note,
+            "iron_rule": IRON_RULE_DEFAULT,
             "audio": meta["audio"],
             "points": cards,
         })
@@ -554,30 +512,184 @@ def parse_handoff_markdown(md_path: Path) -> list[dict]:
     got_order = [x["module_id"] for x in modules]
     if got_order != expected_order:
         raise RuntimeError(f"Module order mismatch: expected {expected_order}, got {got_order}")
-    total_cards = sum(len(x["points"]) for x in modules)
-    if total_cards != 40:
-        raise RuntimeError(f"Expected 40 cards in Su Yi handoff doc, got {total_cards}")
+    for mod in modules:
+        if len(mod["points"]) != 8:
+            raise RuntimeError(f"{mod['module_id']} expected 8 cards, got {len(mod['points'])}")
     return modules
 
 
-def synthesize_clip_to_cache(
-    tag: str,
-    tts_text: str,
-    need_words: bool = False,
-    force: bool = False,
-) -> tuple[Path, float, list[dict]]:
-    """合成单个分级语音片段（标题 / 分支路径 / 分支正文）并缓存到 tts_cache/sprint_suyi/。"""
+def _clean_tts_text(raw: str) -> str:
+    """将导图文本清洗为自然流畅的极速听背口语脚本（过滤 {{ }} 与 【】 符号，规范省略号与序号）。"""
+    t = re.sub(r"\{\{(.+?)\}\}", r"\1", raw)
+    t = re.sub(r"\*\*([^*]+)\*\*", r"\1", t)
+    t = t.replace("`", "")
+    t = re.sub(r"【([^】]+)】", r"，\1，", t)
+    t = t.replace("【", "").replace("】", "")
+    t = t.replace("？", "，").replace("?", "，")
+    t = re.sub(r"是…+的需要/有利于…+", "是什么的需要，有利于什么", t)
+    t = re.sub(r"……", "什么", t)
+    t = re.sub(r"\.{3,}", "什么", t)
+    t = re.sub(r"…+", "什么", t)
+    t = re.sub(r"\s*[→⇢↓]+\s*", "，", t)
+    t = re.sub(r"—\[([^\]]+)\][→]+", r"\1，", t)
+    t = t.replace("①", "，一，").replace("②", "，二，").replace("③", "，三，").replace("④", "，四，").replace("⑤", "，五，")
+    t = re.sub(r"[（(](\d+)[）)]", lambda m: f"，{CN_ORD[int(m.group(1))] if int(m.group(1)) <= 10 else m.group(1)}是，", t)
+    t = re.sub(r"(\d+)\.\s*", lambda m: f"，{CN_ORD[int(m.group(1))] if int(m.group(1)) <= 10 else m.group(1)}，", t)
+    t = re.sub(r"\s*/\s*", "，", t)
+    t = t.replace("：", "，").replace(":", "，").replace("—", "，")
+    t = t.replace("（", "，").replace("）", "，").replace("(", "，").replace(")", "，")
+    t = t.replace("\u3000", "，")
+    t = re.sub(r"[“”\"']", "", t)
+    t = re.sub(r"[，,、\s]{2,}", "，", t).strip("，。、 ")
+    return f"{t}。" if t else "略。"
+
+
+def _title_spoken(title: str) -> str:
+    t = re.sub(r"\*\*([^*]+)\*\*", r"\1", title).strip()
+    t = t.replace("问1", "问一").replace("问2", "问二").replace("问3", "问三").replace("问4", "问四")
+    t = re.sub(r"\s*·\s*", "，", t)
+    t = re.sub(r"\s*/\s*", "，", t)
+    t = re.sub(r"[（(]([^）)]+)[）)]", r"\1", t)
+    t = re.sub(r"[“”`]", "", t)
+    t = re.sub(r"[，,]{2,}", "，", t).strip("，。、 ")
+    return f"{t}。"
+
+
+def _subhead_spoken(title_plain: str, bridge_raw: str) -> str:
+    core = title_plain
+    if re.match(r"^\(\d+\)\s*", core):
+        m = re.match(r"^\((\d+)\)\s*(.+)$", core)
+        n = int(m.group(1))
+        ord_txt = CN_ORD[n] if n <= 10 else str(n)
+        core = f"{ord_txt}是，{m.group(2)}"
+    combined = f"{core}，{bridge_raw}" if bridge_raw else core
+    return _clean_tts_text(combined)
+
+
+def build_card_tts_queue(card: dict) -> list[dict]:
+    """
+    严格按照【助记小图图】树状顺序生成听背脚本队列：
+    标题 -> 一级主干(第一/二/...) -> [二级分支+引导词 -> [三级小分组] -> 叶子短句]
+    并为每个叶子预先分配唯一 dom id（同时赋值回树节点）。
+    """
+    queue: list[dict] = []
+    node_serial = 0
+
+    def next_id(prefix: str) -> str:
+        nonlocal node_serial
+        node_serial += 1
+        return f"{card['id']}_{prefix}_{node_serial}"
+
+    # 1. 卡片标题
+    lead_id = f"{card['id']}_lead"
+    queue.append({
+        "kind": "title",
+        "dom_id": lead_id,
+        "tts_text": _title_spoken(card["title"]),
+        "text": card["title"],
+        "target_ref": card,
+        "field": "lead",
+    })
+
+    # 2. 按树状顺序展开 1级主干 -> 2级分支 -> 3级叶子
+    for l1 in card["branches"]:
+        l1_ord = CN_ORD[l1["idx"]] if l1["idx"] < len(CN_ORD) else str(l1["idx"])
+        l1_parts = [f"第{l1_ord}，{l1['title_plain']}"]
+        if l1.get("bridge_raw"):
+            l1_parts.append(l1["bridge_raw"])
+        l1_id = next_id("l1")
+        l1["tts_id"] = l1_id
+        queue.append({
+            "kind": "l1",
+            "dom_id": l1_id,
+            "tts_text": _clean_tts_text("，".join(l1_parts)),
+            "text": f"{l1['idx']}. {l1['title_plain']}",
+            "target_ref": l1,
+            "field": "tts",
+        })
+
+        for item in l1["items"]:
+            if item["kind"] == "l2_box":
+                l2_id = next_id("l2")
+                item["tts_id"] = l2_id
+                queue.append({
+                    "kind": "l2",
+                    "dom_id": l2_id,
+                    "tts_text": _subhead_spoken(item["title_plain"], item.get("bridge_raw", "")),
+                    "text": item["title_plain"],
+                    "target_ref": item,
+                    "field": "tts",
+                })
+                for sub in item["items"]:
+                    if sub["kind"] == "l3_group":
+                        l3_id = next_id("l3")
+                        sub["tts_id"] = l3_id
+                        queue.append({
+                            "kind": "l3",
+                            "dom_id": l3_id,
+                            "tts_text": _subhead_spoken(sub["title_plain"], sub.get("bridge_raw", "")),
+                            "text": sub["title_plain"],
+                            "target_ref": sub,
+                            "field": "tts",
+                        })
+                        for lf in sub["leaves"]:
+                            lf_id = next_id("lf")
+                            lf["id"] = lf_id
+                            lf["tts_id"] = lf_id
+                            raw_spoken = f"{lf['cue']}，{lf['text_raw']}" if lf.get("cue") else lf["text_raw"]
+                            queue.append({
+                                "kind": "leaf",
+                                "dom_id": lf_id,
+                                "tts_text": _clean_tts_text(raw_spoken),
+                                "text": lf["text_plain"],
+                                "target_ref": lf,
+                                "field": "tts",
+                            })
+                    else:
+                        lf = sub
+                        lf_id = next_id("lf")
+                        lf["id"] = lf_id
+                        lf["tts_id"] = lf_id
+                        raw_spoken = f"{lf['cue']}，{lf['text_raw']}" if lf.get("cue") else lf["text_raw"]
+                        queue.append({
+                            "kind": "leaf",
+                            "dom_id": lf_id,
+                            "tts_text": _clean_tts_text(raw_spoken),
+                            "text": lf["text_plain"],
+                            "target_ref": lf,
+                            "field": "tts",
+                        })
+            else:
+                lf = item
+                lf_id = next_id("lf")
+                lf["id"] = lf_id
+                lf["tts_id"] = lf_id
+                raw_spoken = f"{lf['cue']}，{lf['text_raw']}" if lf.get("cue") else lf["text_raw"]
+                queue.append({
+                    "kind": "leaf",
+                    "dom_id": lf_id,
+                    "tts_text": _clean_tts_text(raw_spoken),
+                    "text": lf["text_plain"],
+                    "target_ref": lf,
+                    "field": "tts",
+                })
+
+    return queue
+
+
+def synthesize_card_to_cache(card: dict, queue: list[dict], force: bool = False) -> tuple[Path, float, list[dict]]:
     CARD_CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    digest = hashlib.sha256(f"{MODEL_NAME}|{VOICE_NAME}|suyi_v1|{tts_text}".encode("utf-8")).hexdigest()[:14]
-    base = f"{tag}_{digest}"
+    tts_lines = [q["tts_text"] for q in queue]
+    script = "\n".join(tts_lines)
+    digest = hashlib.sha256(f"{MODEL_NAME}|{VOICE_NAME}|b_v1|{script}".encode("utf-8")).hexdigest()[:14]
+    base = f"{card['code']}_{digest}"
     wav_path = CARD_CACHE_DIR / f"{base}.wav"
     meta_path = CARD_CACHE_DIR / f"{base}.json"
 
-    if not force and wav_path.exists() and meta_path.exists() and wav_path.stat().st_size > 1200:
+    if not force and wav_path.exists() and meta_path.exists() and wav_path.stat().st_size > 2000:
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
-        words = meta.get("words") or []
-        if not need_words or len(words) > 0:
-            return wav_path, float(meta["duration_sec"]), words
+        if isinstance(meta.get("words"), list) and len(meta["words"]) > 0:
+            return wav_path, float(meta["duration_sec"]), meta["words"]
 
     api_key = os.environ.get("DASHSCOPE_API_KEY", "").strip()
     if not api_key:
@@ -587,7 +699,7 @@ def synthesize_clip_to_cache(
     last_err = None
     for attempt in range(1, 4):
         try:
-            cb = ClipCollector()
+            cb = CardCollector()
             syn = SpeechSynthesizer(
                 model=MODEL_NAME,
                 voice=VOICE_NAME,
@@ -596,18 +708,19 @@ def synthesize_clip_to_cache(
                 hot_fix=POLITICS_HOT_FIX,
                 additional_params={"word_timestamp_enabled": True},
             )
-            syn.streaming_call(tts_text)
+            for ln in tts_lines:
+                syn.streaming_call(ln)
             syn.streaming_complete()
-            if not cb.done.wait(timeout=45):
-                raise RuntimeError(f"Timeout synthesizing clip {tag}")
+            if not cb.done.wait(timeout=90):
+                raise RuntimeError(f"Timeout synthesizing {card['code']}")
             if cb.err:
-                raise RuntimeError(f"DashScope error on {tag}: {cb.err}")
-            if len(cb.audio) < 800:
-                raise RuntimeError(f"Tiny audio ({len(cb.audio)} bytes) on {tag}")
-            if need_words and not cb.words:
-                raise RuntimeError(f"No word timestamps returned on {tag}")
+                raise RuntimeError(f"DashScope error on {card['code']}: {cb.err}")
+            if len(cb.audio) < 1500:
+                raise RuntimeError(f"Tiny audio ({len(cb.audio)} bytes) on {card['code']}")
+            if not cb.words:
+                raise RuntimeError(f"No word timestamps returned on {card['code']}")
 
-            with tempfile.TemporaryDirectory(prefix="sp_clip_") as tmpd:
+            with tempfile.TemporaryDirectory(prefix="sp_b_") as tmpd:
                 tmp_mp3 = Path(tmpd) / "raw.mp3"
                 tmp_mp3.write_bytes(bytes(cb.audio))
                 subprocess.run(
@@ -627,8 +740,8 @@ def synthesize_clip_to_cache(
             meta_path.write_text(
                 json.dumps(
                     {
-                        "tag": tag,
-                        "tts_text": tts_text,
+                        "code": card["code"],
+                        "tts_text": script,
                         "duration_sec": round(dur_sec, 4),
                         "model": MODEL_NAME,
                         "voice": VOICE_NAME,
@@ -644,119 +757,60 @@ def synthesize_clip_to_cache(
             last_err = ex
             time.sleep(1.0 * attempt)
 
-    raise RuntimeError(f"Failed to synthesize {tag} after 3 attempts: {last_err}")
-
-
-def _read_wav_pcm(wpath: Path) -> tuple[bytes, float]:
-    with wave.open(str(wpath), "rb") as wf:
-        assert wf.getnchannels() == 1 and wf.getframerate() == SAMPLE_RATE and wf.getsampwidth() == 2
-        frames = wf.getnframes()
-        pcm = wf.readframes(frames)
-    return pcm, frames / float(SAMPLE_RATE)
-
-
-def _silence_pcm(sec: float) -> tuple[bytes, float]:
-    frames = int(round(sec * SAMPLE_RATE))
-    return b"\x00\x00" * frames, frames / float(SAMPLE_RATE)
+    raise RuntimeError(f"Failed to synthesize {card['code']} after 3 attempts: {last_err}")
 
 
 def stitch_module_audio(
     mod: dict,
-    synth_results: dict[str, tuple[Path, float, list[dict]]],
+    card_assets: list[tuple[dict, Path, float, list[dict]]],
     out_mp3: Path,
-) -> tuple[float, list[dict]]:
-    """
-    严格按照苏一导图层级节奏拼接每张卡 WAV：
-    [LEAD_PAD 0.08s] + 标题 → 0.50s → 分支1路径 → 0.30s → 分支1原句 → 0.50s → 分支2... → [卡片间隔 0.80s]
-    返回 total_dur 与每个 card 的精确起止时间戳。
-    """
+) -> float:
     out_mp3.parent.mkdir(parents=True, exist_ok=True)
-    lead_pcm, lead_sec = _silence_pcm(LEAD_PAD_SEC)
-    title_gap_pcm, title_gap_sec = _silence_pcm(TITLE_AFTER_PAUSE_SEC)
-    lbl_gap_pcm, lbl_gap_sec = _silence_pcm(BRANCH_LABEL_AFTER_PAUSE_SEC)
-    br_gap_pcm, br_gap_sec = _silence_pcm(INTER_BRANCH_PAUSE_SEC)
-    card_gap_pcm, card_gap_sec = _silence_pcm(INTER_CARD_GAP_SEC)
-    tail_pcm, _ = _silence_pcm(TAIL_PAD_SEC)
+    lead_frames = int(round(LEAD_PAD_SEC * SAMPLE_RATE))
+    gap_frames = int(round(INTER_CARD_GAP_SEC * SAMPLE_RATE))
+    tail_frames = int(round(TAIL_PAD_SEC * SAMPLE_RATE))
 
-    pcm_chunks = [lead_pcm]
-    cursor = lead_sec
-    card_timings = []
+    pcm_chunks = [b"\x00\x00" * lead_frames]
+    cursor_sec = lead_frames / float(SAMPLE_RATE)
 
-    for c_idx, card in enumerate(mod["points"]):
-        # 1. 标题片段
-        title_wpath, _, _ = synth_results[f"{card['id']}_title"]
-        t_pcm, t_dur = _read_wav_pcm(title_wpath)
-        lead_start = round(cursor, 3)
-        lead_end = round(cursor + t_dur, 3)
-        card_start = lead_start
-        pcm_chunks.append(t_pcm)
-        cursor += t_dur
+    for idx, (card, wpath, _dur, words) in enumerate(card_assets):
+        with wave.open(str(wpath), "rb") as wf:
+            assert wf.getnchannels() == 1 and wf.getframerate() == SAMPLE_RATE and wf.getsampwidth() == 2
+            frames = wf.getnframes()
+            pcm = wf.readframes(frames)
+        dur = frames / float(SAMPLE_RATE)
 
-        # 标题后停顿 0.50s
-        pcm_chunks.append(title_gap_pcm)
-        cursor += title_gap_sec
+        queue = card["_tts_queue"]
+        local_spans = _align_batch_words_to_clauses(words, queue)
+        assert len(local_spans) == len(queue), f"{card['code']}: queue alignment mismatch"
 
-        # 2. 逐分支拼接（路径 → 0.30s → 正文 → 0.50s）
-        branch_timings = []
-        segs = card["segments"]
-        for s_idx, seg in enumerate(segs):
-            lbl_wpath, _, _ = synth_results[f"{card['id']}_b{s_idx}_lbl"]
-            l_pcm, l_dur = _read_wav_pcm(lbl_wpath)
-            lbl_start = round(cursor, 3)
-            lbl_end = round(cursor + l_dur, 3)
-            pcm_chunks.append(l_pcm)
-            cursor += l_dur
+        abs_spans = []
+        for q_item, (l_st, l_en) in zip(queue, local_spans):
+            a_st = round(cursor_sec + max(0.0, l_st), 3)
+            a_en = round(cursor_sec + min(dur, max(l_st + 0.08, l_en)), 3)
+            if abs_spans and a_st < abs_spans[-1][1] + 0.005:
+                a_st = round(abs_spans[-1][1] + 0.008, 3)
+                a_en = max(a_st + 0.08, a_en)
+            abs_spans.append((a_st, a_en))
 
-            # 分支路径后停顿 0.30s
-            pcm_chunks.append(lbl_gap_pcm)
-            cursor += lbl_gap_sec
+            ref = q_item["target_ref"]
+            if q_item["field"] == "lead":
+                ref["lead_start"] = a_st
+                ref["lead_end"] = a_en
+            else:
+                ref["start"] = a_st
+                ref["end"] = a_en
 
-            # 分支完整原句 + 词级对齐分句时间戳
-            ans_wpath, _, ans_words = synth_results[f"{card['id']}_b{s_idx}_ans"]
-            a_pcm, a_dur = _read_wav_pcm(ans_wpath)
-            clause_plans = [{"tts_text": normalize_spoken_fragment(rc)} for rc in seg["raw_clauses"]]
-            local_spans = _align_batch_words_to_clauses(ans_words, clause_plans)
-            assert len(local_spans) == len(clause_plans), f"{card['code']} branch {s_idx}: span mismatch"
+        card["anlang_start"] = round(abs_spans[0][0], 3)
+        card["anlang_end"] = round(max(abs_spans[-1][1], cursor_sec + dur), 3)
 
-            abs_clauses = []
-            for ci, (l_st, l_en) in enumerate(local_spans):
-                a_st = round(cursor + max(0.0, l_st), 3)
-                a_en = round(cursor + min(a_dur, max(l_st + 0.08, l_en)), 3)
-                if ci == 0 and a_st <= lbl_end:
-                    a_st = round(lbl_end + 0.02, 3)
-                    a_en = max(a_st + 0.08, a_en)
-                if abs_clauses and a_st < abs_clauses[-1][1] + 0.005:
-                    a_st = round(abs_clauses[-1][1] + 0.008, 3)
-                    a_en = max(a_st + 0.08, a_en)
-                abs_clauses.append((a_st, a_en))
+        pcm_chunks.append(pcm)
+        cursor_sec += dur
+        if idx < len(card_assets) - 1:
+            pcm_chunks.append(b"\x00\x00" * gap_frames)
+            cursor_sec += gap_frames / float(SAMPLE_RATE)
 
-            pcm_chunks.append(a_pcm)
-            cursor += a_dur
-
-            branch_timings.append({
-                "label_start": lbl_start,
-                "label_end": lbl_end,
-                "clauses": abs_clauses,
-            })
-
-            if s_idx < len(segs) - 1:
-                pcm_chunks.append(br_gap_pcm)
-                cursor += br_gap_sec
-
-        card_end = round(cursor, 3)
-        card_timings.append({
-            "lead_start": lead_start,
-            "lead_end": lead_end,
-            "anlang_start": card_start,
-            "anlang_end": card_end,
-            "branches": branch_timings,
-        })
-
-        if c_idx < len(mod["points"]) - 1:
-            pcm_chunks.append(card_gap_pcm)
-            cursor += card_gap_sec
-
-    pcm_chunks.append(tail_pcm)
+    pcm_chunks.append(b"\x00\x00" * tail_frames)
 
     with tempfile.TemporaryDirectory(prefix="sp_mod_") as tmpd:
         stitched_wav = Path(tmpd) / "stitched.wav"
@@ -786,8 +840,7 @@ def stitch_module_audio(
         ],
         text=True,
     )
-    total_dur = float(probe_out.strip())
-    return total_dur, card_timings
+    return float(probe_out.strip())
 
 
 def load_pol_js_via_node() -> dict:
@@ -801,189 +854,83 @@ def load_pol_js_via_node() -> dict:
     return json.loads(raw)
 
 
+def _strip_private_keys(obj):
+    if isinstance(obj, list):
+        return [_strip_private_keys(x) for x in obj]
+    if isinstance(obj, dict):
+        return {k: _strip_private_keys(v) for k, v in obj.items() if not k.startswith("_") and k != "target_ref"}
+    return obj
+
+
 def main():
-    parser = argparse.ArgumentParser(description="Build Sprint-Q34..Q38 (Su Yi Mindmap Edition) & hierarchical TTS audio")
-    parser.add_argument("--handoff", type=Path, default=DEFAULT_HANDOFF_MD, help="Path to Su Yi handoff markdown")
-    parser.add_argument("--only-module", action="append", default=[], help="Restrict update/synthesis to specific module_id(s)")
-    parser.add_argument("--dry-run", action="store_true", help="Parse & inspect spoken tree scripts & clause splitting without calling TTS API")
-    parser.add_argument("--force-tts", action="store_true", help="Ignore clip WAV cache and re-synthesize")
+    parser = argparse.ArgumentParser(description="Build Sprint-Q34..Q38 (Su Yi B-version Mindmap Cards) & TTS audio")
+    parser.add_argument("--handoff", type=Path, default=DEFAULT_HANDOFF_MD, help="Path to Su Yi B-version markdown")
+    parser.add_argument("--dry-run", action="store_true", help="Parse & validate tree/cloze/TTS queues without calling API")
+    parser.add_argument("--force-tts", action="store_true", help="Ignore card WAV cache and re-synthesize")
     parser.add_argument("--workers", type=int, default=3, help="Parallel DashScope synthesis workers")
     args = parser.parse_args()
 
-    only_mods = {m.strip() for m in (args.only_module or []) if m.strip()}
     modules = parse_handoff_markdown(args.handoff)
     print(f"Parsed {len(modules)} modules ({sum(len(m['points']) for m in modules)} cards) from {args.handoff}")
 
-    target_modules = [m for m in modules if not only_mods or m["module_id"] in only_mods]
-    if only_mods and not target_modules:
-        raise ValueError(f"--only-module {sorted(only_mods)} matched zero modules!")
-
-    total_clauses = 0
-    total_branches = 0
-    for mod in target_modules:
-        for idx, card in enumerate(mod["points"], 1):
-            card["num"] = idx
-            card["_title_spoken"] = normalize_title_spoken(card["title"])
-            for seg in card["segments"]:
-                total_branches += 1
-                raw_clauses = split_raw_cloze_to_clauses(seg["raw_text"])
-                seg["raw_clauses"] = raw_clauses
-                seg["html"] = convert_cloze_to_html(seg["raw_text"])
-                seg["clause_htmls"] = [convert_cloze_to_html(rc) for rc in raw_clauses]
-                seg["_label_spoken"] = normalize_branch_label_spoken(seg["label"])
-                seg["_answer_spoken"] = normalize_spoken_fragment(seg["raw_text"])
-                total_clauses += len(raw_clauses)
+    total_nodes = 0
+    for mod in modules:
+        for card in mod["points"]:
+            q = build_card_tts_queue(card)
+            card["_tts_queue"] = q
+            total_nodes += len(q)
 
     if args.dry_run:
-        for mod in target_modules:
-            mod_br = sum(len(c["segments"]) for c in mod["points"])
-            mod_cl = sum(len(s["raw_clauses"]) for c in mod["points"] for s in c["segments"])
-            print(f"\n=== {mod['module_id']}: {mod['title']} ({len(mod['points'])} cards, {mod_br} branches, {mod_cl} body clauses) ===")
+        for mod in modules:
+            l1_cnt = sum(len(c["branches"]) for c in mod["points"])
+            l2_cnt = sum(sum(1 for it in b["items"] if it["kind"] == "l2_box") for c in mod["points"] for b in c["branches"])
+            q_cnt = sum(len(c["_tts_queue"]) for c in mod["points"])
+            print(f"\n=== {mod['module_id']}: {mod['title']} (8 cards, {l1_cnt} L1, {l2_cnt} L2, {q_cnt} TTS nodes) ===")
             for c in mod["points"]:
-                print(f"  [{c['code']}] {c['title']} | {c['priority']}")
-                print(f"    TTS Title: {c['_title_spoken']}")
-                for si, seg in enumerate(c["segments"], 1):
-                    print(f"    Branch {si} (depth={seg['depth']}, levels={seg['levels']}):")
-                    print(f"      TTS Label:  {seg['_label_spoken']}")
-                    print(f"      TTS Answer: {seg['_answer_spoken']}")
-                    for ci, rc in enumerate(seg["raw_clauses"], 1):
-                        print(f"        Cl-{ci} ({_plain_char_len(rc)}字): {rc}")
-        print(f"\n[DRY RUN] Verified {total_branches} branches & {total_clauses} body clauses across {sum(len(m['points']) for m in target_modules)} cards with 100% verbatim round-trip.")
+                print(f"  [{c['code']}] {c['title']} ({len(c['branches'])} L1, {len(c['_tts_queue'])} spoken nodes)")
+                for qi, q in enumerate(c["_tts_queue"][:8]):
+                    print(f"    [{q['kind']}] {q['tts_text']}")
+        print(f"\n[DRY RUN] Verified 40 cards & {total_nodes} spoken tree nodes with 100% verbatim nesting & cloze round-trip.")
         return
 
     # Save clean source JSON
-    existing_source_by_id = {}
-    if only_mods and SOURCE_JSON.exists():
-        for em in json.loads(SOURCE_JSON.read_text(encoding="utf-8")):
-            existing_source_by_id[em["module_id"]] = em
-
-    clean_source = []
-    for mod in modules:
-        if only_mods and mod["module_id"] not in only_mods and mod["module_id"] in existing_source_by_id:
-            clean_source.append(existing_source_by_id[mod["module_id"]])
-            continue
-        m_copy = dict(mod)
-        m_copy["points"] = []
-        for c in mod["points"]:
-            c_copy = {k: v for k, v in c.items() if not k.startswith("_")}
-            c_copy["segments"] = [
-                {
-                    "label": s["label"],
-                    "levels": s["levels"],
-                    "depth": s["depth"],
-                    "raw_text": s["raw_text"],
-                    "html": s["html"],
-                }
-                for s in c["segments"]
-            ]
-            m_copy["points"].append(c_copy)
-        clean_source.append(m_copy)
-
+    clean_source = _strip_private_keys(modules)
     SOURCE_JSON.parent.mkdir(parents=True, exist_ok=True)
     SOURCE_JSON.write_text(json.dumps(clean_source, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Saved source definition -> {SOURCE_JSON}")
 
-    # Collect all clip jobs (title + branch label + branch answer) for parallel synthesis
-    jobs: list[tuple[str, str, bool]] = []
-    for mod in target_modules:
-        for card in mod["points"]:
-            jobs.append((f"{card['id']}_title", card["_title_spoken"], False))
-            for s_idx, seg in enumerate(card["segments"]):
-                jobs.append((f"{card['id']}_b{s_idx}_lbl", seg["_label_spoken"], False))
-                jobs.append((f"{card['id']}_b{s_idx}_ans", seg["_answer_spoken"], True))
-
-    print(f"Synthesizing / checking cache for {len(jobs)} clips across {len(target_modules)} module(s) with {args.workers} workers...")
-    synth_results: dict[str, tuple[Path, float, list[dict]]] = {}
-    done_cnt = 0
+    # Synthesize cards in parallel
+    all_cards = [c for mod in modules for c in mod["points"]]
+    synth_map: dict[str, tuple[Path, float, list[dict]]] = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
-        fut_to_key = {
-            pool.submit(synthesize_clip_to_cache, key, txt, need_w, args.force_tts): key
-            for key, txt, need_w in jobs
+        fut_to_code = {
+            pool.submit(synthesize_card_to_cache, c, c["_tts_queue"], args.force_tts): c["code"]
+            for c in all_cards
         }
-        for fut in concurrent.futures.as_completed(fut_to_key):
-            key = fut_to_key[fut]
+        for fut in concurrent.futures.as_completed(fut_to_code):
+            code = fut_to_code[fut]
             wpath, dur, words = fut.result()
-            synth_results[key] = (wpath, dur, words)
-            done_cnt += 1
-            if done_cnt % 30 == 0 or done_cnt == len(jobs):
-                print(f"  [{done_cnt}/{len(jobs)}] clips ready", flush=True)
+            synth_map[code] = (wpath, dur, words)
+            print(f"  [OK] {code} ({dur:.2f}s, {len(words)} words)", flush=True)
 
-    cur_pol = load_pol_js_via_node()
-    existing_pol_sprint_by_id = {m["module_id"]: m for m in (cur_pol.get("sprint5pages") or [])}
-
+    # Stitch each module audio & write exact timestamps directly onto cards/branches/leaves
     sprint_out_modules = []
     for mod in modules:
-        if only_mods and mod["module_id"] not in only_mods:
-            if mod["module_id"] not in existing_pol_sprint_by_id:
-                raise RuntimeError(f"Missing existing module {mod['module_id']} in kaoyan_data_pol.js")
-            sprint_out_modules.append(existing_pol_sprint_by_id[mod["module_id"]])
-            continue
+        card_assets = []
+        for c in mod["points"]:
+            wpath, dur, words = synth_map[c["code"]]
+            card_assets.append((c, wpath, dur, words))
 
         out_mp3 = REPO_DIR / mod["audio"]
-        total_dur, card_timings = stitch_module_audio(mod, synth_results, out_mp3)
-        print(f"  -> Stitched {out_mp3.name}: {total_dur:.2f}s ({len(card_timings)} cards)", flush=True)
+        total_dur = stitch_module_audio(mod, card_assets, out_mp3)
+        print(f"  -> Stitched {out_mp3.name}: {total_dur:.2f}s (8 cards)", flush=True)
 
-        out_points = []
-        for c, timing in zip(mod["points"], card_timings):
-            sent_serial = 0
-            out_segments = []
-            for s_idx, (seg, br_t) in enumerate(zip(c["segments"], timing["branches"])):
-                clauses_out = []
-                for c_idx, (st, en) in enumerate(br_t["clauses"]):
-                    sent_serial += 1
-                    cl_html = seg["clause_htmls"][c_idx]
-                    cl_plain = re.sub(r"<[^>]+>", "", html_lib.unescape(cl_html))
-                    clauses_out.append({
-                        "id": f"{c['id']}_s{sent_serial}",
-                        "html": cl_html,
-                        "text": cl_plain,
-                        "start": st,
-                        "end": en,
-                    })
-                out_segments.append({
-                    "label": seg["label"],
-                    "levels": seg["levels"],
-                    "depth": seg["depth"],
-                    "label_start": br_t["label_start"],
-                    "label_end": br_t["label_end"],
-                    "html": seg["html"],
-                    "clauses": clauses_out,
-                })
-
-            out_points.append({
-                "id": c["id"],
-                "code": c["code"],
-                "num": c["num"],
-                "title": c["title"],
-                "priority": c["priority"],
-                "question": c["question"],
-                "approach": c["approach"],
-                "triggers": c["triggers"],
-                "lead_start": timing["lead_start"],
-                "lead_end": timing["lead_end"],
-                "segments": out_segments,
-                "anlang_start": timing["anlang_start"],
-                "anlang_end": timing["anlang_end"],
-            })
-
-        sprint_out_modules.append({
-            "id": mod["id"],
-            "module_id": mod["module_id"],
-            "day": mod["day"],
-            "question_num": mod["question_num"],
-            "subject": mod["subject"],
-            "title": mod["title"],
-            "subtitle": mod["subtitle"],
-            "cadence": mod["cadence"],
-            "iron_rule": mod["iron_rule"],
-            "module_notes": mod["module_notes"],
-            "reserved_hot_note": mod["reserved_hot_note"],
-            "duration_sec": int(round(total_dur)),
-            "audio": mod["audio"],
-            "points": out_points,
-        })
+        mod_clean = _strip_private_keys(mod)
+        mod_clean["duration_sec"] = int(round(total_dur))
+        sprint_out_modules.append(mod_clean)
 
     # Lossless merge into data/kaoyan_data_pol.js
+    cur_pol = load_pol_js_via_node()
     before_47 = json.dumps(cur_pol["chapters47"], ensure_ascii=False)
     before_xt = json.dumps(cur_pol["xutao16"], ensure_ascii=False)
     before_tj = json.dumps(cur_pol["tuijie11"], ensure_ascii=False)
@@ -1005,9 +952,7 @@ def main():
     assert json.dumps(verify_pol["tuijie11"], ensure_ascii=False) == before_tj, "tuijie11 mutated!"
 
     size_mb = POL_JS_PATH.stat().st_size / (1024 * 1024)
-    total_cards = sum(len(m["points"]) for m in verify_pol["sprint5pages"])
-    total_body_sents = sum(len(seg["clauses"]) for m in verify_pol["sprint5pages"] for p in m["points"] for seg in p["segments"])
-    print(f"\n✅ Merged {len(verify_pol['sprint5pages'])} modules ({total_cards} cards, {total_body_sents} sentence clauses) into {POL_JS_PATH} ({size_mb:.2f} MB) with ZERO changes to chapters47/xutao16/tuijie11.")
+    print(f"\n✅ Merged 5 modules (40 cards, {total_nodes} spoken tree nodes) into {POL_JS_PATH} ({size_mb:.2f} MB) with ZERO changes to chapters47/xutao16/tuijie11.")
 
 
 if __name__ == "__main__":

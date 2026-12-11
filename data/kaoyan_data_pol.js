@@ -43356,13 +43356,10 @@ window.KAOYAN_POL_DATA = {
       "day": 1,
       "question_num": 34,
       "subject": "马原",
-      "title": "第 34 题 · 苏一肖四马原导图速背",
-      "subtitle": "12.11–12.15 优先滚熟套一/二，12.16–12.18 补套三/四",
-      "cadence": "12.11–12.15 优先滚熟套一/二，12.16–12.18 补套三/四",
-      "iron_rule": "苏一《27肖四》导图听背法：先记导图层级树（【一级→二级】），再默核心红字采分点，闭眼磨耳朵同步复现全图骨架。",
-      "module_notes": [],
-      "reserved_hot_note": "",
-      "duration_sec": 452,
+      "title": "第 34 题 · 苏一马原助记小图图",
+      "subtitle": "优先滚熟套一/二，再过套三/四",
+      "cadence": "优先滚熟套一/二，再过套三/四",
+      "iron_rule": "苏一【助记小图图】B版纵向分层导图卡：先看设问与思路，再按 1/2/3/4 主干卡折叠自测、点击红字挖空、极速导图听背。",
       "audio": "audio_sprint/sp_q34.mp3",
       "points": [
         {
@@ -43373,242 +43370,486 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套一",
           "question": "为什么说学习义乌发展经验主要不在于学习义乌的一些“具体做法和独特之处”，而是要宜粮则粮、宜农则农，宜工则工、宜商则商，“探索走出符合各自实际的高质量发展之路”？",
           "approach": "题干关键词分析：宜......则......→具体问题具体分析，矛盾的普遍性和特殊性",
-          "triggers": "题干关键词分析：宜......则......→具体问题具体分析，矛盾的普遍性和特殊性",
-          "lead_start": 0.08,
-          "lead_end": 3.536,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【相互区别 → 普遍性：共性】",
-              "levels": [
-                "相互区别",
-                "普遍性：共性"
-              ],
-              "depth": 1,
-              "label_start": 4.036,
-              "label_end": 7.084,
-              "html": "矛盾具有普遍性，即<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾无处不在、无时不有\" data-ghost=\"矛···\">矛盾无处不在、无时不有</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "相互区别",
+              "title_html": "相互区别",
+              "title_plain": "相互区别",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s1_1_s1",
-                  "html": "矛盾具有普遍性，即<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾无处不在、无时不有\" data-ghost=\"矛···\">矛盾无处不在、无时不有</strong>。",
-                  "text": "矛盾具有普遍性，即矛盾无处不在、无时不有。",
-                  "start": 7.464,
-                  "end": 11.224
-                }
-              ]
-            },
-            {
-              "label": "【相互区别 → 特殊性 → 个性】",
-              "levels": [
-                "相互区别",
-                "特殊性",
-                "个性"
-              ],
-              "depth": 2,
-              "label_start": 11.892,
-              "label_end": 14.46,
-              "html": "矛盾又具有特殊性，即<strong class=\"xt-keyword cloze\" data-cloze=\"各个具体事物的矛盾、每一个矛盾的各个方面在发展的不同阶段上各有其特点\" data-ghost=\"各···\">各个具体事物的矛盾、每一个矛盾的各个方面在发展的不同阶段上各有其特点</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_s1_1_s2",
-                  "html": "矛盾又具有特殊性，即<strong class=\"xt-keyword cloze\" data-cloze=\"各个具体事物的矛盾、每一个矛盾的各个方面在发展的不同阶段上各有其特点\" data-ghost=\"各···\">各个具体事物的矛盾、每一个矛盾的各个方面在发展的不同阶段上各有其特点</strong>。",
-                  "text": "矛盾又具有特殊性，即各个具体事物的矛盾、每一个矛盾的各个方面在发展的不同阶段上各有其特点。",
-                  "start": 14.84,
-                  "end": 22.2
-                }
-              ]
-            },
-            {
-              "label": "【相互区别 → 特殊性 → 决定了事物不同性质】",
-              "levels": [
-                "相互区别",
-                "特殊性",
-                "决定了事物不同性质"
-              ],
-              "depth": 2,
-              "label_start": 22.94,
-              "label_end": 27.02,
-              "html": "矛盾的特殊性<strong class=\"xt-keyword cloze\" data-cloze=\"决定了\" data-ghost=\"决···\">决定了</strong>事物的<strong class=\"xt-keyword cloze\" data-cloze=\"不同性质\" data-ghost=\"不···\">不同性质</strong>。<strong class=\"xt-keyword cloze\" data-cloze=\"只有\" data-ghost=\"只···\">只有</strong>具体分析矛盾的特殊性，<strong class=\"xt-keyword cloze\" data-cloze=\"才能\" data-ghost=\"才···\">才能</strong>认清事物的<strong class=\"xt-keyword cloze\" data-cloze=\"本质和发展规律\" data-ghost=\"本···\">本质和发展规律</strong>，并采取<strong class=\"xt-keyword cloze\" data-cloze=\"正确的方法\" data-ghost=\"正···\">正确的方法</strong>和措施去<strong class=\"xt-keyword cloze\" data-cloze=\"解决矛盾\" data-ghost=\"解···\">解决矛盾</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"推动事物的发展\" data-ghost=\"推···\">推动事物的发展</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_s1_1_s3",
-                  "html": "矛盾的特殊性<strong class=\"xt-keyword cloze\" data-cloze=\"决定了\" data-ghost=\"决···\">决定了</strong>事物的<strong class=\"xt-keyword cloze\" data-cloze=\"不同性质\" data-ghost=\"不···\">不同性质</strong>。",
-                  "text": "矛盾的特殊性决定了事物的不同性质。",
-                  "start": 27.4,
-                  "end": 29.88
+                  "kind": "l2_box",
+                  "title_raw": "普遍性：",
+                  "title_html": "普遍性：",
+                  "title_plain": "普遍性：",
+                  "bridge_raw": "共性",
+                  "bridge_html": "共性",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "矛盾{{无处不在、无时不有}}",
+                      "text_html": "矛盾<strong class=\"xt-keyword cloze\" data-cloze=\"无处不在、无时不有\" data-ghost=\"无···\">无处不在、无时不有</strong>",
+                      "text_plain": "矛盾无处不在、无时不有",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s1_1_lf_3",
+                      "tts_id": "pol_sp_q34_s1_1_lf_3",
+                      "start": 6.9,
+                      "end": 8.9
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s1_1_l2_2",
+                  "start": 5.25,
+                  "end": 6.53
                 },
                 {
-                  "id": "pol_sp_q34_s1_1_s4",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"只有\" data-ghost=\"只···\">只有</strong>具体分析矛盾的特殊性，<strong class=\"xt-keyword cloze\" data-cloze=\"才能\" data-ghost=\"才···\">才能</strong>认清事物的<strong class=\"xt-keyword cloze\" data-cloze=\"本质和发展规律\" data-ghost=\"本···\">本质和发展规律</strong>，",
-                  "text": "只有具体分析矛盾的特殊性，才能认清事物的本质和发展规律，",
-                  "start": 30.2,
-                  "end": 34.76
-                },
-                {
-                  "id": "pol_sp_q34_s1_1_s5",
-                  "html": "并采取<strong class=\"xt-keyword cloze\" data-cloze=\"正确的方法\" data-ghost=\"正···\">正确的方法</strong>和措施去<strong class=\"xt-keyword cloze\" data-cloze=\"解决矛盾\" data-ghost=\"解···\">解决矛盾</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"推动事物的发展\" data-ghost=\"推···\">推动事物的发展</strong>。",
-                  "text": "并采取正确的方法和措施去解决矛盾，推动事物的发展。",
-                  "start": 35.0,
-                  "end": 39.24
+                  "kind": "l2_box",
+                  "title_raw": "特殊性：",
+                  "title_html": "特殊性：",
+                  "title_plain": "特殊性：",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "个性",
+                      "title_html": "个性",
+                      "title_plain": "个性",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "",
+                          "text_raw": "1.{{各个事物}}的具体矛盾（不同）",
+                          "text_html": "1.<strong class=\"xt-keyword cloze\" data-cloze=\"各个事物\" data-ghost=\"各···\">各个事物</strong>的具体矛盾（不同）",
+                          "text_plain": "1.各个事物的具体矛盾（不同）",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q34_s1_1_lf_6",
+                          "tts_id": "pol_sp_q34_s1_1_lf_6",
+                          "start": 11.27,
+                          "end": 14.15
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "2.{{每个矛盾的不同方面}}在发展的{{不同阶段上}}（不同）",
+                          "text_html": "2.<strong class=\"xt-keyword cloze\" data-cloze=\"每个矛盾的不同方面\" data-ghost=\"每···\">每个矛盾的不同方面</strong>在发展的<strong class=\"xt-keyword cloze\" data-cloze=\"不同阶段上\" data-ghost=\"不···\">不同阶段上</strong>（不同）",
+                          "text_plain": "2.每个矛盾的不同方面在发展的不同阶段上（不同）",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q34_s1_1_lf_7",
+                          "tts_id": "pol_sp_q34_s1_1_lf_7",
+                          "start": 14.68,
+                          "end": 19.08
+                        }
+                      ],
+                      "tts_id": "pol_sp_q34_s1_1_l3_5",
+                      "start": 10.23,
+                      "end": 10.71
+                    },
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "{{决定了}}事物不同{{性质}}",
+                      "title_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"决定了\" data-ghost=\"决···\">决定了</strong>事物不同<strong class=\"xt-keyword cloze\" data-cloze=\"性质\" data-ghost=\"性···\">性质</strong>",
+                      "title_plain": "决定了事物不同性质",
+                      "bridge_raw": "只有{{具体分析矛盾的特殊性}}，才能 → 才能",
+                      "bridge_html": "只有<strong class=\"xt-keyword cloze\" data-cloze=\"具体分析矛盾的特殊性\" data-ghost=\"具···\">具体分析矛盾的特殊性</strong>，才能 → 才能",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "",
+                          "text_raw": "①认清事物：{{本质、规律}}",
+                          "text_html": "①认清事物：<strong class=\"xt-keyword cloze\" data-cloze=\"本质、规律\" data-ghost=\"本···\">本质、规律</strong>",
+                          "text_plain": "①认清事物：本质、规律",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q34_s1_1_lf_9",
+                          "tts_id": "pol_sp_q34_s1_1_lf_9",
+                          "start": 25.02,
+                          "end": 27.34
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "②采取{{正确的方法措施}}去{{解决矛盾}}",
+                          "text_html": "②采取<strong class=\"xt-keyword cloze\" data-cloze=\"正确的方法措施\" data-ghost=\"正···\">正确的方法措施</strong>去<strong class=\"xt-keyword cloze\" data-cloze=\"解决矛盾\" data-ghost=\"解···\">解决矛盾</strong>",
+                          "text_plain": "②采取正确的方法措施去解决矛盾",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q34_s1_1_lf_10",
+                          "tts_id": "pol_sp_q34_s1_1_lf_10",
+                          "start": 27.74,
+                          "end": 31.18
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "③{{推动事物发展}}",
+                          "text_html": "③<strong class=\"xt-keyword cloze\" data-cloze=\"推动事物发展\" data-ghost=\"推···\">推动事物发展</strong>",
+                          "text_plain": "③推动事物发展",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q34_s1_1_lf_11",
+                          "tts_id": "pol_sp_q34_s1_1_lf_11",
+                          "start": 31.63,
+                          "end": 33.15
+                        }
+                      ],
+                      "tts_id": "pol_sp_q34_s1_1_l3_8",
+                      "start": 19.45,
+                      "end": 24.65
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s1_1_l2_4",
+                  "start": 9.3,
+                  "end": 9.94
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q34_s1_1_l1_1",
+              "start": 3.49,
+              "end": 4.85
             },
             {
-              "label": "【相互联系 → 任何事物都是共性和个性的统一】",
-              "levels": [
-                "相互联系",
-                "任何事物都是共性和个性的统一"
-              ],
-              "depth": 1,
-              "label_start": 39.988,
-              "label_end": 43.588,
-              "html": "任何事物都是<strong class=\"xt-keyword cloze\" data-cloze=\"共性和个性的统一\" data-ghost=\"共···\">共性和个性的统一</strong>，个性<strong class=\"xt-keyword cloze\" data-cloze=\"离不开\" data-ghost=\"离···\">离不开</strong>共性、共性<strong class=\"xt-keyword cloze\" data-cloze=\"离不开\" data-ghost=\"离···\">离不开</strong>个性，共性<strong class=\"xt-keyword cloze\" data-cloze=\"寓于个性之中\" data-ghost=\"寓···\">寓于个性之中</strong>。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "相互联系",
+              "title_html": "相互联系",
+              "title_plain": "相互联系",
+              "bridge_raw": "任何事物都是{{共性和个性的统一}}",
+              "bridge_html": "任何事物都是<strong class=\"xt-keyword cloze\" data-cloze=\"共性和个性的统一\" data-ghost=\"共···\">共性和个性的统一</strong>",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s1_1_s6",
-                  "html": "任何事物都是<strong class=\"xt-keyword cloze\" data-cloze=\"共性和个性的统一\" data-ghost=\"共···\">共性和个性的统一</strong>，个性<strong class=\"xt-keyword cloze\" data-cloze=\"离不开\" data-ghost=\"离···\">离不开</strong>共性、共性<strong class=\"xt-keyword cloze\" data-cloze=\"离不开\" data-ghost=\"离···\">离不开</strong>个性，共性<strong class=\"xt-keyword cloze\" data-cloze=\"寓于个性之中\" data-ghost=\"寓···\">寓于个性之中</strong>。",
-                  "text": "任何事物都是共性和个性的统一，个性离不开共性、共性离不开个性，共性寓于个性之中。",
-                  "start": 43.968,
-                  "end": 51.008
+                  "cue": "",
+                  "text_raw": "1.共性{{离不开}}个性，个性也{{离不开}}共性",
+                  "text_html": "1.共性<strong class=\"xt-keyword cloze\" data-cloze=\"离不开\" data-ghost=\"离···\">离不开</strong>个性，个性也<strong class=\"xt-keyword cloze\" data-cloze=\"离不开\" data-ghost=\"离···\">离不开</strong>共性",
+                  "text_plain": "1.共性离不开个性，个性也离不开共性",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s1_1_lf_13",
+                  "tts_id": "pol_sp_q34_s1_1_lf_13",
+                  "start": 38.32,
+                  "end": 41.52
+                },
+                {
+                  "cue": "",
+                  "text_raw": "2.共性{{寓于}}个性之中",
+                  "text_html": "2.共性<strong class=\"xt-keyword cloze\" data-cloze=\"寓于\" data-ghost=\"寓···\">寓于</strong>个性之中",
+                  "text_plain": "2.共性寓于个性之中",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s1_1_lf_14",
+                  "tts_id": "pol_sp_q34_s1_1_lf_14",
+                  "start": 41.89,
+                  "end": 43.73
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q34_s1_1_l1_12",
+              "start": 33.55,
+              "end": 38.03
             }
           ],
-          "anlang_start": 0.08,
-          "anlang_end": 51.256
+          "lead_start": 0.16,
+          "lead_end": 3.12,
+          "anlang_start": 0.16,
+          "anlang_end": 44.0
         },
         {
           "id": "pol_sp_q34_s1_2",
           "code": "Q34-S1-2",
           "num": 2,
-          "title": "套一问2 · 联系普遍性、系统观念（思维） / 人民群众",
+          "title": "套一问2 · 联系普遍性 系统观念（思维） / 人民群众",
           "priority": "★肖四套一",
           "question": "“从全局谋划一域”，“尊重群众首创精神”对我们有何启示。",
           "approach": "题干关键词分析：全局→联系普遍性、系统；群众→人民群众历史创造者；首创精神→意识的能动性。",
-          "triggers": "题干关键词分析：全局→联系普遍性、系统；群众→人民群众历史创造者；首创精神→意识的能动性。",
-          "lead_start": 52.056,
-          "lead_end": 56.472,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【联系普遍性、系统观念（思维） → 联系 → 是什么？ / 方法论】",
-              "levels": [
-                "联系普遍性、系统观念（思维）",
-                "联系",
-                "是什么？ / 方法论"
-              ],
-              "depth": 2,
-              "label_start": 56.972,
-              "label_end": 61.94,
-              "html": "万事万物是<strong class=\"xt-keyword cloze\" data-cloze=\"相互联系、相互依存\" data-ghost=\"相···\">相互联系、相互依存</strong>的，只有用<strong class=\"xt-keyword cloze\" data-cloze=\"普遍联系的、全面系统的、发展变化\" data-ghost=\"普···\">普遍联系的、全面系统的、发展变化</strong>的观点观察事物，才能<strong class=\"xt-keyword cloze\" data-cloze=\"把握事物发展规律\" data-ghost=\"把···\">把握事物发展规律</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "【联系普遍性 系统观念（思维）】联系",
+              "title_html": "【联系普遍性 系统观念（思维）】联系",
+              "title_plain": "【联系普遍性 系统观念（思维）】联系",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s1_2_s1",
-                  "html": "万事万物是<strong class=\"xt-keyword cloze\" data-cloze=\"相互联系、相互依存\" data-ghost=\"相···\">相互联系、相互依存</strong>的，只有用<strong class=\"xt-keyword cloze\" data-cloze=\"普遍联系的、全面系统的、发展变化\" data-ghost=\"普···\">普遍联系的、全面系统的、发展变化</strong>的观点观察事物，才能<strong class=\"xt-keyword cloze\" data-cloze=\"把握事物发展规律\" data-ghost=\"把···\">把握事物发展规律</strong>。",
-                  "text": "万事万物是相互联系、相互依存的，只有用普遍联系的、全面系统的、发展变化的观点观察事物，才能把握事物发展规律。",
-                  "start": 62.32,
-                  "end": 71.36
-                }
-              ]
-            },
-            {
-              "label": "【联系普遍性、系统观念（思维） → 系统 → 是什么？】",
-              "levels": [
-                "联系普遍性、系统观念（思维）",
-                "系统",
-                "是什么？"
-              ],
-              "depth": 2,
-              "label_start": 72.196,
-              "label_end": 76.612,
-              "html": "系统观念是运用<strong class=\"xt-keyword cloze\" data-cloze=\"事物普遍联系\" data-ghost=\"事···\">事物普遍联系</strong>的观点，把握<strong class=\"xt-keyword cloze\" data-cloze=\"系统与要素、要素与要素、结构与层次、系统与环境\" data-ghost=\"系···\">系统与要素、要素与要素、结构与层次、系统与环境</strong>之间相互作用的动态过程，是具有基础性的<strong class=\"xt-keyword cloze\" data-cloze=\"思想和工作方法\" data-ghost=\"思···\">思想和工作方法</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_s1_2_s2",
-                  "html": "系统观念是运用<strong class=\"xt-keyword cloze\" data-cloze=\"事物普遍联系\" data-ghost=\"事···\">事物普遍联系</strong>的观点，",
-                  "text": "系统观念是运用事物普遍联系的观点，",
-                  "start": 77.072,
-                  "end": 79.632
+                  "kind": "l2_box",
+                  "title_raw": "是什么？",
+                  "title_html": "是什么？",
+                  "title_plain": "是什么？",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "万事万物是{{相互联系、相互依存}}的",
+                      "text_html": "万事万物是<strong class=\"xt-keyword cloze\" data-cloze=\"相互联系、相互依存\" data-ghost=\"相···\">相互联系、相互依存</strong>的",
+                      "text_plain": "万事万物是相互联系、相互依存的",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s1_2_lf_3",
+                      "tts_id": "pol_sp_q34_s1_2_lf_3",
+                      "start": 54.37,
+                      "end": 57.33
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s1_2_l2_2",
+                  "start": 53.49,
+                  "end": 54.05
                 },
                 {
-                  "id": "pol_sp_q34_s1_2_s3",
-                  "html": "把握<strong class=\"xt-keyword cloze\" data-cloze=\"系统与要素、要素与要素、结构与层次、系统与环境\" data-ghost=\"系···\">系统与要素、要素与要素、结构与层次、系统与环境</strong>之间相互作用的动态过程，是具有基础性的<strong class=\"xt-keyword cloze\" data-cloze=\"思想和工作方法\" data-ghost=\"思···\">思想和工作方法</strong>。",
-                  "text": "把握系统与要素、要素与要素、结构与层次、系统与环境之间相互作用的动态过程，是具有基础性的思想和工作方法。",
-                  "start": 79.952,
-                  "end": 88.992
+                  "kind": "l2_box",
+                  "title_raw": "方法论：",
+                  "title_html": "方法论：",
+                  "title_plain": "方法论：",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "只有用{{普遍联系}}的、{{全面系统}}的、{{发展变化}}的观点观察事物，才能把握事物发展{{规律}}",
+                      "text_html": "只有用<strong class=\"xt-keyword cloze\" data-cloze=\"普遍联系\" data-ghost=\"普···\">普遍联系</strong>的、<strong class=\"xt-keyword cloze\" data-cloze=\"全面系统\" data-ghost=\"全···\">全面系统</strong>的、<strong class=\"xt-keyword cloze\" data-cloze=\"发展变化\" data-ghost=\"发···\">发展变化</strong>的观点观察事物，才能把握事物发展<strong class=\"xt-keyword cloze\" data-cloze=\"规律\" data-ghost=\"规···\">规律</strong>",
+                      "text_plain": "只有用普遍联系的、全面系统的、发展变化的观点观察事物，才能把握事物发展规律",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s1_2_lf_5",
+                      "tts_id": "pol_sp_q34_s1_2_lf_5",
+                      "start": 58.58,
+                      "end": 65.3
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s1_2_l2_4",
+                  "start": 57.62,
+                  "end": 58.18
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q34_s1_2_l1_1",
+              "start": 49.2,
+              "end": 53.12
             },
             {
-              "label": "【联系普遍性、系统观念（思维） → 系统 → 方法论】",
-              "levels": [
-                "联系普遍性、系统观念（思维）",
-                "系统",
-                "方法论"
-              ],
-              "depth": 2,
-              "label_start": 89.748,
-              "label_end": 93.996,
-              "html": "坚持系统观念，要把握好<strong class=\"xt-keyword cloze\" data-cloze=\"全局与局部\" data-ghost=\"全···\">全局与局部</strong>的关系，加强<strong class=\"xt-keyword cloze\" data-cloze=\"全局性\" data-ghost=\"全···\">全局性</strong>谋划、<strong class=\"xt-keyword cloze\" data-cloze=\"战略性\" data-ghost=\"战···\">战略性</strong>布局和<strong class=\"xt-keyword cloze\" data-cloze=\"整体性\" data-ghost=\"整···\">整体性</strong>推进。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "【联系普遍性 系统观念（思维）】系统",
+              "title_html": "【联系普遍性 系统观念（思维）】系统",
+              "title_plain": "【联系普遍性 系统观念（思维）】系统",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s1_2_s4",
-                  "html": "坚持系统观念，要把握好<strong class=\"xt-keyword cloze\" data-cloze=\"全局与局部\" data-ghost=\"全···\">全局与局部</strong>的关系，加强<strong class=\"xt-keyword cloze\" data-cloze=\"全局性\" data-ghost=\"全···\">全局性</strong>谋划、<strong class=\"xt-keyword cloze\" data-cloze=\"战略性\" data-ghost=\"战···\">战略性</strong>布局和<strong class=\"xt-keyword cloze\" data-cloze=\"整体性\" data-ghost=\"整···\">整体性</strong>推进。",
-                  "text": "坚持系统观念，要把握好全局与局部的关系，加强全局性谋划、战略性布局和整体性推进。",
-                  "start": 94.376,
-                  "end": 102.536
-                }
-              ]
-            },
-            {
-              "label": "【人民群众 → 地位】",
-              "levels": [
-                "人民群众",
-                "地位"
-              ],
-              "depth": 1,
-              "label_start": 103.292,
-              "label_end": 104.972,
-              "html": "在社会历史发展过程中。人民群众起着<strong class=\"xt-keyword cloze\" data-cloze=\"决定性\" data-ghost=\"决···\">决定性</strong>的作用。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_s1_2_s5",
-                  "html": "在社会历史发展过程中。",
-                  "text": "在社会历史发展过程中。",
-                  "start": 105.352,
-                  "end": 107.032
+                  "kind": "l2_box",
+                  "title_raw": "是什么？",
+                  "title_html": "是什么？",
+                  "title_plain": "是什么？",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①系统观念是运用事物{{普遍联系}}的观点",
+                      "text_html": "①系统观念是运用事物<strong class=\"xt-keyword cloze\" data-cloze=\"普遍联系\" data-ghost=\"普···\">普遍联系</strong>的观点",
+                      "text_plain": "①系统观念是运用事物普遍联系的观点",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s1_2_lf_8",
+                      "tts_id": "pol_sp_q34_s1_2_lf_8",
+                      "start": 69.988,
+                      "end": 73.72
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②把握{{系统与要素、要素与要素、结构与层次、系统与环境}}之间相互作用的动态过程",
+                      "text_html": "②把握<strong class=\"xt-keyword cloze\" data-cloze=\"系统与要素、要素与要素、结构与层次、系统与环境\" data-ghost=\"系···\">系统与要素、要素与要素、结构与层次、系统与环境</strong>之间相互作用的动态过程",
+                      "text_plain": "②把握系统与要素、要素与要素、结构与层次、系统与环境之间相互作用的动态过程",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s1_2_lf_9",
+                      "tts_id": "pol_sp_q34_s1_2_lf_9",
+                      "start": 73.93,
+                      "end": 81.29
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "③是具有基础性的{{思想和工作方法}}",
+                      "text_html": "③是具有基础性的<strong class=\"xt-keyword cloze\" data-cloze=\"思想和工作方法\" data-ghost=\"思···\">思想和工作方法</strong>",
+                      "text_plain": "③是具有基础性的思想和工作方法",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s1_2_lf_10",
+                      "tts_id": "pol_sp_q34_s1_2_lf_10",
+                      "start": 81.58,
+                      "end": 84.86
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s1_2_l2_7",
+                  "start": 69.32,
+                  "end": 69.98
                 },
                 {
-                  "id": "pol_sp_q34_s1_2_s6",
-                  "html": "人民群众起着<strong class=\"xt-keyword cloze\" data-cloze=\"决定性\" data-ghost=\"决···\">决定性</strong>的作用。",
-                  "text": "人民群众起着决定性的作用。",
-                  "start": 107.352,
-                  "end": 109.512
+                  "kind": "l2_box",
+                  "title_raw": "方法论：",
+                  "title_html": "方法论：",
+                  "title_plain": "方法论：",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "坚持系统观念，要把握好{{全局与局部}}的关系，加强全局性谋划、{{战略性}}布局和{{整体性}}推进",
+                      "text_html": "坚持系统观念，要把握好<strong class=\"xt-keyword cloze\" data-cloze=\"全局与局部\" data-ghost=\"全···\">全局与局部</strong>的关系，加强全局性谋划、<strong class=\"xt-keyword cloze\" data-cloze=\"战略性\" data-ghost=\"战···\">战略性</strong>布局和<strong class=\"xt-keyword cloze\" data-cloze=\"整体性\" data-ghost=\"整···\">整体性</strong>推进",
+                      "text_plain": "坚持系统观念，要把握好全局与局部的关系，加强全局性谋划、战略性布局和整体性推进",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s1_2_lf_12",
+                      "tts_id": "pol_sp_q34_s1_2_lf_12",
+                      "start": 85.95,
+                      "end": 93.87
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s1_2_l2_11",
+                  "start": 85.15,
+                  "end": 85.71
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q34_s1_2_l1_6",
+              "start": 65.59,
+              "end": 69.11
             },
             {
-              "label": "【人民群众 → 创造者】",
-              "levels": [
-                "人民群众",
-                "创造者"
-              ],
-              "depth": 1,
-              "label_start": 110.26,
-              "label_end": 112.18,
-              "html": "人民群众是<strong class=\"xt-keyword cloze\" data-cloze=\"社会物质财富的创造者、社会精神财富的创造者、社会变革的决定力量\" data-ghost=\"社···\">社会物质财富的创造者、社会精神财富的创造者、社会变革的决定力量</strong>。",
-              "clauses": [
+              "idx": 3,
+              "title_raw": "【人民群众】地位",
+              "title_html": "【人民群众】地位",
+              "title_plain": "【人民群众】地位",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s1_2_s7",
-                  "html": "人民群众是<strong class=\"xt-keyword cloze\" data-cloze=\"社会物质财富的创造者、社会精神财富的创造者、社会变革的决定力量\" data-ghost=\"社···\">社会物质财富的创造者、社会精神财富的创造者、社会变革的决定力量</strong>。",
-                  "text": "人民群众是社会物质财富的创造者、社会精神财富的创造者、社会变革的决定力量。",
-                  "start": 112.56,
-                  "end": 119.28
+                  "cue": "",
+                  "text_raw": "在社会历史发展过程中，人民群众起着{{决定性}}的作用",
+                  "text_html": "在社会历史发展过程中，人民群众起着<strong class=\"xt-keyword cloze\" data-cloze=\"决定性\" data-ghost=\"决···\">决定性</strong>的作用",
+                  "text_plain": "在社会历史发展过程中，人民群众起着决定性的作用",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s1_2_lf_14",
+                  "tts_id": "pol_sp_q34_s1_2_lf_14",
+                  "start": 96.64,
+                  "end": 100.88
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q34_s1_2_l1_13",
+              "start": 94.16,
+              "end": 96.24
+            },
+            {
+              "idx": 4,
+              "title_raw": "【人民群众】创造者",
+              "title_html": "【人民群众】创造者",
+              "title_plain": "【人民群众】创造者",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
+                {
+                  "cue": "",
+                  "text_raw": "①社会{{物质财富}}的创造者",
+                  "text_html": "①社会<strong class=\"xt-keyword cloze\" data-cloze=\"物质财富\" data-ghost=\"物···\">物质财富</strong>的创造者",
+                  "text_plain": "①社会物质财富的创造者",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s1_2_lf_16",
+                  "tts_id": "pol_sp_q34_s1_2_lf_16",
+                  "start": 103.978,
+                  "end": 106.21
+                },
+                {
+                  "cue": "",
+                  "text_raw": "②社会{{精神财富}}的创造者",
+                  "text_html": "②社会<strong class=\"xt-keyword cloze\" data-cloze=\"精神财富\" data-ghost=\"精···\">精神财富</strong>的创造者",
+                  "text_plain": "②社会精神财富的创造者",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s1_2_lf_17",
+                  "tts_id": "pol_sp_q34_s1_2_lf_17",
+                  "start": 106.66,
+                  "end": 108.9
+                },
+                {
+                  "cue": "",
+                  "text_raw": "③{{社会变革}}的{{决定力量}}",
+                  "text_html": "③<strong class=\"xt-keyword cloze\" data-cloze=\"社会变革\" data-ghost=\"社···\">社会变革</strong>的<strong class=\"xt-keyword cloze\" data-cloze=\"决定力量\" data-ghost=\"决···\">决定力量</strong>",
+                  "text_plain": "③社会变革的决定力量",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s1_2_lf_18",
+                  "tts_id": "pol_sp_q34_s1_2_lf_18",
+                  "start": 109.19,
+                  "end": 111.35
+                }
+              ],
+              "tts_id": "pol_sp_q34_s1_2_l1_15",
+              "start": 101.17,
+              "end": 103.97
             }
           ],
-          "anlang_start": 52.056,
-          "anlang_end": 119.368
+          "lead_start": 44.83,
+          "lead_end": 48.91,
+          "anlang_start": 44.83,
+          "anlang_end": 111.542
         },
         {
           "id": "pol_sp_q34_s2_1",
@@ -43618,97 +43859,143 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套二",
           "question": "运用主观能动性与客观规律性相统一的原理，分析为什么要“把需要和可能统一起来”。",
           "approach": "题干直接告诉原理：主观能动性与客观规律性相统一",
-          "triggers": "题干直接告诉原理：主观能动性与客观规律性相统一",
-          "lead_start": 120.168,
-          "lead_end": 123.528,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【前提】",
-              "levels": [
-                "前提"
-              ],
-              "depth": 0,
-              "label_start": 124.028,
-              "label_end": 125.012,
-              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"尊重客观规律\" data-ghost=\"尊···\">尊重客观规律</strong>是正确发挥主观能动性的<strong class=\"xt-keyword cloze\" data-cloze=\"前提\" data-ghost=\"前···\">前提</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "{{前提}}",
+              "title_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"前提\" data-ghost=\"前···\">前提</strong>",
+              "title_plain": "前提",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s2_1_s1",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"尊重客观规律\" data-ghost=\"尊···\">尊重客观规律</strong>是正确发挥主观能动性的<strong class=\"xt-keyword cloze\" data-cloze=\"前提\" data-ghost=\"前···\">前提</strong>。",
-                  "text": "尊重客观规律是正确发挥主观能动性的前提。",
-                  "start": 125.472,
-                  "end": 128.912
+                  "cue": "",
+                  "text_raw": "尊重客观规律",
+                  "text_html": "尊重客观规律",
+                  "text_plain": "尊重客观规律",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s2_1_lf_2",
+                  "tts_id": "pol_sp_q34_s2_1_lf_2",
+                  "start": 117.062,
+                  "end": 118.182
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q34_s2_1_l1_1",
+              "start": 115.702,
+              "end": 116.662
             },
             {
-              "label": "【怎么发现】",
-              "levels": [
-                "怎么发现"
-              ],
-              "depth": 0,
-              "label_start": 129.748,
-              "label_end": 131.116,
-              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"只有\" data-ghost=\"只···\">只有</strong>充分发挥主观能动性，<strong class=\"xt-keyword cloze\" data-cloze=\"才能\" data-ghost=\"才···\">才能</strong>正确认识和利用客观规律。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "怎么发现",
+              "title_html": "怎么发现",
+              "title_plain": "怎么发现",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s2_1_s2",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"只有\" data-ghost=\"只···\">只有</strong>充分发挥主观能动性，<strong class=\"xt-keyword cloze\" data-cloze=\"才能\" data-ghost=\"才···\">才能</strong>正确认识和利用客观规律。",
-                  "text": "只有充分发挥主观能动性，才能正确认识和利用客观规律。",
-                  "start": 131.496,
-                  "end": 135.976
-                }
-              ]
-            },
-            {
-              "label": "【怎么发现 → 认识角度】",
-              "levels": [
-                "怎么发现",
-                "认识角度"
-              ],
-              "depth": 1,
-              "label_start": 136.716,
-              "label_end": 138.564,
-              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"只有\" data-ghost=\"只···\">只有</strong>从实际出发、充分反映客观规律的认识，<strong class=\"xt-keyword cloze\" data-cloze=\"才是\" data-ghost=\"才···\">才是</strong>正确的认识；<strong class=\"xt-keyword cloze\" data-cloze=\"只有\" data-ghost=\"只···\">只有</strong>以正确的认识为指导，<strong class=\"xt-keyword cloze\" data-cloze=\"才能\" data-ghost=\"才···\">才能</strong>形成正确的行动。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_s2_1_s3",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"只有\" data-ghost=\"只···\">只有</strong>从实际出发、充分反映客观规律的认识，<strong class=\"xt-keyword cloze\" data-cloze=\"才是\" data-ghost=\"才···\">才是</strong>正确的认识；",
-                  "text": "只有从实际出发、充分反映客观规律的认识，才是正确的认识；",
-                  "start": 138.944,
-                  "end": 143.664
+                  "cue": "",
+                  "text_raw": "{{只有......才能}}正确认识和利用客观规律",
+                  "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"只有......才能\" data-ghost=\"只···\">只有......才能</strong>正确认识和利用客观规律",
+                  "text_plain": "只有......才能正确认识和利用客观规律",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s2_1_lf_4",
+                  "tts_id": "pol_sp_q34_s2_1_lf_4",
+                  "start": 119.992,
+                  "end": 122.952
                 },
                 {
-                  "id": "pol_sp_q34_s2_1_s4",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"只有\" data-ghost=\"只···\">只有</strong>以正确的认识为指导，<strong class=\"xt-keyword cloze\" data-cloze=\"才能\" data-ghost=\"才···\">才能</strong>形成正确的行动。",
-                  "text": "只有以正确的认识为指导，才能形成正确的行动。",
-                  "start": 144.064,
-                  "end": 147.664
+                  "kind": "l2_box",
+                  "title_raw": "认识角度：",
+                  "title_html": "认识角度：",
+                  "title_plain": "认识角度：",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "{{只有}}从实际出发、充分反映客观规律的认识，{{才是}}正确的认识",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"只有\" data-ghost=\"只···\">只有</strong>从实际出发、充分反映客观规律的认识，<strong class=\"xt-keyword cloze\" data-cloze=\"才是\" data-ghost=\"才···\">才是</strong>正确的认识",
+                      "text_plain": "只有从实际出发、充分反映客观规律的认识，才是正确的认识",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s2_1_lf_6",
+                      "tts_id": "pol_sp_q34_s2_1_lf_6",
+                      "start": 124.282,
+                      "end": 128.682
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "{{只有}}以正确的认识为指导，才能形成正确的行动",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"只有\" data-ghost=\"只···\">只有</strong>以正确的认识为指导，才能形成正确的行动",
+                      "text_plain": "只有以正确的认识为指导，才能形成正确的行动",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s2_1_lf_7",
+                      "tts_id": "pol_sp_q34_s2_1_lf_7",
+                      "start": 129.132,
+                      "end": 132.412
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s2_1_l2_5",
+                  "start": 123.242,
+                  "end": 123.962
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q34_s2_1_l1_3",
+              "start": 118.472,
+              "end": 119.752
             },
             {
-              "label": "【途径】",
-              "levels": [
-                "途径"
-              ],
-              "depth": 0,
-              "label_start": 148.412,
-              "label_end": 149.228,
-              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"实践\" data-ghost=\"实···\">实践</strong>是正确发挥人的主观能动性的<strong class=\"xt-keyword cloze\" data-cloze=\"根本途径\" data-ghost=\"根···\">根本途径</strong>。",
-              "clauses": [
+              "idx": 3,
+              "title_raw": "{{途径}}",
+              "title_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"途径\" data-ghost=\"途···\">途径</strong>",
+              "title_plain": "途径",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s2_1_s5",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"实践\" data-ghost=\"实···\">实践</strong>是正确发挥人的主观能动性的<strong class=\"xt-keyword cloze\" data-cloze=\"根本途径\" data-ghost=\"根···\">根本途径</strong>。",
-                  "text": "实践是正确发挥人的主观能动性的根本途径。",
-                  "start": 149.608,
-                  "end": 152.968
+                  "cue": "",
+                  "text_raw": "{{实践}}",
+                  "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"实践\" data-ghost=\"实···\">实践</strong>",
+                  "text_plain": "实践",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s2_1_lf_9",
+                  "tts_id": "pol_sp_q34_s2_1_lf_9",
+                  "start": 134.222,
+                  "end": 134.782
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q34_s2_1_l1_8",
+              "start": 132.782,
+              "end": 133.902
             }
           ],
-          "anlang_start": 120.168,
-          "anlang_end": 153.224
+          "lead_start": 112.372,
+          "lead_end": 115.412,
+          "anlang_start": 112.372,
+          "anlang_end": 134.972
         },
         {
           "id": "pol_sp_q34_s2_2",
@@ -43718,106 +44005,172 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套二",
           "question": "说明把读“有字书”和读“无字书”结合起来所体现的认识论原理。",
           "approach": "读材料结合关键词分析：“有字书”是党的创新理论、各类专业知识的载体。“无字书”是具体生动的社会现实，是人民群众的实践和创新智慧。体现了实践和认识的辩证关系原理。",
-          "triggers": "读材料结合关键词分析：“有字书”是党的创新理论、各类专业知识的载体。“无字书”是具体生动的社会现实，是人民群众的实践和创新智慧。体现了实践和认识的辩证关系原理。",
-          "lead_start": 154.024,
-          "lead_end": 156.76,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【实践决定认识 → 实践】",
-              "levels": [
-                "实践决定认识",
-                "实践"
-              ],
-              "depth": 1,
-              "label_start": 157.26,
-              "label_end": 160.308,
-              "html": "实践是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"基础\" data-ghost=\"基···\">基础</strong>，实践在认识活动中起着<strong class=\"xt-keyword cloze\" data-cloze=\"决定性\" data-ghost=\"决···\">决定性</strong>的作用。实践是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"来源、认识发展的动力、认识的目的、检验认识真理性的唯一标准\" data-ghost=\"来···\">来源、认识发展的动力、认识的目的、检验认识真理性的唯一标准</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "实践决定认识",
+              "title_html": "实践决定认识",
+              "title_plain": "实践决定认识",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "认识 —[{{指导}}]→ 实践",
+              "link_html": "认识 —[<strong class=\"xt-keyword cloze\" data-cloze=\"指导\" data-ghost=\"指···\">指导</strong>]→ 实践",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s2_2_s1",
-                  "html": "实践是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"基础\" data-ghost=\"基···\">基础</strong>，实践在认识活动中起着<strong class=\"xt-keyword cloze\" data-cloze=\"决定性\" data-ghost=\"决···\">决定性</strong>的作用。",
-                  "text": "实践是认识的基础，实践在认识活动中起着决定性的作用。",
-                  "start": 160.688,
-                  "end": 165.248
+                  "kind": "l2_box",
+                  "title_raw": "实践",
+                  "title_html": "实践",
+                  "title_plain": "实践",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "是......的{{基础，决定}}",
+                      "text_html": "是......的<strong class=\"xt-keyword cloze\" data-cloze=\"基础，决定\" data-ghost=\"基···\">基础，决定</strong>",
+                      "text_plain": "是......的基础，决定",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s2_2_lf_3",
+                      "tts_id": "pol_sp_q34_s2_2_lf_3",
+                      "start": 140.942,
+                      "end": 143.098
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "是{{来源、动力、目的、唯一标准}}",
+                      "text_html": "是<strong class=\"xt-keyword cloze\" data-cloze=\"来源、动力、目的、唯一标准\" data-ghost=\"来···\">来源、动力、目的、唯一标准</strong>",
+                      "text_plain": "是来源、动力、目的、唯一标准",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s2_2_lf_4",
+                      "tts_id": "pol_sp_q34_s2_2_lf_4",
+                      "start": 143.106,
+                      "end": 146.062
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s2_2_l2_2",
+                  "start": 140.172,
+                  "end": 140.732
                 },
                 {
-                  "id": "pol_sp_q34_s2_2_s2",
-                  "html": "实践是认识的<strong class=\"xt-keyword cloze\" data-cloze=\"来源、认识发展的动力、认识的目的、检验认识真理性的唯一标准\" data-ghost=\"来···\">来源、认识发展的动力、认识的目的、检验认识真理性的唯一标准</strong>。",
-                  "text": "实践是认识的来源、认识发展的动力、认识的目的、检验认识真理性的唯一标准。",
-                  "start": 165.568,
-                  "end": 171.648
+                  "kind": "l2_box",
+                  "title_raw": "认识",
+                  "title_html": "认识",
+                  "title_plain": "认识",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "认识的本质是主体在{{实践基础}}上对客体的{{能动反映}}",
+                      "text_html": "认识的本质是主体在<strong class=\"xt-keyword cloze\" data-cloze=\"实践基础\" data-ghost=\"实···\">实践基础</strong>上对客体的<strong class=\"xt-keyword cloze\" data-cloze=\"能动反映\" data-ghost=\"能···\">能动反映</strong>",
+                      "text_plain": "认识的本质是主体在实践基础上对客体的能动反映",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s2_2_lf_6",
+                      "tts_id": "pol_sp_q34_s2_2_lf_6",
+                      "start": 147.0,
+                      "end": 150.832
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s2_2_l2_5",
+                  "start": 146.192,
+                  "end": 146.992
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q34_s2_2_l1_1",
+              "start": 138.172,
+              "end": 139.932
             },
             {
-              "label": "【实践决定认识 → 认识】",
-              "levels": [
-                "实践决定认识",
-                "认识"
-              ],
-              "depth": 1,
-              "label_start": 172.388,
-              "label_end": 174.548,
-              "html": "认识的本质是主体在<strong class=\"xt-keyword cloze\" data-cloze=\"实践基础上\" data-ghost=\"实···\">实践基础上</strong>对客体的<strong class=\"xt-keyword cloze\" data-cloze=\"能动反映\" data-ghost=\"能···\">能动反映</strong>，来自于实践的认识或理论对实践具有<strong class=\"xt-keyword cloze\" data-cloze=\"指导作用\" data-ghost=\"指···\">指导作用</strong>。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "总规律",
+              "title_html": "总规律",
+              "title_plain": "总规律",
+              "bridge_raw": "是什么",
+              "bridge_html": "是什么",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s2_2_s3",
-                  "html": "认识的本质是主体在<strong class=\"xt-keyword cloze\" data-cloze=\"实践基础上\" data-ghost=\"实···\">实践基础上</strong>对客体的<strong class=\"xt-keyword cloze\" data-cloze=\"能动反映\" data-ghost=\"能···\">能动反映</strong>，来自于实践的认识或理论对实践具有<strong class=\"xt-keyword cloze\" data-cloze=\"指导作用\" data-ghost=\"指···\">指导作用</strong>。",
-                  "text": "认识的本质是主体在实践基础上对客体的能动反映，来自于实践的认识或理论对实践具有指导作用。",
-                  "start": 174.928,
-                  "end": 182.928
-                }
-              ]
-            },
-            {
-              "label": "【总规律 → 是什么】",
-              "levels": [
-                "总规律",
-                "是什么"
-              ],
-              "depth": 1,
-              "label_start": 183.748,
-              "label_end": 185.764,
-              "html": "实践与认识的辩证运动，是一个由<strong class=\"xt-keyword cloze\" data-cloze=\"感性认识\" data-ghost=\"感···\">感性认识</strong>到<strong class=\"xt-keyword cloze\" data-cloze=\"理性认识\" data-ghost=\"理···\">理性认识</strong>，又由<strong class=\"xt-keyword cloze\" data-cloze=\"理性认识\" data-ghost=\"理···\">理性认识</strong>到<strong class=\"xt-keyword cloze\" data-cloze=\"实践的飞跃\" data-ghost=\"实···\">实践的飞跃</strong>，是实践、认识、再实践、再认识，<strong class=\"xt-keyword cloze\" data-cloze=\"循环往复以至无穷的辩证发展\" data-ghost=\"循···\">循环往复以至无穷的辩证发展</strong>过程。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_s2_2_s4",
-                  "html": "实践与认识的辩证运动，是一个由<strong class=\"xt-keyword cloze\" data-cloze=\"感性认识\" data-ghost=\"感···\">感性认识</strong>到<strong class=\"xt-keyword cloze\" data-cloze=\"理性认识\" data-ghost=\"理···\">理性认识</strong>，又由<strong class=\"xt-keyword cloze\" data-cloze=\"理性认识\" data-ghost=\"理···\">理性认识</strong>到<strong class=\"xt-keyword cloze\" data-cloze=\"实践的飞跃\" data-ghost=\"实···\">实践的飞跃</strong>，",
-                  "text": "实践与认识的辩证运动，是一个由感性认识到理性认识，又由理性认识到实践的飞跃，",
-                  "start": 186.224,
-                  "end": 193.104
+                  "cue": "",
+                  "text_raw": "是一个{{由感性认识到理性认识}}，又由{{理性认识到实践}}的飞跃",
+                  "text_html": "是一个<strong class=\"xt-keyword cloze\" data-cloze=\"由感性认识到理性认识\" data-ghost=\"由···\">由感性认识到理性认识</strong>，又由<strong class=\"xt-keyword cloze\" data-cloze=\"理性认识到实践\" data-ghost=\"理···\">理性认识到实践</strong>的飞跃",
+                  "text_plain": "是一个由感性认识到理性认识，又由理性认识到实践的飞跃",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s2_2_lf_8",
+                  "tts_id": "pol_sp_q34_s2_2_lf_8",
+                  "start": 153.61,
+                  "end": 158.562
                 },
                 {
-                  "id": "pol_sp_q34_s2_2_s5",
-                  "html": "是实践、认识、再实践、再认识，<strong class=\"xt-keyword cloze\" data-cloze=\"循环往复以至无穷的辩证发展\" data-ghost=\"循···\">循环往复以至无穷的辩证发展</strong>过程。",
-                  "text": "是实践、认识、再实践、再认识，循环往复以至无穷的辩证发展过程。",
-                  "start": 193.504,
-                  "end": 199.584
+                  "cue": "",
+                  "text_raw": "是实践、认识、再实践、再认识，{{循环往复以至无穷的辩证发展}}过程",
+                  "text_html": "是实践、认识、再实践、再认识，<strong class=\"xt-keyword cloze\" data-cloze=\"循环往复以至无穷的辩证发展\" data-ghost=\"循···\">循环往复以至无穷的辩证发展</strong>过程",
+                  "text_plain": "是实践、认识、再实践、再认识，循环往复以至无穷的辩证发展过程",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s2_2_lf_9",
+                  "tts_id": "pol_sp_q34_s2_2_lf_9",
+                  "start": 158.932,
+                  "end": 165.332
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q34_s2_2_l1_7",
+              "start": 151.202,
+              "end": 153.602
             },
             {
-              "label": "【理论创新、实践创新】",
-              "levels": [
-                "理论创新、实践创新"
-              ],
-              "depth": 0,
-              "label_start": 200.34,
-              "label_end": 202.5,
-              "html": "理论创新和实践创新<strong class=\"xt-keyword cloze\" data-cloze=\"相互促进、辩证统一\" data-ghost=\"相···\">相互促进、辩证统一</strong>，不断实现更高阶段的创新发展。",
-              "clauses": [
+              "idx": 3,
+              "title_raw": "理论创新、实践创新",
+              "title_html": "理论创新、实践创新",
+              "title_plain": "理论创新、实践创新",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s2_2_s6",
-                  "html": "理论创新和实践创新<strong class=\"xt-keyword cloze\" data-cloze=\"相互促进、辩证统一\" data-ghost=\"相···\">相互促进、辩证统一</strong>，不断实现更高阶段的创新发展。",
-                  "text": "理论创新和实践创新相互促进、辩证统一，不断实现更高阶段的创新发展。",
-                  "start": 202.88,
-                  "end": 208.72
+                  "cue": "",
+                  "text_raw": "理论创新和实践创新{{相互促进、辩证统一}}，不断实现更高阶段的创新发展。",
+                  "text_html": "理论创新和实践创新<strong class=\"xt-keyword cloze\" data-cloze=\"相互促进、辩证统一\" data-ghost=\"相···\">相互促进、辩证统一</strong>，不断实现更高阶段的创新发展。",
+                  "text_plain": "理论创新和实践创新相互促进、辩证统一，不断实现更高阶段的创新发展。",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s2_2_lf_11",
+                  "tts_id": "pol_sp_q34_s2_2_lf_11",
+                  "start": 168.552,
+                  "end": 174.392
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q34_s2_2_l1_10",
+              "start": 165.622,
+              "end": 168.182
             }
           ],
-          "anlang_start": 154.024,
-          "anlang_end": 208.968
+          "lead_start": 135.802,
+          "lead_end": 137.882,
+          "anlang_start": 135.802,
+          "anlang_end": 174.626
         },
         {
           "id": "pol_sp_q34_s3_1",
@@ -43827,110 +44180,199 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套三",
           "question": "为什么“只见人、不见绿树”要不得，“只见树木、不见人”同样不足取？",
           "approach": "题干关键词分析：科技人、绿树→原理（人与自然的关系原理）",
-          "triggers": "题干关键词分析：科技人、绿树→原理（人与自然的关系原理）",
-          "lead_start": 209.768,
-          "lead_end": 212.336,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【是什么】",
-              "levels": [
-                "是什么"
-              ],
-              "depth": 0,
-              "label_start": 212.836,
-              "label_end": 213.724,
-              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"自然地理环境\" data-ghost=\"自···\">自然地理环境</strong>是人类社会生存和发展<strong class=\"xt-keyword cloze\" data-cloze=\"永恒的、必要的条件\" data-ghost=\"永···\">永恒的、必要的条件</strong>，是人们生活和生产的<strong class=\"xt-keyword cloze\" data-cloze=\"自然基础\" data-ghost=\"自···\">自然基础</strong>。离开一定的<strong class=\"xt-keyword cloze\" data-cloze=\"自然条件\" data-ghost=\"自···\">自然条件</strong>，人们就不可能进行生活和生产。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "是什么",
+              "title_html": "是什么",
+              "title_plain": "是什么",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s3_1_s1",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"自然地理环境\" data-ghost=\"自···\">自然地理环境</strong>是人类社会生存和发展<strong class=\"xt-keyword cloze\" data-cloze=\"永恒的、必要的条件\" data-ghost=\"永···\">永恒的、必要的条件</strong>，是人们生活和生产的<strong class=\"xt-keyword cloze\" data-cloze=\"自然基础\" data-ghost=\"自···\">自然基础</strong>。",
-                  "text": "自然地理环境是人类社会生存和发展永恒的、必要的条件，是人们生活和生产的自然基础。",
-                  "start": 214.104,
-                  "end": 221.464
+                  "cue": "",
+                  "text_raw": "是人类社会生存和发展{{永恒的、必要的条件}}",
+                  "text_html": "是人类社会生存和发展<strong class=\"xt-keyword cloze\" data-cloze=\"永恒的、必要的条件\" data-ghost=\"永···\">永恒的、必要的条件</strong>",
+                  "text_plain": "是人类社会生存和发展永恒的、必要的条件",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s3_1_lf_2",
+                  "tts_id": "pol_sp_q34_s3_1_lf_2",
+                  "start": 179.434,
+                  "end": 182.866
                 },
                 {
-                  "id": "pol_sp_q34_s3_1_s2",
-                  "html": "离开一定的<strong class=\"xt-keyword cloze\" data-cloze=\"自然条件\" data-ghost=\"自···\">自然条件</strong>，人们就不可能进行生活和生产。",
-                  "text": "离开一定的自然条件，人们就不可能进行生活和生产。",
-                  "start": 221.784,
-                  "end": 225.624
-                }
-              ]
-            },
-            {
-              "label": "【二者的桥梁】",
-              "levels": [
-                "二者的桥梁"
-              ],
-              "depth": 0,
-              "label_start": 226.452,
-              "label_end": 227.748,
-              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"实践\" data-ghost=\"实···\">实践</strong>是人类生存和发展<strong class=\"xt-keyword cloze\" data-cloze=\"最基本的活动\" data-ghost=\"最···\">最基本的活动</strong>，是自然界与人类社会<strong class=\"xt-keyword cloze\" data-cloze=\"分化与统一的基础\" data-ghost=\"分···\">分化与统一的基础</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_s3_1_s3",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"实践\" data-ghost=\"实···\">实践</strong>是人类生存和发展<strong class=\"xt-keyword cloze\" data-cloze=\"最基本的活动\" data-ghost=\"最···\">最基本的活动</strong>，是自然界与人类社会<strong class=\"xt-keyword cloze\" data-cloze=\"分化与统一的基础\" data-ghost=\"分···\">分化与统一的基础</strong>。",
-                  "text": "实践是人类生存和发展最基本的活动，是自然界与人类社会分化与统一的基础。",
-                  "start": 228.128,
-                  "end": 234.368
-                }
-              ]
-            },
-            {
-              "label": "【重要性】",
-              "levels": [
-                "重要性"
-              ],
-              "depth": 0,
-              "label_start": 235.196,
-              "label_end": 236.084,
-              "html": "自然生态平衡<strong class=\"xt-keyword cloze\" data-cloze=\"对社会生活起着重要作用\" data-ghost=\"对···\">对社会生活起着重要作用</strong>。合理地利用自然资源，保护生态平衡，是社会得以正常发展的必要条件。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_s3_1_s4",
-                  "html": "自然生态平衡<strong class=\"xt-keyword cloze\" data-cloze=\"对社会生活起着重要作用\" data-ghost=\"对···\">对社会生活起着重要作用</strong>。",
-                  "text": "自然生态平衡对社会生活起着重要作用。",
-                  "start": 236.464,
-                  "end": 239.504
+                  "cue": "",
+                  "text_raw": "是人们生活和生产的{{自然基础}}",
+                  "text_html": "是人们生活和生产的<strong class=\"xt-keyword cloze\" data-cloze=\"自然基础\" data-ghost=\"自···\">自然基础</strong>",
+                  "text_plain": "是人们生活和生产的自然基础",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s3_1_lf_3",
+                  "tts_id": "pol_sp_q34_s3_1_lf_3",
+                  "start": 183.316,
+                  "end": 185.796
                 },
                 {
-                  "id": "pol_sp_q34_s3_1_s5",
-                  "html": "合理地利用自然资源，保护生态平衡，是社会得以正常发展的必要条件。",
-                  "text": "合理地利用自然资源，保护生态平衡，是社会得以正常发展的必要条件。",
-                  "start": 239.824,
-                  "end": 245.184
+                  "cue": "",
+                  "text_raw": "离开自然条件，人们就不可能进行生活和生产",
+                  "text_html": "离开自然条件，人们就不可能进行生活和生产",
+                  "text_plain": "离开自然条件，人们就不可能进行生活和生产",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s3_1_lf_4",
+                  "tts_id": "pol_sp_q34_s3_1_lf_4",
+                  "start": 186.276,
+                  "end": 189.796
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q34_s3_1_l1_1",
+              "start": 177.986,
+              "end": 179.426
             },
             {
-              "label": "【怎么做】",
-              "levels": [
-                "怎么做"
-              ],
-              "depth": 0,
-              "label_start": 245.932,
-              "label_end": 246.892,
-              "html": "人类在改造世界的同时，<strong class=\"xt-keyword cloze\" data-cloze=\"必须遵循自然规律\" data-ghost=\"必···\">必须遵循自然规律</strong>，否则将会导致人与自然关系的失衡。马克思认为，应当<strong class=\"xt-keyword cloze\" data-cloze=\"合理地调节\" data-ghost=\"合···\">合理地调节</strong>人与自然之间的物质变换。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "二者的桥梁",
+              "title_html": "二者的桥梁",
+              "title_plain": "二者的桥梁",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s3_1_s6",
-                  "html": "人类在改造世界的同时，<strong class=\"xt-keyword cloze\" data-cloze=\"必须遵循自然规律\" data-ghost=\"必···\">必须遵循自然规律</strong>，否则将会导致人与自然关系的失衡。",
-                  "text": "人类在改造世界的同时，必须遵循自然规律，否则将会导致人与自然关系的失衡。",
-                  "start": 247.352,
-                  "end": 253.672
+                  "cue": "",
+                  "text_raw": "实践是人类生存和发展{{最基本的活动}}",
+                  "text_html": "实践是人类生存和发展<strong class=\"xt-keyword cloze\" data-cloze=\"最基本的活动\" data-ghost=\"最···\">最基本的活动</strong>",
+                  "text_plain": "实践是人类生存和发展最基本的活动",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s3_1_lf_6",
+                  "tts_id": "pol_sp_q34_s3_1_lf_6",
+                  "start": 192.326,
+                  "end": 195.526
                 },
                 {
-                  "id": "pol_sp_q34_s3_1_s7",
-                  "html": "马克思认为，应当<strong class=\"xt-keyword cloze\" data-cloze=\"合理地调节\" data-ghost=\"合···\">合理地调节</strong>人与自然之间的物质变换。",
-                  "text": "马克思认为，应当合理地调节人与自然之间的物质变换。",
-                  "start": 254.072,
-                  "end": 258.312
+                  "cue": "",
+                  "text_raw": "实践是自然界与人类社会{{分化与统一的基础}}",
+                  "text_html": "实践是自然界与人类社会<strong class=\"xt-keyword cloze\" data-cloze=\"分化与统一的基础\" data-ghost=\"分···\">分化与统一的基础</strong>",
+                  "text_plain": "实践是自然界与人类社会分化与统一的基础",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s3_1_lf_7",
+                  "tts_id": "pol_sp_q34_s3_1_lf_7",
+                  "start": 195.816,
+                  "end": 199.336
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q34_s3_1_l1_5",
+              "start": 190.086,
+              "end": 191.686
+            },
+            {
+              "idx": 3,
+              "title_raw": "重要性",
+              "title_html": "重要性",
+              "title_plain": "重要性",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
+                {
+                  "cue": "",
+                  "text_raw": "自然生态平衡对社会生活起着重要作用",
+                  "text_html": "自然生态平衡对社会生活起着重要作用",
+                  "text_plain": "自然生态平衡对社会生活起着重要作用",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s3_1_lf_9",
+                  "tts_id": "pol_sp_q34_s3_1_lf_9",
+                  "start": 201.146,
+                  "end": 204.106
+                },
+                {
+                  "cue": "",
+                  "text_raw": "合理地利用自然资源，是社会得以正常发展的{{必要条件}}",
+                  "text_html": "合理地利用自然资源，是社会得以正常发展的<strong class=\"xt-keyword cloze\" data-cloze=\"必要条件\" data-ghost=\"必···\">必要条件</strong>",
+                  "text_plain": "合理地利用自然资源，是社会得以正常发展的必要条件",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s3_1_lf_10",
+                  "tts_id": "pol_sp_q34_s3_1_lf_10",
+                  "start": 204.396,
+                  "end": 208.636
+                }
+              ],
+              "tts_id": "pol_sp_q34_s3_1_l1_8",
+              "start": 199.706,
+              "end": 200.746
+            },
+            {
+              "idx": 4,
+              "title_raw": "怎么做",
+              "title_html": "怎么做",
+              "title_plain": "怎么做",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
+                {
+                  "cue": "",
+                  "text_raw": "必须{{遵循自然规律}}，否则将会导致人与自然关系的失衡",
+                  "text_html": "必须<strong class=\"xt-keyword cloze\" data-cloze=\"遵循自然规律\" data-ghost=\"遵···\">遵循自然规律</strong>，否则将会导致人与自然关系的失衡",
+                  "text_plain": "必须遵循自然规律，否则将会导致人与自然关系的失衡",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s3_1_lf_12",
+                  "tts_id": "pol_sp_q34_s3_1_lf_12",
+                  "start": 210.366,
+                  "end": 214.926
+                },
+                {
+                  "cue": "",
+                  "text_raw": "马克思认为，应当{{合理地调节}}人与自然之间的物质变换",
+                  "text_html": "马克思认为，应当<strong class=\"xt-keyword cloze\" data-cloze=\"合理地调节\" data-ghost=\"合···\">合理地调节</strong>人与自然之间的物质变换",
+                  "text_plain": "马克思认为，应当合理地调节人与自然之间的物质变换",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s3_1_lf_13",
+                  "tts_id": "pol_sp_q34_s3_1_lf_13",
+                  "start": 215.296,
+                  "end": 219.616
+                }
+              ],
+              "tts_id": "pol_sp_q34_s3_1_l1_11",
+              "start": 208.926,
+              "end": 210.046
             }
           ],
-          "anlang_start": 209.768,
-          "anlang_end": 258.64
+          "lead_start": 175.456,
+          "lead_end": 177.616,
+          "anlang_start": 175.456,
+          "anlang_end": 219.944
         },
         {
           "id": "pol_sp_q34_s3_2",
@@ -43940,136 +44382,242 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套三",
           "question": "“光伏羊”的生态闭环对我们以创新思维处理人和自然的关系有何启示？",
           "approach": "题干关键词分析：生态闭环、创新思维→原理（联系、创新思维能力）",
-          "triggers": "题干关键词分析：生态闭环、创新思维→原理（联系、创新思维能力）",
-          "lead_start": 259.44,
-          "lead_end": 262.56,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【联系 → 是什么】",
-              "levels": [
-                "联系",
-                "是什么"
-              ],
-              "depth": 1,
-              "label_start": 263.06,
-              "label_end": 264.5,
-              "html": "联系的观点是唯物辩证法的<strong class=\"xt-keyword cloze\" data-cloze=\"总观点和总特征\" data-ghost=\"总···\">总观点和总特征</strong>之一",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "联系",
+              "title_html": "联系",
+              "title_plain": "联系",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s3_2_s1",
-                  "html": "联系的观点是唯物辩证法的<strong class=\"xt-keyword cloze\" data-cloze=\"总观点和总特征\" data-ghost=\"总···\">总观点和总特征</strong>之一",
-                  "text": "联系的观点是唯物辩证法的总观点和总特征之一",
-                  "start": 264.88,
-                  "end": 268.64
-                }
-              ]
-            },
-            {
-              "label": "【联系 → 特点 → 普遍性】",
-              "levels": [
-                "联系",
-                "特点",
-                "普遍性"
-              ],
-              "depth": 2,
-              "label_start": 269.164,
-              "label_end": 271.42,
-              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"联系具有普遍性\" data-ghost=\"联···\">联系具有普遍性</strong>。任何事物<strong class=\"xt-keyword cloze\" data-cloze=\"都不能孤立存在\" data-ghost=\"都···\">都不能孤立存在</strong>，都同<strong class=\"xt-keyword cloze\" data-cloze=\"其他事物\" data-ghost=\"其···\">其他事物</strong>处于一定的联系之中。整个世界是<strong class=\"xt-keyword cloze\" data-cloze=\"相互联系的统一整体\" data-ghost=\"相···\">相互联系的统一整体</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_s3_2_s2",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"联系具有普遍性\" data-ghost=\"联···\">联系具有普遍性</strong>。",
-                  "text": "联系具有普遍性。",
-                  "start": 271.8,
-                  "end": 273.0
+                  "kind": "l2_box",
+                  "title_raw": "是什么",
+                  "title_html": "是什么",
+                  "title_plain": "是什么",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "联系的观点是唯物辩证法的{{总观点和总特征}}之一",
+                      "text_html": "联系的观点是唯物辩证法的<strong class=\"xt-keyword cloze\" data-cloze=\"总观点和总特征\" data-ghost=\"总···\">总观点和总特征</strong>之一",
+                      "text_plain": "联系的观点是唯物辩证法的总观点和总特征之一",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s3_2_lf_3",
+                      "tts_id": "pol_sp_q34_s3_2_lf_3",
+                      "start": 225.952,
+                      "end": 229.944
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s3_2_l2_2",
+                  "start": 225.152,
+                  "end": 225.944
                 },
                 {
-                  "id": "pol_sp_q34_s3_2_s3",
-                  "html": "任何事物<strong class=\"xt-keyword cloze\" data-cloze=\"都不能孤立存在\" data-ghost=\"都···\">都不能孤立存在</strong>，都同<strong class=\"xt-keyword cloze\" data-cloze=\"其他事物\" data-ghost=\"其···\">其他事物</strong>处于一定的联系之中。",
-                  "text": "任何事物都不能孤立存在，都同其他事物处于一定的联系之中。",
-                  "start": 273.32,
-                  "end": 278.04
+                  "kind": "l2_box",
+                  "title_raw": "特点",
+                  "title_html": "特点",
+                  "title_plain": "特点",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "普遍性",
+                      "title_html": "普遍性",
+                      "title_plain": "普遍性",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "",
+                          "text_raw": "①任何事物{{都不能孤立存在}}，都同{{其他事物}}处于一定的联系之中",
+                          "text_html": "①任何事物<strong class=\"xt-keyword cloze\" data-cloze=\"都不能孤立存在\" data-ghost=\"都···\">都不能孤立存在</strong>，都同<strong class=\"xt-keyword cloze\" data-cloze=\"其他事物\" data-ghost=\"其···\">其他事物</strong>处于一定的联系之中",
+                          "text_plain": "①任何事物都不能孤立存在，都同其他事物处于一定的联系之中",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q34_s3_2_lf_6",
+                          "tts_id": "pol_sp_q34_s3_2_lf_6",
+                          "start": 231.914,
+                          "end": 236.874
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "②{{整个世界}}是相互联系的统一整体",
+                          "text_html": "②<strong class=\"xt-keyword cloze\" data-cloze=\"整个世界\" data-ghost=\"整···\">整个世界</strong>是相互联系的统一整体",
+                          "text_plain": "②整个世界是相互联系的统一整体",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q34_s3_2_lf_7",
+                          "tts_id": "pol_sp_q34_s3_2_lf_7",
+                          "start": 237.324,
+                          "end": 240.124
+                        }
+                      ],
+                      "tts_id": "pol_sp_q34_s3_2_l3_5",
+                      "start": 230.794,
+                      "end": 231.434
+                    },
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "条件性",
+                      "title_html": "条件性",
+                      "title_plain": "条件性",
+                      "bridge_raw": "在尊重客观规律的前提下：",
+                      "bridge_html": "在尊重客观规律的前提下：",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "",
+                          "text_raw": "{{人可以改变和创造条件}}，推动事物向着有利的方向发展",
+                          "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"人可以改变和创造条件\" data-ghost=\"人···\">人可以改变和创造条件</strong>，推动事物向着有利的方向发展",
+                          "text_plain": "人可以改变和创造条件，推动事物向着有利的方向发展",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q34_s3_2_lf_9",
+                          "tts_id": "pol_sp_q34_s3_2_lf_9",
+                          "start": 243.664,
+                          "end": 247.744
+                        }
+                      ],
+                      "tts_id": "pol_sp_q34_s3_2_l3_8",
+                      "start": 240.414,
+                      "end": 243.374
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s3_2_l2_4",
+                  "start": 230.234,
+                  "end": 230.714
+                }
+              ],
+              "tts_id": "pol_sp_q34_s3_2_l1_1",
+              "start": 223.944,
+              "end": 225.144
+            },
+            {
+              "idx": 2,
+              "title_raw": "创新思维能力",
+              "title_html": "创新思维能力",
+              "title_plain": "创新思维能力",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
+                {
+                  "kind": "l2_box",
+                  "title_raw": "是什么",
+                  "title_html": "是什么",
+                  "title_plain": "是什么",
+                  "bridge_raw": "汇总：的能力",
+                  "bridge_html": "汇总：的能力",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "是对常规思维的{{突破}}",
+                      "text_html": "是对常规思维的<strong class=\"xt-keyword cloze\" data-cloze=\"突破\" data-ghost=\"突···\">突破</strong>",
+                      "text_plain": "是对常规思维的突破",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s3_2_lf_12",
+                      "tts_id": "pol_sp_q34_s3_2_lf_12",
+                      "start": 251.844,
+                      "end": 253.964
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "是{{破除迷信}}，超越陈规",
+                      "text_html": "是<strong class=\"xt-keyword cloze\" data-cloze=\"破除迷信\" data-ghost=\"破···\">破除迷信</strong>，超越陈规",
+                      "text_plain": "是破除迷信，超越陈规",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s3_2_lf_13",
+                      "tts_id": "pol_sp_q34_s3_2_lf_13",
+                      "start": 253.972,
+                      "end": 256.084
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "是善于{{因时制宜}}、知难而进、开拓创新",
+                      "text_html": "是善于<strong class=\"xt-keyword cloze\" data-cloze=\"因时制宜\" data-ghost=\"因···\">因时制宜</strong>、知难而进、开拓创新",
+                      "text_plain": "是善于因时制宜、知难而进、开拓创新",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s3_2_lf_14",
+                      "tts_id": "pol_sp_q34_s3_2_lf_14",
+                      "start": 256.214,
+                      "end": 259.654
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s3_2_l2_11",
+                  "start": 250.042,
+                  "end": 251.634
                 },
                 {
-                  "id": "pol_sp_q34_s3_2_s4",
-                  "html": "整个世界是<strong class=\"xt-keyword cloze\" data-cloze=\"相互联系的统一整体\" data-ghost=\"相···\">相互联系的统一整体</strong>。",
-                  "text": "整个世界是相互联系的统一整体。",
-                  "start": 278.36,
-                  "end": 280.76
+                  "kind": "l2_box",
+                  "title_raw": "怎么做",
+                  "title_html": "怎么做",
+                  "title_plain": "怎么做",
+                  "bridge_raw": "意味着不墨守成规",
+                  "bridge_html": "意味着不墨守成规",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "{{在求新、求变中}}创造性地提出问题和解决问题",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"在求新、求变中\" data-ghost=\"在···\">在求新、求变中</strong>创造性地提出问题和解决问题",
+                      "text_plain": "在求新、求变中创造性地提出问题和解决问题",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s3_2_lf_16",
+                      "tts_id": "pol_sp_q34_s3_2_lf_16",
+                      "start": 262.714,
+                      "end": 266.474
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s3_2_l2_15",
+                  "start": 260.024,
+                  "end": 262.424
                 }
-              ]
-            },
-            {
-              "label": "【联系 → 特点 → 条件性】",
-              "levels": [
-                "联系",
-                "特点",
-                "条件性"
               ],
-              "depth": 2,
-              "label_start": 281.508,
-              "label_end": 283.764,
-              "html": "联系具有条件性。在尊重客观规律的前提下，<strong class=\"xt-keyword cloze\" data-cloze=\"人可以改变和创造条件\" data-ghost=\"人···\">人可以改变和创造条件</strong>，推动事物朝着<strong class=\"xt-keyword cloze\" data-cloze=\"有利的方向发展\" data-ghost=\"有···\">有利的方向发展</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_s3_2_s5",
-                  "html": "联系具有条件性。",
-                  "text": "联系具有条件性。",
-                  "start": 284.144,
-                  "end": 285.424
-                },
-                {
-                  "id": "pol_sp_q34_s3_2_s6",
-                  "html": "在尊重客观规律的前提下，<strong class=\"xt-keyword cloze\" data-cloze=\"人可以改变和创造条件\" data-ghost=\"人···\">人可以改变和创造条件</strong>，推动事物朝着<strong class=\"xt-keyword cloze\" data-cloze=\"有利的方向发展\" data-ghost=\"有···\">有利的方向发展</strong>。",
-                  "text": "在尊重客观规律的前提下，人可以改变和创造条件，推动事物朝着有利的方向发展。",
-                  "start": 285.744,
-                  "end": 292.464
-                }
-              ]
-            },
-            {
-              "label": "【创新思维能力 → 是什么】",
-              "levels": [
-                "创新思维能力",
-                "是什么"
-              ],
-              "depth": 1,
-              "label_start": 293.3,
-              "label_end": 295.556,
-              "html": "创新思维能力是<strong class=\"xt-keyword cloze\" data-cloze=\"对常规思维的突破\" data-ghost=\"对···\">对常规思维的突破</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"破除迷信，超越陈规\" data-ghost=\"破···\">破除迷信，超越陈规</strong>，善于<strong class=\"xt-keyword cloze\" data-cloze=\"因时制宜、知难而进、开拓创新\" data-ghost=\"因···\">因时制宜、知难而进、开拓创新</strong>的能力。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_s3_2_s7",
-                  "html": "创新思维能力是<strong class=\"xt-keyword cloze\" data-cloze=\"对常规思维的突破\" data-ghost=\"对···\">对常规思维的突破</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"破除迷信，超越陈规\" data-ghost=\"破···\">破除迷信，超越陈规</strong>，善于<strong class=\"xt-keyword cloze\" data-cloze=\"因时制宜、知难而进、开拓创新\" data-ghost=\"因···\">因时制宜、知难而进、开拓创新</strong>的能力。",
-                  "text": "创新思维能力是对常规思维的突破，是破除迷信，超越陈规，善于因时制宜、知难而进、开拓创新的能力。",
-                  "start": 295.936,
-                  "end": 304.016
-                }
-              ]
-            },
-            {
-              "label": "【创新思维能力 → 怎么做】",
-              "levels": [
-                "创新思维能力",
-                "怎么做"
-              ],
-              "depth": 1,
-              "label_start": 304.756,
-              "label_end": 306.676,
-              "html": "创新思维能力意味着<strong class=\"xt-keyword cloze\" data-cloze=\"不墨守成规\" data-ghost=\"不···\">不墨守成规</strong>，在<strong class=\"xt-keyword cloze\" data-cloze=\"求新、求变\" data-ghost=\"求···\">求新、求变</strong>中创造性地<strong class=\"xt-keyword cloze\" data-cloze=\"提出问题和解决问题\" data-ghost=\"提···\">提出问题和解决问题</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_s3_2_s8",
-                  "html": "创新思维能力意味着<strong class=\"xt-keyword cloze\" data-cloze=\"不墨守成规\" data-ghost=\"不···\">不墨守成规</strong>，在<strong class=\"xt-keyword cloze\" data-cloze=\"求新、求变\" data-ghost=\"求···\">求新、求变</strong>中创造性地<strong class=\"xt-keyword cloze\" data-cloze=\"提出问题和解决问题\" data-ghost=\"提···\">提出问题和解决问题</strong>。",
-                  "text": "创新思维能力意味着不墨守成规，在求新、求变中创造性地提出问题和解决问题。",
-                  "start": 307.056,
-                  "end": 313.936
-                }
-              ]
+              "tts_id": "pol_sp_q34_s3_2_l1_10",
+              "start": 248.114,
+              "end": 250.034
             }
           ],
-          "anlang_start": 259.44,
-          "anlang_end": 314.176
+          "lead_start": 220.774,
+          "lead_end": 223.574,
+          "anlang_start": 220.774,
+          "anlang_end": 266.798
         },
         {
           "id": "pol_sp_q34_s4_1",
@@ -44079,141 +44627,271 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套四",
           "question": "如何理解“人工智能技术发展越是一日千里，向上向善、造福人类的方向越要正确锚定，监管治理的尺度越要精准把握”？",
           "approach": "题干关键词分析：人工智能技术、向上向善和造福人类、治理的尺度→原理（科学技术、真理尺度与价值尺度）",
-          "triggers": "题干关键词分析：人工智能技术、向上向善和造福人类、治理的尺度→原理（科学技术、真理尺度与价值尺度）",
-          "lead_start": 314.976,
-          "lead_end": 318.264,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【科学技术 → 双重作用（积极、消极）】",
-              "levels": [
-                "科学技术",
-                "双重作用（积极、消极）"
-              ],
-              "depth": 1,
-              "label_start": 318.764,
-              "label_end": 322.22,
-              "html": "科学技术是<strong class=\"xt-keyword cloze\" data-cloze=\"推动社会文明进步\" data-ghost=\"推···\">推动社会文明进步</strong>的重要力量，一定程度上引起<strong class=\"xt-keyword cloze\" data-cloze=\"生产方式、生活方式和思维方式\" data-ghost=\"生···\">生产方式、生活方式和思维方式</strong>的变化。科学技术<strong class=\"xt-keyword cloze\" data-cloze=\"造福人类\" data-ghost=\"造···\">造福人类</strong>的同时，也可能带来<strong class=\"xt-keyword cloze\" data-cloze=\"消极后果\" data-ghost=\"消···\">消极后果</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "科学技术",
+              "title_html": "科学技术",
+              "title_plain": "科学技术",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s4_1_s1",
-                  "html": "科学技术是<strong class=\"xt-keyword cloze\" data-cloze=\"推动社会文明进步\" data-ghost=\"推···\">推动社会文明进步</strong>的重要力量，一定程度上引起<strong class=\"xt-keyword cloze\" data-cloze=\"生产方式、生活方式和思维方式\" data-ghost=\"生···\">生产方式、生活方式和思维方式</strong>的变化。",
-                  "text": "科学技术是推动社会文明进步的重要力量，一定程度上引起生产方式、生活方式和思维方式的变化。",
-                  "start": 322.6,
-                  "end": 330.52
+                  "kind": "l2_box",
+                  "title_raw": "双重作用（积极、消极）",
+                  "title_html": "双重作用（积极、消极）",
+                  "title_plain": "双重作用（积极、消极）",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "积极：{{推动社会文明进步}}　{{生产、生活、思维方式}}",
+                      "text_html": "积极：<strong class=\"xt-keyword cloze\" data-cloze=\"推动社会文明进步\" data-ghost=\"推···\">推动社会文明进步</strong>　<strong class=\"xt-keyword cloze\" data-cloze=\"生产、生活、思维方式\" data-ghost=\"生···\">生产、生活、思维方式</strong>",
+                      "text_plain": "积极：推动社会文明进步　生产、生活、思维方式",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s4_1_lf_3",
+                      "tts_id": "pol_sp_q34_s4_1_lf_3",
+                      "start": 274.528,
+                      "end": 278.928
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "消极：造福人类的同时，也可能带来消极后果",
+                      "text_html": "消极：造福人类的同时，也可能带来消极后果",
+                      "text_plain": "消极：造福人类的同时，也可能带来消极后果",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s4_1_lf_4",
+                      "tts_id": "pol_sp_q34_s4_1_lf_4",
+                      "start": 279.378,
+                      "end": 282.658
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s4_1_l2_2",
+                  "start": 272.406,
+                  "end": 274.158
                 },
                 {
-                  "id": "pol_sp_q34_s4_1_s2",
-                  "html": "科学技术<strong class=\"xt-keyword cloze\" data-cloze=\"造福人类\" data-ghost=\"造···\">造福人类</strong>的同时，也可能带来<strong class=\"xt-keyword cloze\" data-cloze=\"消极后果\" data-ghost=\"消···\">消极后果</strong>。",
-                  "text": "科学技术造福人类的同时，也可能带来消极后果。",
-                  "start": 330.84,
-                  "end": 334.44
-                }
-              ]
-            },
-            {
-              "label": "【科学技术 → 受主客观条件影响】",
-              "levels": [
-                "科学技术",
-                "受主客观条件影响"
-              ],
-              "depth": 1,
-              "label_start": 335.188,
-              "label_end": 337.996,
-              "html": "科学技术的作用<strong class=\"xt-keyword cloze\" data-cloze=\"既受到一定客观条件\" data-ghost=\"既···\">既受到一定客观条件</strong>如社会制度、利益关系的影响，<strong class=\"xt-keyword cloze\" data-cloze=\"也受到一定主观条件\" data-ghost=\"也···\">也受到一定主观条件</strong>如人们的观念和认识水平的影响。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_s4_1_s3",
-                  "html": "科学技术的作用<strong class=\"xt-keyword cloze\" data-cloze=\"既受到一定客观条件\" data-ghost=\"既···\">既受到一定客观条件</strong>如社会制度、利益关系的影响，",
-                  "text": "科学技术的作用既受到一定客观条件如社会制度、利益关系的影响，",
-                  "start": 338.376,
-                  "end": 343.576
+                  "kind": "l2_box",
+                  "title_raw": "受主客观条件影响",
+                  "title_html": "受主客观条件影响",
+                  "title_plain": "受主客观条件影响",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "客观：社会制度、利益关系",
+                      "text_html": "客观：社会制度、利益关系",
+                      "text_plain": "客观：社会制度、利益关系",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s4_1_lf_6",
+                      "tts_id": "pol_sp_q34_s4_1_lf_6",
+                      "start": 284.788,
+                      "end": 287.108
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "主观：人们观念、认识水平",
+                      "text_html": "主观：人们观念、认识水平",
+                      "text_plain": "主观：人们观念、认识水平",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s4_1_lf_7",
+                      "tts_id": "pol_sp_q34_s4_1_lf_7",
+                      "start": 287.398,
+                      "end": 289.718
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s4_1_l2_5",
+                  "start": 283.108,
+                  "end": 284.548
                 },
                 {
-                  "id": "pol_sp_q34_s4_1_s4",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"也受到一定主观条件\" data-ghost=\"也···\">也受到一定主观条件</strong>如人们的观念和认识水平的影响。",
-                  "text": "也受到一定主观条件如人们的观念和认识水平的影响。",
-                  "start": 343.584,
-                  "end": 347.736
+                  "kind": "l2_box",
+                  "title_raw": "怎么做",
+                  "title_html": "怎么做",
+                  "title_plain": "怎么做",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "有合理的{{社会制度}}保障科学技术的正确运用",
+                      "text_html": "有合理的<strong class=\"xt-keyword cloze\" data-cloze=\"社会制度\" data-ghost=\"社···\">社会制度</strong>保障科学技术的正确运用",
+                      "text_plain": "有合理的社会制度保障科学技术的正确运用",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s4_1_lf_9",
+                      "tts_id": "pol_sp_q34_s4_1_lf_9",
+                      "start": 290.888,
+                      "end": 294.328
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "始终坚持让科学技术{{造福人类}}",
+                      "text_html": "始终坚持让科学技术<strong class=\"xt-keyword cloze\" data-cloze=\"造福人类\" data-ghost=\"造···\">造福人类</strong>",
+                      "text_plain": "始终坚持让科学技术造福人类",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s4_1_lf_10",
+                      "tts_id": "pol_sp_q34_s4_1_lf_10",
+                      "start": 294.698,
+                      "end": 297.018
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s4_1_l2_8",
+                  "start": 290.088,
+                  "end": 290.568
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q34_s4_1_l1_1",
+              "start": 270.878,
+              "end": 272.398
             },
             {
-              "label": "【科学技术 → 怎么做】",
-              "levels": [
-                "科学技术",
-                "怎么做"
-              ],
-              "depth": 1,
-              "label_start": 348.492,
-              "label_end": 350.412,
-              "html": "正确认识和运用科学技术，<strong class=\"xt-keyword cloze\" data-cloze=\"首要的就是有合理的社会制度\" data-ghost=\"首···\">首要的就是有合理的社会制度</strong>保障科学技术的<strong class=\"xt-keyword cloze\" data-cloze=\"正确运用\" data-ghost=\"正···\">正确运用</strong>，始终坚持让科学技术<strong class=\"xt-keyword cloze\" data-cloze=\"造福人类\" data-ghost=\"造···\">造福人类</strong>。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "真理与价值",
+              "title_html": "真理与价值",
+              "title_plain": "真理与价值",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s4_1_s5",
-                  "html": "正确认识和运用科学技术，<strong class=\"xt-keyword cloze\" data-cloze=\"首要的就是有合理的社会制度\" data-ghost=\"首···\">首要的就是有合理的社会制度</strong>保障科学技术的<strong class=\"xt-keyword cloze\" data-cloze=\"正确运用\" data-ghost=\"正···\">正确运用</strong>，始终坚持让科学技术<strong class=\"xt-keyword cloze\" data-cloze=\"造福人类\" data-ghost=\"造···\">造福人类</strong>。",
-                  "text": "正确认识和运用科学技术，首要的就是有合理的社会制度保障科学技术的正确运用，始终坚持让科学技术造福人类。",
-                  "start": 350.792,
-                  "end": 359.672
-                }
-              ]
-            },
-            {
-              "label": "【真理与价值 → 二者关系】",
-              "levels": [
-                "真理与价值",
-                "二者关系"
-              ],
-              "depth": 1,
-              "label_start": 360.428,
-              "label_end": 362.684,
-              "html": "人们的<strong class=\"xt-keyword cloze\" data-cloze=\"实践活动总是受着\" data-ghost=\"实···\">实践活动总是受着</strong>真理尺度和价值尺度的<strong class=\"xt-keyword cloze\" data-cloze=\"制约\" data-ghost=\"制···\">制约</strong>。<strong class=\"xt-keyword cloze\" data-cloze=\"任何成功的实践\" data-ghost=\"任···\">任何成功的实践</strong>都是真理尺度和价值尺度的<strong class=\"xt-keyword cloze\" data-cloze=\"统一\" data-ghost=\"统···\">统一</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"合规律性和合目的性的统一\" data-ghost=\"合···\">合规律性和合目的性的统一</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_s4_1_s6",
-                  "html": "人们的<strong class=\"xt-keyword cloze\" data-cloze=\"实践活动总是受着\" data-ghost=\"实···\">实践活动总是受着</strong>真理尺度和价值尺度的<strong class=\"xt-keyword cloze\" data-cloze=\"制约\" data-ghost=\"制···\">制约</strong>。",
-                  "text": "人们的实践活动总是受着真理尺度和价值尺度的制约。",
-                  "start": 363.064,
-                  "end": 367.144
+                  "kind": "l2_box",
+                  "title_raw": "二者关系",
+                  "title_html": "二者关系",
+                  "title_plain": "二者关系",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "实践活动总是受着真理尺度和价值尺度的制约",
+                      "text_html": "实践活动总是受着真理尺度和价值尺度的制约",
+                      "text_plain": "实践活动总是受着真理尺度和价值尺度的制约",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s4_1_lf_13",
+                      "tts_id": "pol_sp_q34_s4_1_lf_13",
+                      "start": 300.268,
+                      "end": 303.708
+                    },
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "任何成功的实践",
+                      "title_html": "任何成功的实践",
+                      "title_plain": "任何成功的实践",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "",
+                          "text_raw": "都是真理尺度和价值尺度的统一",
+                          "text_html": "都是真理尺度和价值尺度的统一",
+                          "text_plain": "都是真理尺度和价值尺度的统一",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q34_s4_1_lf_15",
+                          "tts_id": "pol_sp_q34_s4_1_lf_15",
+                          "start": 305.678,
+                          "end": 308.318
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "都是合规律性和合目的性的统一",
+                          "text_html": "都是合规律性和合目的性的统一",
+                          "text_plain": "都是合规律性和合目的性的统一",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q34_s4_1_lf_16",
+                          "tts_id": "pol_sp_q34_s4_1_lf_16",
+                          "start": 308.688,
+                          "end": 311.088
+                        }
+                      ],
+                      "tts_id": "pol_sp_q34_s4_1_l3_14",
+                      "start": 303.998,
+                      "end": 305.358
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s4_1_l2_12",
+                  "start": 299.148,
+                  "end": 299.948
                 },
                 {
-                  "id": "pol_sp_q34_s4_1_s7",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"任何成功的实践\" data-ghost=\"任···\">任何成功的实践</strong>都是真理尺度和价值尺度的<strong class=\"xt-keyword cloze\" data-cloze=\"统一\" data-ghost=\"统···\">统一</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"合规律性和合目的性的统一\" data-ghost=\"合···\">合规律性和合目的性的统一</strong>。",
-                  "text": "任何成功的实践都是真理尺度和价值尺度的统一，是合规律性和合目的性的统一。",
-                  "start": 367.624,
-                  "end": 374.424
+                  "kind": "l2_box",
+                  "title_raw": "怎么做",
+                  "title_html": "怎么做",
+                  "title_plain": "怎么做",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "推动科技创新{{向善惠民}}",
+                      "text_html": "推动科技创新<strong class=\"xt-keyword cloze\" data-cloze=\"向善惠民\" data-ghost=\"向···\">向善惠民</strong>",
+                      "text_plain": "推动科技创新向善惠民",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s4_1_lf_18",
+                      "tts_id": "pol_sp_q34_s4_1_lf_18",
+                      "start": 312.338,
+                      "end": 314.498
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s4_1_l2_17",
+                  "start": 311.458,
+                  "end": 311.938
                 }
-              ]
-            },
-            {
-              "label": "【真理与价值 → 怎么做】",
-              "levels": [
-                "真理与价值",
-                "怎么做"
               ],
-              "depth": 1,
-              "label_start": 375.172,
-              "label_end": 377.668,
-              "html": "在实践中人们都是<strong class=\"xt-keyword cloze\" data-cloze=\"按照自己的尺度和需要\" data-ghost=\"按···\">按照自己的尺度和需要</strong>去认识世界和改造世界。<strong class=\"xt-keyword cloze\" data-cloze=\"只有推动科技创新向善惠民\" data-ghost=\"只···\">只有推动科技创新向善惠民</strong>，才能<strong class=\"xt-keyword cloze\" data-cloze=\"符合\" data-ghost=\"符···\">符合</strong>价值尺度，从而达到真理尺度和价值尺度的统一。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_s4_1_s8",
-                  "html": "在实践中人们都是<strong class=\"xt-keyword cloze\" data-cloze=\"按照自己的尺度和需要\" data-ghost=\"按···\">按照自己的尺度和需要</strong>去认识世界和改造世界。",
-                  "text": "在实践中人们都是按照自己的尺度和需要去认识世界和改造世界。",
-                  "start": 378.128,
-                  "end": 383.008
-                },
-                {
-                  "id": "pol_sp_q34_s4_1_s9",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"只有推动科技创新向善惠民\" data-ghost=\"只···\">只有推动科技创新向善惠民</strong>，才能<strong class=\"xt-keyword cloze\" data-cloze=\"符合\" data-ghost=\"符···\">符合</strong>价值尺度，从而达到真理尺度和价值尺度的统一。",
-                  "text": "只有推动科技创新向善惠民，才能符合价值尺度，从而达到真理尺度和价值尺度的统一。",
-                  "start": 383.408,
-                  "end": 390.848
-                }
-              ]
+              "tts_id": "pol_sp_q34_s4_1_l1_11",
+              "start": 297.308,
+              "end": 298.828
             }
           ],
-          "anlang_start": 314.976,
-          "anlang_end": 391.096
+          "lead_start": 267.628,
+          "lead_end": 270.508,
+          "anlang_start": 267.628,
+          "anlang_end": 314.828
         },
         {
           "id": "pol_sp_q34_s4_2",
@@ -44223,126 +44901,218 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套四",
           "question": "“新与旧并非对立，完全可以相融，旧中也能出新”，“两股力量相互支撑、协同发力”体现了怎样的辩证思维？",
           "approach": "题干关键词分析：“新与旧并非对立、可以相融、相互支撑、协同发力”→原理（矛盾的同一性与斗争性）",
-          "triggers": "题干关键词分析：“新与旧并非对立、可以相融、相互支撑、协同发力”→原理（矛盾的同一性与斗争性）",
-          "lead_start": 391.896,
-          "lead_end": 394.704,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【对立统一规律】",
-              "levels": [
-                "对立统一规律"
-              ],
-              "depth": 0,
-              "label_start": 395.204,
-              "label_end": 396.74,
-              "html": "对立统一规律是<strong class=\"xt-keyword cloze\" data-cloze=\"唯物辩证法的实质和核心\" data-ghost=\"唯···\">唯物辩证法的实质和核心</strong>，它揭示了事物<strong class=\"xt-keyword cloze\" data-cloze=\"普遍联系的根本内容和变化发展的内在动力\" data-ghost=\"普···\">普遍联系的根本内容和变化发展的内在动力</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "对立统一规律",
+              "title_html": "对立统一规律",
+              "title_plain": "对立统一规律",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s4_2_s1",
-                  "html": "对立统一规律是<strong class=\"xt-keyword cloze\" data-cloze=\"唯物辩证法的实质和核心\" data-ghost=\"唯···\">唯物辩证法的实质和核心</strong>，它揭示了事物<strong class=\"xt-keyword cloze\" data-cloze=\"普遍联系的根本内容和变化发展的内在动力\" data-ghost=\"普···\">普遍联系的根本内容和变化发展的内在动力</strong>。",
-                  "text": "对立统一规律是唯物辩证法的实质和核心，它揭示了事物普遍联系的根本内容和变化发展的内在动力。",
-                  "start": 397.12,
-                  "end": 405.2
-                }
-              ]
-            },
-            {
-              "label": "【相互区别 → 同一性】",
-              "levels": [
-                "相互区别",
-                "同一性"
-              ],
-              "depth": 1,
-              "label_start": 406.036,
-              "label_end": 408.052,
-              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾的同一性\" data-ghost=\"矛···\">矛盾的同一性</strong>是指矛盾着的对立面<strong class=\"xt-keyword cloze\" data-cloze=\"相互依存、相互贯通\" data-ghost=\"相···\">相互依存、相互贯通</strong>的性质和趋势。矛盾的同一性在事物发展中具有重要作用，矛盾双方可以<strong class=\"xt-keyword cloze\" data-cloze=\"相互吸取\" data-ghost=\"相···\">相互吸取</strong>有利于自身的因素，在相互作用中<strong class=\"xt-keyword cloze\" data-cloze=\"各自得到发展\" data-ghost=\"各···\">各自得到发展</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q34_s4_2_s2",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾的同一性\" data-ghost=\"矛···\">矛盾的同一性</strong>是指矛盾着的对立面<strong class=\"xt-keyword cloze\" data-cloze=\"相互依存、相互贯通\" data-ghost=\"相···\">相互依存、相互贯通</strong>的性质和趋势。",
-                  "text": "矛盾的同一性是指矛盾着的对立面相互依存、相互贯通的性质和趋势。",
-                  "start": 408.432,
-                  "end": 413.868
+                  "cue": "",
+                  "text_raw": "唯物辩证法的{{实质和核心}}",
+                  "text_html": "唯物辩证法的<strong class=\"xt-keyword cloze\" data-cloze=\"实质和核心\" data-ghost=\"实···\">实质和核心</strong>",
+                  "text_plain": "唯物辩证法的实质和核心",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s4_2_lf_2",
+                  "tts_id": "pol_sp_q34_s4_2_lf_2",
+                  "start": 320.348,
+                  "end": 322.428
                 },
                 {
-                  "id": "pol_sp_q34_s4_2_s3",
-                  "html": "矛盾的同一性在事物发展中具有重要作用，",
-                  "text": "矛盾的同一性在事物发展中具有重要作用，",
-                  "start": 413.876,
-                  "end": 417.259
+                  "cue": "",
+                  "text_raw": "揭示了事物{{普遍联系的根本内容和变化发展的内在动力}}",
+                  "text_html": "揭示了事物<strong class=\"xt-keyword cloze\" data-cloze=\"普遍联系的根本内容和变化发展的内在动力\" data-ghost=\"普···\">普遍联系的根本内容和变化发展的内在动力</strong>",
+                  "text_plain": "揭示了事物普遍联系的根本内容和变化发展的内在动力",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s4_2_lf_3",
+                  "tts_id": "pol_sp_q34_s4_2_lf_3",
+                  "start": 322.798,
+                  "end": 327.518
+                }
+              ],
+              "tts_id": "pol_sp_q34_s4_2_l1_1",
+              "start": 318.428,
+              "end": 320.028
+            },
+            {
+              "idx": 2,
+              "title_raw": "相互区别",
+              "title_html": "相互区别",
+              "title_plain": "相互区别",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
+                {
+                  "kind": "l2_box",
+                  "title_raw": "同一性",
+                  "title_html": "同一性",
+                  "title_plain": "同一性",
+                  "bridge_raw": "{{对立面相互依存、相互贯通}}",
+                  "bridge_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"对立面相互依存、相互贯通\" data-ghost=\"对···\">对立面相互依存、相互贯通</strong>",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "一定的条件时，矛盾双方会向自己的{{对立面转化}}",
+                      "text_html": "一定的条件时，矛盾双方会向自己的<strong class=\"xt-keyword cloze\" data-cloze=\"对立面转化\" data-ghost=\"对···\">对立面转化</strong>",
+                      "text_plain": "一定的条件时，矛盾双方会向自己的对立面转化",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s4_2_lf_6",
+                      "tts_id": "pol_sp_q34_s4_2_lf_6",
+                      "start": 332.738,
+                      "end": 336.258
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "矛盾双方可以{{相互吸取}}有利于自身的因素，在相互作用中{{各自得到发展}}",
+                      "text_html": "矛盾双方可以<strong class=\"xt-keyword cloze\" data-cloze=\"相互吸取\" data-ghost=\"相···\">相互吸取</strong>有利于自身的因素，在相互作用中<strong class=\"xt-keyword cloze\" data-cloze=\"各自得到发展\" data-ghost=\"各···\">各自得到发展</strong>",
+                      "text_plain": "矛盾双方可以相互吸取有利于自身的因素，在相互作用中各自得到发展",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s4_2_lf_7",
+                      "tts_id": "pol_sp_q34_s4_2_lf_7",
+                      "start": 336.628,
+                      "end": 342.468
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s4_2_l2_5",
+                  "start": 329.248,
+                  "end": 332.288
                 },
                 {
-                  "id": "pol_sp_q34_s4_2_s4",
-                  "html": "矛盾双方可以<strong class=\"xt-keyword cloze\" data-cloze=\"相互吸取\" data-ghost=\"相···\">相互吸取</strong>有利于自身的因素，在相互作用中<strong class=\"xt-keyword cloze\" data-cloze=\"各自得到发展\" data-ghost=\"各···\">各自得到发展</strong>。",
-                  "text": "矛盾双方可以相互吸取有利于自身的因素，在相互作用中各自得到发展。",
-                  "start": 417.267,
-                  "end": 422.912
+                  "kind": "l2_box",
+                  "title_raw": "斗争性",
+                  "title_html": "斗争性",
+                  "title_plain": "斗争性",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "{{对立面相互排斥、相互分离}}",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"对立面相互排斥、相互分离\" data-ghost=\"对···\">对立面相互排斥、相互分离</strong>",
+                      "text_plain": "对立面相互排斥、相互分离",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q34_s4_2_lf_9",
+                      "tts_id": "pol_sp_q34_s4_2_lf_9",
+                      "start": 343.878,
+                      "end": 346.278
+                    }
+                  ],
+                  "tts_id": "pol_sp_q34_s4_2_l2_8",
+                  "start": 342.758,
+                  "end": 343.398
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q34_s4_2_l1_4",
+              "start": 327.808,
+              "end": 329.008
             },
             {
-              "label": "【相互区别 → 斗争性】",
-              "levels": [
-                "相互区别",
-                "斗争性"
-              ],
-              "depth": 1,
-              "label_start": 423.492,
-              "label_end": 425.412,
-              "html": "矛盾的斗争性是矛盾着的对立面<strong class=\"xt-keyword cloze\" data-cloze=\"相互排斥、相互分离\" data-ghost=\"相···\">相互排斥、相互分离</strong>的性质和趋势。",
-              "clauses": [
+              "idx": 3,
+              "title_raw": "相互联系",
+              "title_html": "相互联系",
+              "title_plain": "相互联系",
+              "bridge_raw": "二者相互联结、相辅相成",
+              "bridge_html": "二者相互联结、相辅相成",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s4_2_s5",
-                  "html": "矛盾的斗争性是矛盾着的对立面<strong class=\"xt-keyword cloze\" data-cloze=\"相互排斥、相互分离\" data-ghost=\"相···\">相互排斥、相互分离</strong>的性质和趋势。",
-                  "text": "矛盾的斗争性是矛盾着的对立面相互排斥、相互分离的性质和趋势。",
-                  "start": 425.792,
-                  "end": 430.832
+                  "cue": "",
+                  "text_raw": "{{相结合→推动事物发展}}",
+                  "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"相结合→推动事物发展\" data-ghost=\"相···\">相结合→推动事物发展</strong>",
+                  "text_plain": "相结合→推动事物发展",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s4_2_lf_11",
+                  "tts_id": "pol_sp_q34_s4_2_lf_11",
+                  "start": 350.618,
+                  "end": 352.298
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q34_s4_2_l1_10",
+              "start": 346.568,
+              "end": 350.168
             },
             {
-              "label": "【相互联系】",
-              "levels": [
-                "相互联系"
-              ],
-              "depth": 0,
-              "label_start": 431.588,
-              "label_end": 432.716,
-              "html": "矛盾的同一性和斗争性<strong class=\"xt-keyword cloze\" data-cloze=\"相互联结、相辅相成\" data-ghost=\"相···\">相互联结、相辅相成</strong>，构成了事物的矛盾运动，<strong class=\"xt-keyword cloze\" data-cloze=\"推动着事物的变化发展\" data-ghost=\"推···\">推动着事物的变化发展</strong>。",
-              "clauses": [
+              "idx": 4,
+              "title_raw": "辩证思维",
+              "title_html": "辩证思维",
+              "title_plain": "辩证思维",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q34_s4_2_s6",
-                  "html": "矛盾的同一性和斗争性<strong class=\"xt-keyword cloze\" data-cloze=\"相互联结、相辅相成\" data-ghost=\"相···\">相互联结、相辅相成</strong>，构成了事物的矛盾运动，<strong class=\"xt-keyword cloze\" data-cloze=\"推动着事物的变化发展\" data-ghost=\"推···\">推动着事物的变化发展</strong>。",
-                  "text": "矛盾的同一性和斗争性相互联结、相辅相成，构成了事物的矛盾运动，推动着事物的变化发展。",
-                  "start": 433.096,
-                  "end": 440.616
-                }
-              ]
-            },
-            {
-              "label": "【辩证思维】",
-              "levels": [
-                "辩证思维"
-              ],
-              "depth": 0,
-              "label_start": 441.364,
-              "label_end": 442.564,
-              "html": "辩证思维要求我们用<strong class=\"xt-keyword cloze\" data-cloze=\"联系、发展、全面\" data-ghost=\"联···\">联系、发展、全面</strong>的观点看问题，<strong class=\"xt-keyword cloze\" data-cloze=\"从对立中把握统一，从统一中把握对立\" data-ghost=\"从···\">从对立中把握统一，从统一中把握对立</strong>。",
-              "clauses": [
+                  "cue": "",
+                  "text_raw": "用{{联系、发展、全面}}的观点看问题",
+                  "text_html": "用<strong class=\"xt-keyword cloze\" data-cloze=\"联系、发展、全面\" data-ghost=\"联···\">联系、发展、全面</strong>的观点看问题",
+                  "text_plain": "用联系、发展、全面的观点看问题",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s4_2_lf_13",
+                  "tts_id": "pol_sp_q34_s4_2_lf_13",
+                  "start": 354.508,
+                  "end": 357.308
+                },
                 {
-                  "id": "pol_sp_q34_s4_2_s7",
-                  "html": "辩证思维要求我们用<strong class=\"xt-keyword cloze\" data-cloze=\"联系、发展、全面\" data-ghost=\"联···\">联系、发展、全面</strong>的观点看问题，<strong class=\"xt-keyword cloze\" data-cloze=\"从对立中把握统一，从统一中把握对立\" data-ghost=\"从···\">从对立中把握统一，从统一中把握对立</strong>。",
-                  "text": "辩证思维要求我们用联系、发展、全面的观点看问题，从对立中把握统一，从统一中把握对立。",
-                  "start": 442.944,
-                  "end": 451.264
+                  "cue": "",
+                  "text_raw": "从对立中把握统一，从统一中把握对立",
+                  "text_html": "从对立中把握统一，从统一中把握对立",
+                  "text_plain": "从对立中把握统一，从统一中把握对立",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q34_s4_2_lf_14",
+                  "tts_id": "pol_sp_q34_s4_2_lf_14",
+                  "start": 357.468,
+                  "end": 360.828
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q34_s4_2_l1_12",
+              "start": 352.698,
+              "end": 354.138
             }
           ],
-          "anlang_start": 391.896,
-          "anlang_end": 451.504
+          "lead_start": 315.658,
+          "lead_end": 318.058,
+          "anlang_start": 315.658,
+          "anlang_end": 361.082
         }
-      ]
+      ],
+      "duration_sec": 361
     },
     {
       "id": "pol_sp_q35",
@@ -44350,13 +45120,10 @@ window.KAOYAN_POL_DATA = {
       "day": 2,
       "question_num": 35,
       "subject": "新思想",
-      "title": "第 35 题 · 苏一肖四新思想导图速背",
-      "subtitle": "12.11–12.15 优先滚熟套一/二，12.16–12.18 补套三/四",
-      "cadence": "12.11–12.15 优先滚熟套一/二，12.16–12.18 补套三/四",
-      "iron_rule": "苏一《27肖四》导图听背法：先记导图层级树（【一级→二级】），再默核心红字采分点，闭眼磨耳朵同步复现全图骨架。",
-      "module_notes": [],
-      "reserved_hot_note": "",
-      "duration_sec": 801,
+      "title": "第 35 题 · 苏一新思想助记小图图",
+      "subtitle": "优先滚熟套一/二，再过套三/四",
+      "cadence": "优先滚熟套一/二，再过套三/四",
+      "iron_rule": "苏一【助记小图图】B版纵向分层导图卡：先看设问与思路，再按 1/2/3/4 主干卡折叠自测、点击红字挖空、极速导图听背。",
       "audio": "audio_sprint/sp_q35.mp3",
       "points": [
         {
@@ -44365,180 +45132,202 @@ window.KAOYAN_POL_DATA = {
           "num": 1,
           "title": "套一问1 · 持之以恒全面从严治党",
           "priority": "★肖四套一",
-          "question": "如何理解“研究持之以恒推进全面从严治党问题，很有必要，也正当其时”？（或：分析持之以恒推进全面从严治党的重要性紧迫性。）",
+          "question": "如何理解“研究持之以恒推进全面从严治党问题，很有必要，也正当其时”?(或:分析持之以恒推进全面从严治党的重要性紧迫性。)",
           "approach": "题干就是问：为什么必须坚持从严治党？为什么现在尤其紧迫？先点出党建的重要性，再按图写新问题、新挑战、新要求。问题和挑战说明为什么现在要抓，三个必然要求说明为什么必须长期抓。",
-          "triggers": "题干就是问：为什么必须坚持从严治党？为什么现在尤其紧迫？先点出党建的重要性，再按图写新问题、新挑战、新要求。问题和挑战说明为什么现在要抓，三个必然要求说明为什么必须长期抓。",
-          "lead_start": 0.08,
-          "lead_end": 3.68,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【是什么】",
-              "levels": [
-                "是什么"
-              ],
-              "depth": 0,
-              "label_start": 4.18,
-              "label_end": 5.068,
-              "html": "事关党的<strong class=\"xt-keyword cloze\" data-cloze=\"前途命运\" data-ghost=\"前···\">前途命运</strong>、党和国家<strong class=\"xt-keyword cloze\" data-cloze=\"事业兴衰成败\" data-ghost=\"事···\">事业兴衰成败</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "是什么",
+              "title_html": "是什么",
+              "title_plain": "是什么",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s1_1_s1",
-                  "html": "事关党的<strong class=\"xt-keyword cloze\" data-cloze=\"前途命运\" data-ghost=\"前···\">前途命运</strong>、党和国家<strong class=\"xt-keyword cloze\" data-cloze=\"事业兴衰成败\" data-ghost=\"事···\">事业兴衰成败</strong>。",
-                  "text": "事关党的前途命运、党和国家事业兴衰成败。",
-                  "start": 5.448,
-                  "end": 9.608
+                  "cue": "",
+                  "text_raw": "党建事关{{党的前途命运、党和国家事业兴衰成败}}",
+                  "text_html": "党建事关<strong class=\"xt-keyword cloze\" data-cloze=\"党的前途命运、党和国家事业兴衰成败\" data-ghost=\"党···\">党的前途命运、党和国家事业兴衰成败</strong>",
+                  "text_plain": "党建事关党的前途命运、党和国家事业兴衰成败",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s1_1_lf_2",
+                  "tts_id": "pol_sp_q35_s1_1_lf_2",
+                  "start": 5.658,
+                  "end": 9.57
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q35_s1_1_l1_1",
+              "start": 4.05,
+              "end": 5.65
             },
             {
-              "label": "【为什么 → 问题/任务（三个更加艰巨） → 【外部】①】",
-              "levels": [
-                "为什么",
-                "问题/任务（三个更加艰巨）",
-                "【外部】①"
-              ],
-              "depth": 2,
-              "label_start": 10.356,
-              "label_end": 14.844,
-              "html": "党团结带领人民<strong class=\"xt-keyword cloze\" data-cloze=\"维护国家主权、安全、发展利益任务\" data-ghost=\"维···\">维护国家主权、安全、发展利益任务</strong>更加艰巨；",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "为什么",
+              "title_html": "为什么",
+              "title_plain": "为什么",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s1_1_s2",
-                  "html": "党团结带领人民<strong class=\"xt-keyword cloze\" data-cloze=\"维护国家主权、安全、发展利益任务\" data-ghost=\"维···\">维护国家主权、安全、发展利益任务</strong>更加艰巨；",
-                  "text": "党团结带领人民维护国家主权、安全、发展利益任务更加艰巨；",
-                  "start": 15.224,
-                  "end": 20.104
-                }
-              ]
-            },
-            {
-              "label": "【为什么 → 问题/任务（三个更加艰巨） → 【内部】②】",
-              "levels": [
-                "为什么",
-                "问题/任务（三个更加艰巨）",
-                "【内部】②"
-              ],
-              "depth": 2,
-              "label_start": 20.924,
-              "label_end": 25.004,
-              "html": "党团结带领人民<strong class=\"xt-keyword cloze\" data-cloze=\"推动改革发展、维护社会和谐稳定任务\" data-ghost=\"推···\">推动改革发展、维护社会和谐稳定任务</strong>更加艰巨；",
-              "clauses": [
+                  "kind": "l2_box",
+                  "title_raw": "问题/任务（三个更加艰巨）",
+                  "title_html": "问题/任务（三个更加艰巨）",
+                  "title_plain": "问题/任务（三个更加艰巨）",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "【外部】",
+                      "text_raw": "① 党团结带领人民{{维护国家主权、安全、发展利益}}任务",
+                      "text_html": "① 党团结带领人民<strong class=\"xt-keyword cloze\" data-cloze=\"维护国家主权、安全、发展利益\" data-ghost=\"维···\">维护国家主权、安全、发展利益</strong>任务",
+                      "text_plain": "【外部】 ① 党团结带领人民维护国家主权、安全、发展利益任务",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s1_1_lf_5",
+                      "tts_id": "pol_sp_q35_s1_1_lf_5",
+                      "start": 13.27,
+                      "end": 19.03
+                    },
+                    {
+                      "cue": "【内部】",
+                      "text_raw": "② 党团结带领人民{{推动改革发展、维护社会和谐稳定}}任务",
+                      "text_html": "② 党团结带领人民<strong class=\"xt-keyword cloze\" data-cloze=\"推动改革发展、维护社会和谐稳定\" data-ghost=\"推···\">推动改革发展、维护社会和谐稳定</strong>任务",
+                      "text_plain": "【内部】 ② 党团结带领人民推动改革发展、维护社会和谐稳定任务",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s1_1_lf_6",
+                      "tts_id": "pol_sp_q35_s1_1_lf_6",
+                      "start": 19.32,
+                      "end": 24.92
+                    },
+                    {
+                      "cue": "【自身】",
+                      "text_raw": "③ 党{{保持先进性和纯洁性}}任务",
+                      "text_html": "③ 党<strong class=\"xt-keyword cloze\" data-cloze=\"保持先进性和纯洁性\" data-ghost=\"保···\">保持先进性和纯洁性</strong>任务",
+                      "text_plain": "【自身】 ③ 党保持先进性和纯洁性任务",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s1_1_lf_7",
+                      "tts_id": "pol_sp_q35_s1_1_lf_7",
+                      "start": 25.21,
+                      "end": 28.73
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s1_1_l2_4",
+                  "start": 10.988,
+                  "end": 12.98
+                },
                 {
-                  "id": "pol_sp_q35_s1_1_s3",
-                  "html": "党团结带领人民<strong class=\"xt-keyword cloze\" data-cloze=\"推动改革发展、维护社会和谐稳定任务\" data-ghost=\"推···\">推动改革发展、维护社会和谐稳定任务</strong>更加艰巨；",
-                  "text": "党团结带领人民推动改革发展、维护社会和谐稳定任务更加艰巨；",
-                  "start": 25.384,
-                  "end": 30.584
-                }
-              ]
-            },
-            {
-              "label": "【为什么 → 问题/任务（三个更加艰巨） → 【自身】③】",
-              "levels": [
-                "为什么",
-                "问题/任务（三个更加艰巨）",
-                "【自身】③"
-              ],
-              "depth": 2,
-              "label_start": 31.42,
-              "label_end": 36.46,
-              "html": "党<strong class=\"xt-keyword cloze\" data-cloze=\"保持先进性和纯洁性任务\" data-ghost=\"保···\">保持先进性和纯洁性任务</strong>更加艰巨。",
-              "clauses": [
+                  "kind": "l2_box",
+                  "title_raw": "挑战（四大挑战）",
+                  "title_html": "挑战（四大挑战）",
+                  "title_plain": "挑战（四大挑战）",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "执政能力、领导水平、队伍素质、拒腐防变",
+                      "text_html": "执政能力、领导水平、队伍素质、拒腐防变",
+                      "text_plain": "执政能力、领导水平、队伍素质、拒腐防变",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s1_1_lf_9",
+                      "tts_id": "pol_sp_q35_s1_1_lf_9",
+                      "start": 31.1,
+                      "end": 34.54
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s1_1_l2_8",
+                  "start": 29.02,
+                  "end": 30.7
+                },
                 {
-                  "id": "pol_sp_q35_s1_1_s4",
-                  "html": "党<strong class=\"xt-keyword cloze\" data-cloze=\"保持先进性和纯洁性任务\" data-ghost=\"保···\">保持先进性和纯洁性任务</strong>更加艰巨。",
-                  "text": "党保持先进性和纯洁性任务更加艰巨。",
-                  "start": 36.84,
-                  "end": 39.72
+                  "kind": "l2_box",
+                  "title_raw": "要求（三个必然要求）",
+                  "title_html": "要求（三个必然要求）",
+                  "title_plain": "要求（三个必然要求）",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "【党自身】",
+                      "text_raw": "① 是保持党的{{先进性和纯洁性、巩固党的长期执政地位}}的必然要求",
+                      "text_html": "① 是保持党的<strong class=\"xt-keyword cloze\" data-cloze=\"先进性和纯洁性、巩固党的长期执政地位\" data-ghost=\"先···\">先进性和纯洁性、巩固党的长期执政地位</strong>的必然要求",
+                      "text_plain": "【党自身】 ① 是保持党的先进性和纯洁性、巩固党的长期执政地位的必然要求",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s1_1_lf_11",
+                      "tts_id": "pol_sp_q35_s1_1_lf_11",
+                      "start": 36.91,
+                      "end": 43.23
+                    },
+                    {
+                      "cue": "【党和人民】",
+                      "text_raw": "② 是巩固和发展{{全党高度团结统一、党心军心民心高度凝聚}}良好政治局面的必然要求",
+                      "text_html": "② 是巩固和发展<strong class=\"xt-keyword cloze\" data-cloze=\"全党高度团结统一、党心军心民心高度凝聚\" data-ghost=\"全···\">全党高度团结统一、党心军心民心高度凝聚</strong>良好政治局面的必然要求",
+                      "text_plain": "【党和人民】 ② 是巩固和发展全党高度团结统一、党心军心民心高度凝聚良好政治局面的必然要求",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s1_1_lf_12",
+                      "tts_id": "pol_sp_q35_s1_1_lf_12",
+                      "start": 43.6,
+                      "end": 52.16
+                    },
+                    {
+                      "cue": "【党的使命】",
+                      "text_raw": "③ 是实现党的{{历史使命、推动党和国家事业行稳致远}}的必然要求",
+                      "text_html": "③ 是实现党的<strong class=\"xt-keyword cloze\" data-cloze=\"历史使命、推动党和国家事业行稳致远\" data-ghost=\"历···\">历史使命、推动党和国家事业行稳致远</strong>的必然要求",
+                      "text_plain": "【党的使命】 ③ 是实现党的历史使命、推动党和国家事业行稳致远的必然要求",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s1_1_lf_13",
+                      "tts_id": "pol_sp_q35_s1_1_lf_13",
+                      "start": 52.53,
+                      "end": 58.93
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s1_1_l2_10",
+                  "start": 34.91,
+                  "end": 36.51
                 }
-              ]
-            },
-            {
-              "label": "【为什么 → 挑战（四大挑战）】",
-              "levels": [
-                "为什么",
-                "挑战（四大挑战）"
               ],
-              "depth": 1,
-              "label_start": 40.476,
-              "label_end": 43.044,
-              "html": "对党在新形势下的<strong class=\"xt-keyword cloze\" data-cloze=\"执政能力\" data-ghost=\"执···\">执政能力</strong>、<strong class=\"xt-keyword cloze\" data-cloze=\"领导水平\" data-ghost=\"领···\">领导水平</strong>、<strong class=\"xt-keyword cloze\" data-cloze=\"队伍素质\" data-ghost=\"队···\">队伍素质</strong>、<strong class=\"xt-keyword cloze\" data-cloze=\"拒腐防变\" data-ghost=\"拒···\">拒腐防变</strong>带来重大挑战",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s1_1_s5",
-                  "html": "对党在新形势下的<strong class=\"xt-keyword cloze\" data-cloze=\"执政能力\" data-ghost=\"执···\">执政能力</strong>、<strong class=\"xt-keyword cloze\" data-cloze=\"领导水平\" data-ghost=\"领···\">领导水平</strong>、<strong class=\"xt-keyword cloze\" data-cloze=\"队伍素质\" data-ghost=\"队···\">队伍素质</strong>、<strong class=\"xt-keyword cloze\" data-cloze=\"拒腐防变\" data-ghost=\"拒···\">拒腐防变</strong>带来重大挑战",
-                  "text": "对党在新形势下的执政能力、领导水平、队伍素质、拒腐防变带来重大挑战",
-                  "start": 43.424,
-                  "end": 49.794
-                }
-              ]
-            },
-            {
-              "label": "【为什么 → 要求（三个必然要求） → 【党自身】①】",
-              "levels": [
-                "为什么",
-                "要求（三个必然要求）",
-                "【党自身】①"
-              ],
-              "depth": 2,
-              "label_start": 50.324,
-              "label_end": 54.164,
-              "html": "是保持党的<strong class=\"xt-keyword cloze\" data-cloze=\"先进性和纯洁性\" data-ghost=\"先···\">先进性和纯洁性</strong>、巩固党的<strong class=\"xt-keyword cloze\" data-cloze=\"长期执政地位\" data-ghost=\"长···\">长期执政地位</strong>的必然要求（执政地位）；",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s1_1_s6",
-                  "html": "是保持党的<strong class=\"xt-keyword cloze\" data-cloze=\"先进性和纯洁性\" data-ghost=\"先···\">先进性和纯洁性</strong>、巩固党的<strong class=\"xt-keyword cloze\" data-cloze=\"长期执政地位\" data-ghost=\"长···\">长期执政地位</strong>的必然要求（执政地位）；",
-                  "text": "是保持党的先进性和纯洁性、巩固党的长期执政地位的必然要求（执政地位）；",
-                  "start": 54.624,
-                  "end": 60.704
-                }
-              ]
-            },
-            {
-              "label": "【为什么 → 要求（三个必然要求） → 【党和人民】②】",
-              "levels": [
-                "为什么",
-                "要求（三个必然要求）",
-                "【党和人民】②"
-              ],
-              "depth": 2,
-              "label_start": 61.54,
-              "label_end": 65.788,
-              "html": "是巩固和发展<strong class=\"xt-keyword cloze\" data-cloze=\"全党高度团结统一\" data-ghost=\"全···\">全党高度团结统一</strong>、<strong class=\"xt-keyword cloze\" data-cloze=\"党心军心民心高度凝聚\" data-ghost=\"党···\">党心军心民心高度凝聚</strong>良好政治局面的必然要求（团结全党全国）；",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s1_1_s7",
-                  "html": "是巩固和发展<strong class=\"xt-keyword cloze\" data-cloze=\"全党高度团结统一\" data-ghost=\"全···\">全党高度团结统一</strong>、<strong class=\"xt-keyword cloze\" data-cloze=\"党心军心民心高度凝聚\" data-ghost=\"党···\">党心军心民心高度凝聚</strong>良好政治局面的必然要求（团结全党全国）；",
-                  "text": "是巩固和发展全党高度团结统一、党心军心民心高度凝聚良好政治局面的必然要求（团结全党全国）；",
-                  "start": 66.248,
-                  "end": 75.368
-                }
-              ]
-            },
-            {
-              "label": "【为什么 → 要求（三个必然要求） → 【党的使命】③】",
-              "levels": [
-                "为什么",
-                "要求（三个必然要求）",
-                "【党的使命】③"
-              ],
-              "depth": 2,
-              "label_start": 76.188,
-              "label_end": 80.268,
-              "html": "是实现<strong class=\"xt-keyword cloze\" data-cloze=\"党的历史使命\" data-ghost=\"党···\">党的历史使命</strong>、推动<strong class=\"xt-keyword cloze\" data-cloze=\"党和国家事业\" data-ghost=\"党···\">党和国家事业</strong>行稳致远的必然要求（党的使命任务）。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s1_1_s8",
-                  "html": "是实现<strong class=\"xt-keyword cloze\" data-cloze=\"党的历史使命\" data-ghost=\"党···\">党的历史使命</strong>、推动<strong class=\"xt-keyword cloze\" data-cloze=\"党和国家事业\" data-ghost=\"党···\">党和国家事业</strong>行稳致远的必然要求（党的使命任务）。",
-                  "text": "是实现党的历史使命、推动党和国家事业行稳致远的必然要求（党的使命任务）。",
-                  "start": 80.648,
-                  "end": 86.888
-                }
-              ]
+              "tts_id": "pol_sp_q35_s1_1_l1_3",
+              "start": 9.86,
+              "end": 10.98
             }
           ],
-          "anlang_start": 0.08,
-          "anlang_end": 87.144
+          "lead_start": 0.16,
+          "lead_end": 3.76,
+          "anlang_start": 0.16,
+          "anlang_end": 59.264
         },
         {
           "id": "pol_sp_q35_s1_2",
@@ -44546,157 +45335,173 @@ window.KAOYAN_POL_DATA = {
           "num": 2,
           "title": "套一问2 · 全面从严治党与使命任务",
           "priority": "★肖四套一",
-          "question": "持之以恒推进全面从严治党，为什么要“坚持服务使命任务”？",
+          "question": "持之以恒推进全面从严治党，为什么要“坚持服务使命任务”?",
           "approach": "题干就是问：管党治党和完成党的使命有什么关系？先写党的使命是什么，再写党建要服务党和国家事业发展，最后按图写怎么做：记使命、治党强国、政策紧扣需要、部署围绕中中心、服务大局。",
-          "triggers": "题干就是问：管党治党和完成党的使命有什么关系？先写党的使命是什么，再写党建要服务党和国家事业发展，最后按图写怎么做：记使命、治党强国、政策紧扣需要、部署围绕中中心、服务大局。",
-          "lead_start": 87.944,
-          "lead_end": 91.304,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【是什么 → ①党建事关……【上一题】】",
-              "levels": [
-                "是什么",
-                "①党建事关……【上一题】"
-              ],
-              "depth": 1,
-              "label_start": 91.804,
-              "label_end": 95.164,
-              "html": "（导图指向套一问1，本页【参考答案】未重复列出）",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "是什么",
+              "title_html": "是什么",
+              "title_plain": "是什么",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s1_2_s1",
-                  "html": "（导图指向套一问1，本页【参考答案】未重复列出）",
-                  "text": "（导图指向套一问1，本页【参考答案】未重复列出）",
-                  "start": 95.464,
-                  "end": 99.434
+                  "cue": "",
+                  "text_raw": "①党建事关……【上一题】",
+                  "text_html": "①党建事关……【上一题】",
+                  "text_plain": "①党建事关……【上一题】",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s1_2_lf_2",
+                  "tts_id": "pol_sp_q35_s1_2_lf_2",
+                  "start": 65.112,
+                  "end": 67.424
+                },
+                {
+                  "cue": "",
+                  "text_raw": "②党的使命 — 为{{中国人民谋幸福、为中华民族谋复兴}}",
+                  "text_html": "②党的使命 — 为<strong class=\"xt-keyword cloze\" data-cloze=\"中国人民谋幸福、为中华民族谋复兴\" data-ghost=\"中···\">中国人民谋幸福、为中华民族谋复兴</strong>",
+                  "text_plain": "②党的使命 — 为中国人民谋幸福、为中华民族谋复兴",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s1_2_lf_3",
+                  "tts_id": "pol_sp_q35_s1_2_lf_3",
+                  "start": 67.794,
+                  "end": 72.994
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q35_s1_2_l1_1",
+              "start": 63.424,
+              "end": 65.104
             },
             {
-              "label": "【是什么 → ②党的使命】",
-              "levels": [
-                "是什么",
-                "②党的使命"
-              ],
-              "depth": 1,
-              "label_start": 100.212,
-              "label_end": 102.78,
-              "html": "中国共产党一经诞生，就把<strong class=\"xt-keyword cloze\" data-cloze=\"为中国人民谋幸福、为中华民族谋复兴\" data-ghost=\"为···\">为中国人民谋幸福、为中华民族谋复兴</strong>确立为自己的<strong class=\"xt-keyword cloze\" data-cloze=\"初心使命\" data-ghost=\"初···\">初心使命</strong>。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "为什么（关系）",
+              "title_html": "为什么（关系）",
+              "title_plain": "为什么（关系）",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s1_2_s2",
-                  "html": "中国共产党一经诞生，就把<strong class=\"xt-keyword cloze\" data-cloze=\"为中国人民谋幸福、为中华民族谋复兴\" data-ghost=\"为···\">为中国人民谋幸福、为中华民族谋复兴</strong>确立为自己的<strong class=\"xt-keyword cloze\" data-cloze=\"初心使命\" data-ghost=\"初···\">初心使命</strong>。",
-                  "text": "中国共产党一经诞生，就把为中国人民谋幸福、为中华民族谋复兴确立为自己的初心使命。",
-                  "start": 103.16,
-                  "end": 110.52
+                  "cue": "【重大原则】",
+                  "text_raw": "— 党的建设{{以服从服务于【使命任务】为重要原则}}",
+                  "text_html": "— 党的建设<strong class=\"xt-keyword cloze\" data-cloze=\"以服从服务于【使命任务】为重要原则\" data-ghost=\"以···\">以服从服务于【使命任务】为重要原则</strong>",
+                  "text_plain": "【重大原则】 — 党的建设以服从服务于【使命任务】为重要原则",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s1_2_lf_5",
+                  "tts_id": "pol_sp_q35_s1_2_lf_5",
+                  "start": 75.604,
+                  "end": 80.964
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "【牢记使命+治党与使命】",
+                  "title_html": "【牢记使命+治党与使命】",
+                  "title_plain": "【牢记使命+治党与使命】",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①{{牢记初心使命}}",
+                      "text_html": "①<strong class=\"xt-keyword cloze\" data-cloze=\"牢记初心使命\" data-ghost=\"牢···\">牢记初心使命</strong>",
+                      "text_plain": "①牢记初心使命",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s1_2_lf_7",
+                      "tts_id": "pol_sp_q35_s1_2_lf_7",
+                      "start": 84.054,
+                      "end": 85.734
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②把握{{管党治党、兴党强党}}与{{强国建设、民族复兴}}的内在联系",
+                      "text_html": "②把握<strong class=\"xt-keyword cloze\" data-cloze=\"管党治党、兴党强党\" data-ghost=\"管···\">管党治党、兴党强党</strong>与<strong class=\"xt-keyword cloze\" data-cloze=\"强国建设、民族复兴\" data-ghost=\"强···\">强国建设、民族复兴</strong>的内在联系",
+                      "text_plain": "②把握管党治党、兴党强党与强国建设、民族复兴的内在联系",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s1_2_lf_8",
+                      "tts_id": "pol_sp_q35_s1_2_lf_8",
+                      "start": 86.104,
+                      "end": 92.024
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s1_2_l2_6",
+                  "start": 81.254,
+                  "end": 83.574
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q35_s1_2_l1_4",
+              "start": 73.284,
+              "end": 75.204
             },
             {
-              "label": "【为什么（关系） → 【重大原则】】",
-              "levels": [
-                "为什么（关系）",
-                "【重大原则】"
-              ],
-              "depth": 1,
-              "label_start": 111.26,
-              "label_end": 113.828,
-              "html": "服从服务于党和国家事业发展，历来是党的建设的<strong class=\"xt-keyword cloze\" data-cloze=\"重要原则\" data-ghost=\"重···\">重要原则</strong>。",
-              "clauses": [
+              "idx": 3,
+              "title_raw": "怎么做",
+              "title_html": "怎么做",
+              "title_plain": "怎么做",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s1_2_s3",
-                  "html": "服从服务于党和国家事业发展，历来是党的建设的<strong class=\"xt-keyword cloze\" data-cloze=\"重要原则\" data-ghost=\"重···\">重要原则</strong>。",
-                  "text": "服从服务于党和国家事业发展，历来是党的建设的重要原则。",
-                  "start": 114.288,
-                  "end": 118.848
-                }
-              ]
-            },
-            {
-              "label": "【为什么（关系） → 【牢记使命+治党与使命】 → ①牢记初心使命】",
-              "levels": [
-                "为什么（关系）",
-                "【牢记使命+治党与使命】",
-                "①牢记初心使命"
-              ],
-              "depth": 2,
-              "label_start": 119.668,
-              "label_end": 125.116,
-              "html": "必须坚持<strong class=\"xt-keyword cloze\" data-cloze=\"不忘初心、牢记使命\" data-ghost=\"不···\">不忘初心、牢记使命</strong>。",
-              "clauses": [
+                  "cue": "",
+                  "text_raw": "①{{政策举措紧扣}}事业发展{{需要}}",
+                  "text_html": "①<strong class=\"xt-keyword cloze\" data-cloze=\"政策举措紧扣\" data-ghost=\"政···\">政策举措紧扣</strong>事业发展<strong class=\"xt-keyword cloze\" data-cloze=\"需要\" data-ghost=\"需···\">需要</strong>",
+                  "text_plain": "①政策举措紧扣事业发展需要",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s1_2_lf_10",
+                  "tts_id": "pol_sp_q35_s1_2_lf_10",
+                  "start": 93.754,
+                  "end": 96.714
+                },
                 {
-                  "id": "pol_sp_q35_s1_2_s4",
-                  "html": "必须坚持<strong class=\"xt-keyword cloze\" data-cloze=\"不忘初心、牢记使命\" data-ghost=\"不···\">不忘初心、牢记使命</strong>。",
-                  "text": "必须坚持不忘初心、牢记使命。",
-                  "start": 125.496,
-                  "end": 127.976
+                  "cue": "",
+                  "text_raw": "②各项部署{{围绕中心、服务大局}}",
+                  "text_html": "②各项部署<strong class=\"xt-keyword cloze\" data-cloze=\"围绕中心、服务大局\" data-ghost=\"围···\">围绕中心、服务大局</strong>",
+                  "text_plain": "②各项部署围绕中心、服务大局",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s1_2_lf_11",
+                  "tts_id": "pol_sp_q35_s1_2_lf_11",
+                  "start": 97.084,
+                  "end": 99.964
                 }
-              ]
-            },
-            {
-              "label": "【为什么（关系） → 【牢记使命+治党与使命】 → ②把握管党治党、兴党强党与强国建设、民族复兴的内在联系】",
-              "levels": [
-                "为什么（关系）",
-                "【牢记使命+治党与使命】",
-                "②把握管党治党、兴党强党与强国建设、民族复兴的内在联系"
               ],
-              "depth": 2,
-              "label_start": 128.796,
-              "label_end": 138.732,
-              "html": "注重把握<strong class=\"xt-keyword cloze\" data-cloze=\"管党治党、兴党强党和强国建设、民族复兴\" data-ghost=\"管···\">管党治党、兴党强党和强国建设、民族复兴</strong>的内在联系。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s1_2_s5",
-                  "html": "注重把握<strong class=\"xt-keyword cloze\" data-cloze=\"管党治党、兴党强党和强国建设、民族复兴\" data-ghost=\"管···\">管党治党、兴党强党和强国建设、民族复兴</strong>的内在联系。",
-                  "text": "注重把握管党治党、兴党强党和强国建设、民族复兴的内在联系。",
-                  "start": 139.112,
-                  "end": 144.952
-                }
-              ]
-            },
-            {
-              "label": "【怎么做 → ①政策举措紧扣事业发展需要】",
-              "levels": [
-                "怎么做",
-                "①政策举措紧扣事业发展需要"
-              ],
-              "depth": 1,
-              "label_start": 145.7,
-              "label_end": 149.78,
-              "html": "谋划提出各项<strong class=\"xt-keyword cloze\" data-cloze=\"政策举措都紧扣\" data-ghost=\"政···\">政策举措都紧扣</strong>党和国家事业发展<strong class=\"xt-keyword cloze\" data-cloze=\"需要\" data-ghost=\"需···\">需要</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s1_2_s6",
-                  "html": "谋划提出各项<strong class=\"xt-keyword cloze\" data-cloze=\"政策举措都紧扣\" data-ghost=\"政···\">政策举措都紧扣</strong>党和国家事业发展<strong class=\"xt-keyword cloze\" data-cloze=\"需要\" data-ghost=\"需···\">需要</strong>。",
-                  "text": "谋划提出各项政策举措都紧扣党和国家事业发展需要。",
-                  "start": 150.16,
-                  "end": 154.72
-                }
-              ]
-            },
-            {
-              "label": "【怎么做 → ②各项部署围绕中心、服务大局】",
-              "levels": [
-                "怎么做",
-                "②各项部署围绕中心、服务大局"
-              ],
-              "depth": 1,
-              "label_start": 155.476,
-              "label_end": 159.892,
-              "html": "确保持之以恒推进全面从严治党各方面部署<strong class=\"xt-keyword cloze\" data-cloze=\"都围绕中心、服务大局\" data-ghost=\"都···\">都围绕中心、服务大局</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s1_2_s7",
-                  "html": "确保持之以恒推进全面从严治党各方面部署<strong class=\"xt-keyword cloze\" data-cloze=\"都围绕中心、服务大局\" data-ghost=\"都···\">都围绕中心、服务大局</strong>。",
-                  "text": "确保持之以恒推进全面从严治党各方面部署都围绕中心、服务大局。",
-                  "start": 160.352,
-                  "end": 165.952
-                }
-              ]
+              "tts_id": "pol_sp_q35_s1_2_l1_9",
+              "start": 92.314,
+              "end": 93.434
             }
           ],
-          "anlang_start": 87.944,
-          "anlang_end": 166.288
+          "lead_start": 60.094,
+          "lead_end": 63.134,
+          "anlang_start": 60.094,
+          "anlang_end": 100.286
         },
         {
           "id": "pol_sp_q35_s2_1",
@@ -44706,284 +45511,299 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套二",
           "question": "为什么说“发展新质生产力对于推动高质量发展、增强经济竞争力至关重要”？（或：为什么必须把因地制宜发展新质生产力摆在更加突出的战略位置？）",
           "approach": "题干就是问：新质生产力为什么重要？它是怎么推动高质量发展的？按图先写新质生产力是什么、为什么要发展，再写高质量发展的地位。",
-          "triggers": "题干就是问：新质生产力为什么重要？它是怎么推动高质量发展的？按图先写新质生产力是什么、为什么要发展，再写高质量发展的地位。",
-          "lead_start": 167.088,
-          "lead_end": 170.688,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【新质生产力 → （1）是什么 → ①创新主导，特征看三高：高科技、高效能、高质量 / ②符合新发展理念的先进生产力质态】",
-              "levels": [
-                "新质生产力",
-                "（1）是什么",
-                "①创新主导，特征看三高：高科技、高效能、高质量 / ②符合新发展理念的先进生产力质态"
-              ],
-              "depth": 2,
-              "label_start": 171.188,
-              "label_end": 182.948,
-              "html": "新质生产力是<strong class=\"xt-keyword cloze\" data-cloze=\"创新起主导作用\" data-ghost=\"创···\">创新起主导作用</strong>，摆脱传统经济增长方式、生产力发展路径，具有<strong class=\"xt-keyword cloze\" data-cloze=\"高科技、高效能、高质量\" data-ghost=\"高···\">高科技、高效能、高质量</strong>特征，符合新发展理念的<strong class=\"xt-keyword cloze\" data-cloze=\"先进生产力质态\" data-ghost=\"先···\">先进生产力质态</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "新质生产力",
+              "title_html": "新质生产力",
+              "title_plain": "新质生产力",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s2_1_s1",
-                  "html": "新质生产力是<strong class=\"xt-keyword cloze\" data-cloze=\"创新起主导作用\" data-ghost=\"创···\">创新起主导作用</strong>，摆脱传统经济增长方式、生产力发展路径，",
-                  "text": "新质生产力是创新起主导作用，摆脱传统经济增长方式、生产力发展路径，",
-                  "start": 183.408,
-                  "end": 189.248
+                  "kind": "l2_box",
+                  "title_raw": "(1) 是什么",
+                  "title_html": "(1) 是什么",
+                  "title_plain": "(1) 是什么",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①{{创新主导}}，特征看三高：{{高科技、高效能、高质量}}",
+                      "text_html": "①<strong class=\"xt-keyword cloze\" data-cloze=\"创新主导\" data-ghost=\"创···\">创新主导</strong>，特征看三高：<strong class=\"xt-keyword cloze\" data-cloze=\"高科技、高效能、高质量\" data-ghost=\"高···\">高科技、高效能、高质量</strong>",
+                      "text_plain": "①创新主导，特征看三高：高科技、高效能、高质量",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s2_1_lf_3",
+                      "tts_id": "pol_sp_q35_s2_1_lf_3",
+                      "start": 108.016,
+                      "end": 112.416
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②符合新发展理念的{{先进生产力}}质态",
+                      "text_html": "②符合新发展理念的<strong class=\"xt-keyword cloze\" data-cloze=\"先进生产力\" data-ghost=\"先···\">先进生产力</strong>质态",
+                      "text_plain": "②符合新发展理念的先进生产力质态",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s2_1_lf_4",
+                      "tts_id": "pol_sp_q35_s2_1_lf_4",
+                      "start": 112.786,
+                      "end": 116.066
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "③{{特点是创新，关键在质优，本质是先进生产力}}",
+                      "text_html": "③<strong class=\"xt-keyword cloze\" data-cloze=\"特点是创新，关键在质优，本质是先进生产力\" data-ghost=\"特···\">特点是创新，关键在质优，本质是先进生产力</strong>",
+                      "text_plain": "③特点是创新，关键在质优，本质是先进生产力",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s2_1_lf_5",
+                      "tts_id": "pol_sp_q35_s2_1_lf_5",
+                      "start": 116.356,
+                      "end": 121.076
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s2_1_l2_2",
+                  "start": 106.366,
+                  "end": 107.726
                 },
                 {
-                  "id": "pol_sp_q35_s2_1_s2",
-                  "html": "具有<strong class=\"xt-keyword cloze\" data-cloze=\"高科技、高效能、高质量\" data-ghost=\"高···\">高科技、高效能、高质量</strong>特征，符合新发展理念的<strong class=\"xt-keyword cloze\" data-cloze=\"先进生产力质态\" data-ghost=\"先···\">先进生产力质态</strong>。",
-                  "text": "具有高科技、高效能、高质量特征，符合新发展理念的先进生产力质态。",
-                  "start": 189.728,
-                  "end": 195.328
+                  "kind": "l2_box",
+                  "title_raw": "(2) 为什么发展",
+                  "title_html": "(2) 为什么发展",
+                  "title_plain": "(2) 为什么发展",
+                  "bridge_raw": "是……的需要/有利于……",
+                  "bridge_html": "是……的需要/有利于……",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "【发展】",
+                      "text_raw": "①高质量发展",
+                      "text_html": "①高质量发展",
+                      "text_plain": "【发展】 ①高质量发展",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s2_1_lf_7",
+                      "tts_id": "pol_sp_q35_s2_1_lf_7",
+                      "start": 125.576,
+                      "end": 127.736
+                    },
+                    {
+                      "cue": "【任务】",
+                      "text_raw": "②建设社会主义现代化强国",
+                      "text_html": "②建设社会主义现代化强国",
+                      "text_plain": "【任务】 ②建设社会主义现代化强国",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s2_1_lf_8",
+                      "tts_id": "pol_sp_q35_s2_1_lf_8",
+                      "start": 128.296,
+                      "end": 131.416
+                    },
+                    {
+                      "cue": "【国际】",
+                      "text_raw": "③提升国际竞争力",
+                      "text_html": "③提升国际竞争力",
+                      "text_plain": "【国际】 ③提升国际竞争力",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s2_1_lf_9",
+                      "tts_id": "pol_sp_q35_s2_1_lf_9",
+                      "start": 131.786,
+                      "end": 133.626
+                    },
+                    {
+                      "cue": "【人民】",
+                      "text_raw": "④满足人民群众对美好生活向往",
+                      "text_html": "④满足人民群众对美好生活向往",
+                      "text_plain": "【人民】 ④满足人民群众对美好生活向往",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s2_1_lf_10",
+                      "tts_id": "pol_sp_q35_s2_1_lf_10",
+                      "start": 133.916,
+                      "end": 137.596
+                    },
+                    {
+                      "cue": "【主动权】",
+                      "text_raw": "⑤牢牢把握发展主动权",
+                      "text_html": "⑤牢牢把握发展主动权",
+                      "text_plain": "【主动权】 ⑤牢牢把握发展主动权",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s2_1_lf_11",
+                      "tts_id": "pol_sp_q35_s2_1_lf_11",
+                      "start": 137.966,
+                      "end": 141.166
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s2_1_l2_6",
+                  "start": 121.446,
+                  "end": 125.446
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q35_s2_1_l1_1",
+              "start": 104.526,
+              "end": 105.886
             },
             {
-              "label": "【新质生产力 → （1）是什么 → ③特点是创新，关键在质优，本质是先进生产力】",
-              "levels": [
-                "新质生产力",
-                "（1）是什么",
-                "③特点是创新，关键在质优，本质是先进生产力"
-              ],
-              "depth": 2,
-              "label_start": 196.084,
-              "label_end": 203.452,
-              "html": "新质生产力<strong class=\"xt-keyword cloze\" data-cloze=\"特点是创新，关键在质优，本质是先进生产力\" data-ghost=\"特···\">特点是创新，关键在质优，本质是先进生产力</strong>。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "高质量发展",
+              "title_html": "高质量发展",
+              "title_plain": "高质量发展",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s2_1_s3",
-                  "html": "新质生产力<strong class=\"xt-keyword cloze\" data-cloze=\"特点是创新，关键在质优，本质是先进生产力\" data-ghost=\"特···\">特点是创新，关键在质优，本质是先进生产力</strong>。",
-                  "text": "新质生产力特点是创新，关键在质优，本质是先进生产力。",
-                  "start": 203.912,
-                  "end": 208.472
-                }
-              ]
-            },
-            {
-              "label": "【新质生产力 → （2）为什么发展 → 【发展】①高质量发展】",
-              "levels": [
-                "新质生产力",
-                "（2）为什么发展",
-                "【发展】①高质量发展"
-              ],
-              "depth": 2,
-              "label_start": 209.22,
-              "label_end": 214.02,
-              "html": "①是推动<strong class=\"xt-keyword cloze\" data-cloze=\"高质量发展\" data-ghost=\"高···\">高质量发展</strong>的内在要求和重要着力点；",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s2_1_s4",
-                  "html": "①是推动<strong class=\"xt-keyword cloze\" data-cloze=\"高质量发展\" data-ghost=\"高···\">高质量发展</strong>的内在要求和重要着力点；",
-                  "text": "①是推动高质量发展的内在要求和重要着力点；",
-                  "start": 214.4,
-                  "end": 218.32
-                }
-              ]
-            },
-            {
-              "label": "【新质生产力 → （2）为什么发展 → 【任务】②建设社会主义现代化强国】",
-              "levels": [
-                "新质生产力",
-                "（2）为什么发展",
-                "【任务】②建设社会主义现代化强国"
-              ],
-              "depth": 2,
-              "label_start": 219.068,
-              "label_end": 225.788,
-              "html": "②是<strong class=\"xt-keyword cloze\" data-cloze=\"建设社会主义现代化强国\" data-ghost=\"建···\">建设社会主义现代化强国</strong>的坚实支撑；",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s2_1_s5",
-                  "html": "②是<strong class=\"xt-keyword cloze\" data-cloze=\"建设社会主义现代化强国\" data-ghost=\"建···\">建设社会主义现代化强国</strong>的坚实支撑；",
-                  "text": "②是建设社会主义现代化强国的坚实支撑；",
-                  "start": 226.168,
-                  "end": 229.768
-                }
-              ]
-            },
-            {
-              "label": "【新质生产力 → （2）为什么发展 → 【国际】③提升国际竞争力】",
-              "levels": [
-                "新质生产力",
-                "（2）为什么发展",
-                "【国际】③提升国际竞争力"
-              ],
-              "depth": 2,
-              "label_start": 230.596,
-              "label_end": 235.972,
-              "html": "③是持续<strong class=\"xt-keyword cloze\" data-cloze=\"提升国际竞争力\" data-ghost=\"提···\">提升国际竞争力</strong>的战略举措；",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s2_1_s6",
-                  "html": "③是持续<strong class=\"xt-keyword cloze\" data-cloze=\"提升国际竞争力\" data-ghost=\"提···\">提升国际竞争力</strong>的战略举措；",
-                  "text": "③是持续提升国际竞争力的战略举措；",
-                  "start": 236.352,
-                  "end": 239.712
-                }
-              ]
-            },
-            {
-              "label": "【新质生产力 → （2）为什么发展 → 【人民】④满足人民群众对美好生活向往】",
-              "levels": [
-                "新质生产力",
-                "（2）为什么发展",
-                "【人民】④满足人民群众对美好生活向往"
-              ],
-              "depth": 2,
-              "label_start": 240.54,
-              "label_end": 246.78,
-              "html": "④是<strong class=\"xt-keyword cloze\" data-cloze=\"满足人民群众对美好生活向往\" data-ghost=\"满···\">满足人民群众对美好生活向往</strong>的现实需要；",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s2_1_s7",
-                  "html": "④是<strong class=\"xt-keyword cloze\" data-cloze=\"满足人民群众对美好生活向往\" data-ghost=\"满···\">满足人民群众对美好生活向往</strong>的现实需要；",
-                  "text": "④是满足人民群众对美好生活向往的现实需要；",
-                  "start": 247.16,
-                  "end": 251.48
-                }
-              ]
-            },
-            {
-              "label": "【新质生产力 → （2）为什么发展 → 【主动权】⑤牢牢把握发展主动权】",
-              "levels": [
-                "新质生产力",
-                "（2）为什么发展",
-                "【主动权】⑤牢牢把握发展主动权"
-              ],
-              "depth": 2,
-              "label_start": 252.236,
-              "label_end": 258.476,
-              "html": "⑤是牢牢<strong class=\"xt-keyword cloze\" data-cloze=\"把握发展主动权\" data-ghost=\"把···\">把握发展主动权</strong>的制胜法宝。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s2_1_s8",
-                  "html": "⑤是牢牢<strong class=\"xt-keyword cloze\" data-cloze=\"把握发展主动权\" data-ghost=\"把···\">把握发展主动权</strong>的制胜法宝。",
-                  "text": "⑤是牢牢把握发展主动权的制胜法宝。",
-                  "start": 258.856,
-                  "end": 262.216
-                }
-              ]
-            },
-            {
-              "label": "【高质量发展 → 【看任务】现代化国家建设的首要任务 / 【看规律】遵循经济规律发展】",
-              "levels": [
-                "高质量发展",
-                "【看任务】现代化国家建设的首要任务 / 【看规律】遵循经济规律发展"
-              ],
-              "depth": 1,
-              "label_start": 263.044,
-              "label_end": 269.692,
-              "html": "高质量发展是全面建设社会主义现代化国家的<strong class=\"xt-keyword cloze\" data-cloze=\"首要任务\" data-ghost=\"首···\">首要任务</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"遵循经济规律\" data-ghost=\"遵···\">遵循经济规律</strong>发展的必然要求。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s2_1_s9",
-                  "html": "高质量发展是全面建设社会主义现代化国家的<strong class=\"xt-keyword cloze\" data-cloze=\"首要任务\" data-ghost=\"首···\">首要任务</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"遵循经济规律\" data-ghost=\"遵···\">遵循经济规律</strong>发展的必然要求。",
-                  "text": "高质量发展是全面建设社会主义现代化国家的首要任务，是遵循经济规律发展的必然要求。",
-                  "start": 270.072,
-                  "end": 277.112
-                }
-              ]
-            },
-            {
-              "label": "【二者关系 → 【高质量发展要提高什么】质量、效率、动力三大变革 → 不断提高全要素生产率】",
-              "levels": [
-                "二者关系",
-                "【高质量发展要提高什么】质量、效率、动力三大变革",
-                "不断提高全要素生产率"
-              ],
-              "depth": 2,
-              "label_start": 277.932,
-              "label_end": 285.612,
-              "html": "推动高质量发展，就是要通过推动经济发展<strong class=\"xt-keyword cloze\" data-cloze=\"质量变革、效率变革、动力变革\" data-ghost=\"质···\">质量变革、效率变革、动力变革</strong>，不断<strong class=\"xt-keyword cloze\" data-cloze=\"提高全要素生产率\" data-ghost=\"提···\">提高全要素生产率</strong>。只有持续提高全要素生产率，才能在国际竞争中<strong class=\"xt-keyword cloze\" data-cloze=\"掌握战略主动、赢得发展优势\" data-ghost=\"掌···\">掌握战略主动、赢得发展优势</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s2_1_s10",
-                  "html": "推动高质量发展，就是要通过推动经济发展<strong class=\"xt-keyword cloze\" data-cloze=\"质量变革、效率变革、动力变革\" data-ghost=\"质···\">质量变革、效率变革、动力变革</strong>，不断<strong class=\"xt-keyword cloze\" data-cloze=\"提高全要素生产率\" data-ghost=\"提···\">提高全要素生产率</strong>。",
-                  "text": "推动高质量发展，就是要通过推动经济发展质量变革、效率变革、动力变革，不断提高全要素生产率。",
-                  "start": 285.992,
-                  "end": 293.867
+                  "cue": "【看任务】",
+                  "text_raw": "现代化国家建设的{{首要任务}}",
+                  "text_html": "现代化国家建设的<strong class=\"xt-keyword cloze\" data-cloze=\"首要任务\" data-ghost=\"首···\">首要任务</strong>",
+                  "text_plain": "【看任务】 现代化国家建设的首要任务",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s2_1_lf_13",
+                  "tts_id": "pol_sp_q35_s2_1_lf_13",
+                  "start": 143.216,
+                  "end": 146.016
                 },
                 {
-                  "id": "pol_sp_q35_s2_1_s11",
-                  "html": "只有持续提高全要素生产率，才能在国际竞争中<strong class=\"xt-keyword cloze\" data-cloze=\"掌握战略主动、赢得发展优势\" data-ghost=\"掌···\">掌握战略主动、赢得发展优势</strong>。",
-                  "text": "只有持续提高全要素生产率，才能在国际竞争中掌握战略主动、赢得发展优势。",
-                  "start": 293.875,
-                  "end": 300.232
+                  "cue": "【看规律】",
+                  "text_raw": "遵循{{经济规律}}发展",
+                  "text_html": "遵循<strong class=\"xt-keyword cloze\" data-cloze=\"经济规律\" data-ghost=\"经···\">经济规律</strong>发展",
+                  "text_plain": "【看规律】 遵循经济规律发展",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s2_1_lf_14",
+                  "tts_id": "pol_sp_q35_s2_1_lf_14",
+                  "start": 146.306,
+                  "end": 148.546
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q35_s2_1_l1_12",
+              "start": 141.536,
+              "end": 142.816
             },
             {
-              "label": "【二者关系 → 【新质生产力的核心标志】全要素生产率大幅提升】",
-              "levels": [
-                "二者关系",
-                "【新质生产力的核心标志】全要素生产率大幅提升"
-              ],
-              "depth": 1,
-              "label_start": 300.812,
-              "label_end": 306.188,
-              "html": "新质生产力以全要素生产率大幅提升<strong class=\"xt-keyword cloze\" data-cloze=\"为核心标志\" data-ghost=\"为···\">为核心标志</strong>。",
-              "clauses": [
+              "idx": 3,
+              "title_raw": "二者关系",
+              "title_html": "二者关系",
+              "title_plain": "二者关系",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s2_1_s12",
-                  "html": "新质生产力以全要素生产率大幅提升<strong class=\"xt-keyword cloze\" data-cloze=\"为核心标志\" data-ghost=\"为···\">为核心标志</strong>。",
-                  "text": "新质生产力以全要素生产率大幅提升为核心标志。",
-                  "start": 306.648,
-                  "end": 310.488
-                }
-              ]
-            },
-            {
-              "label": "【怎么做 → ①因地制宜发展新质生产力 → 提高全要素生产率 → 推动高质量发展】",
-              "levels": [
-                "怎么做",
-                "①因地制宜发展新质生产力",
-                "提高全要素生产率",
-                "推动高质量发展"
-              ],
-              "depth": 3,
-              "label_start": 311.308,
-              "label_end": 318.364,
-              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"因地制宜发展新质生产力\" data-ghost=\"因···\">因地制宜发展新质生产力</strong>，能够有力推动全要素生产率提高，是<strong class=\"xt-keyword cloze\" data-cloze=\"增强我国经济竞争力、塑造长期发展优势\" data-ghost=\"增···\">增强我国经济竞争力、塑造长期发展优势</strong>的必然选择。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s2_1_s13",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"因地制宜发展新质生产力\" data-ghost=\"因···\">因地制宜发展新质生产力</strong>，能够有力推动全要素生产率提高，",
-                  "text": "因地制宜发展新质生产力，能够有力推动全要素生产率提高，",
-                  "start": 318.744,
-                  "end": 323.624
+                  "cue": "【高质量发展要提高什么】",
+                  "text_raw": "{{质量、效率、动力}}三大变革→不断提高全要素生产率",
+                  "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"质量、效率、动力\" data-ghost=\"质···\">质量、效率、动力</strong>三大变革→不断提高全要素生产率",
+                  "text_plain": "【高质量发展要提高什么】 质量、效率、动力三大变革→不断提高全要素生产率",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s2_1_lf_16",
+                  "tts_id": "pol_sp_q35_s2_1_lf_16",
+                  "start": 150.356,
+                  "end": 156.356
                 },
                 {
-                  "id": "pol_sp_q35_s2_1_s14",
-                  "html": "是<strong class=\"xt-keyword cloze\" data-cloze=\"增强我国经济竞争力、塑造长期发展优势\" data-ghost=\"增···\">增强我国经济竞争力、塑造长期发展优势</strong>的必然选择。",
-                  "text": "是增强我国经济竞争力、塑造长期发展优势的必然选择。",
-                  "start": 323.864,
-                  "end": 328.264
+                  "cue": "【新质生产力的核心标志】",
+                  "text_raw": "{{全要素生产率大幅提升}}",
+                  "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"全要素生产率大幅提升\" data-ghost=\"全···\">全要素生产率大幅提升</strong>",
+                  "text_plain": "【新质生产力的核心标志】 全要素生产率大幅提升",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s2_1_lf_17",
+                  "tts_id": "pol_sp_q35_s2_1_lf_17",
+                  "start": 156.726,
+                  "end": 160.486
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q35_s2_1_l1_15",
+              "start": 148.836,
+              "end": 149.956
             },
             {
-              "label": "【怎么做 → ②以科技创新为引领，以实体经济为根基，加快建设现代化产业体系，为推进中国式现代化注入不竭动力】",
-              "levels": [
-                "怎么做",
-                "②以科技创新为引领，以实体经济为根基，加快建设现代化产业体系，为推进中国式现代化注入不竭动力"
-              ],
-              "depth": 1,
-              "label_start": 329.004,
-              "label_end": 339.804,
-              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"以科技创新为引领，以实体经济为根基\" data-ghost=\"以···\">以科技创新为引领，以实体经济为根基</strong>，加快建设<strong class=\"xt-keyword cloze\" data-cloze=\"现代化产业体系\" data-ghost=\"现···\">现代化产业体系</strong>，为推进中国式现代化<strong class=\"xt-keyword cloze\" data-cloze=\"注入不竭动力\" data-ghost=\"注···\">注入不竭动力</strong>。",
-              "clauses": [
+              "idx": 4,
+              "title_raw": "怎么做",
+              "title_html": "怎么做",
+              "title_plain": "怎么做",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s2_1_s15",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"以科技创新为引领，以实体经济为根基\" data-ghost=\"以···\">以科技创新为引领，以实体经济为根基</strong>，加快建设<strong class=\"xt-keyword cloze\" data-cloze=\"现代化产业体系\" data-ghost=\"现···\">现代化产业体系</strong>，为推进中国式现代化<strong class=\"xt-keyword cloze\" data-cloze=\"注入不竭动力\" data-ghost=\"注···\">注入不竭动力</strong>。",
-                  "text": "以科技创新为引领，以实体经济为根基，加快建设现代化产业体系，为推进中国式现代化注入不竭动力。",
-                  "start": 340.184,
-                  "end": 348.744
+                  "cue": "",
+                  "text_raw": "①{{因地制宜}}发展新质生产力→提高全要素生产率→推动高质量发展",
+                  "text_html": "①<strong class=\"xt-keyword cloze\" data-cloze=\"因地制宜\" data-ghost=\"因···\">因地制宜</strong>发展新质生产力→提高全要素生产率→推动高质量发展",
+                  "text_plain": "①因地制宜发展新质生产力→提高全要素生产率→推动高质量发展",
+                  "link_raw": "可以接“(2) 为什么发展”五条“是……的需要/有利于……”",
+                  "link_html": "可以接“(2) 为什么发展”五条“是……的需要/有利于……”",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s2_1_lf_19",
+                  "tts_id": "pol_sp_q35_s2_1_lf_19",
+                  "start": 162.136,
+                  "end": 167.656
+                },
+                {
+                  "cue": "",
+                  "text_raw": "②以{{科技创新为引领}}，以{{实体经济为根基}}，加快建设现代化产业体系，为推进中国式现代化注入不竭动力",
+                  "text_html": "②以<strong class=\"xt-keyword cloze\" data-cloze=\"科技创新为引领\" data-ghost=\"科···\">科技创新为引领</strong>，以<strong class=\"xt-keyword cloze\" data-cloze=\"实体经济为根基\" data-ghost=\"实···\">实体经济为根基</strong>，加快建设现代化产业体系，为推进中国式现代化注入不竭动力",
+                  "text_plain": "②以科技创新为引领，以实体经济为根基，加快建设现代化产业体系，为推进中国式现代化注入不竭动力",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s2_1_lf_20",
+                  "tts_id": "pol_sp_q35_s2_1_lf_20",
+                  "start": 168.106,
+                  "end": 176.826
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q35_s2_1_l1_18",
+              "start": 160.776,
+              "end": 161.816
             }
           ],
-          "anlang_start": 167.088,
-          "anlang_end": 348.984
+          "lead_start": 101.116,
+          "lead_end": 104.236,
+          "anlang_start": 101.116,
+          "anlang_end": 177.068
         },
         {
           "id": "pol_sp_q35_s2_2",
@@ -44993,128 +45813,216 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套二",
           "question": "如何理解“以文化赋能经济社会发展”这一重大命题？",
           "approach": "题干就是问：把文化融入发展，到底能起什么作用？先解释赋能是什么意思，再写三个作用：引方向、添动能、促进物质文明和精神文明相协调",
-          "triggers": "题干就是问：把文化融入发展，到底能起什么作用？先解释赋能是什么意思，再写三个作用：引方向、添动能、促进物质文明和精神文明相协调",
-          "lead_start": 349.784,
-          "lead_end": 352.832,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【是什么 → 文化赋能 → 把文化深度融入经济社会发展各环节 / 满足精神需求 / 推动高质量发展的重要支点】",
-              "levels": [
-                "是什么",
-                "文化赋能",
-                "把文化深度融入经济社会发展各环节 / 满足精神需求 / 推动高质量发展的重要支点"
-              ],
-              "depth": 2,
-              "label_start": 353.332,
-              "label_end": 362.452,
-              "html": "把文化深度融入<strong class=\"xt-keyword cloze\" data-cloze=\"经济社会发展各环节\" data-ghost=\"经···\">经济社会发展各环节</strong>，既满足<strong class=\"xt-keyword cloze\" data-cloze=\"精神需求\" data-ghost=\"精···\">精神需求</strong>，又成为<strong class=\"xt-keyword cloze\" data-cloze=\"推动高质量发展\" data-ghost=\"推···\">推动高质量发展</strong>的重要支点。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "是什么",
+              "title_html": "是什么",
+              "title_plain": "是什么",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s2_2_s1",
-                  "html": "把文化深度融入<strong class=\"xt-keyword cloze\" data-cloze=\"经济社会发展各环节\" data-ghost=\"经···\">经济社会发展各环节</strong>，既满足<strong class=\"xt-keyword cloze\" data-cloze=\"精神需求\" data-ghost=\"精···\">精神需求</strong>，又成为<strong class=\"xt-keyword cloze\" data-cloze=\"推动高质量发展\" data-ghost=\"推···\">推动高质量发展</strong>的重要支点。",
-                  "text": "把文化深度融入经济社会发展各环节，既满足精神需求，又成为推动高质量发展的重要支点。",
-                  "start": 362.832,
-                  "end": 369.472
-                }
-              ]
-            },
-            {
-              "label": "【是什么 → 高质量发展是 → 首要任务】",
-              "levels": [
-                "是什么",
-                "高质量发展是",
-                "首要任务"
-              ],
-              "depth": 2,
-              "label_start": 370.212,
-              "label_end": 373.74,
-              "html": "（导图提示：高质量发展是首要任务，本页【参考答案】未单列）",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s2_2_s2",
-                  "html": "（导图提示：高质量发展是首要任务，本页【参考答案】未单列）",
-                  "text": "（导图提示：高质量发展是首要任务，本页【参考答案】未单列）",
-                  "start": 374.04,
-                  "end": 378.81
-                }
-              ]
-            },
-            {
-              "label": "【为什么要？【二者关系】 → 【方向】 → 文化是一种深层次的精神力量，文化为高质量发展 → ①明确价值取向、②提供科学方法论指引、③营造良好社会环境】",
-              "levels": [
-                "为什么要？【二者关系】",
-                "【方向】",
-                "文化是一种深层次的精神力量，文化为高质量发展",
-                "①明确价值取向、②提供科学方法论指引、③营造良好社会环境"
-              ],
-              "depth": 3,
-              "label_start": 379.508,
-              "label_end": 392.804,
-              "html": "文化是一种深层次的<strong class=\"xt-keyword cloze\" data-cloze=\"精神力量\" data-ghost=\"精···\">精神力量</strong>，文化为高质量发展<strong class=\"xt-keyword cloze\" data-cloze=\"明确价值取向、提供科学方法论指引、营造良好社会环境\" data-ghost=\"明···\">明确价值取向、提供科学方法论指引、营造良好社会环境</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s2_2_s3",
-                  "html": "文化是一种深层次的<strong class=\"xt-keyword cloze\" data-cloze=\"精神力量\" data-ghost=\"精···\">精神力量</strong>，文化为高质量发展<strong class=\"xt-keyword cloze\" data-cloze=\"明确价值取向、提供科学方法论指引、营造良好社会环境\" data-ghost=\"明···\">明确价值取向、提供科学方法论指引、营造良好社会环境</strong>。",
-                  "text": "文化是一种深层次的精神力量，文化为高质量发展明确价值取向、提供科学方法论指引、营造良好社会环境。",
-                  "start": 393.184,
-                  "end": 401.984
-                }
-              ]
-            },
-            {
-              "label": "【为什么要？【二者关系】 → 【动能】 → 文化是创新创造的精神源泉，文化为高质量发展 → ①释放创造潜能、②注入创造活力、③提供创造环境】",
-              "levels": [
-                "为什么要？【二者关系】",
-                "【动能】",
-                "文化是创新创造的精神源泉，文化为高质量发展",
-                "①释放创造潜能、②注入创造活力、③提供创造环境"
-              ],
-              "depth": 3,
-              "label_start": 402.724,
-              "label_end": 414.892,
-              "html": "文化是创新创造的<strong class=\"xt-keyword cloze\" data-cloze=\"精神源泉\" data-ghost=\"精···\">精神源泉</strong>，文化为高质量发展<strong class=\"xt-keyword cloze\" data-cloze=\"释放创造潜能、注入创造活力、提供创造环境\" data-ghost=\"释···\">释放创造潜能、注入创造活力、提供创造环境</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s2_2_s4",
-                  "html": "文化是创新创造的<strong class=\"xt-keyword cloze\" data-cloze=\"精神源泉\" data-ghost=\"精···\">精神源泉</strong>，文化为高质量发展<strong class=\"xt-keyword cloze\" data-cloze=\"释放创造潜能、注入创造活力、提供创造环境\" data-ghost=\"释···\">释放创造潜能、注入创造活力、提供创造环境</strong>。",
-                  "text": "文化是创新创造的精神源泉，文化为高质量发展释放创造潜能、注入创造活力、提供创造环境。",
-                  "start": 415.272,
-                  "end": 422.792
-                }
-              ]
-            },
-            {
-              "label": "【为什么要？【二者关系】 → 【物质与精神】 → 中国式现代化是物质文明和精神文明相协调的现代化。以文化赋能发展，有助于 → ①发展社会主义先进文化，②促进物的全面丰富和人的全面发展】",
-              "levels": [
-                "为什么要？【二者关系】",
-                "【物质与精神】",
-                "中国式现代化是物质文明和精神文明相协调的现代化。以文化赋能发展，有助于",
-                "①发展社会主义先进文化，②促进物的全面丰富和人的全面发展"
-              ],
-              "depth": 3,
-              "label_start": 423.54,
-              "label_end": 438.18,
-              "html": "中国式现代化是物质文明和精神文明相协调的现代化。以文化赋能发展，有助于<strong class=\"xt-keyword cloze\" data-cloze=\"发展社会主义先进文化\" data-ghost=\"发···\">发展社会主义先进文化</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"促进物的全面丰富和人的全面发展\" data-ghost=\"促···\">促进物的全面丰富和人的全面发展</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s2_2_s5",
-                  "html": "中国式现代化是物质文明和精神文明相协调的现代化。",
-                  "text": "中国式现代化是物质文明和精神文明相协调的现代化。",
-                  "start": 438.56,
-                  "end": 442.96
+                  "kind": "l2_box",
+                  "title_raw": "文化赋能",
+                  "title_html": "文化赋能",
+                  "title_plain": "文化赋能",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "把文化深度{{融入}}经济社会发展{{各环节}}",
+                      "text_html": "把文化深度<strong class=\"xt-keyword cloze\" data-cloze=\"融入\" data-ghost=\"融···\">融入</strong>经济社会发展<strong class=\"xt-keyword cloze\" data-cloze=\"各环节\" data-ghost=\"各···\">各环节</strong>",
+                      "text_plain": "把文化深度融入经济社会发展各环节",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s2_2_lf_3",
+                      "tts_id": "pol_sp_q35_s2_2_lf_3",
+                      "start": 183.308,
+                      "end": 186.028
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "满足{{精神需求}}",
+                      "text_html": "满足<strong class=\"xt-keyword cloze\" data-cloze=\"精神需求\" data-ghost=\"精···\">精神需求</strong>",
+                      "text_plain": "满足精神需求",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s2_2_lf_4",
+                      "tts_id": "pol_sp_q35_s2_2_lf_4",
+                      "start": 186.318,
+                      "end": 187.358
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "{{推动高质量发展}}的重要支点",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"推动高质量发展\" data-ghost=\"推···\">推动高质量发展</strong>的重要支点",
+                      "text_plain": "推动高质量发展的重要支点",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s2_2_lf_5",
+                      "tts_id": "pol_sp_q35_s2_2_lf_5",
+                      "start": 187.758,
+                      "end": 189.918
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s2_2_l2_2",
+                  "start": 182.196,
+                  "end": 182.988
                 },
                 {
-                  "id": "pol_sp_q35_s2_2_s6",
-                  "html": "以文化赋能发展，有助于<strong class=\"xt-keyword cloze\" data-cloze=\"发展社会主义先进文化\" data-ghost=\"发···\">发展社会主义先进文化</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"促进物的全面丰富和人的全面发展\" data-ghost=\"促···\">促进物的全面丰富和人的全面发展</strong>。",
-                  "text": "以文化赋能发展，有助于发展社会主义先进文化，促进物的全面丰富和人的全面发展。",
-                  "start": 443.28,
-                  "end": 450.64
+                  "kind": "l2_box",
+                  "title_raw": "高质量发展是",
+                  "title_html": "高质量发展是",
+                  "title_plain": "高质量发展是",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "首要任务",
+                      "text_html": "首要任务",
+                      "text_plain": "首要任务",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s2_2_lf_7",
+                      "tts_id": "pol_sp_q35_s2_2_lf_7",
+                      "start": 191.408,
+                      "end": 192.128
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s2_2_l2_6",
+                  "start": 190.208,
+                  "end": 191.328
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q35_s2_2_l1_1",
+              "start": 180.908,
+              "end": 182.188
+            },
+            {
+              "idx": 2,
+              "title_raw": "为什么要？【二者关系】",
+              "title_html": "为什么要？【二者关系】",
+              "title_plain": "为什么要？【二者关系】",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
+                {
+                  "kind": "l2_box",
+                  "title_raw": "【方向】",
+                  "title_html": "【方向】",
+                  "title_plain": "【方向】",
+                  "bridge_raw": "文化是一种深层次的{{精神力量}}，文化为高质量发展……",
+                  "bridge_html": "文化是一种深层次的<strong class=\"xt-keyword cloze\" data-cloze=\"精神力量\" data-ghost=\"精···\">精神力量</strong>，文化为高质量发展……",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①{{明确价值取向}}、②{{提供科学方法论}}指引、③营造良好{{社会环境}}",
+                      "text_html": "①<strong class=\"xt-keyword cloze\" data-cloze=\"明确价值取向\" data-ghost=\"明···\">明确价值取向</strong>、②<strong class=\"xt-keyword cloze\" data-cloze=\"提供科学方法论\" data-ghost=\"提···\">提供科学方法论</strong>指引、③营造良好<strong class=\"xt-keyword cloze\" data-cloze=\"社会环境\" data-ghost=\"社···\">社会环境</strong>",
+                      "text_plain": "①明确价值取向、②提供科学方法论指引、③营造良好社会环境",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s2_2_lf_10",
+                      "tts_id": "pol_sp_q35_s2_2_lf_10",
+                      "start": 200.468,
+                      "end": 207.028
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s2_2_l2_9",
+                  "start": 194.978,
+                  "end": 200.098
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "【动能】",
+                  "title_html": "【动能】",
+                  "title_plain": "【动能】",
+                  "bridge_raw": "文化是创新创造的{{精神源泉}}，文化为高质量发展……",
+                  "bridge_html": "文化是创新创造的<strong class=\"xt-keyword cloze\" data-cloze=\"精神源泉\" data-ghost=\"精···\">精神源泉</strong>，文化为高质量发展……",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①释放创造{{潜能}}、②注入创造{{活力}}、③提供{{创造环境}}",
+                      "text_html": "①释放创造<strong class=\"xt-keyword cloze\" data-cloze=\"潜能\" data-ghost=\"潜···\">潜能</strong>、②注入创造<strong class=\"xt-keyword cloze\" data-cloze=\"活力\" data-ghost=\"活···\">活力</strong>、③提供<strong class=\"xt-keyword cloze\" data-cloze=\"创造环境\" data-ghost=\"创···\">创造环境</strong>",
+                      "text_plain": "①释放创造潜能、②注入创造活力、③提供创造环境",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s2_2_lf_12",
+                      "tts_id": "pol_sp_q35_s2_2_lf_12",
+                      "start": 212.568,
+                      "end": 218.168
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s2_2_l2_11",
+                  "start": 207.318,
+                  "end": 212.198
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "【物质与精神】",
+                  "title_html": "【物质与精神】",
+                  "title_plain": "【物质与精神】",
+                  "bridge_raw": "中国式现代化是物质文明和精神文明相协调的现代化。以文化赋能发展，有助于……",
+                  "bridge_html": "中国式现代化是物质文明和精神文明相协调的现代化。以文化赋能发展，有助于……",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①{{发展}}社会主义先进文化，②{{促进}}物的全面丰富和人的全面发展",
+                      "text_html": "①<strong class=\"xt-keyword cloze\" data-cloze=\"发展\" data-ghost=\"发···\">发展</strong>社会主义先进文化，②<strong class=\"xt-keyword cloze\" data-cloze=\"促进\" data-ghost=\"促···\">促进</strong>物的全面丰富和人的全面发展",
+                      "text_plain": "①发展社会主义先进文化，②促进物的全面丰富和人的全面发展",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s2_2_lf_14",
+                      "tts_id": "pol_sp_q35_s2_2_lf_14",
+                      "start": 226.638,
+                      "end": 232.798
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s2_2_l2_13",
+                  "start": 218.458,
+                  "end": 226.508
+                }
+              ],
+              "tts_id": "pol_sp_q35_s2_2_l1_8",
+              "start": 192.528,
+              "end": 194.528
             }
           ],
-          "anlang_start": 349.784,
-          "anlang_end": 450.888
+          "lead_start": 177.898,
+          "lead_end": 180.618,
+          "anlang_start": 177.898,
+          "anlang_end": 232.994
         },
         {
           "id": "pol_sp_q35_s3_1",
@@ -45122,188 +46030,273 @@ window.KAOYAN_POL_DATA = {
           "num": 5,
           "title": "套三问1 · 全过程人民民主",
           "priority": "★肖四套三",
-          "question": "一个国家民主不民主，关键在于是不是真正做到了人民当家作主。如何理解“全过程人民民主，是人民当家作主的生动实践和必由之路”？",
+          "question": "一个国家民主不民主，关键在于是不是真正做到了人民当家作主。如何理解“全过程人民民主，是人民当家作主的生动实践和必由之路”?",
           "approach": "题干就是问：全过程人民民主怎样让人民真正当家作主？按图写三步：从哪来、全在哪、怎样落实。最后一步用人大制度、协商民主、基层民主说明人民怎样参与。",
-          "triggers": "题干就是问：全过程人民民主怎样让人民真正当家作主？按图写三步：从哪来、全在哪、怎样落实。最后一步用人大制度、协商民主、基层民主说明人民怎样参与。",
-          "lead_start": 451.688,
-          "lead_end": 454.496,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【怎么来（助记：一个根，两个果） → 【实践】① / 【理论和实践】② / 【创新】③】",
-              "levels": [
-                "怎么来（助记：一个根，两个果）",
-                "【实践】① / 【理论和实践】② / 【创新】③"
-              ],
-              "depth": 1,
-              "label_start": 454.996,
-              "label_end": 462.196,
-              "html": "全过程人民民主植根于我国社会主义民主的<strong class=\"xt-keyword cloze\" data-cloze=\"长期实践\" data-ghost=\"长···\">长期实践</strong>，是中国特色社会主义民主政治理论和实践的<strong class=\"xt-keyword cloze\" data-cloze=\"重大成果\" data-ghost=\"重···\">重大成果</strong>，是新时代我国民主政治领域具有重大创新意义的<strong class=\"xt-keyword cloze\" data-cloze=\"标志性成果\" data-ghost=\"标···\">标志性成果</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "怎么来（助记：一个根，两个果）",
+              "title_html": "怎么来（助记：一个根，两个果）",
+              "title_plain": "怎么来（助记：一个根，两个果）",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s3_1_s1",
-                  "html": "全过程人民民主植根于我国社会主义民主的<strong class=\"xt-keyword cloze\" data-cloze=\"长期实践\" data-ghost=\"长···\">长期实践</strong>，是中国特色社会主义民主政治理论和实践的<strong class=\"xt-keyword cloze\" data-cloze=\"重大成果\" data-ghost=\"重···\">重大成果</strong>，",
-                  "text": "全过程人民民主植根于我国社会主义民主的长期实践，是中国特色社会主义民主政治理论和实践的重大成果，",
-                  "start": 462.656,
-                  "end": 471.376
+                  "cue": "【实践】",
+                  "text_raw": "① 植根于我国社会主义民主的{{长期实践}}",
+                  "text_html": "① 植根于我国社会主义民主的<strong class=\"xt-keyword cloze\" data-cloze=\"长期实践\" data-ghost=\"长···\">长期实践</strong>",
+                  "text_plain": "【实践】 ① 植根于我国社会主义民主的长期实践",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s3_1_lf_2",
+                  "tts_id": "pol_sp_q35_s3_1_lf_2",
+                  "start": 239.764,
+                  "end": 243.764
                 },
                 {
-                  "id": "pol_sp_q35_s3_1_s2",
-                  "html": "是新时代我国民主政治领域具有重大创新意义的<strong class=\"xt-keyword cloze\" data-cloze=\"标志性成果\" data-ghost=\"标···\">标志性成果</strong>。",
-                  "text": "是新时代我国民主政治领域具有重大创新意义的标志性成果。",
-                  "start": 471.776,
-                  "end": 476.896
-                }
-              ]
-            },
-            {
-              "label": "【是什么 → 四个统一（①过程民主和成果民主的统一 / ②程序民主和实质民主的统一 / ③直接民主和间接民主的统一 / ④人民民主和国家意志的统一）】",
-              "levels": [
-                "是什么",
-                "四个统一（①过程民主和成果民主的统一 / ②程序民主和实质民主的统一 / ③直接民主和间接民主的统一 / ④人民民主和国家意志的统一）"
-              ],
-              "depth": 1,
-              "label_start": 477.636,
-              "label_end": 490.836,
-              "html": "是<strong class=\"xt-keyword cloze\" data-cloze=\"过程民主和成果民主\" data-ghost=\"过···\">过程民主和成果民主</strong>的统一、<strong class=\"xt-keyword cloze\" data-cloze=\"程序民主和实质民主\" data-ghost=\"程···\">程序民主和实质民主</strong>的统一、<strong class=\"xt-keyword cloze\" data-cloze=\"直接民主和间接民主\" data-ghost=\"直···\">直接民主和间接民主</strong>的统一、<strong class=\"xt-keyword cloze\" data-cloze=\"人民民主和国家意志\" data-ghost=\"人···\">人民民主和国家意志</strong>的统一。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s3_1_s3",
-                  "html": "是<strong class=\"xt-keyword cloze\" data-cloze=\"过程民主和成果民主\" data-ghost=\"过···\">过程民主和成果民主</strong>的统一、<strong class=\"xt-keyword cloze\" data-cloze=\"程序民主和实质民主\" data-ghost=\"程···\">程序民主和实质民主</strong>的统一、<strong class=\"xt-keyword cloze\" data-cloze=\"直接民主和间接民主\" data-ghost=\"直···\">直接民主和间接民主</strong>的统一、<strong class=\"xt-keyword cloze\" data-cloze=\"人民民主和国家意志\" data-ghost=\"人···\">人民民主和国家意志</strong>的统一。",
-                  "text": "是过程民主和成果民主的统一、程序民主和实质民主的统一、直接民主和间接民主的统一、人民民主和国家意志的统一。",
-                  "start": 491.216,
-                  "end": 500.816
-                }
-              ]
-            },
-            {
-              "label": "【是什么 → 三个全 / 出发点和落脚点】",
-              "levels": [
-                "是什么",
-                "三个全 / 出发点和落脚点"
-              ],
-              "depth": 1,
-              "label_start": 501.404,
-              "label_end": 504.62,
-              "html": "是<strong class=\"xt-keyword cloze\" data-cloze=\"全链条、全方位、全覆盖\" data-ghost=\"全···\">全链条、全方位、全覆盖</strong>的民主，始终将<strong class=\"xt-keyword cloze\" data-cloze=\"实现最广大人民根本利益\" data-ghost=\"实···\">实现最广大人民根本利益</strong>作为民主政治建设的<strong class=\"xt-keyword cloze\" data-cloze=\"出发点和落脚点\" data-ghost=\"出···\">出发点和落脚点</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s3_1_s4",
-                  "html": "是<strong class=\"xt-keyword cloze\" data-cloze=\"全链条、全方位、全覆盖\" data-ghost=\"全···\">全链条、全方位、全覆盖</strong>的民主，始终将<strong class=\"xt-keyword cloze\" data-cloze=\"实现最广大人民根本利益\" data-ghost=\"实···\">实现最广大人民根本利益</strong>作为民主政治建设的<strong class=\"xt-keyword cloze\" data-cloze=\"出发点和落脚点\" data-ghost=\"出···\">出发点和落脚点</strong>。",
-                  "text": "是全链条、全方位、全覆盖的民主，始终将实现最广大人民根本利益作为民主政治建设的出发点和落脚点。",
-                  "start": 505.08,
-                  "end": 513.48
-                }
-              ]
-            },
-            {
-              "label": "【内容（制度程序与参与实践）】",
-              "levels": [
-                "内容（制度程序与参与实践）"
-              ],
-              "depth": 0,
-              "label_start": 514.228,
-              "label_end": 517.036,
-              "html": "全过程人民民主，既有<strong class=\"xt-keyword cloze\" data-cloze=\"完整的制度程序\" data-ghost=\"完···\">完整的制度程序</strong>，也有<strong class=\"xt-keyword cloze\" data-cloze=\"完整的参与实践\" data-ghost=\"完···\">完整的参与实践</strong>（后面的具体内容，不用全背，能说明包括人大、协商民主和基层民主即可）：",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s3_1_s5",
-                  "html": "全过程人民民主，既有<strong class=\"xt-keyword cloze\" data-cloze=\"完整的制度程序\" data-ghost=\"完···\">完整的制度程序</strong>，",
-                  "text": "全过程人民民主，既有完整的制度程序，",
-                  "start": 517.496,
-                  "end": 520.586
+                  "cue": "【理论和实践】",
+                  "text_raw": "② 是中国特色社会主义民主政治理论和实践的{{重大成果}}",
+                  "text_html": "② 是中国特色社会主义民主政治理论和实践的<strong class=\"xt-keyword cloze\" data-cloze=\"重大成果\" data-ghost=\"重···\">重大成果</strong>",
+                  "text_plain": "【理论和实践】 ② 是中国特色社会主义民主政治理论和实践的重大成果",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s3_1_lf_3",
+                  "tts_id": "pol_sp_q35_s3_1_lf_3",
+                  "start": 244.054,
+                  "end": 249.654
                 },
                 {
-                  "id": "pol_sp_q35_s3_1_s6",
-                  "html": "也有<strong class=\"xt-keyword cloze\" data-cloze=\"完整的参与实践\" data-ghost=\"完···\">完整的参与实践</strong>（后面的具体内容，不用全背，能说明包括人大、协商民主和基层民主即可）：",
-                  "text": "也有完整的参与实践（后面的具体内容，不用全背，能说明包括人大、协商民主和基层民主即可）：",
-                  "start": 520.826,
-                  "end": 528.346
+                  "cue": "【创新】",
+                  "text_raw": "③ 新时代我国民主政治领域具有重大创新意义的{{标志性成果}}",
+                  "text_html": "③ 新时代我国民主政治领域具有重大创新意义的<strong class=\"xt-keyword cloze\" data-cloze=\"标志性成果\" data-ghost=\"标···\">标志性成果</strong>",
+                  "text_plain": "【创新】 ③ 新时代我国民主政治领域具有重大创新意义的标志性成果",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s3_1_lf_4",
+                  "tts_id": "pol_sp_q35_s3_1_lf_4",
+                  "start": 250.104,
+                  "end": 255.864
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q35_s3_1_l1_1",
+              "start": 236.274,
+              "end": 239.474
             },
             {
-              "label": "【内容 → ①人民代表大会制度是实现全过程人民民主的重要制度载体】",
-              "levels": [
-                "内容",
-                "①人民代表大会制度是实现全过程人民民主的重要制度载体"
-              ],
-              "depth": 1,
-              "label_start": 529.044,
-              "label_end": 535.38,
-              "html": "①<strong class=\"xt-keyword cloze\" data-cloze=\"人民代表大会制度\" data-ghost=\"人···\">人民代表大会制度</strong>是实现全过程人民民主的重要制度载体；",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "是什么",
+              "title_html": "是什么",
+              "title_plain": "是什么",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s3_1_s7",
-                  "html": "①<strong class=\"xt-keyword cloze\" data-cloze=\"人民代表大会制度\" data-ghost=\"人···\">人民代表大会制度</strong>是实现全过程人民民主的重要制度载体；",
-                  "text": "①人民代表大会制度是实现全过程人民民主的重要制度载体；",
-                  "start": 535.76,
-                  "end": 540.48
+                  "kind": "l2_box",
+                  "title_raw": "四个统一",
+                  "title_html": "四个统一",
+                  "title_plain": "四个统一",
+                  "bridge_raw": "助记：国民（人民和国家）兼职（直接和间接）的过程（过程和成果）是诚实（程序和实质）的",
+                  "bridge_html": "助记：国民（人民和国家）兼职（直接和间接）的过程（过程和成果）是诚实（程序和实质）的",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "① {{过程民主和成果民主}}的统一",
+                      "text_html": "① <strong class=\"xt-keyword cloze\" data-cloze=\"过程民主和成果民主\" data-ghost=\"过···\">过程民主和成果民主</strong>的统一",
+                      "text_plain": "① 过程民主和成果民主的统一",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s3_1_lf_7",
+                      "tts_id": "pol_sp_q35_s3_1_lf_7",
+                      "start": 265.644,
+                      "end": 268.524
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "② {{程序民主和实质民主}}的统一",
+                      "text_html": "② <strong class=\"xt-keyword cloze\" data-cloze=\"程序民主和实质民主\" data-ghost=\"程···\">程序民主和实质民主</strong>的统一",
+                      "text_plain": "② 程序民主和实质民主的统一",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s3_1_lf_8",
+                      "tts_id": "pol_sp_q35_s3_1_lf_8",
+                      "start": 268.532,
+                      "end": 271.404
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "③ {{直接民主和间接民主}}的统一",
+                      "text_html": "③ <strong class=\"xt-keyword cloze\" data-cloze=\"直接民主和间接民主\" data-ghost=\"直···\">直接民主和间接民主</strong>的统一",
+                      "text_plain": "③ 直接民主和间接民主的统一",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s3_1_lf_9",
+                      "tts_id": "pol_sp_q35_s3_1_lf_9",
+                      "start": 271.534,
+                      "end": 274.894
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "④ {{人民民主和国家意志}}的统一",
+                      "text_html": "④ <strong class=\"xt-keyword cloze\" data-cloze=\"人民民主和国家意志\" data-ghost=\"人···\">人民民主和国家意志</strong>的统一",
+                      "text_plain": "④ 人民民主和国家意志的统一",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s3_1_lf_10",
+                      "tts_id": "pol_sp_q35_s3_1_lf_10",
+                      "start": 274.902,
+                      "end": 277.694
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s3_1_l2_6",
+                  "start": 257.442,
+                  "end": 265.434
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "三个全",
+                  "title_html": "三个全",
+                  "title_plain": "三个全",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "是{{全链条、全方位、全覆盖}}的民主",
+                      "text_html": "是<strong class=\"xt-keyword cloze\" data-cloze=\"全链条、全方位、全覆盖\" data-ghost=\"全···\">全链条、全方位、全覆盖</strong>的民主",
+                      "text_plain": "是全链条、全方位、全覆盖的民主",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s3_1_lf_12",
+                      "tts_id": "pol_sp_q35_s3_1_lf_12",
+                      "start": 279.104,
+                      "end": 282.144
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s3_1_l2_11",
+                  "start": 278.064,
+                  "end": 278.704
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "出发点和落脚点",
+                  "title_html": "出发点和落脚点",
+                  "title_plain": "出发点和落脚点",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "【人民】",
+                      "text_raw": "实现最广大人民根本利益",
+                      "text_html": "实现最广大人民根本利益",
+                      "text_plain": "【人民】 实现最广大人民根本利益",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s3_1_lf_14",
+                      "tts_id": "pol_sp_q35_s3_1_lf_14",
+                      "start": 283.954,
+                      "end": 286.914
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s3_1_l2_13",
+                  "start": 282.434,
+                  "end": 283.714
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q35_s3_1_l1_5",
+              "start": 256.234,
+              "end": 257.434
             },
             {
-              "label": "【内容 → ②协商民主是实践全过程人民民主的重要形式】",
-              "levels": [
-                "内容",
-                "②协商民主是实践全过程人民民主的重要形式"
-              ],
-              "depth": 1,
-              "label_start": 541.148,
-              "label_end": 546.596,
-              "html": "②<strong class=\"xt-keyword cloze\" data-cloze=\"协商民主\" data-ghost=\"协···\">协商民主</strong>是实践全过程人民民主的重要形式；",
-              "clauses": [
+              "idx": 3,
+              "title_raw": "内容",
+              "title_html": "内容",
+              "title_plain": "内容",
+              "bridge_raw": "总括：具有时间上的连续性、内容上的整体性、运行上的协同性、人民参与上的广泛性和持续性，是最广泛、最真实、最管用的民主",
+              "bridge_html": "总括：具有时间上的连续性、内容上的整体性、运行上的协同性、人民参与上的广泛性和持续性，是最广泛、最真实、最管用的民主",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s3_1_s8",
-                  "html": "②<strong class=\"xt-keyword cloze\" data-cloze=\"协商民主\" data-ghost=\"协···\">协商民主</strong>是实践全过程人民民主的重要形式；",
-                  "text": "②协商民主是实践全过程人民民主的重要形式；",
-                  "start": 546.976,
-                  "end": 550.976
-                }
-              ]
-            },
-            {
-              "label": "【内容 → ③基层民主是全过程人民民主的重要体现】",
-              "levels": [
-                "内容",
-                "③基层民主是全过程人民民主的重要体现"
-              ],
-              "depth": 1,
-              "label_start": 551.716,
-              "label_end": 556.204,
-              "html": "③<strong class=\"xt-keyword cloze\" data-cloze=\"基层民主\" data-ghost=\"基···\">基层民主</strong>是全过程人民民主的重要体现。",
-              "clauses": [
+                  "cue": "",
+                  "text_raw": "①{{人民代表大会制度}}是实现全过程人民民主的重要制度载体",
+                  "text_html": "①<strong class=\"xt-keyword cloze\" data-cloze=\"人民代表大会制度\" data-ghost=\"人···\">人民代表大会制度</strong>是实现全过程人民民主的重要制度载体",
+                  "text_plain": "①人民代表大会制度是实现全过程人民民主的重要制度载体",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s3_1_lf_16",
+                  "tts_id": "pol_sp_q35_s3_1_lf_16",
+                  "start": 300.134,
+                  "end": 305.334
+                },
                 {
-                  "id": "pol_sp_q35_s3_1_s9",
-                  "html": "③<strong class=\"xt-keyword cloze\" data-cloze=\"基层民主\" data-ghost=\"基···\">基层民主</strong>是全过程人民民主的重要体现。",
-                  "text": "③基层民主是全过程人民民主的重要体现。",
-                  "start": 556.584,
-                  "end": 560.344
-                }
-              ]
-            },
-            {
-              "label": "【内容 → 总结（最广泛、最真实、最管用）】",
-              "levels": [
-                "内容",
-                "总结（最广泛、最真实、最管用）"
-              ],
-              "depth": 1,
-              "label_start": 561.084,
-              "label_end": 565.26,
-              "html": "全过程人民民主是<strong class=\"xt-keyword cloze\" data-cloze=\"最广泛、最真实、最管用\" data-ghost=\"最···\">最广泛、最真实、最管用</strong>的民主。",
-              "clauses": [
+                  "cue": "",
+                  "text_raw": "② {{协商民主}}是实践全过程人民民主的重要形式",
+                  "text_html": "② <strong class=\"xt-keyword cloze\" data-cloze=\"协商民主\" data-ghost=\"协···\">协商民主</strong>是实践全过程人民民主的重要形式",
+                  "text_plain": "② 协商民主是实践全过程人民民主的重要形式",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s3_1_lf_17",
+                  "tts_id": "pol_sp_q35_s3_1_lf_17",
+                  "start": 305.704,
+                  "end": 309.544
+                },
                 {
-                  "id": "pol_sp_q35_s3_1_s10",
-                  "html": "全过程人民民主是<strong class=\"xt-keyword cloze\" data-cloze=\"最广泛、最真实、最管用\" data-ghost=\"最···\">最广泛、最真实、最管用</strong>的民主。",
-                  "text": "全过程人民民主是最广泛、最真实、最管用的民主。",
-                  "start": 565.72,
-                  "end": 570.36
+                  "cue": "",
+                  "text_raw": "③ {{基层民主}}是全过程人民民主的重要体现",
+                  "text_html": "③ <strong class=\"xt-keyword cloze\" data-cloze=\"基层民主\" data-ghost=\"基···\">基层民主</strong>是全过程人民民主的重要体现",
+                  "text_plain": "③ 基层民主是全过程人民民主的重要体现",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s3_1_lf_18",
+                  "tts_id": "pol_sp_q35_s3_1_lf_18",
+                  "start": 309.914,
+                  "end": 313.514
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q35_s3_1_l1_15",
+              "start": 287.044,
+              "end": 299.684
             }
           ],
-          "anlang_start": 451.688,
-          "anlang_end": 570.6
+          "lead_start": 233.824,
+          "lead_end": 235.984,
+          "anlang_start": 233.824,
+          "anlang_end": 313.832
         },
         {
           "id": "pol_sp_q35_s3_2",
@@ -45311,158 +46304,217 @@ window.KAOYAN_POL_DATA = {
           "num": 6,
           "title": "套三问2 · 坚持党的全面领导",
           "priority": "★肖四套三",
-          "question": "为什么要“把党的领导落实到经济社会发展各方面全过程”？",
+          "question": "为什么要“把党的领导落实到经济社会发展各方面全过程”?",
           "approach": "题干就是问：为什么要坚持党的领导，还要把它贯穿始终？先从图上的三个角度写党的领导有多重要：对中国特色社会主义、对党和国家、对人民。再扣住全过程，写党的领导要落实到各领域、各方面、各环节。",
-          "triggers": "题干就是问：为什么要坚持党的领导，还要把它贯穿始终？先从图上的三个角度写党的领导有多重要：对中国特色社会主义、对党和国家、对人民。再扣住全过程，写党的领导要落实到各领域、各方面、各环节。",
-          "lead_start": 571.4,
-          "lead_end": 574.688,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【是什么 → 对中国特色社会主义 → 【道路】①】",
-              "levels": [
-                "是什么",
-                "对中国特色社会主义",
-                "【道路】①"
-              ],
-              "depth": 2,
-              "label_start": 575.188,
-              "label_end": 578.884,
-              "html": "坚持党的全面领导是坚持和发展中国特色社会主义的<strong class=\"xt-keyword cloze\" data-cloze=\"必由之路\" data-ghost=\"必···\">必由之路</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "是什么",
+              "title_html": "是什么",
+              "title_plain": "是什么",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s3_2_s1",
-                  "html": "坚持党的全面领导是坚持和发展中国特色社会主义的<strong class=\"xt-keyword cloze\" data-cloze=\"必由之路\" data-ghost=\"必···\">必由之路</strong>。",
-                  "text": "坚持党的全面领导是坚持和发展中国特色社会主义的必由之路。",
-                  "start": 579.264,
-                  "end": 584.384
+                  "kind": "l2_box",
+                  "title_raw": "对中国特色社会主义",
+                  "title_html": "对中国特色社会主义",
+                  "title_plain": "对中国特色社会主义",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "【道路】",
+                      "text_raw": "① 坚持和发展中国特色社会主义的{{必由之路}}",
+                      "text_html": "① 坚持和发展中国特色社会主义的<strong class=\"xt-keyword cloze\" data-cloze=\"必由之路\" data-ghost=\"必···\">必由之路</strong>",
+                      "text_plain": "【道路】 ① 坚持和发展中国特色社会主义的必由之路",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s3_2_lf_3",
+                      "tts_id": "pol_sp_q35_s3_2_lf_3",
+                      "start": 321.082,
+                      "end": 325.562
+                    },
+                    {
+                      "cue": "【特征】",
+                      "text_raw": "② 中国特色社会主义{{最本质}}的特征",
+                      "text_html": "② 中国特色社会主义<strong class=\"xt-keyword cloze\" data-cloze=\"最本质\" data-ghost=\"最···\">最本质</strong>的特征",
+                      "text_plain": "【特征】 ② 中国特色社会主义最本质的特征",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s3_2_lf_4",
+                      "tts_id": "pol_sp_q35_s3_2_lf_4",
+                      "start": 325.852,
+                      "end": 328.972
+                    },
+                    {
+                      "cue": "【制度】",
+                      "text_raw": "③ 中国特色社会主义制度的{{最大优势}}",
+                      "text_html": "③ 中国特色社会主义制度的<strong class=\"xt-keyword cloze\" data-cloze=\"最大优势\" data-ghost=\"最···\">最大优势</strong>",
+                      "text_plain": "【制度】 ③ 中国特色社会主义制度的最大优势",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s3_2_lf_5",
+                      "tts_id": "pol_sp_q35_s3_2_lf_5",
+                      "start": 329.422,
+                      "end": 332.622
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s3_2_l2_2",
+                  "start": 319.28,
+                  "end": 320.792
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "地位和原则",
+                  "title_html": "地位和原则",
+                  "title_plain": "地位和原则",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "【党的地位】",
+                      "text_raw": "中国共产党是{{最高政治领导力}}",
+                      "text_html": "中国共产党是<strong class=\"xt-keyword cloze\" data-cloze=\"最高政治领导力\" data-ghost=\"最···\">最高政治领导力</strong>",
+                      "text_plain": "【党的地位】 中国共产党是最高政治领导力",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s3_2_lf_7",
+                      "tts_id": "pol_sp_q35_s3_2_lf_7",
+                      "start": 334.432,
+                      "end": 338.112
+                    },
+                    {
+                      "cue": "【政治原则】",
+                      "text_raw": "坚持党中央集中统一领导是{{最高政治原则}}",
+                      "text_html": "坚持党中央集中统一领导是<strong class=\"xt-keyword cloze\" data-cloze=\"最高政治原则\" data-ghost=\"最···\">最高政治原则</strong>",
+                      "text_plain": "【政治原则】 坚持党中央集中统一领导是最高政治原则",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s3_2_lf_8",
+                      "tts_id": "pol_sp_q35_s3_2_lf_8",
+                      "start": 338.402,
+                      "end": 342.962
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s3_2_l2_6",
+                  "start": 332.992,
+                  "end": 333.952
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "对党和国家",
+                  "title_html": "对党和国家",
+                  "title_plain": "对党和国家",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "是党和国家的{{根本所在、命脉所在}}",
+                      "text_html": "是党和国家的<strong class=\"xt-keyword cloze\" data-cloze=\"根本所在、命脉所在\" data-ghost=\"根···\">根本所在、命脉所在</strong>",
+                      "text_plain": "是党和国家的根本所在、命脉所在",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s3_2_lf_10",
+                      "tts_id": "pol_sp_q35_s3_2_lf_10",
+                      "start": 344.54,
+                      "end": 347.332
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s3_2_l2_9",
+                  "start": 343.252,
+                  "end": 344.532
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "对人民",
+                  "title_html": "对人民",
+                  "title_plain": "对人民",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "是全国各族人民的{{利益所系、命运所系}}",
+                      "text_html": "是全国各族人民的<strong class=\"xt-keyword cloze\" data-cloze=\"利益所系、命运所系\" data-ghost=\"利···\">利益所系、命运所系</strong>",
+                      "text_plain": "是全国各族人民的利益所系、命运所系",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s3_2_lf_12",
+                      "tts_id": "pol_sp_q35_s3_2_lf_12",
+                      "start": 348.67,
+                      "end": 351.702
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s3_2_l2_11",
+                  "start": 347.622,
+                  "end": 348.662
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q35_s3_2_l1_1",
+              "start": 317.912,
+              "end": 319.272
             },
             {
-              "label": "【是什么 → 对中国特色社会主义 → 【特征】②】",
-              "levels": [
-                "是什么",
-                "对中国特色社会主义",
-                "【特征】②"
-              ],
-              "depth": 2,
-              "label_start": 585.132,
-              "label_end": 588.66,
-              "html": "中国特色社会主义<strong class=\"xt-keyword cloze\" data-cloze=\"最本质的特征\" data-ghost=\"最···\">最本质的特征</strong>是中国共产党领导，",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "怎么做",
+              "title_html": "怎么做",
+              "title_plain": "怎么做",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s3_2_s2",
-                  "html": "中国特色社会主义<strong class=\"xt-keyword cloze\" data-cloze=\"最本质的特征\" data-ghost=\"最···\">最本质的特征</strong>是中国共产党领导，",
-                  "text": "中国特色社会主义最本质的特征是中国共产党领导，",
-                  "start": 589.04,
-                  "end": 593.04
+                  "cue": "",
+                  "text_raw": "党的领导是{{全面的、系统的、整体的}}，必须落实",
+                  "text_html": "党的领导是<strong class=\"xt-keyword cloze\" data-cloze=\"全面的、系统的、整体的\" data-ghost=\"全···\">全面的、系统的、整体的</strong>，必须落实",
+                  "text_plain": "党的领导是全面的、系统的、整体的，必须落实",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s3_2_lf_14",
+                  "tts_id": "pol_sp_q35_s3_2_lf_14",
+                  "start": 353.432,
+                  "end": 357.432
                 }
-              ]
-            },
-            {
-              "label": "【是什么 → 对中国特色社会主义 → 【制度】③】",
-              "levels": [
-                "是什么",
-                "对中国特色社会主义",
-                "【制度】③"
               ],
-              "depth": 2,
-              "label_start": 593.78,
-              "label_end": 597.86,
-              "html": "中国特色社会主义制度的<strong class=\"xt-keyword cloze\" data-cloze=\"最大优势\" data-ghost=\"最···\">最大优势</strong>是中国共产党领导。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s3_2_s3",
-                  "html": "中国特色社会主义制度的<strong class=\"xt-keyword cloze\" data-cloze=\"最大优势\" data-ghost=\"最···\">最大优势</strong>是中国共产党领导。",
-                  "text": "中国特色社会主义制度的最大优势是中国共产党领导。",
-                  "start": 598.24,
-                  "end": 602.48
-                }
-              ]
-            },
-            {
-              "label": "【是什么 → 地位和原则 → 【党的地位】 / 【政治原则】】",
-              "levels": [
-                "是什么",
-                "地位和原则",
-                "【党的地位】 / 【政治原则】"
-              ],
-              "depth": 2,
-              "label_start": 603.316,
-              "label_end": 607.396,
-              "html": "中国共产党是<strong class=\"xt-keyword cloze\" data-cloze=\"最高政治领导力量\" data-ghost=\"最···\">最高政治领导力量</strong>，坚持党中央集中统一领导是<strong class=\"xt-keyword cloze\" data-cloze=\"最高政治原则\" data-ghost=\"最···\">最高政治原则</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s3_2_s4",
-                  "html": "中国共产党是<strong class=\"xt-keyword cloze\" data-cloze=\"最高政治领导力量\" data-ghost=\"最···\">最高政治领导力量</strong>，坚持党中央集中统一领导是<strong class=\"xt-keyword cloze\" data-cloze=\"最高政治原则\" data-ghost=\"最···\">最高政治原则</strong>。",
-                  "text": "中国共产党是最高政治领导力量，坚持党中央集中统一领导是最高政治原则。",
-                  "start": 607.856,
-                  "end": 614.816
-                }
-              ]
-            },
-            {
-              "label": "【是什么 → 对党和国家】",
-              "levels": [
-                "是什么",
-                "对党和国家"
-              ],
-              "depth": 1,
-              "label_start": 615.564,
-              "label_end": 617.964,
-              "html": "是党和国家的<strong class=\"xt-keyword cloze\" data-cloze=\"根本所在、命脉所在\" data-ghost=\"根···\">根本所在、命脉所在</strong>；",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s3_2_s5",
-                  "html": "是党和国家的<strong class=\"xt-keyword cloze\" data-cloze=\"根本所在、命脉所在\" data-ghost=\"根···\">根本所在、命脉所在</strong>；",
-                  "text": "是党和国家的根本所在、命脉所在；",
-                  "start": 618.344,
-                  "end": 620.984
-                }
-              ]
-            },
-            {
-              "label": "【是什么 → 对人民】",
-              "levels": [
-                "是什么",
-                "对人民"
-              ],
-              "depth": 1,
-              "label_start": 621.812,
-              "label_end": 623.492,
-              "html": "是全国各族人民的<strong class=\"xt-keyword cloze\" data-cloze=\"利益所系、命运所系\" data-ghost=\"利···\">利益所系、命运所系</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s3_2_s6",
-                  "html": "是全国各族人民的<strong class=\"xt-keyword cloze\" data-cloze=\"利益所系、命运所系\" data-ghost=\"利···\">利益所系、命运所系</strong>。",
-                  "text": "是全国各族人民的利益所系、命运所系。",
-                  "start": 623.872,
-                  "end": 627.232
-                }
-              ]
-            },
-            {
-              "label": "【怎么做】",
-              "levels": [
-                "怎么做"
-              ],
-              "depth": 0,
-              "label_start": 627.988,
-              "label_end": 628.948,
-              "html": "党的领导是<strong class=\"xt-keyword cloze\" data-cloze=\"全面的、系统的、整体的\" data-ghost=\"全···\">全面的、系统的、整体的</strong>，必须落实到国家治理各领域各方面各环节。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s3_2_s7",
-                  "html": "党的领导是<strong class=\"xt-keyword cloze\" data-cloze=\"全面的、系统的、整体的\" data-ghost=\"全···\">全面的、系统的、整体的</strong>，必须落实到国家治理各领域各方面各环节。",
-                  "text": "党的领导是全面的、系统的、整体的，必须落实到国家治理各领域各方面各环节。",
-                  "start": 629.328,
-                  "end": 636.208
-                }
-              ]
+              "tts_id": "pol_sp_q35_s3_2_l1_13",
+              "start": 352.072,
+              "end": 353.032
             }
           ],
-          "anlang_start": 571.4,
-          "anlang_end": 636.544
+          "lead_start": 314.662,
+          "lead_end": 317.542,
+          "anlang_start": 314.662,
+          "anlang_end": 357.758
         },
         {
           "id": "pol_sp_q35_s4_1",
@@ -45470,184 +46522,217 @@ window.KAOYAN_POL_DATA = {
           "num": 7,
           "title": "套四问1 · 党的政治优势与制度优势",
           "priority": "★肖四套四",
-          "question": "东西部协作如何“彰显了我们党的政治优势和我国社会主义制度的优越性”？",
+          "question": "东西部协作如何“彰显了我们党的政治优势和我国社会主义制度的优越性”?",
           "approach": "题干就是让你用东西部协作说明两种优势。分两层写：党的政治优势，看党怎样指方向、调资源、惠群众；制度优势，看东西部怎样全国一盘棋、集中力量办大事。",
-          "triggers": "题干就是让你用东西部协作说明两种优势。分两层写：党的政治优势，看党怎样指方向、调资源、惠群众；制度优势，看东西部怎样全国一盘棋、集中力量办大事。",
-          "lead_start": 637.344,
-          "lead_end": 640.56,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【党的领导 → 是什么】",
-              "levels": [
-                "党的领导",
-                "是什么"
-              ],
-              "depth": 1,
-              "label_start": 641.06,
-              "label_end": 642.836,
-              "html": "党的领导是东西部协作<strong class=\"xt-keyword cloze\" data-cloze=\"最根本的政治保障\" data-ghost=\"最···\">最根本的政治保障</strong>和<strong class=\"xt-keyword cloze\" data-cloze=\"最显著的政治优势\" data-ghost=\"最···\">最显著的政治优势</strong>，确保工作始终沿着正确的方向前进",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "党的领导",
+              "title_html": "党的领导",
+              "title_plain": "党的领导",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s4_1_s1",
-                  "html": "党的领导是东西部协作<strong class=\"xt-keyword cloze\" data-cloze=\"最根本的政治保障\" data-ghost=\"最···\">最根本的政治保障</strong>和<strong class=\"xt-keyword cloze\" data-cloze=\"最显著的政治优势\" data-ghost=\"最···\">最显著的政治优势</strong>，确保工作始终沿着正确的方向前进",
-                  "text": "党的领导是东西部协作最根本的政治保障和最显著的政治优势，确保工作始终沿着正确的方向前进",
-                  "start": 643.216,
-                  "end": 651.586
+                  "kind": "l2_box",
+                  "title_raw": "是什么",
+                  "title_html": "是什么",
+                  "title_plain": "是什么",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "是东西部协作{{最根本的政治保障}}和{{最显著的政治优势}}",
+                      "text_html": "是东西部协作<strong class=\"xt-keyword cloze\" data-cloze=\"最根本的政治保障\" data-ghost=\"最···\">最根本的政治保障</strong>和<strong class=\"xt-keyword cloze\" data-cloze=\"最显著的政治优势\" data-ghost=\"最···\">最显著的政治优势</strong>",
+                      "text_plain": "是东西部协作最根本的政治保障和最显著的政治优势",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s4_1_lf_3",
+                      "tts_id": "pol_sp_q35_s4_1_lf_3",
+                      "start": 364.486,
+                      "end": 369.118
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s4_1_l2_2",
+                  "start": 363.598,
+                  "end": 364.478
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "体现在",
+                  "title_html": "体现在",
+                  "title_plain": "体现在",
+                  "bridge_raw": "{{确保工作始终沿着正确的方向前进}}",
+                  "bridge_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"确保工作始终沿着正确的方向前进\" data-ghost=\"确···\">确保工作始终沿着正确的方向前进</strong>",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "【目标】",
+                      "text_raw": "①党的政治引领{{指明方向目标任务}}",
+                      "text_html": "①党的政治引领<strong class=\"xt-keyword cloze\" data-cloze=\"指明方向目标任务\" data-ghost=\"指···\">指明方向目标任务</strong>",
+                      "text_plain": "【目标】 ①党的政治引领指明方向目标任务",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s4_1_lf_5",
+                      "tts_id": "pol_sp_q35_s4_1_lf_5",
+                      "start": 373.298,
+                      "end": 376.738
+                    },
+                    {
+                      "cue": "【资源】",
+                      "text_raw": "②强大的组织优势和工作体系{{筹调配各方面资源人才}}",
+                      "text_html": "②强大的组织优势和工作体系<strong class=\"xt-keyword cloze\" data-cloze=\"筹调配各方面资源人才\" data-ghost=\"筹···\">筹调配各方面资源人才</strong>",
+                      "text_plain": "【资源】 ②强大的组织优势和工作体系筹调配各方面资源人才",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s4_1_lf_6",
+                      "tts_id": "pol_sp_q35_s4_1_lf_6",
+                      "start": 377.108,
+                      "end": 383.108
+                    },
+                    {
+                      "cue": "【人民】",
+                      "text_raw": "③{{践行群众路线}}确保成果惠及群众",
+                      "text_html": "③<strong class=\"xt-keyword cloze\" data-cloze=\"践行群众路线\" data-ghost=\"践···\">践行群众路线</strong>确保成果惠及群众",
+                      "text_plain": "【人民】 ③践行群众路线确保成果惠及群众",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s4_1_lf_7",
+                      "tts_id": "pol_sp_q35_s4_1_lf_7",
+                      "start": 383.398,
+                      "end": 387.318
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s4_1_l2_4",
+                  "start": 369.408,
+                  "end": 373.008
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q35_s4_1_l1_1",
+              "start": 361.918,
+              "end": 363.358
             },
             {
-              "label": "【党的领导 → 体现在 → 确保工作始终沿着正确的方向前进 → 【目标】①】",
-              "levels": [
-                "党的领导",
-                "体现在",
-                "确保工作始终沿着正确的方向前进",
-                "【目标】①"
-              ],
-              "depth": 3,
-              "label_start": 652.132,
-              "label_end": 658.228,
-              "html": "（1）党的政治引领<strong class=\"xt-keyword cloze\" data-cloze=\"指明方向目标任务\" data-ghost=\"指···\">指明方向目标任务</strong>（明方向）；",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "制度优势",
+              "title_html": "制度优势",
+              "title_plain": "制度优势",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s4_1_s2",
-                  "html": "（1）党的政治引领<strong class=\"xt-keyword cloze\" data-cloze=\"指明方向目标任务\" data-ghost=\"指···\">指明方向目标任务</strong>（明方向）；",
-                  "text": "（1）党的政治引领指明方向目标任务（明方向）；",
-                  "start": 658.608,
-                  "end": 662.208
-                }
-              ]
-            },
-            {
-              "label": "【党的领导 → 体现在 → 确保工作始终沿着正确的方向前进 → 【资源】②】",
-              "levels": [
-                "党的领导",
-                "体现在",
-                "确保工作始终沿着正确的方向前进",
-                "【资源】②"
-              ],
-              "depth": 3,
-              "label_start": 663.036,
-              "label_end": 669.204,
-              "html": "（2）强大的组织优势和工作体系<strong class=\"xt-keyword cloze\" data-cloze=\"统筹调配各方面资源人才\" data-ghost=\"统···\">统筹调配各方面资源人才</strong>（调资源）；",
-              "clauses": [
+                  "kind": "l2_box",
+                  "title_raw": "是什么",
+                  "title_html": "是什么",
+                  "title_plain": "是什么",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "制度优势是一个国家的{{最大优势}}",
+                      "text_html": "制度优势是一个国家的<strong class=\"xt-keyword cloze\" data-cloze=\"最大优势\" data-ghost=\"最···\">最大优势</strong>",
+                      "text_plain": "制度优势是一个国家的最大优势",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s4_1_lf_10",
+                      "tts_id": "pol_sp_q35_s4_1_lf_10",
+                      "start": 390.096,
+                      "end": 392.328
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s4_1_l2_9",
+                  "start": 389.216,
+                  "end": 390.088
+                },
                 {
-                  "id": "pol_sp_q35_s4_1_s3",
-                  "html": "（2）强大的组织优势和工作体系<strong class=\"xt-keyword cloze\" data-cloze=\"统筹调配各方面资源人才\" data-ghost=\"统···\">统筹调配各方面资源人才</strong>（调资源）；",
-                  "text": "（2）强大的组织优势和工作体系统筹调配各方面资源人才（调资源）；",
-                  "start": 669.584,
-                  "end": 675.344
+                  "kind": "l2_box",
+                  "title_raw": "……取得显著成效",
+                  "title_html": "……取得显著成效",
+                  "title_plain": "……取得显著成效",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①充分{{彰显了}}中国特色社会主义制度具有显著优势",
+                      "text_html": "①充分<strong class=\"xt-keyword cloze\" data-cloze=\"彰显了\" data-ghost=\"彰···\">彰显了</strong>中国特色社会主义制度具有显著优势",
+                      "text_plain": "①充分彰显了中国特色社会主义制度具有显著优势",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s4_1_lf_12",
+                      "tts_id": "pol_sp_q35_s4_1_lf_12",
+                      "start": 394.618,
+                      "end": 399.418
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②是把我国{{制度优势}}更好转化为{{国家治理效能}}的生动体现。",
+                      "text_html": "②是把我国<strong class=\"xt-keyword cloze\" data-cloze=\"制度优势\" data-ghost=\"制···\">制度优势</strong>更好转化为<strong class=\"xt-keyword cloze\" data-cloze=\"国家治理效能\" data-ghost=\"国···\">国家治理效能</strong>的生动体现。",
+                      "text_plain": "②是把我国制度优势更好转化为国家治理效能的生动体现。",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s4_1_lf_13",
+                      "tts_id": "pol_sp_q35_s4_1_lf_13",
+                      "start": 399.708,
+                      "end": 404.588
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "③集中体现了中国特色社会主义制度{{坚持全国一盘棋和集中力量办大事}}的制度优势。",
+                      "text_html": "③集中体现了中国特色社会主义制度<strong class=\"xt-keyword cloze\" data-cloze=\"坚持全国一盘棋和集中力量办大事\" data-ghost=\"坚···\">坚持全国一盘棋和集中力量办大事</strong>的制度优势。",
+                      "text_plain": "③集中体现了中国特色社会主义制度坚持全国一盘棋和集中力量办大事的制度优势。",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s4_1_lf_14",
+                      "tts_id": "pol_sp_q35_s4_1_lf_14",
+                      "start": 404.958,
+                      "end": 412.398
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s4_1_l2_11",
+                  "start": 392.698,
+                  "end": 394.218
                 }
-              ]
-            },
-            {
-              "label": "【党的领导 → 体现在 → 确保工作始终沿着正确的方向前进 → 【人民】③】",
-              "levels": [
-                "党的领导",
-                "体现在",
-                "确保工作始终沿着正确的方向前进",
-                "【人民】③"
               ],
-              "depth": 3,
-              "label_start": 676.1,
-              "label_end": 682.34,
-              "html": "（3）<strong class=\"xt-keyword cloze\" data-cloze=\"践行群众路线\" data-ghost=\"践···\">践行群众路线</strong>确保成果惠及群众（惠群众）。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s4_1_s4",
-                  "html": "（3）<strong class=\"xt-keyword cloze\" data-cloze=\"践行群众路线\" data-ghost=\"践···\">践行群众路线</strong>确保成果惠及群众（惠群众）。",
-                  "text": "（3）践行群众路线确保成果惠及群众（惠群众）。",
-                  "start": 682.72,
-                  "end": 687.12
-                }
-              ]
-            },
-            {
-              "label": "【制度优势 → 是什么】",
-              "levels": [
-                "制度优势",
-                "是什么"
-              ],
-              "depth": 1,
-              "label_start": 687.868,
-              "label_end": 689.716,
-              "html": "制度优势是一个国家的<strong class=\"xt-keyword cloze\" data-cloze=\"最大优势\" data-ghost=\"最···\">最大优势</strong>",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s4_1_s5",
-                  "html": "制度优势是一个国家的<strong class=\"xt-keyword cloze\" data-cloze=\"最大优势\" data-ghost=\"最···\">最大优势</strong>",
-                  "text": "制度优势是一个国家的最大优势",
-                  "start": 690.096,
-                  "end": 692.896
-                }
-              ]
-            },
-            {
-              "label": "【制度优势 → ……取得显著成效 → ①】",
-              "levels": [
-                "制度优势",
-                "……取得显著成效",
-                "①"
-              ],
-              "depth": 2,
-              "label_start": 693.42,
-              "label_end": 696.396,
-              "html": "①充分<strong class=\"xt-keyword cloze\" data-cloze=\"彰显了\" data-ghost=\"彰···\">彰显了</strong>中国特色社会主义<strong class=\"xt-keyword cloze\" data-cloze=\"制度具有显著优势\" data-ghost=\"制···\">制度具有显著优势</strong>",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s4_1_s6",
-                  "html": "①充分<strong class=\"xt-keyword cloze\" data-cloze=\"彰显了\" data-ghost=\"彰···\">彰显了</strong>中国特色社会主义<strong class=\"xt-keyword cloze\" data-cloze=\"制度具有显著优势\" data-ghost=\"制···\">制度具有显著优势</strong>",
-                  "text": "①充分彰显了中国特色社会主义制度具有显著优势",
-                  "start": 696.776,
-                  "end": 701.416
-                }
-              ]
-            },
-            {
-              "label": "【制度优势 → ……取得显著成效 → ②】",
-              "levels": [
-                "制度优势",
-                "……取得显著成效",
-                "②"
-              ],
-              "depth": 2,
-              "label_start": 701.948,
-              "label_end": 705.236,
-              "html": "②是把我国<strong class=\"xt-keyword cloze\" data-cloze=\"制度优势更好转化为国家治理效能\" data-ghost=\"制···\">制度优势更好转化为国家治理效能</strong>的生动体现。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s4_1_s7",
-                  "html": "②是把我国<strong class=\"xt-keyword cloze\" data-cloze=\"制度优势更好转化为国家治理效能\" data-ghost=\"制···\">制度优势更好转化为国家治理效能</strong>的生动体现。",
-                  "text": "②是把我国制度优势更好转化为国家治理效能的生动体现。",
-                  "start": 705.616,
-                  "end": 710.576
-                }
-              ]
-            },
-            {
-              "label": "【制度优势 → ……取得显著成效 → ③】",
-              "levels": [
-                "制度优势",
-                "……取得显著成效",
-                "③"
-              ],
-              "depth": 2,
-              "label_start": 711.412,
-              "label_end": 714.388,
-              "html": "③集中体现了中国特色社会主义制度<strong class=\"xt-keyword cloze\" data-cloze=\"坚持全国一盘棋和集中力量办大事\" data-ghost=\"坚···\">坚持全国一盘棋和集中力量办大事</strong>的制度优势。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s4_1_s8",
-                  "html": "③集中体现了中国特色社会主义制度<strong class=\"xt-keyword cloze\" data-cloze=\"坚持全国一盘棋和集中力量办大事\" data-ghost=\"坚···\">坚持全国一盘棋和集中力量办大事</strong>的制度优势。",
-                  "text": "③集中体现了中国特色社会主义制度坚持全国一盘棋和集中力量办大事的制度优势。",
-                  "start": 714.768,
-                  "end": 721.728
-                }
-              ]
+              "tts_id": "pol_sp_q35_s4_1_l1_8",
+              "start": 387.688,
+              "end": 389.208
             }
           ],
-          "anlang_start": 637.344,
-          "anlang_end": 721.984
+          "lead_start": 358.588,
+          "lead_end": 361.548,
+          "anlang_start": 358.588,
+          "anlang_end": 412.724
         },
         {
           "id": "pol_sp_q35_s4_2",
@@ -45655,133 +46740,233 @@ window.KAOYAN_POL_DATA = {
           "num": 8,
           "title": "套四问2 · 发展和民生",
           "priority": "★肖四套四",
-          "question": "为什么要“推动经济和社会协调发展”，“把发展经济和改善民生有机统一起来”？（或：如何理解“为民造福是最大政绩”？）",
+          "question": "为什么要“推动经济和社会协调发展”，“把发展经济和改善民生有机统一起来”?(或:如何理解“为民造福是最大政绩”?)",
           "approach": "题干就是问：发展经济和改善民生有什么关系？先写发展为了人民，再讲清两句话：改善民生靠发展，民生需求为发展指方向。最后写怎么做。",
-          "triggers": "题干就是问：发展经济和改善民生有什么关系？先写发展为了人民，再讲清两句话：改善民生靠发展，民生需求为发展指方向。最后写怎么做。",
-          "lead_start": 722.784,
-          "lead_end": 725.28,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【是什么 → 人民立场是】",
-              "levels": [
-                "是什么",
-                "人民立场是"
-              ],
-              "depth": 1,
-              "label_start": 725.78,
-              "label_end": 727.94,
-              "html": "人民立场是中国共产党的<strong class=\"xt-keyword cloze\" data-cloze=\"根本政治立场\" data-ghost=\"根···\">根本政治立场</strong>，是贯穿党治国理政全部活动的<strong class=\"xt-keyword cloze\" data-cloze=\"一条红线\" data-ghost=\"一···\">一条红线</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "是什么",
+              "title_html": "是什么",
+              "title_plain": "是什么",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s4_2_s1",
-                  "html": "人民立场是中国共产党的<strong class=\"xt-keyword cloze\" data-cloze=\"根本政治立场\" data-ghost=\"根···\">根本政治立场</strong>，是贯穿党治国理政全部活动的<strong class=\"xt-keyword cloze\" data-cloze=\"一条红线\" data-ghost=\"一···\">一条红线</strong>。",
-                  "text": "人民立场是中国共产党的根本政治立场，是贯穿党治国理政全部活动的一条红线。",
-                  "start": 728.32,
-                  "end": 734.88
-                }
-              ]
-            },
-            {
-              "label": "【是什么 → 全面建设社会主义现代化国家，出发点和落脚点是让人民生活越过越好】",
-              "levels": [
-                "是什么",
-                "全面建设社会主义现代化国家，出发点和落脚点是让人民生活越过越好"
-              ],
-              "depth": 1,
-              "label_start": 735.7,
-              "label_end": 742.9,
-              "html": "全面建设社会主义现代化国家，<strong class=\"xt-keyword cloze\" data-cloze=\"出发点和落脚点\" data-ghost=\"出···\">出发点和落脚点</strong>是让人民生活越过越好。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s4_2_s2",
-                  "html": "全面建设社会主义现代化国家，<strong class=\"xt-keyword cloze\" data-cloze=\"出发点和落脚点\" data-ghost=\"出···\">出发点和落脚点</strong>是让人民生活越过越好。",
-                  "text": "全面建设社会主义现代化国家，出发点和落脚点是让人民生活越过越好。",
-                  "start": 743.36,
-                  "end": 749.04
-                }
-              ]
-            },
-            {
-              "label": "【为什么 → (1) 增进民生福祉【党、生产、现代化】 → ① / ② / ③】",
-              "levels": [
-                "为什么",
-                "(1) 增进民生福祉【党、生产、现代化】",
-                "① / ② / ③"
-              ],
-              "depth": 2,
-              "label_start": 749.868,
-              "label_end": 756.444,
-              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"增进民生福祉\" data-ghost=\"增···\">增进民生福祉</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"立党为公、执政为民\" data-ghost=\"立···\">立党为公、执政为民</strong>的本质要求，是<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义生产的根本目的\" data-ghost=\"社···\">社会主义生产的根本目的</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"全面建设社会主义现代化国家\" data-ghost=\"全···\">全面建设社会主义现代化国家</strong>的应有之义。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s4_2_s3",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"增进民生福祉\" data-ghost=\"增···\">增进民生福祉</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"立党为公、执政为民\" data-ghost=\"立···\">立党为公、执政为民</strong>的本质要求，",
-                  "text": "增进民生福祉，是立党为公、执政为民的本质要求，",
-                  "start": 756.824,
-                  "end": 761.224
+                  "cue": "",
+                  "text_raw": "人民立场是 — 中国共产党的{{根本政治立场，是贯穿党治国理政全部活动的一条红线}}",
+                  "text_html": "人民立场是 — 中国共产党的<strong class=\"xt-keyword cloze\" data-cloze=\"根本政治立场，是贯穿党治国理政全部活动的一条红线\" data-ghost=\"根···\">根本政治立场，是贯穿党治国理政全部活动的一条红线</strong>",
+                  "text_plain": "人民立场是 — 中国共产党的根本政治立场，是贯穿党治国理政全部活动的一条红线",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s4_2_lf_2",
+                  "tts_id": "pol_sp_q35_s4_2_lf_2",
+                  "start": 417.292,
+                  "end": 424.404
                 },
                 {
-                  "id": "pol_sp_q35_s4_2_s4",
-                  "html": "是<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义生产的根本目的\" data-ghost=\"社···\">社会主义生产的根本目的</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"全面建设社会主义现代化国家\" data-ghost=\"全···\">全面建设社会主义现代化国家</strong>的应有之义。",
-                  "text": "是社会主义生产的根本目的，是全面建设社会主义现代化国家的应有之义。",
-                  "start": 761.624,
-                  "end": 767.544
+                  "cue": "",
+                  "text_raw": "全面建设社会主义现代化国家，出发点和落脚点是{{让人民生活越过越好}}",
+                  "text_html": "全面建设社会主义现代化国家，出发点和落脚点是<strong class=\"xt-keyword cloze\" data-cloze=\"让人民生活越过越好\" data-ghost=\"让···\">让人民生活越过越好</strong>",
+                  "text_plain": "全面建设社会主义现代化国家，出发点和落脚点是让人民生活越过越好",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s4_2_lf_3",
+                  "tts_id": "pol_sp_q35_s4_2_lf_3",
+                  "start": 424.854,
+                  "end": 430.534
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q35_s4_2_l1_1",
+              "start": 416.004,
+              "end": 417.284
             },
             {
-              "label": "【为什么 → (2) 发展与民生的关系 → ①发展为改善民生提供物质基础 / ②人民的民生需求为发展指明方向】",
-              "levels": [
-                "为什么",
-                "(2) 发展与民生的关系",
-                "①发展为改善民生提供物质基础 / ②人民的民生需求为发展指明方向"
-              ],
-              "depth": 2,
-              "label_start": 768.38,
-              "label_end": 778.22,
-              "html": "发展为改善民生<strong class=\"xt-keyword cloze\" data-cloze=\"提供物质基础\" data-ghost=\"提···\">提供物质基础</strong>，人民的民生需求为发展<strong class=\"xt-keyword cloze\" data-cloze=\"指明方向\" data-ghost=\"指···\">指明方向</strong>。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "为什么",
+              "title_html": "为什么",
+              "title_plain": "为什么",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q35_s4_2_s5",
-                  "html": "发展为改善民生<strong class=\"xt-keyword cloze\" data-cloze=\"提供物质基础\" data-ghost=\"提···\">提供物质基础</strong>，人民的民生需求为发展<strong class=\"xt-keyword cloze\" data-cloze=\"指明方向\" data-ghost=\"指···\">指明方向</strong>。",
-                  "text": "发展为改善民生提供物质基础，人民的民生需求为发展指明方向。",
-                  "start": 778.6,
-                  "end": 783.88
-                }
-              ]
-            },
-            {
-              "label": "【怎么做 → ① / ② / ③】",
-              "levels": [
-                "怎么做",
-                "① / ② / ③"
-              ],
-              "depth": 1,
-              "label_start": 784.708,
-              "label_end": 786.964,
-              "html": "坚持以<strong class=\"xt-keyword cloze\" data-cloze=\"人民为中心\" data-ghost=\"人···\">人民为中心</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"贯彻群众路线\" data-ghost=\"贯···\">贯彻群众路线</strong>，在发展中保障和改善民生，<strong class=\"xt-keyword cloze\" data-cloze=\"把为民造福作为最大政绩\" data-ghost=\"把···\">把为民造福作为最大政绩</strong>。让群众满意是我们党做好一切工作的<strong class=\"xt-keyword cloze\" data-cloze=\"价值取向和根本标准\" data-ghost=\"价···\">价值取向和根本标准</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q35_s4_2_s6",
-                  "html": "坚持以<strong class=\"xt-keyword cloze\" data-cloze=\"人民为中心\" data-ghost=\"人···\">人民为中心</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"贯彻群众路线\" data-ghost=\"贯···\">贯彻群众路线</strong>，在发展中保障和改善民生，<strong class=\"xt-keyword cloze\" data-cloze=\"把为民造福作为最大政绩\" data-ghost=\"把···\">把为民造福作为最大政绩</strong>。",
-                  "text": "坚持以人民为中心，贯彻群众路线，在发展中保障和改善民生，把为民造福作为最大政绩。",
-                  "start": 787.344,
-                  "end": 795.104
+                  "kind": "l2_box",
+                  "title_raw": "(1) 增进民生福祉【党、生产、现代化】",
+                  "title_html": "(1) 增进民生福祉【党、生产、现代化】",
+                  "title_plain": "(1) 增进民生福祉【党、生产、现代化】",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①坚持{{立党为公、执政为民}}的本质要求",
+                      "text_html": "①坚持<strong class=\"xt-keyword cloze\" data-cloze=\"立党为公、执政为民\" data-ghost=\"立···\">立党为公、执政为民</strong>的本质要求",
+                      "text_plain": "①坚持立党为公、执政为民的本质要求",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s4_2_lf_6",
+                      "tts_id": "pol_sp_q35_s4_2_lf_6",
+                      "start": 436.074,
+                      "end": 439.514
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②{{社会主义生产}}的根本目的",
+                      "text_html": "②<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义生产\" data-ghost=\"社···\">社会主义生产</strong>的根本目的",
+                      "text_plain": "②社会主义生产的根本目的",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s4_2_lf_7",
+                      "tts_id": "pol_sp_q35_s4_2_lf_7",
+                      "start": 439.964,
+                      "end": 442.204
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "③全面建设{{社会主义现代化国家}}的应有之义",
+                      "text_html": "③全面建设<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义现代化国家\" data-ghost=\"社···\">社会主义现代化国家</strong>的应有之义",
+                      "text_plain": "③全面建设社会主义现代化国家的应有之义",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s4_2_lf_8",
+                      "tts_id": "pol_sp_q35_s4_2_lf_8",
+                      "start": 442.684,
+                      "end": 446.124
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s4_2_l2_5",
+                  "start": 432.112,
+                  "end": 435.784
                 },
                 {
-                  "id": "pol_sp_q35_s4_2_s7",
-                  "html": "让群众满意是我们党做好一切工作的<strong class=\"xt-keyword cloze\" data-cloze=\"价值取向和根本标准\" data-ghost=\"价···\">价值取向和根本标准</strong>。",
-                  "text": "让群众满意是我们党做好一切工作的价值取向和根本标准。",
-                  "start": 795.504,
-                  "end": 800.304
+                  "kind": "l2_box",
+                  "title_raw": "(2) 发展与民生的关系",
+                  "title_html": "(2) 发展与民生的关系",
+                  "title_plain": "(2) 发展与民生的关系",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①发展为改善民生{{提供物质基础}}",
+                      "text_html": "①发展为改善民生<strong class=\"xt-keyword cloze\" data-cloze=\"提供物质基础\" data-ghost=\"提···\">提供物质基础</strong>",
+                      "text_plain": "①发展为改善民生提供物质基础",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s4_2_lf_10",
+                      "tts_id": "pol_sp_q35_s4_2_lf_10",
+                      "start": 448.502,
+                      "end": 451.294
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②人民的民生需求为发展{{指明方向}}",
+                      "text_html": "②人民的民生需求为发展<strong class=\"xt-keyword cloze\" data-cloze=\"指明方向\" data-ghost=\"指···\">指明方向</strong>",
+                      "text_plain": "②人民的民生需求为发展指明方向",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q35_s4_2_lf_11",
+                      "tts_id": "pol_sp_q35_s4_2_lf_11",
+                      "start": 451.744,
+                      "end": 454.944
+                    }
+                  ],
+                  "tts_id": "pol_sp_q35_s4_2_l2_9",
+                  "start": 446.414,
+                  "end": 448.494
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q35_s4_2_l1_4",
+              "start": 430.904,
+              "end": 432.104
+            },
+            {
+              "idx": 3,
+              "title_raw": "怎么做",
+              "title_html": "怎么做",
+              "title_plain": "怎么做",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
+                {
+                  "cue": "",
+                  "text_raw": "①坚持{{以人民为中心}}，贯彻{{群众路线}}",
+                  "text_html": "①坚持<strong class=\"xt-keyword cloze\" data-cloze=\"以人民为中心\" data-ghost=\"以···\">以人民为中心</strong>，贯彻<strong class=\"xt-keyword cloze\" data-cloze=\"群众路线\" data-ghost=\"群···\">群众路线</strong>",
+                  "text_plain": "①坚持以人民为中心，贯彻群众路线",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s4_2_lf_13",
+                  "tts_id": "pol_sp_q35_s4_2_lf_13",
+                  "start": 456.594,
+                  "end": 459.714
+                },
+                {
+                  "cue": "",
+                  "text_raw": "②在发展中保障和改善民生，{{把为民造福作为最大政绩}}",
+                  "text_html": "②在发展中保障和改善民生，<strong class=\"xt-keyword cloze\" data-cloze=\"把为民造福作为最大政绩\" data-ghost=\"把···\">把为民造福作为最大政绩</strong>",
+                  "text_plain": "②在发展中保障和改善民生，把为民造福作为最大政绩",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s4_2_lf_14",
+                  "tts_id": "pol_sp_q35_s4_2_lf_14",
+                  "start": 460.084,
+                  "end": 465.604
+                },
+                {
+                  "cue": "",
+                  "text_raw": "③让群众满意是我们党做好一切工作的{{价值取向和根本标准}}",
+                  "text_html": "③让群众满意是我们党做好一切工作的<strong class=\"xt-keyword cloze\" data-cloze=\"价值取向和根本标准\" data-ghost=\"价···\">价值取向和根本标准</strong>",
+                  "text_plain": "③让群众满意是我们党做好一切工作的价值取向和根本标准",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q35_s4_2_lf_15",
+                  "tts_id": "pol_sp_q35_s4_2_lf_15",
+                  "start": 465.974,
+                  "end": 470.934
+                }
+              ],
+              "tts_id": "pol_sp_q35_s4_2_l1_12",
+              "start": 455.314,
+              "end": 456.274
             }
           ],
-          "anlang_start": 722.784,
-          "anlang_end": 800.56
+          "lead_start": 413.554,
+          "lead_end": 415.714,
+          "anlang_start": 413.554,
+          "anlang_end": 471.17
         }
-      ]
+      ],
+      "duration_sec": 471
     },
     {
       "id": "pol_sp_q36",
@@ -45789,13 +46974,10 @@ window.KAOYAN_POL_DATA = {
       "day": 3,
       "question_num": 36,
       "subject": "史纲",
-      "title": "第 36 题 · 苏一肖四史纲导图速背",
-      "subtitle": "12.11–12.15 优先滚熟套一/二，12.16–12.18 补套三/四",
-      "cadence": "12.11–12.15 优先滚熟套一/二，12.16–12.18 补套三/四",
-      "iron_rule": "苏一《27肖四》导图听背法：先记导图层级树（【一级→二级】），再默核心红字采分点，闭眼磨耳朵同步复现全图骨架。",
-      "module_notes": [],
-      "reserved_hot_note": "",
-      "duration_sec": 685,
+      "title": "第 36 题 · 苏一史纲助记小图图",
+      "subtitle": "优先滚熟套一/二，再过套三/四",
+      "cadence": "优先滚熟套一/二，再过套三/四",
+      "iron_rule": "苏一【助记小图图】B版纵向分层导图卡：先看设问与思路，再按 1/2/3/4 主干卡折叠自测、点击红字挖空、极速导图听背。",
       "audio": "audio_sprint/sp_q36.mp3",
       "points": [
         {
@@ -45805,87 +46987,230 @@ window.KAOYAN_POL_DATA = {
           "title": "套一问1 · 长征的思想突围、马克思主义中国化时代化",
           "priority": "★肖四套一",
           "question": "如何理解“长征走过的道路，不仅翻越了千山万水，而且翻越了把马克思主义当做一成不变的教条的错误思想障碍”？",
-          "approach": "长征、翻越了把马克思主义当做一成不变的教条的错误思想障碍→回答长征的思想突围与马克思主义中国化时代化",
-          "triggers": "长征、翻越了把马克思主义当做一成不变的教条的错误思想障碍→回答长征的思想突围与马克思主义中国化时代化",
-          "lead_start": 0.08,
-          "lead_end": 5.528,
-          "segments": [
+          "approach": "长征、翻越了把马克思主义当做一成不变的教条的错误思想障碍 → 回答长征的思想突围与马克思主义中国化时代化",
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【纠正错误（面对问题） → 【面对问题】 / 【认识规律】 / 【摆脱束缚】】",
-              "levels": [
-                "纠正错误（面对问题）",
-                "【面对问题】 / 【认识规律】 / 【摆脱束缚】"
-              ],
-              "depth": 1,
-              "label_start": 6.028,
-              "label_end": 11.236,
-              "html": "面对党内一度存在的<strong class=\"xt-keyword cloze\" data-cloze=\"把马克思主义教条化的错误倾向\" data-ghost=\"把···\">把马克思主义教条化的错误倾向</strong>，我们党在血的教训中<strong class=\"xt-keyword cloze\" data-cloze=\"深刻认识\" data-ghost=\"深···\">深刻认识</strong>中国革命的规律，<strong class=\"xt-keyword cloze\" data-cloze=\"逐步摆脱教条主义\" data-ghost=\"逐···\">逐步摆脱教条主义</strong>束缚。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "纠正错误（面对问题）",
+              "title_html": "纠正错误（面对问题）",
+              "title_plain": "纠正错误（面对问题）",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s1_1_s1",
-                  "html": "面对党内一度存在的<strong class=\"xt-keyword cloze\" data-cloze=\"把马克思主义教条化的错误倾向\" data-ghost=\"把···\">把马克思主义教条化的错误倾向</strong>，",
-                  "text": "面对党内一度存在的把马克思主义教条化的错误倾向，",
-                  "start": 11.616,
-                  "end": 15.536
+                  "cue": "【面对问题】",
+                  "text_raw": "面对党内一度存在的{{把马克思主义教条化}}的错误倾向",
+                  "text_html": "面对党内一度存在的<strong class=\"xt-keyword cloze\" data-cloze=\"把马克思主义教条化\" data-ghost=\"把···\">把马克思主义教条化</strong>的错误倾向",
+                  "text_plain": "【面对问题】 面对党内一度存在的把马克思主义教条化的错误倾向",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s1_1_lf_2",
+                  "tts_id": "pol_sp_q36_s1_1_lf_2",
+                  "start": 7.738,
+                  "end": 12.77
                 },
                 {
-                  "id": "pol_sp_q36_s1_1_s2",
-                  "html": "我们党在血的教训中<strong class=\"xt-keyword cloze\" data-cloze=\"深刻认识\" data-ghost=\"深···\">深刻认识</strong>中国革命的规律，<strong class=\"xt-keyword cloze\" data-cloze=\"逐步摆脱教条主义\" data-ghost=\"逐···\">逐步摆脱教条主义</strong>束缚。",
-                  "text": "我们党在血的教训中深刻认识中国革命的规律，逐步摆脱教条主义束缚。",
-                  "start": 15.776,
-                  "end": 21.216
-                }
-              ]
-            },
-            {
-              "label": "【开始独立自主 → 独立自主解决重大问题 / 正确路线指引】",
-              "levels": [
-                "开始独立自主",
-                "独立自主解决重大问题 / 正确路线指引"
-              ],
-              "depth": 1,
-              "label_start": 21.972,
-              "label_end": 26.052,
-              "html": "我们党开始<strong class=\"xt-keyword cloze\" data-cloze=\"独立自主、实事求是\" data-ghost=\"独···\">独立自主、实事求是</strong>地解决<strong class=\"xt-keyword cloze\" data-cloze=\"路往哪里走、仗要怎么打\" data-ghost=\"路···\">路往哪里走、仗要怎么打</strong>等重大问题。正是在党的正确路线指引下，红军<strong class=\"xt-keyword cloze\" data-cloze=\"成功突破敌人\" data-ghost=\"成···\">成功突破敌人</strong>的封锁，不断走向新生、走向胜利。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q36_s1_1_s3",
-                  "html": "我们党开始<strong class=\"xt-keyword cloze\" data-cloze=\"独立自主、实事求是\" data-ghost=\"独···\">独立自主、实事求是</strong>地解决<strong class=\"xt-keyword cloze\" data-cloze=\"路往哪里走、仗要怎么打\" data-ghost=\"路···\">路往哪里走、仗要怎么打</strong>等重大问题。",
-                  "text": "我们党开始独立自主、实事求是地解决路往哪里走、仗要怎么打等重大问题。",
-                  "start": 26.432,
-                  "end": 32.592
+                  "cue": "【认识规律】",
+                  "text_raw": "我们党在血的教训中{{深刻认识}}中国革命的规律",
+                  "text_html": "我们党在血的教训中<strong class=\"xt-keyword cloze\" data-cloze=\"深刻认识\" data-ghost=\"深···\">深刻认识</strong>中国革命的规律",
+                  "text_plain": "【认识规律】 我们党在血的教训中深刻认识中国革命的规律",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s1_1_lf_3",
+                  "tts_id": "pol_sp_q36_s1_1_lf_3",
+                  "start": 13.22,
+                  "end": 17.22
                 },
                 {
-                  "id": "pol_sp_q36_s1_1_s4",
-                  "html": "正是在党的正确路线指引下，红军<strong class=\"xt-keyword cloze\" data-cloze=\"成功突破敌人\" data-ghost=\"成···\">成功突破敌人</strong>的封锁，不断走向新生、走向胜利。",
-                  "text": "正是在党的正确路线指引下，红军成功突破敌人的封锁，不断走向新生、走向胜利。",
-                  "start": 32.992,
-                  "end": 39.472
+                  "cue": "【摆脱束缚】",
+                  "text_raw": "逐步{{摆脱教条主义}}束缚",
+                  "text_html": "逐步<strong class=\"xt-keyword cloze\" data-cloze=\"摆脱教条主义\" data-ghost=\"摆···\">摆脱教条主义</strong>束缚",
+                  "text_plain": "【摆脱束缚】 逐步摆脱教条主义束缚",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s1_1_lf_4",
+                  "tts_id": "pol_sp_q36_s1_1_lf_4",
+                  "start": 17.51,
+                  "end": 20.31
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q36_s1_1_l1_1",
+              "start": 5.57,
+              "end": 7.73
             },
             {
-              "label": "【获得启示】",
-              "levels": [
-                "获得启示"
-              ],
-              "depth": 0,
-              "label_start": 40.22,
-              "label_end": 41.276,
-              "html": "历史证明，马克思主义基本原理<strong class=\"xt-keyword cloze\" data-cloze=\"只有同中国具体实际紧密结合\" data-ghost=\"只···\">只有同中国具体实际紧密结合</strong>，才能解决<strong class=\"xt-keyword cloze\" data-cloze=\"中国的问题\" data-ghost=\"中···\">中国的问题</strong>，才能展现出<strong class=\"xt-keyword cloze\" data-cloze=\"强大生命力\" data-ghost=\"强···\">强大生命力</strong>。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "开始独立自主",
+              "title_html": "开始独立自主",
+              "title_plain": "开始独立自主",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s1_1_s5",
-                  "html": "历史证明，马克思主义基本原理<strong class=\"xt-keyword cloze\" data-cloze=\"只有同中国具体实际紧密结合\" data-ghost=\"只···\">只有同中国具体实际紧密结合</strong>，才能解决<strong class=\"xt-keyword cloze\" data-cloze=\"中国的问题\" data-ghost=\"中···\">中国的问题</strong>，才能展现出<strong class=\"xt-keyword cloze\" data-cloze=\"强大生命力\" data-ghost=\"强···\">强大生命力</strong>。",
-                  "text": "历史证明，马克思主义基本原理只有同中国具体实际紧密结合，才能解决中国的问题，才能展现出强大生命力。",
-                  "start": 41.656,
-                  "end": 50.856
+                  "kind": "l2_box",
+                  "title_raw": "我们党开始{{独立自主、实事求是}}地解决",
+                  "title_html": "我们党开始<strong class=\"xt-keyword cloze\" data-cloze=\"独立自主、实事求是\" data-ghost=\"独···\">独立自主、实事求是</strong>地解决",
+                  "title_plain": "我们党开始独立自主、实事求是地解决",
+                  "bridge_raw": "汇总：等重大问题",
+                  "bridge_html": "汇总：等重大问题",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "路往哪里走",
+                      "text_html": "路往哪里走",
+                      "text_plain": "路往哪里走",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s1_1_lf_7",
+                      "tts_id": "pol_sp_q36_s1_1_lf_7",
+                      "start": 27.37,
+                      "end": 28.33
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "仗要怎么打",
+                      "text_html": "仗要怎么打",
+                      "text_plain": "仗要怎么打",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s1_1_lf_8",
+                      "tts_id": "pol_sp_q36_s1_1_lf_8",
+                      "start": 28.73,
+                      "end": 29.61
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s1_1_l2_6",
+                  "start": 22.517,
+                  "end": 27.24
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "正是在党的正确路线指引下，红军",
+                  "title_html": "正是在党的正确路线指引下，红军",
+                  "title_plain": "正是在党的正确路线指引下，红军",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "{{成功突破}}敌人的封锁",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"成功突破\" data-ghost=\"成···\">成功突破</strong>敌人的封锁",
+                      "text_plain": "成功突破敌人的封锁",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s1_1_lf_10",
+                      "tts_id": "pol_sp_q36_s1_1_lf_10",
+                      "start": 33.31,
+                      "end": 34.75
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "不断走向新生、走向胜利",
+                      "text_html": "不断走向新生、走向胜利",
+                      "text_plain": "不断走向新生、走向胜利",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s1_1_lf_11",
+                      "tts_id": "pol_sp_q36_s1_1_lf_11",
+                      "start": 35.15,
+                      "end": 37.07
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s1_1_l2_9",
+                  "start": 29.82,
+                  "end": 32.86
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q36_s1_1_l1_5",
+              "start": 20.68,
+              "end": 22.509
+            },
+            {
+              "idx": 3,
+              "title_raw": "获得启示",
+              "title_html": "获得启示",
+              "title_plain": "获得启示",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
+                {
+                  "kind": "l2_box",
+                  "title_raw": "马克思主义基本原理{{只有}}同中国具体实际紧密结合",
+                  "title_html": "马克思主义基本原理<strong class=\"xt-keyword cloze\" data-cloze=\"只有\" data-ghost=\"只···\">只有</strong>同中国具体实际紧密结合",
+                  "title_plain": "马克思主义基本原理只有同中国具体实际紧密结合",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "{{才能解决}}中国的问题",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"才能解决\" data-ghost=\"才···\">才能解决</strong>中国的问题",
+                      "text_plain": "才能解决中国的问题",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s1_1_lf_14",
+                      "tts_id": "pol_sp_q36_s1_1_lf_14",
+                      "start": 43.57,
+                      "end": 45.09
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "{{才能展现}}出强大生命力",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"才能展现\" data-ghost=\"才···\">才能展现</strong>出强大生命力",
+                      "text_plain": "才能展现出强大生命力",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s1_1_lf_15",
+                      "tts_id": "pol_sp_q36_s1_1_lf_15",
+                      "start": 45.65,
+                      "end": 47.65
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s1_1_l2_13",
+                  "start": 39.12,
+                  "end": 43.2
+                }
+              ],
+              "tts_id": "pol_sp_q36_s1_1_l1_12",
+              "start": 37.36,
+              "end": 38.72
             }
           ],
-          "anlang_start": 0.08,
-          "anlang_end": 51.104
+          "lead_start": 0.16,
+          "lead_end": 5.28,
+          "anlang_start": 0.16,
+          "anlang_end": 47.888
         },
         {
           "id": "pol_sp_q36_s1_2",
@@ -45895,356 +47220,572 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套一",
           "question": "结合中国革命、建设、改革的历史，说明中国共产党如何“适应社会主要矛盾变化确立中心任务，制定和实施正确的路线方针政策，确保牢牢掌握事业发展的领导权和主动权”。",
           "approach": "在革命、建设、改革中，党适应社会主要矛盾变化、确立中心任务",
-          "triggers": "在革命、建设、改革中，党适应社会主要矛盾变化、确立中心任务",
-          "lead_start": 51.904,
-          "lead_end": 56.152,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【新民主主义革命时期（找矛盾→定任务→寻道路→赢胜利：矛盾 / 任务 / 道路 / 成果）】",
-              "levels": [
-                "新民主主义革命时期（找矛盾→定任务→寻道路→赢胜利：矛盾 / 任务 / 道路 / 成果）"
-              ],
-              "depth": 0,
-              "label_start": 56.652,
-              "label_end": 63.78,
-              "html": "新民主主义革命时期，中国共产党根据<strong class=\"xt-keyword cloze\" data-cloze=\"帝国主义和中华民族的矛盾、封建主义和人民大众的矛盾\" data-ghost=\"帝···\">帝国主义和中华民族的矛盾、封建主义和人民大众的矛盾</strong>是国内的主要矛盾，确定了<strong class=\"xt-keyword cloze\" data-cloze=\"两大历史任务\" data-ghost=\"两···\">两大历史任务</strong>，制定了<strong class=\"xt-keyword cloze\" data-cloze=\"反帝反封建的民主革命纲领\" data-ghost=\"反···\">反帝反封建的民主革命纲领</strong>，找到了<strong class=\"xt-keyword cloze\" data-cloze=\"农村包围城市、武装夺取政权\" data-ghost=\"农···\">农村包围城市、武装夺取政权</strong>的道路，夺取了新民主主义革命胜利，<strong class=\"xt-keyword cloze\" data-cloze=\"建立了新中国\" data-ghost=\"建···\">建立了新中国</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "新民主主义革命时期",
+              "title_html": "新民主主义革命时期",
+              "title_plain": "新民主主义革命时期",
+              "bridge_raw": "找矛盾→定任务→寻道路→赢胜利",
+              "bridge_html": "找矛盾→定任务→寻道路→赢胜利",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s1_2_s1",
-                  "html": "新民主主义革命时期，中国共产党根据<strong class=\"xt-keyword cloze\" data-cloze=\"帝国主义和中华民族的矛盾、封建主义和人民大众的矛盾\" data-ghost=\"帝···\">帝国主义和中华民族的矛盾、封建主义和人民大众的矛盾</strong>是国内的主要矛盾，",
-                  "text": "新民主主义革命时期，中国共产党根据帝国主义和中华民族的矛盾、封建主义和人民大众的矛盾是国内的主要矛盾，",
-                  "start": 64.24,
-                  "end": 73.6
+                  "cue": "",
+                  "text_raw": "①矛盾：帝国主义和中华民族的矛盾、封建主义和人民大众的矛盾",
+                  "text_html": "①矛盾：帝国主义和中华民族的矛盾、封建主义和人民大众的矛盾",
+                  "text_plain": "①矛盾：帝国主义和中华民族的矛盾、封建主义和人民大众的矛盾",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s1_2_lf_2",
+                  "tts_id": "pol_sp_q36_s1_2_lf_2",
+                  "start": 58.898,
+                  "end": 64.258
                 },
                 {
-                  "id": "pol_sp_q36_s1_2_s2",
-                  "html": "确定了<strong class=\"xt-keyword cloze\" data-cloze=\"两大历史任务\" data-ghost=\"两···\">两大历史任务</strong>，制定了<strong class=\"xt-keyword cloze\" data-cloze=\"反帝反封建的民主革命纲领\" data-ghost=\"反···\">反帝反封建的民主革命纲领</strong>，",
-                  "text": "确定了两大历史任务，制定了反帝反封建的民主革命纲领，",
-                  "start": 74.0,
-                  "end": 78.8
+                  "cue": "",
+                  "text_raw": "②任务：确定了两大历史任务，制定了{{反帝反封建}}的民主革命纲领",
+                  "text_html": "②任务：确定了两大历史任务，制定了<strong class=\"xt-keyword cloze\" data-cloze=\"反帝反封建\" data-ghost=\"反···\">反帝反封建</strong>的民主革命纲领",
+                  "text_plain": "②任务：确定了两大历史任务，制定了反帝反封建的民主革命纲领",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s1_2_lf_3",
+                  "tts_id": "pol_sp_q36_s1_2_lf_3",
+                  "start": 64.548,
+                  "end": 70.868
                 },
                 {
-                  "id": "pol_sp_q36_s1_2_s3",
-                  "html": "找到了<strong class=\"xt-keyword cloze\" data-cloze=\"农村包围城市、武装夺取政权\" data-ghost=\"农···\">农村包围城市、武装夺取政权</strong>的道路，夺取了新民主主义革命胜利，<strong class=\"xt-keyword cloze\" data-cloze=\"建立了新中国\" data-ghost=\"建···\">建立了新中国</strong>。",
-                  "text": "找到了农村包围城市、武装夺取政权的道路，夺取了新民主主义革命胜利，建立了新中国。",
-                  "start": 79.12,
-                  "end": 86.24
+                  "cue": "",
+                  "text_raw": "③道路：找到了{{农村包围城市、武装夺取政权}}的道路",
+                  "text_html": "③道路：找到了<strong class=\"xt-keyword cloze\" data-cloze=\"农村包围城市、武装夺取政权\" data-ghost=\"农···\">农村包围城市、武装夺取政权</strong>的道路",
+                  "text_plain": "③道路：找到了农村包围城市、武装夺取政权的道路",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s1_2_lf_4",
+                  "tts_id": "pol_sp_q36_s1_2_lf_4",
+                  "start": 71.238,
+                  "end": 75.798
+                },
+                {
+                  "cue": "",
+                  "text_raw": "④成果：夺取了新民主主义革命胜利，{{建立了新中国}}",
+                  "text_html": "④成果：夺取了新民主主义革命胜利，<strong class=\"xt-keyword cloze\" data-cloze=\"建立了新中国\" data-ghost=\"建···\">建立了新中国</strong>",
+                  "text_plain": "④成果：夺取了新民主主义革命胜利，建立了新中国",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s1_2_lf_5",
+                  "tts_id": "pol_sp_q36_s1_2_lf_5",
+                  "start": 76.088,
+                  "end": 80.808
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q36_s1_2_l1_1",
+              "start": 52.928,
+              "end": 58.608
             },
             {
-              "label": "【新中国成立后 → 过渡时期（矛盾 / 任务 / 成果）】",
-              "levels": [
-                "新中国成立后",
-                "过渡时期（矛盾 / 任务 / 成果）"
-              ],
-              "depth": 1,
-              "label_start": 87.068,
-              "label_end": 91.964,
-              "html": "随着<strong class=\"xt-keyword cloze\" data-cloze=\"民主革命遗留任务\" data-ghost=\"民···\">民主革命遗留任务</strong>的彻底完成和国内<strong class=\"xt-keyword cloze\" data-cloze=\"阶级关系、主要矛盾\" data-ghost=\"阶···\">阶级关系、主要矛盾</strong>的变化，我们党提出了<strong class=\"xt-keyword cloze\" data-cloze=\"过渡时期总路线\" data-ghost=\"过···\">过渡时期总路线</strong>，完成了<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义改造\" data-ghost=\"社···\">社会主义改造</strong>，建立了<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义制度\" data-ghost=\"社···\">社会主义制度</strong>。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "新中国成立后",
+              "title_html": "新中国成立后",
+              "title_plain": "新中国成立后",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s1_2_s4",
-                  "html": "随着<strong class=\"xt-keyword cloze\" data-cloze=\"民主革命遗留任务\" data-ghost=\"民···\">民主革命遗留任务</strong>的彻底完成和国内<strong class=\"xt-keyword cloze\" data-cloze=\"阶级关系、主要矛盾\" data-ghost=\"阶···\">阶级关系、主要矛盾</strong>的变化，",
-                  "text": "随着民主革命遗留任务的彻底完成和国内阶级关系、主要矛盾的变化，",
-                  "start": 92.424,
-                  "end": 97.544
+                  "kind": "l2_box",
+                  "title_raw": "过渡时期",
+                  "title_html": "过渡时期",
+                  "title_plain": "过渡时期",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①矛盾：民主革命遗留任务完成、国内阶级关系变化",
+                      "text_html": "①矛盾：民主革命遗留任务完成、国内阶级关系变化",
+                      "text_plain": "①矛盾：民主革命遗留任务完成、国内阶级关系变化",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s1_2_lf_8",
+                      "tts_id": "pol_sp_q36_s1_2_lf_8",
+                      "start": 84.298,
+                      "end": 88.938
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②任务：提出了过渡时期总路线",
+                      "text_html": "②任务：提出了过渡时期总路线",
+                      "text_plain": "②任务：提出了过渡时期总路线",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s1_2_lf_9",
+                      "tts_id": "pol_sp_q36_s1_2_lf_9",
+                      "start": 89.308,
+                      "end": 92.028
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "③成果：完成了社会主义改造，{{建立了社会主义制度}}",
+                      "text_html": "③成果：完成了社会主义改造，<strong class=\"xt-keyword cloze\" data-cloze=\"建立了社会主义制度\" data-ghost=\"建···\">建立了社会主义制度</strong>",
+                      "text_plain": "③成果：完成了社会主义改造，建立了社会主义制度",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s1_2_lf_10",
+                      "tts_id": "pol_sp_q36_s1_2_lf_10",
+                      "start": 92.398,
+                      "end": 96.638
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s1_2_l2_7",
+                  "start": 83.098,
+                  "end": 83.978
                 },
                 {
-                  "id": "pol_sp_q36_s1_2_s5",
-                  "html": "我们党提出了<strong class=\"xt-keyword cloze\" data-cloze=\"过渡时期总路线\" data-ghost=\"过···\">过渡时期总路线</strong>，完成了<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义改造\" data-ghost=\"社···\">社会主义改造</strong>，建立了<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义制度\" data-ghost=\"社···\">社会主义制度</strong>。",
-                  "text": "我们党提出了过渡时期总路线，完成了社会主义改造，建立了社会主义制度。",
-                  "start": 97.864,
-                  "end": 103.704
+                  "kind": "l2_box",
+                  "title_raw": "建设时期",
+                  "title_html": "建设时期",
+                  "title_plain": "建设时期",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①矛盾：人民日益增长的{{物质文化需要同落后的社会生产}}之间的矛盾",
+                      "text_html": "①矛盾：人民日益增长的<strong class=\"xt-keyword cloze\" data-cloze=\"物质文化需要同落后的社会生产\" data-ghost=\"物···\">物质文化需要同落后的社会生产</strong>之间的矛盾",
+                      "text_plain": "①矛盾：人民日益增长的物质文化需要同落后的社会生产之间的矛盾",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s1_2_lf_12",
+                      "tts_id": "pol_sp_q36_s1_2_lf_12",
+                      "start": 98.128,
+                      "end": 103.488
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②任务：提出实现“四个现代化”目标、{{全面建设社会主义}}",
+                      "text_html": "②任务：提出实现“四个现代化”目标、<strong class=\"xt-keyword cloze\" data-cloze=\"全面建设社会主义\" data-ghost=\"全···\">全面建设社会主义</strong>",
+                      "text_plain": "②任务：提出实现“四个现代化”目标、全面建设社会主义",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s1_2_lf_13",
+                      "tts_id": "pol_sp_q36_s1_2_lf_13",
+                      "start": 103.858,
+                      "end": 108.578
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s1_2_l2_11",
+                  "start": 96.928,
+                  "end": 97.648
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "改革开放",
+                  "title_html": "改革开放",
+                  "title_plain": "改革开放",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①党的十一届三中全会，开启了{{改革开放和社会主义现代化建设}}新时期",
+                      "text_html": "①党的十一届三中全会，开启了<strong class=\"xt-keyword cloze\" data-cloze=\"改革开放和社会主义现代化建设\" data-ghost=\"改···\">改革开放和社会主义现代化建设</strong>新时期",
+                      "text_plain": "①党的十一届三中全会，开启了改革开放和社会主义现代化建设新时期",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s1_2_lf_15",
+                      "tts_id": "pol_sp_q36_s1_2_lf_15",
+                      "start": 110.068,
+                      "end": 116.068
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②党的十三大，制定了“一个中心、两个基本点”的基本路线",
+                      "text_html": "②党的十三大，制定了“一个中心、两个基本点”的基本路线",
+                      "text_plain": "②党的十三大，制定了“一个中心、两个基本点”的基本路线",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s1_2_lf_16",
+                      "tts_id": "pol_sp_q36_s1_2_lf_16",
+                      "start": 116.518,
+                      "end": 120.918
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s1_2_l2_14",
+                  "start": 108.868,
+                  "end": 109.588
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q36_s1_2_l1_6",
+              "start": 81.178,
+              "end": 82.778
             },
             {
-              "label": "【新中国成立后 → 建设时期（矛盾 / 任务）】",
-              "levels": [
-                "新中国成立后",
-                "建设时期（矛盾 / 任务）"
-              ],
-              "depth": 1,
-              "label_start": 104.452,
-              "label_end": 108.46,
-              "html": "面对人民日益增长的<strong class=\"xt-keyword cloze\" data-cloze=\"物质文化需要\" data-ghost=\"物···\">物质文化需要</strong>同落后的<strong class=\"xt-keyword cloze\" data-cloze=\"社会生产\" data-ghost=\"社···\">社会生产</strong>之间的矛盾，党提出了实现<strong class=\"xt-keyword cloze\" data-cloze=\"“四个现代化”\" data-ghost=\"四···\">“四个现代化”</strong>的目标，并开始<strong class=\"xt-keyword cloze\" data-cloze=\"全面建设社会主义\" data-ghost=\"全···\">全面建设社会主义</strong>。",
-              "clauses": [
+              "idx": 3,
+              "title_raw": "党的十八大以来",
+              "title_html": "党的十八大以来",
+              "title_plain": "党的十八大以来",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s1_2_s6",
-                  "html": "面对人民日益增长的<strong class=\"xt-keyword cloze\" data-cloze=\"物质文化需要\" data-ghost=\"物···\">物质文化需要</strong>同落后的<strong class=\"xt-keyword cloze\" data-cloze=\"社会生产\" data-ghost=\"社···\">社会生产</strong>之间的矛盾，",
-                  "text": "面对人民日益增长的物质文化需要同落后的社会生产之间的矛盾，",
-                  "start": 108.84,
-                  "end": 113.56
+                  "cue": "",
+                  "text_raw": "①新矛盾：面对人民日益增长的{{美好生活需要}}和{{不平衡不充分}}的发展之间的矛盾",
+                  "text_html": "①新矛盾：面对人民日益增长的<strong class=\"xt-keyword cloze\" data-cloze=\"美好生活需要\" data-ghost=\"美···\">美好生活需要</strong>和<strong class=\"xt-keyword cloze\" data-cloze=\"不平衡不充分\" data-ghost=\"不···\">不平衡不充分</strong>的发展之间的矛盾",
+                  "text_plain": "①新矛盾：面对人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s1_2_lf_18",
+                  "tts_id": "pol_sp_q36_s1_2_lf_18",
+                  "start": 123.528,
+                  "end": 129.928
                 },
                 {
-                  "id": "pol_sp_q36_s1_2_s7",
-                  "html": "党提出了实现<strong class=\"xt-keyword cloze\" data-cloze=\"“四个现代化”\" data-ghost=\"四···\">“四个现代化”</strong>的目标，并开始<strong class=\"xt-keyword cloze\" data-cloze=\"全面建设社会主义\" data-ghost=\"全···\">全面建设社会主义</strong>。",
-                  "text": "党提出了实现“四个现代化”的目标，并开始全面建设社会主义。",
-                  "start": 113.96,
-                  "end": 118.68
+                  "cue": "",
+                  "text_raw": "②新任务：先后提出全面建成小康社会、{{全面建成社会主义现代化强国}}的目标",
+                  "text_html": "②新任务：先后提出全面建成小康社会、<strong class=\"xt-keyword cloze\" data-cloze=\"全面建成社会主义现代化强国\" data-ghost=\"全···\">全面建成社会主义现代化强国</strong>的目标",
+                  "text_plain": "②新任务：先后提出全面建成小康社会、全面建成社会主义现代化强国的目标",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s1_2_lf_19",
+                  "tts_id": "pol_sp_q36_s1_2_lf_19",
+                  "start": 130.298,
+                  "end": 137.178
                 }
-              ]
-            },
-            {
-              "label": "【新中国成立后 → 改革开放（十一届三中全会 / 十三大）】",
-              "levels": [
-                "新中国成立后",
-                "改革开放（十一届三中全会 / 十三大）"
               ],
-              "depth": 1,
-              "label_start": 119.436,
-              "label_end": 124.236,
-              "html": "党的十一届三中全会，开启了<strong class=\"xt-keyword cloze\" data-cloze=\"改革开放和社会主义现代化建设\" data-ghost=\"改···\">改革开放和社会主义现代化建设</strong>新时期。党的十三大，制定了<strong class=\"xt-keyword cloze\" data-cloze=\"“一个中心、两个基本点”\" data-ghost=\"一···\">“一个中心、两个基本点”</strong>的基本路线。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q36_s1_2_s8",
-                  "html": "党的十一届三中全会，开启了<strong class=\"xt-keyword cloze\" data-cloze=\"改革开放和社会主义现代化建设\" data-ghost=\"改···\">改革开放和社会主义现代化建设</strong>新时期。",
-                  "text": "党的十一届三中全会，开启了改革开放和社会主义现代化建设新时期。",
-                  "start": 124.616,
-                  "end": 130.056
-                },
-                {
-                  "id": "pol_sp_q36_s1_2_s9",
-                  "html": "党的十三大，制定了<strong class=\"xt-keyword cloze\" data-cloze=\"“一个中心、两个基本点”\" data-ghost=\"一···\">“一个中心、两个基本点”</strong>的基本路线。",
-                  "text": "党的十三大，制定了“一个中心、两个基本点”的基本路线。",
-                  "start": 130.296,
-                  "end": 134.376
-                }
-              ]
-            },
-            {
-              "label": "【党的十八大以来（新矛盾 / 新任务）】",
-              "levels": [
-                "党的十八大以来（新矛盾 / 新任务）"
-              ],
-              "depth": 0,
-              "label_start": 135.116,
-              "label_end": 138.404,
-              "html": "党的十八大以来，面对人民日益增长的<strong class=\"xt-keyword cloze\" data-cloze=\"美好生活需要\" data-ghost=\"美···\">美好生活需要</strong>和<strong class=\"xt-keyword cloze\" data-cloze=\"不平衡不充分\" data-ghost=\"不···\">不平衡不充分</strong>的发展之间的矛盾，我们先后提出<strong class=\"xt-keyword cloze\" data-cloze=\"全面建成小康社会\" data-ghost=\"全···\">全面建成小康社会</strong>和<strong class=\"xt-keyword cloze\" data-cloze=\"全面建成社会主义现代化强国\" data-ghost=\"全···\">全面建成社会主义现代化强国</strong>的目标。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q36_s1_2_s10",
-                  "html": "党的十八大以来，面对人民日益增长的<strong class=\"xt-keyword cloze\" data-cloze=\"美好生活需要\" data-ghost=\"美···\">美好生活需要</strong>和<strong class=\"xt-keyword cloze\" data-cloze=\"不平衡不充分\" data-ghost=\"不···\">不平衡不充分</strong>的发展之间的矛盾，",
-                  "text": "党的十八大以来，面对人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾，",
-                  "start": 138.784,
-                  "end": 145.424
-                },
-                {
-                  "id": "pol_sp_q36_s1_2_s11",
-                  "html": "我们先后提出<strong class=\"xt-keyword cloze\" data-cloze=\"全面建成小康社会\" data-ghost=\"全···\">全面建成小康社会</strong>和<strong class=\"xt-keyword cloze\" data-cloze=\"全面建成社会主义现代化强国\" data-ghost=\"全···\">全面建成社会主义现代化强国</strong>的目标。",
-                  "text": "我们先后提出全面建成小康社会和全面建成社会主义现代化强国的目标。",
-                  "start": 145.664,
-                  "end": 151.744
-                }
-              ]
+              "tts_id": "pol_sp_q36_s1_2_l1_17",
+              "start": 121.208,
+              "end": 123.208
             }
           ],
-          "anlang_start": 51.904,
-          "anlang_end": 152.072
+          "lead_start": 48.718,
+          "lead_end": 52.638,
+          "anlang_start": 48.718,
+          "anlang_end": 137.414
         },
         {
           "id": "pol_sp_q36_s2_1",
           "code": "Q36-S2-1",
           "num": 3,
-          "title": "套二问1 · 辛亥革命的失败、党的重大成就",
+          "title": "套二问1 · 辛亥革命的失败、党的伟大成就",
           "priority": "★肖四套二",
           "question": "如何理解以中国式现代化全面推进强国建设、民族复兴伟业“是中国共产党和中国人民的新长征，也是实现孙中山先生“振兴中华”理想的必由之路”？（或：为什么孙中山先生在《建国方略》中描绘的中国现代化宏伟蓝图“只有我们中国共产党人实现了”？）",
           "approach": "中国式现代化是实现孙中山理想的必由之路；孙中山的现代化蓝图由中国共产党实现了→辛亥革命失败，中国共产党取得的成就",
-          "triggers": "中国式现代化是实现孙中山理想的必由之路；孙中山的现代化蓝图由中国共产党实现了→辛亥革命失败，中国共产党取得的成就",
-          "lead_start": 152.872,
-          "lead_end": 156.952,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【辛亥革命的失败（旧民不行）】",
-              "levels": [
-                "辛亥革命的失败（旧民不行）"
-              ],
-              "depth": 0,
-              "label_start": 157.452,
-              "label_end": 160.188,
-              "html": "孙中山先生率先喊出<strong class=\"xt-keyword cloze\" data-cloze=\"“振兴中华”\" data-ghost=\"振···\">“振兴中华”</strong>的口号，<strong class=\"xt-keyword cloze\" data-cloze=\"领导辛亥革命\" data-ghost=\"领···\">领导辛亥革命</strong>，试图以<strong class=\"xt-keyword cloze\" data-cloze=\"资产阶级共和国\" data-ghost=\"资···\">资产阶级共和国</strong>等方案来实现现代化，<strong class=\"xt-keyword cloze\" data-cloze=\"但是以失败告终\" data-ghost=\"但···\">但是以失败告终</strong>。历史证明，没有先进政治力量的领导，实现现代化就无法变为现实。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "辛亥革命的失败（旧民不行）",
+              "title_html": "辛亥革命的失败（旧民不行）",
+              "title_plain": "辛亥革命的失败（旧民不行）",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s2_1_s1",
-                  "html": "孙中山先生率先喊出<strong class=\"xt-keyword cloze\" data-cloze=\"“振兴中华”\" data-ghost=\"振···\">“振兴中华”</strong>的口号，<strong class=\"xt-keyword cloze\" data-cloze=\"领导辛亥革命\" data-ghost=\"领···\">领导辛亥革命</strong>，",
-                  "text": "孙中山先生率先喊出“振兴中华”的口号，领导辛亥革命，",
-                  "start": 160.648,
-                  "end": 164.728
+                  "cue": "",
+                  "text_raw": "①孙中山先生率先喊出{{“振兴中华”}}的口号，{{领导辛亥革命}}",
+                  "text_html": "①孙中山先生率先喊出<strong class=\"xt-keyword cloze\" data-cloze=\"“振兴中华”\" data-ghost=\"振···\">“振兴中华”</strong>的口号，<strong class=\"xt-keyword cloze\" data-cloze=\"领导辛亥革命\" data-ghost=\"领···\">领导辛亥革命</strong>",
+                  "text_plain": "①孙中山先生率先喊出“振兴中华”的口号，领导辛亥革命",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s2_1_lf_2",
+                  "tts_id": "pol_sp_q36_s2_1_lf_2",
+                  "start": 145.944,
+                  "end": 150.824
                 },
                 {
-                  "id": "pol_sp_q36_s2_1_s2",
-                  "html": "试图以<strong class=\"xt-keyword cloze\" data-cloze=\"资产阶级共和国\" data-ghost=\"资···\">资产阶级共和国</strong>等方案来实现现代化，<strong class=\"xt-keyword cloze\" data-cloze=\"但是以失败告终\" data-ghost=\"但···\">但是以失败告终</strong>。",
-                  "text": "试图以资产阶级共和国等方案来实现现代化，但是以失败告终。",
-                  "start": 164.968,
-                  "end": 169.848
+                  "cue": "",
+                  "text_raw": "②试图以{{资产阶级共和国}}等方案来实现现代化，{{但是以失败告终}}",
+                  "text_html": "②试图以<strong class=\"xt-keyword cloze\" data-cloze=\"资产阶级共和国\" data-ghost=\"资···\">资产阶级共和国</strong>等方案来实现现代化，<strong class=\"xt-keyword cloze\" data-cloze=\"但是以失败告终\" data-ghost=\"但···\">但是以失败告终</strong>",
+                  "text_plain": "②试图以资产阶级共和国等方案来实现现代化，但是以失败告终",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s2_1_lf_3",
+                  "tts_id": "pol_sp_q36_s2_1_lf_3",
+                  "start": 151.274,
+                  "end": 156.794
                 },
                 {
-                  "id": "pol_sp_q36_s2_1_s3",
-                  "html": "历史证明，没有先进政治力量的领导，实现现代化就无法变为现实。",
-                  "text": "历史证明，没有先进政治力量的领导，实现现代化就无法变为现实。",
-                  "start": 170.248,
-                  "end": 175.288
+                  "cue": "",
+                  "text_raw": "③历史证明，没有先进政治力量的领导，实现现代化就无法变为现实",
+                  "text_html": "③历史证明，没有先进政治力量的领导，实现现代化就无法变为现实",
+                  "text_plain": "③历史证明，没有先进政治力量的领导，实现现代化就无法变为现实",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s2_1_lf_4",
+                  "tts_id": "pol_sp_q36_s2_1_lf_4",
+                  "start": 157.164,
+                  "end": 163.244
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q36_s2_1_l1_1",
+              "start": 142.774,
+              "end": 145.574
             },
             {
-              "label": "【党的重大成就（党行） → 总领】",
-              "levels": [
-                "党的重大成就（党行）",
-                "总领"
-              ],
-              "depth": 1,
-              "label_start": 176.108,
-              "label_end": 179.396,
-              "html": "中国共产党团结带领中国人民取得革命、建设、改革的胜利，走出了一条实现民族复兴的正确道路。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "党的重大成就（党行）",
+              "title_html": "党的重大成就（党行）",
+              "title_plain": "党的重大成就（党行）",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s2_1_s4",
-                  "html": "中国共产党团结带领中国人民取得革命、建设、改革的胜利，走出了一条实现民族复兴的正确道路。",
-                  "text": "中国共产党团结带领中国人民取得革命、建设、改革的胜利，走出了一条实现民族复兴的正确道路。",
-                  "start": 179.776,
-                  "end": 188.096
-                }
-              ]
-            },
-            {
-              "label": "【党的重大成就（党行） → ①新民主主义革命时期】",
-              "levels": [
-                "党的重大成就（党行）",
-                "①新民主主义革命时期"
-              ],
-              "depth": 1,
-              "label_start": 188.836,
-              "label_end": 193.636,
-              "html": "新民主主义革命时期，我们党团结带领人民<strong class=\"xt-keyword cloze\" data-cloze=\"推翻帝国主义、封建主义、官僚资本主义\" data-ghost=\"推···\">推翻帝国主义、封建主义、官僚资本主义</strong>三座大山，建立了<strong class=\"xt-keyword cloze\" data-cloze=\"中华人民共和国\" data-ghost=\"中···\">中华人民共和国</strong>，实现了<strong class=\"xt-keyword cloze\" data-cloze=\"民族独立、人民解放\" data-ghost=\"民···\">民族独立、人民解放</strong>，为实现现代化<strong class=\"xt-keyword cloze\" data-cloze=\"创造了根本社会条件\" data-ghost=\"创···\">创造了根本社会条件</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q36_s2_1_s5",
-                  "html": "新民主主义革命时期，我们党团结带领人民<strong class=\"xt-keyword cloze\" data-cloze=\"推翻帝国主义、封建主义、官僚资本主义\" data-ghost=\"推···\">推翻帝国主义、封建主义、官僚资本主义</strong>三座大山，",
-                  "text": "新民主主义革命时期，我们党团结带领人民推翻帝国主义、封建主义、官僚资本主义三座大山，",
-                  "start": 194.096,
-                  "end": 201.216
+                  "kind": "l2_box",
+                  "title_raw": "①新民主主义革命时期",
+                  "title_html": "①新民主主义革命时期",
+                  "title_plain": "①新民主主义革命时期",
+                  "bridge_raw": "汇总：为实现现代化创造了根本社会条件",
+                  "bridge_html": "汇总：为实现现代化创造了根本社会条件",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "{{推翻三座大山}}：帝国主义、封建主义、官僚资本主义",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"推翻三座大山\" data-ghost=\"推···\">推翻三座大山</strong>：帝国主义、封建主义、官僚资本主义",
+                      "text_plain": "推翻三座大山：帝国主义、封建主义、官僚资本主义",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s2_1_lf_7",
+                      "tts_id": "pol_sp_q36_s2_1_lf_7",
+                      "start": 171.984,
+                      "end": 175.904
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "建立了{{中华人民共和国}}",
+                      "text_html": "建立了<strong class=\"xt-keyword cloze\" data-cloze=\"中华人民共和国\" data-ghost=\"中···\">中华人民共和国</strong>",
+                      "text_plain": "建立了中华人民共和国",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s2_1_lf_8",
+                      "tts_id": "pol_sp_q36_s2_1_lf_8",
+                      "start": 176.194,
+                      "end": 177.874
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "实现了{{民族独立、人民解放}}",
+                      "text_html": "实现了<strong class=\"xt-keyword cloze\" data-cloze=\"民族独立、人民解放\" data-ghost=\"民···\">民族独立、人民解放</strong>",
+                      "text_plain": "实现了民族独立、人民解放",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s2_1_lf_9",
+                      "tts_id": "pol_sp_q36_s2_1_lf_9",
+                      "start": 178.274,
+                      "end": 180.434
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s2_1_l2_6",
+                  "start": 166.174,
+                  "end": 171.694
                 },
                 {
-                  "id": "pol_sp_q36_s2_1_s6",
-                  "html": "建立了<strong class=\"xt-keyword cloze\" data-cloze=\"中华人民共和国\" data-ghost=\"中···\">中华人民共和国</strong>，实现了<strong class=\"xt-keyword cloze\" data-cloze=\"民族独立、人民解放\" data-ghost=\"民···\">民族独立、人民解放</strong>，为实现现代化<strong class=\"xt-keyword cloze\" data-cloze=\"创造了根本社会条件\" data-ghost=\"创···\">创造了根本社会条件</strong>。",
-                  "text": "建立了中华人民共和国，实现了民族独立、人民解放，为实现现代化创造了根本社会条件。",
-                  "start": 201.616,
-                  "end": 208.656
-                }
-              ]
-            },
-            {
-              "label": "【党的重大成就（党行） → ②社会主义革命和建设时期】",
-              "levels": [
-                "党的重大成就（党行）",
-                "②社会主义革命和建设时期"
-              ],
-              "depth": 1,
-              "label_start": 209.412,
-              "label_end": 214.38,
-              "html": "社会主义革命和建设时期，我们党带领人民完成了<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义革命\" data-ghost=\"社···\">社会主义革命</strong>、推进了<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义建设\" data-ghost=\"社···\">社会主义建设</strong>，为现代化建设<strong class=\"xt-keyword cloze\" data-cloze=\"奠定了根本政治前提和制度基础\" data-ghost=\"奠···\">奠定了根本政治前提和制度基础</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q36_s2_1_s7",
-                  "html": "社会主义革命和建设时期，我们党带领人民完成了<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义革命\" data-ghost=\"社···\">社会主义革命</strong>、推进了<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义建设\" data-ghost=\"社···\">社会主义建设</strong>，",
-                  "text": "社会主义革命和建设时期，我们党带领人民完成了社会主义革命、推进了社会主义建设，",
-                  "start": 214.84,
-                  "end": 221.48
+                  "kind": "l2_box",
+                  "title_raw": "②社会主义革命和建设时期",
+                  "title_html": "②社会主义革命和建设时期",
+                  "title_plain": "②社会主义革命和建设时期",
+                  "bridge_raw": "汇总：为现代化建设奠定了根本政治前提和制度基础",
+                  "bridge_html": "汇总：为现代化建设奠定了根本政治前提和制度基础",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "{{完成了社会主义革命}}",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"完成了社会主义革命\" data-ghost=\"完···\">完成了社会主义革命</strong>",
+                      "text_plain": "完成了社会主义革命",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s2_1_lf_11",
+                      "tts_id": "pol_sp_q36_s2_1_lf_11",
+                      "start": 188.614,
+                      "end": 190.264
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "推进了社会主义建设",
+                      "text_html": "推进了社会主义建设",
+                      "text_plain": "推进了社会主义建设",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s2_1_lf_12",
+                      "tts_id": "pol_sp_q36_s2_1_lf_12",
+                      "start": 190.272,
+                      "end": 191.974
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s2_1_l2_10",
+                  "start": 180.804,
+                  "end": 188.324
                 },
                 {
-                  "id": "pol_sp_q36_s2_1_s8",
-                  "html": "为现代化建设<strong class=\"xt-keyword cloze\" data-cloze=\"奠定了根本政治前提和制度基础\" data-ghost=\"奠···\">奠定了根本政治前提和制度基础</strong>。",
-                  "text": "为现代化建设奠定了根本政治前提和制度基础。",
-                  "start": 221.8,
-                  "end": 225.96
-                }
-              ]
-            },
-            {
-              "label": "【党的重大成就（党行） → ③改革开放和社会主义现代化建设新时期（作出历史决策 / 开启新长征）】",
-              "levels": [
-                "党的重大成就（党行）",
-                "③改革开放和社会主义现代化建设新时期（作出历史决策 / 开启新长征）"
-              ],
-              "depth": 1,
-              "label_start": 226.7,
-              "label_end": 235.82,
-              "html": "改革开放和社会主义现代化建设新时期，我们党作出把党和国家<strong class=\"xt-keyword cloze\" data-cloze=\"工作中心转移到经济建设上来、实行改革开放\" data-ghost=\"工···\">工作中心转移到经济建设上来、实行改革开放</strong>的历史性决策，开启了<strong class=\"xt-keyword cloze\" data-cloze=\"中国式现代化的新长征\" data-ghost=\"中···\">中国式现代化的新长征</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q36_s2_1_s9",
-                  "html": "改革开放和社会主义现代化建设新时期，",
-                  "text": "改革开放和社会主义现代化建设新时期，",
-                  "start": 236.2,
-                  "end": 239.32
+                  "kind": "l2_box",
+                  "title_raw": "③改革开放和社会主义现代化建设新时期",
+                  "title_html": "③改革开放和社会主义现代化建设新时期",
+                  "title_plain": "③改革开放和社会主义现代化建设新时期",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "作出历史决策：",
+                      "title_html": "作出历史决策：",
+                      "title_plain": "作出历史决策：",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "",
+                          "text_raw": "把国家的{{工作中心转移到经济建设}}上来",
+                          "text_html": "把国家的<strong class=\"xt-keyword cloze\" data-cloze=\"工作中心转移到经济建设\" data-ghost=\"工···\">工作中心转移到经济建设</strong>上来",
+                          "text_plain": "把国家的工作中心转移到经济建设上来",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q36_s2_1_lf_15",
+                          "tts_id": "pol_sp_q36_s2_1_lf_15",
+                          "start": 197.674,
+                          "end": 200.954
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "实行改革开放",
+                          "text_html": "实行改革开放",
+                          "text_plain": "实行改革开放",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q36_s2_1_lf_16",
+                          "tts_id": "pol_sp_q36_s2_1_lf_16",
+                          "start": 201.404,
+                          "end": 202.364
+                        }
+                      ],
+                      "tts_id": "pol_sp_q36_s2_1_l3_14",
+                      "start": 196.154,
+                      "end": 197.354
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "开启了中国式现代化的新长征",
+                      "text_html": "开启了中国式现代化的新长征",
+                      "text_plain": "开启了中国式现代化的新长征",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s2_1_lf_17",
+                      "tts_id": "pol_sp_q36_s2_1_lf_17",
+                      "start": 202.764,
+                      "end": 205.084
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s2_1_l2_13",
+                  "start": 192.104,
+                  "end": 195.864
                 },
                 {
-                  "id": "pol_sp_q36_s2_1_s10",
-                  "html": "我们党作出把党和国家<strong class=\"xt-keyword cloze\" data-cloze=\"工作中心转移到经济建设上来、实行改革开放\" data-ghost=\"工···\">工作中心转移到经济建设上来、实行改革开放</strong>的历史性决策，开启了<strong class=\"xt-keyword cloze\" data-cloze=\"中国式现代化的新长征\" data-ghost=\"中···\">中国式现代化的新长征</strong>。",
-                  "text": "我们党作出把党和国家工作中心转移到经济建设上来、实行改革开放的历史性决策，开启了中国式现代化的新长征。",
-                  "start": 239.64,
-                  "end": 248.92
+                  "kind": "l2_box",
+                  "title_raw": "④进入新时代",
+                  "title_html": "④进入新时代",
+                  "title_plain": "④进入新时代",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "不断实现理论和实践上的创新突破，成功推进和拓展了{{中国式现代化}}",
+                      "text_html": "不断实现理论和实践上的创新突破，成功推进和拓展了<strong class=\"xt-keyword cloze\" data-cloze=\"中国式现代化\" data-ghost=\"中···\">中国式现代化</strong>",
+                      "text_plain": "不断实现理论和实践上的创新突破，成功推进和拓展了中国式现代化",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s2_1_lf_19",
+                      "tts_id": "pol_sp_q36_s2_1_lf_19",
+                      "start": 207.214,
+                      "end": 212.734
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s2_1_l2_18",
+                  "start": 205.454,
+                  "end": 206.894
                 }
-              ]
-            },
-            {
-              "label": "【党的重大成就（党行） → ④进入新时代】",
-              "levels": [
-                "党的重大成就（党行）",
-                "④进入新时代"
               ],
-              "depth": 1,
-              "label_start": 249.748,
-              "label_end": 253.444,
-              "html": "进入新时代，我们党不断实现<strong class=\"xt-keyword cloze\" data-cloze=\"理论和实践上的创新突破\" data-ghost=\"理···\">理论和实践上的创新突破</strong>，成功推进和拓展了<strong class=\"xt-keyword cloze\" data-cloze=\"中国式现代化\" data-ghost=\"中···\">中国式现代化</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q36_s2_1_s11",
-                  "html": "进入新时代，我们党不断实现<strong class=\"xt-keyword cloze\" data-cloze=\"理论和实践上的创新突破\" data-ghost=\"理···\">理论和实践上的创新突破</strong>，成功推进和拓展了<strong class=\"xt-keyword cloze\" data-cloze=\"中国式现代化\" data-ghost=\"中···\">中国式现代化</strong>。",
-                  "text": "进入新时代，我们党不断实现理论和实践上的创新突破，成功推进和拓展了中国式现代化。",
-                  "start": 253.824,
-                  "end": 261.184
-                }
-              ]
-            },
-            {
-              "label": "【参考答案末段 · 写启示/总结】",
-              "levels": [
-                "参考答案末段 · 写启示/总结"
-              ],
-              "depth": 0,
-              "label_start": 261.924,
-              "label_end": 264.804,
-              "html": "我们用几十年时间走完西方发达国家<strong class=\"xt-keyword cloze\" data-cloze=\"几百年走过的工业化历程\" data-ghost=\"几···\">几百年走过的工业化历程</strong>，创造了<strong class=\"xt-keyword cloze\" data-cloze=\"经济快速发展和社会长期稳定\" data-ghost=\"经···\">经济快速发展和社会长期稳定</strong>的奇迹，为中华民族伟大复兴<strong class=\"xt-keyword cloze\" data-cloze=\"开辟了广阔前景\" data-ghost=\"开···\">开辟了广阔前景</strong>。实践证明，中国式现代化是强国建设、民族复兴的<strong class=\"xt-keyword cloze\" data-cloze=\"唯一正确道路\" data-ghost=\"唯···\">唯一正确道路</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q36_s2_1_s12",
-                  "html": "我们用几十年时间走完西方发达国家<strong class=\"xt-keyword cloze\" data-cloze=\"几百年走过的工业化历程\" data-ghost=\"几···\">几百年走过的工业化历程</strong>，",
-                  "text": "我们用几十年时间走完西方发达国家几百年走过的工业化历程，",
-                  "start": 265.104,
-                  "end": 270.553
-                },
-                {
-                  "id": "pol_sp_q36_s2_1_s13",
-                  "html": "创造了<strong class=\"xt-keyword cloze\" data-cloze=\"经济快速发展和社会长期稳定\" data-ghost=\"经···\">经济快速发展和社会长期稳定</strong>的奇迹，为中华民族伟大复兴<strong class=\"xt-keyword cloze\" data-cloze=\"开辟了广阔前景\" data-ghost=\"开···\">开辟了广阔前景</strong>。",
-                  "text": "创造了经济快速发展和社会长期稳定的奇迹，为中华民族伟大复兴开辟了广阔前景。",
-                  "start": 270.561,
-                  "end": 277.617
-                },
-                {
-                  "id": "pol_sp_q36_s2_1_s14",
-                  "html": "实践证明，中国式现代化是强国建设、民族复兴的<strong class=\"xt-keyword cloze\" data-cloze=\"唯一正确道路\" data-ghost=\"唯···\">唯一正确道路</strong>。",
-                  "text": "实践证明，中国式现代化是强国建设、民族复兴的唯一正确道路。",
-                  "start": 277.625,
-                  "end": 282.864
-                }
-              ]
+              "tts_id": "pol_sp_q36_s2_1_l1_5",
+              "start": 163.614,
+              "end": 165.854
             }
           ],
-          "anlang_start": 152.872,
-          "anlang_end": 282.96
+          "lead_start": 138.244,
+          "lead_end": 142.484,
+          "anlang_start": 138.244,
+          "anlang_end": 212.972
         },
         {
           "id": "pol_sp_q36_s2_2",
@@ -46254,134 +47795,271 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套二",
           "question": "结合新时代持之以恒推进全面从严治党的成就，说明为什么“读懂‘中国之治’，必须先读懂‘中国共产党之治’”。（或：为什么要把习近平党建思想作为持之以恒推进全面从严治党的根本遵循？）。",
           "approach": "习近平党建思想的形成和重大意义",
-          "triggers": "习近平党建思想的形成和重大意义",
-          "lead_start": 283.76,
-          "lead_end": 287.84,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【形成 → 办好中国的事情关键在党 / ①时间 / ②干了啥（形成习近平党建思想）】",
-              "levels": [
-                "形成",
-                "办好中国的事情关键在党 / ①时间 / ②干了啥（形成习近平党建思想）"
-              ],
-              "depth": 1,
-              "label_start": 288.34,
-              "label_end": 295.636,
-              "html": "办好中国的事情，关键在党，<strong class=\"xt-keyword cloze\" data-cloze=\"关键在党要管党、全面从严治党\" data-ghost=\"关···\">关键在党要管党、全面从严治党</strong>。党的十八大以来，以习近平同志为核心的党中央<strong class=\"xt-keyword cloze\" data-cloze=\"把全面从严治党纳入“四个全面”战略布局\" data-ghost=\"把···\">把全面从严治党纳入“四个全面”战略布局</strong>，深入推进新时代<strong class=\"xt-keyword cloze\" data-cloze=\"党的建设新的伟大工程\" data-ghost=\"党···\">党的建设新的伟大工程</strong>，提出一系列<strong class=\"xt-keyword cloze\" data-cloze=\"新理念、新思想、新战略\" data-ghost=\"新···\">新理念、新思想、新战略</strong>，形成习近平党建思想。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "形成",
+              "title_html": "形成",
+              "title_plain": "形成",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s2_2_s1",
-                  "html": "办好中国的事情，关键在党，<strong class=\"xt-keyword cloze\" data-cloze=\"关键在党要管党、全面从严治党\" data-ghost=\"关···\">关键在党要管党、全面从严治党</strong>。",
-                  "text": "办好中国的事情，关键在党，关键在党要管党、全面从严治党。",
-                  "start": 296.016,
-                  "end": 301.136
+                  "cue": "",
+                  "text_raw": "办好中国的事情，关键在党，{{关键在党要管党}}、全面从严治党",
+                  "text_html": "办好中国的事情，关键在党，<strong class=\"xt-keyword cloze\" data-cloze=\"关键在党要管党\" data-ghost=\"关···\">关键在党要管党</strong>、全面从严治党",
+                  "text_plain": "办好中国的事情，关键在党，关键在党要管党、全面从严治党",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s2_2_lf_2",
+                  "tts_id": "pol_sp_q36_s2_2_lf_2",
+                  "start": 219.452,
+                  "end": 224.412
                 },
                 {
-                  "id": "pol_sp_q36_s2_2_s2",
-                  "html": "党的十八大以来，以习近平同志为核心的党中央<strong class=\"xt-keyword cloze\" data-cloze=\"把全面从严治党纳入“四个全面”战略布局\" data-ghost=\"把···\">把全面从严治党纳入“四个全面”战略布局</strong>，",
-                  "text": "党的十八大以来，以习近平同志为核心的党中央把全面从严治党纳入“四个全面”战略布局，",
-                  "start": 301.376,
-                  "end": 308.496
+                  "cue": "",
+                  "text_raw": "以下 ①② 右大括号汇总：`形成习近平党建思想`",
+                  "text_html": "以下 ①② 右大括号汇总：`形成习近平党建思想`",
+                  "text_plain": "以下 ①② 右大括号汇总：`形成习近平党建思想`",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": true,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s2_2_lf_3",
+                  "tts_id": "pol_sp_q36_s2_2_lf_3",
+                  "start": 224.702,
+                  "end": 229.662
                 },
                 {
-                  "id": "pol_sp_q36_s2_2_s3",
-                  "html": "深入推进新时代<strong class=\"xt-keyword cloze\" data-cloze=\"党的建设新的伟大工程\" data-ghost=\"党···\">党的建设新的伟大工程</strong>，提出一系列<strong class=\"xt-keyword cloze\" data-cloze=\"新理念、新思想、新战略\" data-ghost=\"新···\">新理念、新思想、新战略</strong>，形成习近平党建思想。",
-                  "text": "深入推进新时代党的建设新的伟大工程，提出一系列新理念、新思想、新战略，形成习近平党建思想。",
-                  "start": 308.896,
-                  "end": 317.376
-                }
-              ]
-            },
-            {
-              "label": "【重大意义 → ①在理论上（系统回答了……的重大时代课题）】",
-              "levels": [
-                "重大意义",
-                "①在理论上（系统回答了……的重大时代课题）"
-              ],
-              "depth": 1,
-              "label_start": 318.204,
-              "label_end": 323.004,
-              "html": "在理论上系统回答了<strong class=\"xt-keyword cloze\" data-cloze=\"建设什么样的长期执政的马克思主义政党、怎样建设长期执政的马克思主义政党\" data-ghost=\"建···\">建设什么样的长期执政的马克思主义政党、怎样建设长期执政的马克思主义政党</strong>的重大时代课题",
-              "clauses": [
-                {
-                  "id": "pol_sp_q36_s2_2_s4",
-                  "html": "在理论上系统回答了<strong class=\"xt-keyword cloze\" data-cloze=\"建设什么样的长期执政的马克思主义政党、怎样建设长期执政的马克思主义政党\" data-ghost=\"建···\">建设什么样的长期执政的马克思主义政党、怎样建设长期执政的马克思主义政党</strong>的重大时代课题",
-                  "text": "在理论上系统回答了建设什么样的长期执政的马克思主义政党、怎样建设长期执政的马克思主义政党的重大时代课题",
-                  "start": 323.464,
-                  "end": 332.474
-                }
-              ]
-            },
-            {
-              "label": "【重大意义 → ②在实践上（2个推动）】",
-              "levels": [
-                "重大意义",
-                "②在实践上（2个推动）"
-              ],
-              "depth": 1,
-              "label_start": 333.02,
-              "label_end": 336.548,
-              "html": "在实践上推动新时代<strong class=\"xt-keyword cloze\" data-cloze=\"全面从严治党\" data-ghost=\"全···\">全面从严治党</strong>取得伟大成就、<strong class=\"xt-keyword cloze\" data-cloze=\"中国特色社会主义事业\" data-ghost=\"中···\">中国特色社会主义事业</strong>开创崭新局面；",
-              "clauses": [
-                {
-                  "id": "pol_sp_q36_s2_2_s5",
-                  "html": "在实践上推动新时代<strong class=\"xt-keyword cloze\" data-cloze=\"全面从严治党\" data-ghost=\"全···\">全面从严治党</strong>取得伟大成就、<strong class=\"xt-keyword cloze\" data-cloze=\"中国特色社会主义事业\" data-ghost=\"中···\">中国特色社会主义事业</strong>开创崭新局面；",
-                  "text": "在实践上推动新时代全面从严治党取得伟大成就、中国特色社会主义事业开创崭新局面；",
-                  "start": 337.008,
-                  "end": 344.528
-                }
-              ]
-            },
-            {
-              "label": "【重大意义 → ③在制度上】",
-              "levels": [
-                "重大意义",
-                "③在制度上"
-              ],
-              "depth": 1,
-              "label_start": 345.268,
-              "label_end": 347.836,
-              "html": "在制度上推动完善<strong class=\"xt-keyword cloze\" data-cloze=\"党内法规制度体系\" data-ghost=\"党···\">党内法规制度体系</strong>，增强了<strong class=\"xt-keyword cloze\" data-cloze=\"管党治党整体效能\" data-ghost=\"管···\">管党治党整体效能</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q36_s2_2_s6",
-                  "html": "在制度上推动完善<strong class=\"xt-keyword cloze\" data-cloze=\"党内法规制度体系\" data-ghost=\"党···\">党内法规制度体系</strong>，增强了<strong class=\"xt-keyword cloze\" data-cloze=\"管党治党整体效能\" data-ghost=\"管···\">管党治党整体效能</strong>。",
-                  "text": "在制度上推动完善党内法规制度体系，增强了管党治党整体效能。",
-                  "start": 348.296,
-                  "end": 353.976
-                }
-              ]
-            },
-            {
-              "label": "【重大意义 → 参考答案收束评价】",
-              "levels": [
-                "重大意义",
-                "参考答案收束评价"
-              ],
-              "depth": 1,
-              "label_start": 354.732,
-              "label_end": 357.54,
-              "html": "这一思想是对新时代管党治党、兴党强党<strong class=\"xt-keyword cloze\" data-cloze=\"经验的集中概括和理论升华\" data-ghost=\"经···\">经验的集中概括和理论升华</strong>，深化了对马克思主义执政党建设<strong class=\"xt-keyword cloze\" data-cloze=\"规律的认识\" data-ghost=\"规···\">规律的认识</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q36_s2_2_s7",
-                  "html": "这一思想是对新时代管党治党、兴党强党<strong class=\"xt-keyword cloze\" data-cloze=\"经验的集中概括和理论升华\" data-ghost=\"经···\">经验的集中概括和理论升华</strong>，",
-                  "text": "这一思想是对新时代管党治党、兴党强党经验的集中概括和理论升华，",
-                  "start": 357.92,
-                  "end": 363.76
+                  "cue": "",
+                  "text_raw": "①时间：{{党的十八大以来}}，以习近平同志为核心的党中央",
+                  "text_html": "①时间：<strong class=\"xt-keyword cloze\" data-cloze=\"党的十八大以来\" data-ghost=\"党···\">党的十八大以来</strong>，以习近平同志为核心的党中央",
+                  "text_plain": "①时间：党的十八大以来，以习近平同志为核心的党中央",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s2_2_lf_4",
+                  "tts_id": "pol_sp_q36_s2_2_lf_4",
+                  "start": 229.952,
+                  "end": 235.072
                 },
                 {
-                  "id": "pol_sp_q36_s2_2_s8",
-                  "html": "深化了对马克思主义执政党建设<strong class=\"xt-keyword cloze\" data-cloze=\"规律的认识\" data-ghost=\"规···\">规律的认识</strong>。",
-                  "text": "深化了对马克思主义执政党建设规律的认识。",
-                  "start": 364.16,
-                  "end": 367.2
+                  "kind": "l2_box",
+                  "title_raw": "②干了啥",
+                  "title_html": "②干了啥",
+                  "title_plain": "②干了啥",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "把全面从严治党{{纳入“四个全面”}}战略布局",
+                      "text_html": "把全面从严治党<strong class=\"xt-keyword cloze\" data-cloze=\"纳入“四个全面”\" data-ghost=\"纳···\">纳入“四个全面”</strong>战略布局",
+                      "text_plain": "把全面从严治党纳入“四个全面”战略布局",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s2_2_lf_6",
+                      "tts_id": "pol_sp_q36_s2_2_lf_6",
+                      "start": 236.882,
+                      "end": 240.162
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "深入推进新时代{{党的建设新的伟大工程}}",
+                      "text_html": "深入推进新时代<strong class=\"xt-keyword cloze\" data-cloze=\"党的建设新的伟大工程\" data-ghost=\"党···\">党的建设新的伟大工程</strong>",
+                      "text_plain": "深入推进新时代党的建设新的伟大工程",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s2_2_lf_7",
+                      "tts_id": "pol_sp_q36_s2_2_lf_7",
+                      "start": 240.532,
+                      "end": 243.732
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "提出一系列3新：{{新理念、新思想、新战略}}",
+                      "text_html": "提出一系列3新：<strong class=\"xt-keyword cloze\" data-cloze=\"新理念、新思想、新战略\" data-ghost=\"新···\">新理念、新思想、新战略</strong>",
+                      "text_plain": "提出一系列3新：新理念、新思想、新战略",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s2_2_lf_8",
+                      "tts_id": "pol_sp_q36_s2_2_lf_8",
+                      "start": 244.102,
+                      "end": 247.782
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s2_2_l2_5",
+                  "start": 235.362,
+                  "end": 236.162
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q36_s2_2_l1_1",
+              "start": 217.852,
+              "end": 219.052
+            },
+            {
+              "idx": 2,
+              "title_raw": "重大意义",
+              "title_html": "重大意义",
+              "title_plain": "重大意义",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
+                {
+                  "kind": "l2_box",
+                  "title_raw": "①在理论上 → 系统回答了",
+                  "title_html": "①在理论上 → 系统回答了",
+                  "title_plain": "①在理论上 → 系统回答了",
+                  "bridge_raw": "汇总：的重大时代课题",
+                  "bridge_html": "汇总：的重大时代课题",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "建设什么样的长期执政的马克思主义政党",
+                      "text_html": "建设什么样的长期执政的马克思主义政党",
+                      "text_plain": "建设什么样的长期执政的马克思主义政党",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s2_2_lf_11",
+                      "tts_id": "pol_sp_q36_s2_2_lf_11",
+                      "start": 254.122,
+                      "end": 257.162
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "怎样建设长期执政的马克思主义政党",
+                      "text_html": "怎样建设长期执政的马克思主义政党",
+                      "text_plain": "怎样建设长期执政的马克思主义政党",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s2_2_lf_12",
+                      "tts_id": "pol_sp_q36_s2_2_lf_12",
+                      "start": 257.452,
+                      "end": 260.252
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s2_2_l2_10",
+                  "start": 249.672,
+                  "end": 253.752
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "②在实践上 → 2个推动",
+                  "title_html": "②在实践上 → 2个推动",
+                  "title_plain": "②在实践上 → 2个推动",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "推动：新时代全面从严治党{{取得伟大成就}}",
+                      "text_html": "推动：新时代全面从严治党<strong class=\"xt-keyword cloze\" data-cloze=\"取得伟大成就\" data-ghost=\"取···\">取得伟大成就</strong>",
+                      "text_plain": "推动：新时代全面从严治党取得伟大成就",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s2_2_lf_14",
+                      "tts_id": "pol_sp_q36_s2_2_lf_14",
+                      "start": 263.182,
+                      "end": 266.622
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "推动：中国特色社会主义事业{{开创崭新局面}}",
+                      "text_html": "推动：中国特色社会主义事业<strong class=\"xt-keyword cloze\" data-cloze=\"开创崭新局面\" data-ghost=\"开···\">开创崭新局面</strong>",
+                      "text_plain": "推动：中国特色社会主义事业开创崭新局面",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s2_2_lf_15",
+                      "tts_id": "pol_sp_q36_s2_2_lf_15",
+                      "start": 266.912,
+                      "end": 270.432
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s2_2_l2_13",
+                  "start": 260.622,
+                  "end": 262.702
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "③在制度上",
+                  "title_html": "③在制度上",
+                  "title_plain": "③在制度上",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "推动完善{{党内法规}}制度体系",
+                      "text_html": "推动完善<strong class=\"xt-keyword cloze\" data-cloze=\"党内法规\" data-ghost=\"党···\">党内法规</strong>制度体系",
+                      "text_plain": "推动完善党内法规制度体系",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s2_2_lf_17",
+                      "tts_id": "pol_sp_q36_s2_2_lf_17",
+                      "start": 272.242,
+                      "end": 274.402
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "增强了{{管党治党}}整体效能",
+                      "text_html": "增强了<strong class=\"xt-keyword cloze\" data-cloze=\"管党治党\" data-ghost=\"管···\">管党治党</strong>整体效能",
+                      "text_plain": "增强了管党治党整体效能",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s2_2_lf_18",
+                      "tts_id": "pol_sp_q36_s2_2_lf_18",
+                      "start": 274.692,
+                      "end": 276.932
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s2_2_l2_16",
+                  "start": 270.802,
+                  "end": 271.922
+                }
+              ],
+              "tts_id": "pol_sp_q36_s2_2_l1_9",
+              "start": 248.072,
+              "end": 249.352
             }
           ],
-          "anlang_start": 283.76,
-          "anlang_end": 367.44
+          "lead_start": 213.802,
+          "lead_end": 217.482,
+          "anlang_start": 213.802,
+          "anlang_end": 277.13
         },
         {
           "id": "pol_sp_q36_s3_1",
@@ -46391,147 +48069,317 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套三",
           "question": "为什么说“找到‘让人民来监督政府’和‘自我革命’两个跳出治乱兴衰历史周期率的答案，这是中国共产党的独特创造，永载马克思主义政党建设史册”？",
           "approach": "跳出治乱兴衰历史周期率的两个答案的提出、重大意义",
-          "triggers": "跳出治乱兴衰历史周期率的两个答案的提出、重大意义",
-          "lead_start": 368.24,
-          "lead_end": 371.768,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【两个答案的提出 → 根本问题 / 第一个答案 / 第二个答案】",
-              "levels": [
-                "两个答案的提出",
-                "根本问题 / 第一个答案 / 第二个答案"
-              ],
-              "depth": 1,
-              "label_start": 372.268,
-              "label_end": 376.588,
-              "html": "如何跳出治乱兴衰历史周期率，是我们党长期执政<strong class=\"xt-keyword cloze\" data-cloze=\"必须回答好的根本问题\" data-ghost=\"必···\">必须回答好的根本问题</strong>。毛泽东在延安窑洞里给出了<strong class=\"xt-keyword cloze\" data-cloze=\"“让人民来监督政府”\" data-ghost=\"让···\">“让人民来监督政府”</strong>的第一个答案，党的十八大以来我们找到了<strong class=\"xt-keyword cloze\" data-cloze=\"“自我革命”\" data-ghost=\"自···\">“自我革命”</strong>的第二个答案。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "两个答案的提出",
+              "title_html": "两个答案的提出",
+              "title_plain": "两个答案的提出",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s3_1_s1",
-                  "html": "如何跳出治乱兴衰历史周期率，是我们党长期执政<strong class=\"xt-keyword cloze\" data-cloze=\"必须回答好的根本问题\" data-ghost=\"必···\">必须回答好的根本问题</strong>。",
-                  "text": "如何跳出治乱兴衰历史周期率，是我们党长期执政必须回答好的根本问题。",
-                  "start": 377.048,
-                  "end": 382.248
+                  "cue": "",
+                  "text_raw": "如何跳出治乱兴衰历史周期率，是我们党长期执政必须回答好的根本问题",
+                  "text_html": "如何跳出治乱兴衰历史周期率，是我们党长期执政必须回答好的根本问题",
+                  "text_plain": "如何跳出治乱兴衰历史周期率，是我们党长期执政必须回答好的根本问题",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s3_1_lf_2",
+                  "tts_id": "pol_sp_q36_s3_1_lf_2",
+                  "start": 283.69,
+                  "end": 289.53
                 },
                 {
-                  "id": "pol_sp_q36_s3_1_s2",
-                  "html": "毛泽东在延安窑洞里给出了<strong class=\"xt-keyword cloze\" data-cloze=\"“让人民来监督政府”\" data-ghost=\"让···\">“让人民来监督政府”</strong>的第一个答案，",
-                  "text": "毛泽东在延安窑洞里给出了“让人民来监督政府”的第一个答案，",
-                  "start": 382.568,
-                  "end": 387.208
+                  "kind": "l2_box",
+                  "title_raw": "第一个答案",
+                  "title_html": "第一个答案",
+                  "title_plain": "第一个答案",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "毛泽东在延安窑洞里给出了{{“让人民来监督政府”}}的第一个答案",
+                      "text_html": "毛泽东在延安窑洞里给出了<strong class=\"xt-keyword cloze\" data-cloze=\"“让人民来监督政府”\" data-ghost=\"让···\">“让人民来监督政府”</strong>的第一个答案",
+                      "text_plain": "毛泽东在延安窑洞里给出了“让人民来监督政府”的第一个答案",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s3_1_lf_4",
+                      "tts_id": "pol_sp_q36_s3_1_lf_4",
+                      "start": 290.788,
+                      "end": 295.98
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s3_1_l2_3",
+                  "start": 289.82,
+                  "end": 290.78
                 },
                 {
-                  "id": "pol_sp_q36_s3_1_s3",
-                  "html": "党的十八大以来我们找到了<strong class=\"xt-keyword cloze\" data-cloze=\"“自我革命”\" data-ghost=\"自···\">“自我革命”</strong>的第二个答案。",
-                  "text": "党的十八大以来我们找到了“自我革命”的第二个答案。",
-                  "start": 387.216,
-                  "end": 390.568
+                  "kind": "l2_box",
+                  "title_raw": "第二个答案",
+                  "title_html": "第二个答案",
+                  "title_plain": "第二个答案",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "党的十八大以来我们找到了{{“自我革命”}}的第二个答案",
+                      "text_html": "党的十八大以来我们找到了<strong class=\"xt-keyword cloze\" data-cloze=\"“自我革命”\" data-ghost=\"自···\">“自我革命”</strong>的第二个答案",
+                      "text_plain": "党的十八大以来我们找到了“自我革命”的第二个答案",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s3_1_lf_6",
+                      "tts_id": "pol_sp_q36_s3_1_lf_6",
+                      "start": 296.93,
+                      "end": 300.51
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s3_1_l2_5",
+                  "start": 296.11,
+                  "end": 296.922
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q36_s3_1_l1_1",
+              "start": 281.53,
+              "end": 283.29
             },
             {
-              "label": "【重大意义 → 从“第一个答案”到“第二个答案”：①反映了………的变化】",
-              "levels": [
-                "重大意义",
-                "从“第一个答案”到“第二个答案”：①反映了………的变化"
-              ],
-              "depth": 1,
-              "label_start": 391.308,
-              "label_end": 396.276,
-              "html": "反映了我们党<strong class=\"xt-keyword cloze\" data-cloze=\"所处环境和地位\" data-ghost=\"所···\">所处环境和地位</strong>的变化",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "重大意义",
+              "title_html": "重大意义",
+              "title_plain": "重大意义",
+              "bridge_raw": "从“第一个答案”到“第二个答案”：",
+              "bridge_html": "从“第一个答案”到“第二个答案”：",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s3_1_s4",
-                  "html": "反映了我们党<strong class=\"xt-keyword cloze\" data-cloze=\"所处环境和地位\" data-ghost=\"所···\">所处环境和地位</strong>的变化",
-                  "text": "反映了我们党所处环境和地位的变化",
-                  "start": 396.736,
-                  "end": 399.536
+                  "kind": "l2_box",
+                  "title_raw": "①反映了…………的变化",
+                  "title_html": "①反映了…………的变化",
+                  "title_plain": "①反映了…………的变化",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "我们党所处{{环境和地位}}的变化",
+                      "text_html": "我们党所处<strong class=\"xt-keyword cloze\" data-cloze=\"环境和地位\" data-ghost=\"环···\">环境和地位</strong>的变化",
+                      "text_plain": "我们党所处环境和地位的变化",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s3_1_lf_9",
+                      "tts_id": "pol_sp_q36_s3_1_lf_9",
+                      "start": 306.26,
+                      "end": 308.66
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s3_1_l2_8",
+                  "start": 304.05,
+                  "end": 305.89
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "②彰显了……的坚定决心",
+                  "title_html": "②彰显了……的坚定决心",
+                  "title_plain": "②彰显了……的坚定决心",
+                  "bridge_raw": "汇总：的坚定决心",
+                  "bridge_html": "汇总：的坚定决心",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "我们党{{持续推进自身建设}}",
+                      "text_html": "我们党<strong class=\"xt-keyword cloze\" data-cloze=\"持续推进自身建设\" data-ghost=\"持···\">持续推进自身建设</strong>",
+                      "text_plain": "我们党持续推进自身建设",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s3_1_lf_11",
+                      "tts_id": "pol_sp_q36_s3_1_lf_11",
+                      "start": 313.83,
+                      "end": 315.75
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "确保{{不变质、不变色、不变味}}",
+                      "text_html": "确保<strong class=\"xt-keyword cloze\" data-cloze=\"不变质、不变色、不变味\" data-ghost=\"不···\">不变质、不变色、不变味</strong>",
+                      "text_plain": "确保不变质、不变色、不变味",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s3_1_lf_12",
+                      "tts_id": "pol_sp_q36_s3_1_lf_12",
+                      "start": 316.39,
+                      "end": 318.95
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s3_1_l2_10",
+                  "start": 308.98,
+                  "end": 313.46
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "③标志着我们党对…………认识达到新高度",
+                  "title_html": "③标志着我们党对…………认识达到新高度",
+                  "title_plain": "③标志着我们党对…………认识达到新高度",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "对长期执政的马克思主义{{政党建设的规律性}}认识达到新高度",
+                      "text_html": "对长期执政的马克思主义<strong class=\"xt-keyword cloze\" data-cloze=\"政党建设的规律性\" data-ghost=\"政···\">政党建设的规律性</strong>认识达到新高度",
+                      "text_plain": "对长期执政的马克思主义政党建设的规律性认识达到新高度",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s3_1_lf_14",
+                      "tts_id": "pol_sp_q36_s3_1_lf_14",
+                      "start": 323.61,
+                      "end": 327.93
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s3_1_l2_13",
+                  "start": 319.32,
+                  "end": 323.32
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q36_s3_1_l1_7",
+              "start": 300.64,
+              "end": 303.68
             },
             {
-              "label": "【重大意义 → 从“第一个答案”到“第二个答案”：②彰显了……的坚定决心】",
-              "levels": [
-                "重大意义",
-                "从“第一个答案”到“第二个答案”：②彰显了……的坚定决心"
-              ],
-              "depth": 1,
-              "label_start": 400.076,
-              "label_end": 405.692,
-              "html": "彰显了我们党<strong class=\"xt-keyword cloze\" data-cloze=\"持续推进自身建设\" data-ghost=\"持···\">持续推进自身建设</strong>，确保<strong class=\"xt-keyword cloze\" data-cloze=\"不变质、不变色、不变味\" data-ghost=\"不···\">不变质、不变色、不变味</strong>的坚定决心",
-              "clauses": [
+              "idx": 3,
+              "title_raw": "内在逻辑与定位",
+              "title_html": "内在逻辑与定位",
+              "title_plain": "内在逻辑与定位",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s3_1_s5",
-                  "html": "彰显了我们党<strong class=\"xt-keyword cloze\" data-cloze=\"持续推进自身建设\" data-ghost=\"持···\">持续推进自身建设</strong>，确保<strong class=\"xt-keyword cloze\" data-cloze=\"不变质、不变色、不变味\" data-ghost=\"不···\">不变质、不变色、不变味</strong>的坚定决心",
-                  "text": "彰显了我们党持续推进自身建设，确保不变质、不变色、不变味的坚定决心",
-                  "start": 406.072,
-                  "end": 412.522
-                }
-              ]
-            },
-            {
-              "label": "【重大意义 → 从“第一个答案”到“第二个答案”：③标志着我们党对………认识达到新高度】",
-              "levels": [
-                "重大意义",
-                "从“第一个答案”到“第二个答案”：③标志着我们党对………认识达到新高度"
-              ],
-              "depth": 1,
-              "label_start": 413.068,
-              "label_end": 419.884,
-              "html": "标志着我们党对长期执政的<strong class=\"xt-keyword cloze\" data-cloze=\"马克思主义政党建设\" data-ghost=\"马···\">马克思主义政党建设</strong>的<strong class=\"xt-keyword cloze\" data-cloze=\"规律性认识\" data-ghost=\"规···\">规律性认识</strong>达到新高度。",
-              "clauses": [
+                  "kind": "l2_box",
+                  "title_raw": "①中国共产党成立以来：",
+                  "title_html": "①中国共产党成立以来：",
+                  "title_plain": "①中国共产党成立以来：",
+                  "bridge_raw": "汇总：保证了党长盛不衰、不断发展壮大",
+                  "bridge_html": "汇总：保证了党长盛不衰、不断发展壮大",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "外靠{{人民民主、人民监督}}",
+                      "text_html": "外靠<strong class=\"xt-keyword cloze\" data-cloze=\"人民民主、人民监督\" data-ghost=\"人···\">人民民主、人民监督</strong>",
+                      "text_plain": "外靠人民民主、人民监督",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s3_1_lf_17",
+                      "tts_id": "pol_sp_q36_s3_1_lf_17",
+                      "start": 336.59,
+                      "end": 338.59
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "内靠{{全面从严治党、自我革命}}",
+                      "text_html": "内靠<strong class=\"xt-keyword cloze\" data-cloze=\"全面从严治党、自我革命\" data-ghost=\"全···\">全面从严治党、自我革命</strong>",
+                      "text_plain": "内靠全面从严治党、自我革命",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s3_1_lf_18",
+                      "tts_id": "pol_sp_q36_s3_1_lf_18",
+                      "start": 338.83,
+                      "end": 341.39
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s3_1_l2_16",
+                  "start": 330.62,
+                  "end": 336.3
+                },
                 {
-                  "id": "pol_sp_q36_s3_1_s6",
-                  "html": "标志着我们党对长期执政的<strong class=\"xt-keyword cloze\" data-cloze=\"马克思主义政党建设\" data-ghost=\"马···\">马克思主义政党建设</strong>的<strong class=\"xt-keyword cloze\" data-cloze=\"规律性认识\" data-ghost=\"规···\">规律性认识</strong>达到新高度。",
-                  "text": "标志着我们党对长期执政的马克思主义政党建设的规律性认识达到新高度。",
-                  "start": 420.264,
-                  "end": 425.704
+                  "kind": "l2_box",
+                  "title_raw": "②勇于自我革命",
+                  "title_html": "②勇于自我革命",
+                  "title_plain": "②勇于自我革命",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "是中国共产党区别于其他政党的显著标志",
+                      "text_html": "是中国共产党区别于其他政党的显著标志",
+                      "text_plain": "是中国共产党区别于其他政党的显著标志",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s3_1_lf_20",
+                      "tts_id": "pol_sp_q36_s3_1_lf_20",
+                      "start": 343.84,
+                      "end": 347.28
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "是我们党最大的优势、最鲜明的品格",
+                      "text_html": "是我们党最大的优势、最鲜明的品格",
+                      "text_plain": "是我们党最大的优势、最鲜明的品格",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s3_1_lf_21",
+                      "tts_id": "pol_sp_q36_s3_1_lf_21",
+                      "start": 347.57,
+                      "end": 350.61
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s3_1_l2_19",
+                  "start": 341.52,
+                  "end": 343.36
                 }
-              ]
-            },
-            {
-              "label": "【内在逻辑与定位 → ①中国共产党成立以来】",
-              "levels": [
-                "内在逻辑与定位",
-                "①中国共产党成立以来"
               ],
-              "depth": 1,
-              "label_start": 426.444,
-              "label_end": 430.452,
-              "html": "中国共产党成立以来，外靠<strong class=\"xt-keyword cloze\" data-cloze=\"人民民主、人民监督\" data-ghost=\"人···\">人民民主、人民监督</strong>，内靠<strong class=\"xt-keyword cloze\" data-cloze=\"全面从严治党、自我革命\" data-ghost=\"全···\">全面从严治党、自我革命</strong>，保证了党<strong class=\"xt-keyword cloze\" data-cloze=\"长盛不衰、不断发展壮大\" data-ghost=\"长···\">长盛不衰、不断发展壮大</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q36_s3_1_s7",
-                  "html": "中国共产党成立以来，外靠<strong class=\"xt-keyword cloze\" data-cloze=\"人民民主、人民监督\" data-ghost=\"人···\">人民民主、人民监督</strong>，内靠<strong class=\"xt-keyword cloze\" data-cloze=\"全面从严治党、自我革命\" data-ghost=\"全···\">全面从严治党、自我革命</strong>，保证了党<strong class=\"xt-keyword cloze\" data-cloze=\"长盛不衰、不断发展壮大\" data-ghost=\"长···\">长盛不衰、不断发展壮大</strong>。",
-                  "text": "中国共产党成立以来，外靠人民民主、人民监督，内靠全面从严治党、自我革命，保证了党长盛不衰、不断发展壮大。",
-                  "start": 430.832,
-                  "end": 440.432
-                }
-              ]
-            },
-            {
-              "label": "【内在逻辑与定位 → ②勇于自我革命】",
-              "levels": [
-                "内在逻辑与定位",
-                "②勇于自我革命"
-              ],
-              "depth": 1,
-              "label_start": 441.26,
-              "label_end": 444.956,
-              "html": "勇于自我革命，是中国共产党区别于其他政党的<strong class=\"xt-keyword cloze\" data-cloze=\"显著标志\" data-ghost=\"显···\">显著标志</strong>，也是我们党<strong class=\"xt-keyword cloze\" data-cloze=\"最大的优势、最鲜明的品格\" data-ghost=\"最···\">最大的优势、最鲜明的品格</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q36_s3_1_s8",
-                  "html": "勇于自我革命，是中国共产党区别于其他政党的<strong class=\"xt-keyword cloze\" data-cloze=\"显著标志\" data-ghost=\"显···\">显著标志</strong>，也是我们党<strong class=\"xt-keyword cloze\" data-cloze=\"最大的优势、最鲜明的品格\" data-ghost=\"最···\">最大的优势、最鲜明的品格</strong>。",
-                  "text": "勇于自我革命，是中国共产党区别于其他政党的显著标志，也是我们党最大的优势、最鲜明的品格。",
-                  "start": 445.336,
-                  "end": 453.496
-                }
-              ]
+              "tts_id": "pol_sp_q36_s3_1_l1_15",
+              "start": 328.22,
+              "end": 330.22
             }
           ],
-          "anlang_start": 368.24,
-          "anlang_end": 453.752
+          "lead_start": 277.96,
+          "lead_end": 281.16,
+          "anlang_start": 277.96,
+          "anlang_end": 350.936
         },
         {
           "id": "pol_sp_q36_s3_2",
@@ -46541,117 +48389,241 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套三",
           "question": "如何理解中国共产党“在各个历史时期都高度重视管党治党”？（或：如何理解中国共产党是“注重强健自身，始终充满生机活力”的伟大政党？）",
           "approach": "各个历史时期、管党治党、强健自身→说明要分时期来回答：党的建设、管党治党",
-          "triggers": "各个历史时期、管党治党、强健自身→说明要分时期来回答：党的建设、管党治党",
-          "lead_start": 454.552,
-          "lead_end": 457.288,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【参考答案点题段 · 伟大创举与法宝】",
-              "levels": [
-                "参考答案点题段 · 伟大创举与法宝"
-              ],
-              "depth": 0,
-              "label_start": 457.788,
-              "label_end": 461.316,
-              "html": "持续推进党的建设伟大工程，坚持党要管党、从严治党，是我们党的<strong class=\"xt-keyword cloze\" data-cloze=\"一大创举\" data-ghost=\"一···\">一大创举</strong>，是立党立国、兴党强国的<strong class=\"xt-keyword cloze\" data-cloze=\"一大法宝\" data-ghost=\"一···\">一大法宝</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "在新民主主义革命时期",
+              "title_html": "在新民主主义革命时期",
+              "title_plain": "在新民主主义革命时期",
+              "bridge_raw": "党实施和推进党的建设伟大工程：如何实施和推进的？",
+              "bridge_html": "党实施和推进党的建设伟大工程：如何实施和推进的？",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s3_2_s1",
-                  "html": "持续推进党的建设伟大工程，坚持党要管党、从严治党，是我们党的<strong class=\"xt-keyword cloze\" data-cloze=\"一大创举\" data-ghost=\"一···\">一大创举</strong>，是立党立国、兴党强国的<strong class=\"xt-keyword cloze\" data-cloze=\"一大法宝\" data-ghost=\"一···\">一大法宝</strong>。",
-                  "text": "持续推进党的建设伟大工程，坚持党要管党、从严治党，是我们党的一大创举，是立党立国、兴党强国的一大法宝。",
-                  "start": 461.696,
-                  "end": 470.816
+                  "cue": "",
+                  "text_raw": "①提出{{从思想上建党}}的原则",
+                  "text_html": "①提出<strong class=\"xt-keyword cloze\" data-cloze=\"从思想上建党\" data-ghost=\"从···\">从思想上建党</strong>的原则",
+                  "text_plain": "①提出从思想上建党的原则",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s3_2_lf_2",
+                  "tts_id": "pol_sp_q36_s3_2_lf_2",
+                  "start": 361.866,
+                  "end": 364.426
+                },
+                {
+                  "cue": "",
+                  "text_raw": "②坚持{{三大优良作风}}：理论联系实际、密切联系群众、批评和自我批评",
+                  "text_html": "②坚持<strong class=\"xt-keyword cloze\" data-cloze=\"三大优良作风\" data-ghost=\"三···\">三大优良作风</strong>：理论联系实际、密切联系群众、批评和自我批评",
+                  "text_plain": "②坚持三大优良作风：理论联系实际、密切联系群众、批评和自我批评",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s3_2_lf_3",
+                  "tts_id": "pol_sp_q36_s3_2_lf_3",
+                  "start": 364.796,
+                  "end": 370.876
+                },
+                {
+                  "cue": "",
+                  "text_raw": "③把党的建设作为{{三大法宝}}之一",
+                  "text_html": "③把党的建设作为<strong class=\"xt-keyword cloze\" data-cloze=\"三大法宝\" data-ghost=\"三···\">三大法宝</strong>之一",
+                  "text_plain": "③把党的建设作为三大法宝之一",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s3_2_lf_4",
+                  "tts_id": "pol_sp_q36_s3_2_lf_4",
+                  "start": 371.326,
+                  "end": 374.206
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "④努力建设……的马克思主义政党",
+                  "title_html": "④努力建设……的马克思主义政党",
+                  "title_plain": "④努力建设……的马克思主义政党",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "{{全国范围的}}",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"全国范围的\" data-ghost=\"全···\">全国范围的</strong>",
+                      "text_plain": "全国范围的",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s3_2_lf_6",
+                      "tts_id": "pol_sp_q36_s3_2_lf_6",
+                      "start": 378.066,
+                      "end": 379.186
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "{{广大群众性的}}",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"广大群众性的\" data-ghost=\"广···\">广大群众性的</strong>",
+                      "text_plain": "广大群众性的",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s3_2_lf_7",
+                      "tts_id": "pol_sp_q36_s3_2_lf_7",
+                      "start": 379.194,
+                      "end": 380.386
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "{{思想上政治上组织上完全巩固的}}",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"思想上政治上组织上完全巩固的\" data-ghost=\"思···\">思想上政治上组织上完全巩固的</strong>",
+                      "text_plain": "思想上政治上组织上完全巩固的",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s3_2_lf_8",
+                      "tts_id": "pol_sp_q36_s3_2_lf_8",
+                      "start": 380.756,
+                      "end": 383.236
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s3_2_l2_5",
+                  "start": 374.576,
+                  "end": 377.616
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q36_s3_2_l1_1",
+              "start": 354.856,
+              "end": 361.736
             },
             {
-              "label": "【在新民主主义革命时期（党实施和推进党的建设伟大工程：如何实施和推进的？）】",
-              "levels": [
-                "在新民主主义革命时期（党实施和推进党的建设伟大工程：如何实施和推进的？）"
-              ],
-              "depth": 0,
-              "label_start": 471.644,
-              "label_end": 478.22,
-              "html": "在新民主主义革命时期，党实施和推进党的建设<strong class=\"xt-keyword cloze\" data-cloze=\"伟大工程\" data-ghost=\"伟···\">伟大工程</strong>，提出<strong class=\"xt-keyword cloze\" data-cloze=\"从思想上建党的原则\" data-ghost=\"从···\">从思想上建党的原则</strong>，坚持<strong class=\"xt-keyword cloze\" data-cloze=\"理论联系实际、密切联系群众、批评和自我批评\" data-ghost=\"理···\">理论联系实际、密切联系群众、批评和自我批评</strong>三大优良作风，把党的建设作为<strong class=\"xt-keyword cloze\" data-cloze=\"三大法宝之一\" data-ghost=\"三···\">三大法宝之一</strong>，努力建设<strong class=\"xt-keyword cloze\" data-cloze=\"全国范围的、广大群众性的、思想上政治上组织上完全巩固的\" data-ghost=\"全···\">全国范围的、广大群众性的、思想上政治上组织上完全巩固的</strong>马克思主义政党。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "在改革开放和社会主义现代化建设新时期",
+              "title_html": "在改革开放和社会主义现代化建设新时期",
+              "title_plain": "在改革开放和社会主义现代化建设新时期",
+              "bridge_raw": "我们党{{在发展社会主义市场经济条件}}下：",
+              "bridge_html": "我们党<strong class=\"xt-keyword cloze\" data-cloze=\"在发展社会主义市场经济条件\" data-ghost=\"在···\">在发展社会主义市场经济条件</strong>下：",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s3_2_s2",
-                  "html": "在新民主主义革命时期，党实施和推进党的建设<strong class=\"xt-keyword cloze\" data-cloze=\"伟大工程\" data-ghost=\"伟···\">伟大工程</strong>，提出<strong class=\"xt-keyword cloze\" data-cloze=\"从思想上建党的原则\" data-ghost=\"从···\">从思想上建党的原则</strong>，",
-                  "text": "在新民主主义革命时期，党实施和推进党的建设伟大工程，提出从思想上建党的原则，",
-                  "start": 478.68,
-                  "end": 485.56
+                  "cue": "",
+                  "text_raw": "①积极探索加强党的建设的{{目标、任务和途径}}",
+                  "text_html": "①积极探索加强党的建设的<strong class=\"xt-keyword cloze\" data-cloze=\"目标、任务和途径\" data-ghost=\"目···\">目标、任务和途径</strong>",
+                  "text_plain": "①积极探索加强党的建设的目标、任务和途径",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s3_2_lf_10",
+                  "tts_id": "pol_sp_q36_s3_2_lf_10",
+                  "start": 390.616,
+                  "end": 394.536
                 },
                 {
-                  "id": "pol_sp_q36_s3_2_s3",
-                  "html": "坚持<strong class=\"xt-keyword cloze\" data-cloze=\"理论联系实际、密切联系群众、批评和自我批评\" data-ghost=\"理···\">理论联系实际、密切联系群众、批评和自我批评</strong>三大优良作风，把党的建设作为<strong class=\"xt-keyword cloze\" data-cloze=\"三大法宝之一\" data-ghost=\"三···\">三大法宝之一</strong>，",
-                  "text": "坚持理论联系实际、密切联系群众、批评和自我批评三大优良作风，把党的建设作为三大法宝之一，",
-                  "start": 485.96,
-                  "end": 493.8
-                },
-                {
-                  "id": "pol_sp_q36_s3_2_s4",
-                  "html": "努力建设<strong class=\"xt-keyword cloze\" data-cloze=\"全国范围的、广大群众性的、思想上政治上组织上完全巩固的\" data-ghost=\"全···\">全国范围的、广大群众性的、思想上政治上组织上完全巩固的</strong>马克思主义政党。",
-                  "text": "努力建设全国范围的、广大群众性的、思想上政治上组织上完全巩固的马克思主义政党。",
-                  "start": 494.12,
-                  "end": 501.08
+                  "cue": "",
+                  "text_raw": "②推进了{{党的建设新的伟大工程}}",
+                  "text_html": "②推进了<strong class=\"xt-keyword cloze\" data-cloze=\"党的建设新的伟大工程\" data-ghost=\"党···\">党的建设新的伟大工程</strong>",
+                  "text_plain": "②推进了党的建设新的伟大工程",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s3_2_lf_11",
+                  "tts_id": "pol_sp_q36_s3_2_lf_11",
+                  "start": 394.906,
+                  "end": 397.866
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q36_s3_2_l1_9",
+              "start": 383.606,
+              "end": 390.326
             },
             {
-              "label": "【在改革开放和社会主义现代化建设新时期（我们党在发展社会主义市场经济条件下）】",
-              "levels": [
-                "在改革开放和社会主义现代化建设新时期（我们党在发展社会主义市场经济条件下）"
-              ],
-              "depth": 0,
-              "label_start": 501.82,
-              "label_end": 508.54,
-              "html": "在改革开放和社会主义现代化建设新时期，我们党在发展<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义市场经济\" data-ghost=\"社···\">社会主义市场经济</strong>条件下，积极探索<strong class=\"xt-keyword cloze\" data-cloze=\"加强党的建设的目标、任务和途径\" data-ghost=\"加···\">加强党的建设的目标、任务和途径</strong>，推进了党的建设<strong class=\"xt-keyword cloze\" data-cloze=\"新的伟大工程\" data-ghost=\"新···\">新的伟大工程</strong>。",
-              "clauses": [
+              "idx": 3,
+              "title_raw": "在中国特色社会主义新时代",
+              "title_html": "在中国特色社会主义新时代",
+              "title_plain": "在中国特色社会主义新时代",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s3_2_s5",
-                  "html": "在改革开放和社会主义现代化建设新时期，我们党在发展<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义市场经济\" data-ghost=\"社···\">社会主义市场经济</strong>条件下，",
-                  "text": "在改革开放和社会主义现代化建设新时期，我们党在发展社会主义市场经济条件下，",
-                  "start": 509.0,
-                  "end": 515.56
+                  "cue": "",
+                  "text_raw": "①将全面从严治党{{纳入}}“四个全面”战略布局",
+                  "text_html": "①将全面从严治党<strong class=\"xt-keyword cloze\" data-cloze=\"纳入\" data-ghost=\"纳···\">纳入</strong>“四个全面”战略布局",
+                  "text_plain": "①将全面从严治党纳入“四个全面”战略布局",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s3_2_lf_13",
+                  "tts_id": "pol_sp_q36_s3_2_lf_13",
+                  "start": 401.356,
+                  "end": 405.356
                 },
                 {
-                  "id": "pol_sp_q36_s3_2_s6",
-                  "html": "积极探索<strong class=\"xt-keyword cloze\" data-cloze=\"加强党的建设的目标、任务和途径\" data-ghost=\"加···\">加强党的建设的目标、任务和途径</strong>，推进了党的建设<strong class=\"xt-keyword cloze\" data-cloze=\"新的伟大工程\" data-ghost=\"新···\">新的伟大工程</strong>。",
-                  "text": "积极探索加强党的建设的目标、任务和途径，推进了党的建设新的伟大工程。",
-                  "start": 515.8,
-                  "end": 522.2
-                }
-              ]
-            },
-            {
-              "label": "【在中国特色社会主义新时代】",
-              "levels": [
-                "在中国特色社会主义新时代"
-              ],
-              "depth": 0,
-              "label_start": 523.02,
-              "label_end": 525.42,
-              "html": "在中国特色社会主义新时代，习近平总书记将全面从严治党<strong class=\"xt-keyword cloze\" data-cloze=\"纳入“四个全面”战略布局\" data-ghost=\"纳···\">纳入“四个全面”战略布局</strong>，提出新时代党的建设<strong class=\"xt-keyword cloze\" data-cloze=\"总要求\" data-ghost=\"总···\">总要求</strong>，深入推进新时代党的建设<strong class=\"xt-keyword cloze\" data-cloze=\"新的伟大工程\" data-ghost=\"新···\">新的伟大工程</strong>，开辟了<strong class=\"xt-keyword cloze\" data-cloze=\"管党治党、兴党强党\" data-ghost=\"管···\">管党治党、兴党强党</strong>新境界。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q36_s3_2_s7",
-                  "html": "在中国特色社会主义新时代，习近平总书记将全面从严治党<strong class=\"xt-keyword cloze\" data-cloze=\"纳入“四个全面”战略布局\" data-ghost=\"纳···\">纳入“四个全面”战略布局</strong>，",
-                  "text": "在中国特色社会主义新时代，习近平总书记将全面从严治党纳入“四个全面”战略布局，",
-                  "start": 525.88,
-                  "end": 532.6
+                  "cue": "",
+                  "text_raw": "②提出新时代党的建设{{总要求}}",
+                  "text_html": "②提出新时代党的建设<strong class=\"xt-keyword cloze\" data-cloze=\"总要求\" data-ghost=\"总···\">总要求</strong>",
+                  "text_plain": "②提出新时代党的建设总要求",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s3_2_lf_14",
+                  "tts_id": "pol_sp_q36_s3_2_lf_14",
+                  "start": 405.726,
+                  "end": 408.366
                 },
                 {
-                  "id": "pol_sp_q36_s3_2_s8",
-                  "html": "提出新时代党的建设<strong class=\"xt-keyword cloze\" data-cloze=\"总要求\" data-ghost=\"总···\">总要求</strong>，深入推进新时代党的建设<strong class=\"xt-keyword cloze\" data-cloze=\"新的伟大工程\" data-ghost=\"新···\">新的伟大工程</strong>，开辟了<strong class=\"xt-keyword cloze\" data-cloze=\"管党治党、兴党强党\" data-ghost=\"管···\">管党治党、兴党强党</strong>新境界。",
-                  "text": "提出新时代党的建设总要求，深入推进新时代党的建设新的伟大工程，开辟了管党治党、兴党强党新境界。",
-                  "start": 532.92,
-                  "end": 542.36
+                  "cue": "",
+                  "text_raw": "③深入推进新时代党的建设{{新的伟大工程}}",
+                  "text_html": "③深入推进新时代党的建设<strong class=\"xt-keyword cloze\" data-cloze=\"新的伟大工程\" data-ghost=\"新···\">新的伟大工程</strong>",
+                  "text_plain": "③深入推进新时代党的建设新的伟大工程",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s3_2_lf_15",
+                  "tts_id": "pol_sp_q36_s3_2_lf_15",
+                  "start": 408.816,
+                  "end": 412.736
+                },
+                {
+                  "cue": "",
+                  "text_raw": "④开辟了管党治党、兴党强党{{新境界}}",
+                  "text_html": "④开辟了管党治党、兴党强党<strong class=\"xt-keyword cloze\" data-cloze=\"新境界\" data-ghost=\"新···\">新境界</strong>",
+                  "text_plain": "④开辟了管党治党、兴党强党新境界",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s3_2_lf_16",
+                  "tts_id": "pol_sp_q36_s3_2_lf_16",
+                  "start": 413.106,
+                  "end": 417.186
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q36_s3_2_l1_12",
+              "start": 398.236,
+              "end": 400.876
             }
           ],
-          "anlang_start": 454.552,
-          "anlang_end": 542.448
+          "lead_start": 351.766,
+          "lead_end": 354.566,
+          "anlang_start": 351.766,
+          "anlang_end": 417.422
         },
         {
           "id": "pol_sp_q36_s4_1",
@@ -46661,147 +48633,286 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套四",
           "question": "如何理解长征胜利“成功开创了中国革命新局面”？",
           "approach": "延安作风”为什么能够打败“西安作风→侧重回答“延安时期的党的作风建设”",
-          "triggers": "延安作风”为什么能够打败“西安作风→侧重回答“延安时期的党的作风建设”",
-          "lead_start": 543.248,
-          "lead_end": 546.128,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【保存革命火种，有了新落脚点】",
-              "levels": [
-                "保存革命火种，有了新落脚点"
-              ],
-              "depth": 0,
-              "label_start": 546.628,
-              "label_end": 549.268,
-              "html": "长征的胜利<strong class=\"xt-keyword cloze\" data-cloze=\"保存了革命的火种\" data-ghost=\"保···\">保存了革命的火种</strong>。红军长征<strong class=\"xt-keyword cloze\" data-cloze=\"到达陕北后\" data-ghost=\"到···\">到达陕北后</strong>，中国共产党<strong class=\"xt-keyword cloze\" data-cloze=\"领导的革命力量\" data-ghost=\"领···\">领导的革命力量</strong>有了<strong class=\"xt-keyword cloze\" data-cloze=\"新的落脚点和战略基地\" data-ghost=\"新···\">新的落脚点和战略基地</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "保存革命火种，有了新落脚点",
+              "title_html": "保存革命火种，有了新落脚点",
+              "title_plain": "保存革命火种，有了新落脚点",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s4_1_s1",
-                  "html": "长征的胜利<strong class=\"xt-keyword cloze\" data-cloze=\"保存了革命的火种\" data-ghost=\"保···\">保存了革命的火种</strong>。",
-                  "text": "长征的胜利保存了革命的火种。",
-                  "start": 549.747,
-                  "end": 552.256
+                  "cue": "",
+                  "text_raw": "①保存了{{革命的火种}}",
+                  "text_html": "①保存了<strong class=\"xt-keyword cloze\" data-cloze=\"革命的火种\" data-ghost=\"革···\">革命的火种</strong>",
+                  "text_plain": "①保存了革命的火种",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s4_1_lf_2",
+                  "tts_id": "pol_sp_q36_s4_1_lf_2",
+                  "start": 424.272,
+                  "end": 426.112
                 },
                 {
-                  "id": "pol_sp_q36_s4_1_s2",
-                  "html": "红军长征<strong class=\"xt-keyword cloze\" data-cloze=\"到达陕北后\" data-ghost=\"到···\">到达陕北后</strong>，中国共产党<strong class=\"xt-keyword cloze\" data-cloze=\"领导的革命力量\" data-ghost=\"领···\">领导的革命力量</strong>有了<strong class=\"xt-keyword cloze\" data-cloze=\"新的落脚点和战略基地\" data-ghost=\"新···\">新的落脚点和战略基地</strong>。",
-                  "text": "红军长征到达陕北后，中国共产党领导的革命力量有了新的落脚点和战略基地。",
-                  "start": 552.264,
-                  "end": 558.528
+                  "cue": "",
+                  "text_raw": "②红军长征到达陕北后，党领导的革命力量有了{{新的落脚点和战略基地}}",
+                  "text_html": "②红军长征到达陕北后，党领导的革命力量有了<strong class=\"xt-keyword cloze\" data-cloze=\"新的落脚点和战略基地\" data-ghost=\"新···\">新的落脚点和战略基地</strong>",
+                  "text_plain": "②红军长征到达陕北后，党领导的革命力量有了新的落脚点和战略基地",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s4_1_lf_3",
+                  "tts_id": "pol_sp_q36_s4_1_lf_3",
+                  "start": 426.352,
+                  "end": 432.432
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q36_s4_1_l1_1",
+              "start": 421.102,
+              "end": 423.982
             },
             {
-              "label": "【实现北上抗日战略转移 → 宣告了…… / 2个联系在一起 / 1个转变 / 2个夺取】",
-              "levels": [
-                "实现北上抗日战略转移",
-                "宣告了…… / 2个联系在一起 / 1个转变 / 2个夺取"
-              ],
-              "depth": 1,
-              "label_start": 559.116,
-              "label_end": 565.044,
-              "html": "长征的胜利，宣告了中国共产党和红军<strong class=\"xt-keyword cloze\" data-cloze=\"胜利实现了北上抗日的战略转移\" data-ghost=\"胜···\">胜利实现了北上抗日的战略转移</strong>。我们党成功把<strong class=\"xt-keyword cloze\" data-cloze=\"解决生存危机\" data-ghost=\"解···\">解决生存危机</strong>同<strong class=\"xt-keyword cloze\" data-cloze=\"拯救民族危亡\" data-ghost=\"拯···\">拯救民族危亡</strong>联系在一起，把长征的<strong class=\"xt-keyword cloze\" data-cloze=\"大方向\" data-ghost=\"大···\">大方向</strong>同<strong class=\"xt-keyword cloze\" data-cloze=\"建立抗日前进阵地\" data-ghost=\"建···\">建立抗日前进阵地</strong>联系在一起，实现了<strong class=\"xt-keyword cloze\" data-cloze=\"国内革命战争向抗日民族战争的转变\" data-ghost=\"国···\">国内革命战争向抗日民族战争的转变</strong>，为夺取<strong class=\"xt-keyword cloze\" data-cloze=\"中国人民抗日战争胜利\" data-ghost=\"中···\">中国人民抗日战争胜利</strong>、进而夺取<strong class=\"xt-keyword cloze\" data-cloze=\"新民主主义革命胜利\" data-ghost=\"新···\">新民主主义革命胜利</strong>打下了坚实基础。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "实现北上抗日战略转移",
+              "title_html": "实现北上抗日战略转移",
+              "title_plain": "实现北上抗日战略转移",
+              "bridge_raw": "宣告了党和红军胜利实现了北上抗日的战略转移：",
+              "bridge_html": "宣告了党和红军胜利实现了北上抗日的战略转移：",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s4_1_s3",
-                  "html": "长征的胜利，宣告了中国共产党和红军<strong class=\"xt-keyword cloze\" data-cloze=\"胜利实现了北上抗日的战略转移\" data-ghost=\"胜···\">胜利实现了北上抗日的战略转移</strong>。",
-                  "text": "长征的胜利，宣告了中国共产党和红军胜利实现了北上抗日的战略转移。",
-                  "start": 565.528,
-                  "end": 571.246
+                  "kind": "l2_box",
+                  "title_raw": "2个联系在一起",
+                  "title_html": "2个联系在一起",
+                  "title_plain": "2个联系在一起",
+                  "bridge_raw": "汇总：联系在一起",
+                  "bridge_html": "汇总：联系在一起",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①{{把解决生存危机}}同拯救民族危亡",
+                      "text_html": "①<strong class=\"xt-keyword cloze\" data-cloze=\"把解决生存危机\" data-ghost=\"把···\">把解决生存危机</strong>同拯救民族危亡",
+                      "text_plain": "①把解决生存危机同拯救民族危亡",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s4_1_lf_6",
+                      "tts_id": "pol_sp_q36_s4_1_lf_6",
+                      "start": 443.542,
+                      "end": 447.142
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②{{把长征的大方向}}同{{建立抗日前进阵地}}",
+                      "text_html": "②<strong class=\"xt-keyword cloze\" data-cloze=\"把长征的大方向\" data-ghost=\"把···\">把长征的大方向</strong>同<strong class=\"xt-keyword cloze\" data-cloze=\"建立抗日前进阵地\" data-ghost=\"建···\">建立抗日前进阵地</strong>",
+                      "text_plain": "②把长征的大方向同建立抗日前进阵地",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s4_1_lf_7",
+                      "tts_id": "pol_sp_q36_s4_1_lf_7",
+                      "start": 447.512,
+                      "end": 451.112
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s4_1_l2_5",
+                  "start": 440.292,
+                  "end": 443.412
                 },
                 {
-                  "id": "pol_sp_q36_s4_1_s4",
-                  "html": "我们党成功把<strong class=\"xt-keyword cloze\" data-cloze=\"解决生存危机\" data-ghost=\"解···\">解决生存危机</strong>同<strong class=\"xt-keyword cloze\" data-cloze=\"拯救民族危亡\" data-ghost=\"拯···\">拯救民族危亡</strong>联系在一起，",
-                  "text": "我们党成功把解决生存危机同拯救民族危亡联系在一起，",
-                  "start": 571.254,
-                  "end": 575.672
+                  "kind": "l2_box",
+                  "title_raw": "1个转变",
+                  "title_html": "1个转变",
+                  "title_plain": "1个转变",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "长征实现了国内革命战争向{{抗日民族战争}}的转变",
+                      "text_html": "长征实现了国内革命战争向<strong class=\"xt-keyword cloze\" data-cloze=\"抗日民族战争\" data-ghost=\"抗···\">抗日民族战争</strong>的转变",
+                      "text_plain": "长征实现了国内革命战争向抗日民族战争的转变",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s4_1_lf_9",
+                      "tts_id": "pol_sp_q36_s4_1_lf_9",
+                      "start": 452.602,
+                      "end": 456.762
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s4_1_l2_8",
+                  "start": 451.482,
+                  "end": 452.042
                 },
                 {
-                  "id": "pol_sp_q36_s4_1_s5",
-                  "html": "把长征的<strong class=\"xt-keyword cloze\" data-cloze=\"大方向\" data-ghost=\"大···\">大方向</strong>同<strong class=\"xt-keyword cloze\" data-cloze=\"建立抗日前进阵地\" data-ghost=\"建···\">建立抗日前进阵地</strong>联系在一起，实现了<strong class=\"xt-keyword cloze\" data-cloze=\"国内革命战争向抗日民族战争的转变\" data-ghost=\"国···\">国内革命战争向抗日民族战争的转变</strong>，",
-                  "text": "把长征的大方向同建立抗日前进阵地联系在一起，实现了国内革命战争向抗日民族战争的转变，",
-                  "start": 575.68,
-                  "end": 583.418
-                },
-                {
-                  "id": "pol_sp_q36_s4_1_s6",
-                  "html": "为夺取<strong class=\"xt-keyword cloze\" data-cloze=\"中国人民抗日战争胜利\" data-ghost=\"中···\">中国人民抗日战争胜利</strong>、进而夺取<strong class=\"xt-keyword cloze\" data-cloze=\"新民主主义革命胜利\" data-ghost=\"新···\">新民主主义革命胜利</strong>打下了坚实基础。",
-                  "text": "为夺取中国人民抗日战争胜利、进而夺取新民主主义革命胜利打下了坚实基础。",
-                  "start": 583.426,
-                  "end": 589.504
+                  "kind": "l2_box",
+                  "title_raw": "2个夺取",
+                  "title_html": "2个夺取",
+                  "title_plain": "2个夺取",
+                  "bridge_raw": "汇总：打下了坚实基础",
+                  "bridge_html": "汇总：打下了坚实基础",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①为夺取{{中国人民抗日战争胜利}}",
+                      "text_html": "①为夺取<strong class=\"xt-keyword cloze\" data-cloze=\"中国人民抗日战争胜利\" data-ghost=\"中···\">中国人民抗日战争胜利</strong>",
+                      "text_plain": "①为夺取中国人民抗日战争胜利",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s4_1_lf_11",
+                      "tts_id": "pol_sp_q36_s4_1_lf_11",
+                      "start": 460.142,
+                      "end": 462.942
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②进而夺取{{新民主主义革命胜利}}",
+                      "text_html": "②进而夺取<strong class=\"xt-keyword cloze\" data-cloze=\"新民主主义革命胜利\" data-ghost=\"新···\">新民主主义革命胜利</strong>",
+                      "text_plain": "②进而夺取新民主主义革命胜利",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s4_1_lf_12",
+                      "tts_id": "pol_sp_q36_s4_1_lf_12",
+                      "start": 463.392,
+                      "end": 465.952
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s4_1_l2_10",
+                  "start": 457.132,
+                  "end": 459.852
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q36_s4_1_l1_4",
+              "start": 432.722,
+              "end": 439.922
             },
             {
-              "label": "【促进党的成熟 → 极大地促进了党在政治上和思想上的成熟】",
-              "levels": [
-                "促进党的成熟",
-                "极大地促进了党在政治上和思想上的成熟"
-              ],
-              "depth": 1,
-              "label_start": 590.084,
-              "label_end": 594.812,
-              "html": "长征的胜利，极大地<strong class=\"xt-keyword cloze\" data-cloze=\"促进了党在政治上和思想上的成熟\" data-ghost=\"促···\">促进了党在政治上和思想上的成熟</strong>。",
-              "clauses": [
+              "idx": 3,
+              "title_raw": "促进党的成熟",
+              "title_html": "促进党的成熟",
+              "title_plain": "促进党的成熟",
+              "bridge_raw": "极大地促进了党{{在政治上和思想上}}的成熟，体现在：",
+              "bridge_html": "极大地促进了党<strong class=\"xt-keyword cloze\" data-cloze=\"在政治上和思想上\" data-ghost=\"在···\">在政治上和思想上</strong>的成熟，体现在：",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s4_1_s7",
-                  "html": "长征的胜利，极大地<strong class=\"xt-keyword cloze\" data-cloze=\"促进了党在政治上和思想上的成熟\" data-ghost=\"促···\">促进了党在政治上和思想上的成熟</strong>。",
-                  "text": "长征的胜利，极大地促进了党在政治上和思想上的成熟。",
-                  "start": 595.278,
-                  "end": 599.272
-                }
-              ]
-            },
-            {
-              "label": "【促进党的成熟 → ①党制定了抗日民族统一战线的新策略】",
-              "levels": [
-                "促进党的成熟",
-                "①党制定了抗日民族统一战线的新策略"
-              ],
-              "depth": 1,
-              "label_start": 599.86,
-              "label_end": 604.996,
-              "html": "①党制定了<strong class=\"xt-keyword cloze\" data-cloze=\"抗日民族统一战线\" data-ghost=\"抗···\">抗日民族统一战线</strong>的新策略。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q36_s4_1_s8",
-                  "html": "①党制定了<strong class=\"xt-keyword cloze\" data-cloze=\"抗日民族统一战线\" data-ghost=\"抗···\">抗日民族统一战线</strong>的新策略。",
-                  "text": "①党制定了抗日民族统一战线的新策略。",
-                  "start": 605.376,
-                  "end": 608.576
-                }
-              ]
-            },
-            {
-              "label": "【促进党的成熟 → ②在西安事变中，党独立自主确定了用和平方式解决西安事变的方针 / ③西安事变的和平解（决）】",
-              "levels": [
-                "促进党的成熟",
-                "②在西安事变中，党独立自主确定了用和平方式解决西安事变的方针 / ③西安事变的和平解（决）"
-              ],
-              "depth": 1,
-              "label_start": 609.324,
-              "label_end": 620.844,
-              "html": "②在西安事变中，党<strong class=\"xt-keyword cloze\" data-cloze=\"独立自主\" data-ghost=\"独···\">独立自主</strong>确定了<strong class=\"xt-keyword cloze\" data-cloze=\"用和平方式解决\" data-ghost=\"用···\">用和平方式解决</strong>西安事变的方针。西安事变的和平解决<strong class=\"xt-keyword cloze\" data-cloze=\"成为时局转换的枢纽\" data-ghost=\"成···\">成为时局转换的枢纽</strong>，十年内战局面<strong class=\"xt-keyword cloze\" data-cloze=\"基本结束\" data-ghost=\"基···\">基本结束</strong>，国内和平<strong class=\"xt-keyword cloze\" data-cloze=\"初步实现\" data-ghost=\"初···\">初步实现</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q36_s4_1_s9",
-                  "html": "②在西安事变中，党<strong class=\"xt-keyword cloze\" data-cloze=\"独立自主\" data-ghost=\"独···\">独立自主</strong>确定了<strong class=\"xt-keyword cloze\" data-cloze=\"用和平方式解决\" data-ghost=\"用···\">用和平方式解决</strong>西安事变的方针。",
-                  "text": "②在西安事变中，党独立自主确定了用和平方式解决西安事变的方针。",
-                  "start": 621.224,
-                  "end": 627.144
+                  "cue": "",
+                  "text_raw": "①党制定了抗日民族统一战线的新策略",
+                  "text_html": "①党制定了抗日民族统一战线的新策略",
+                  "text_plain": "①党制定了抗日民族统一战线的新策略",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s4_1_lf_14",
+                  "tts_id": "pol_sp_q36_s4_1_lf_14",
+                  "start": 473.012,
+                  "end": 476.452
                 },
                 {
-                  "id": "pol_sp_q36_s4_1_s10",
-                  "html": "西安事变的和平解决<strong class=\"xt-keyword cloze\" data-cloze=\"成为时局转换的枢纽\" data-ghost=\"成···\">成为时局转换的枢纽</strong>，十年内战局面<strong class=\"xt-keyword cloze\" data-cloze=\"基本结束\" data-ghost=\"基···\">基本结束</strong>，国内和平<strong class=\"xt-keyword cloze\" data-cloze=\"初步实现\" data-ghost=\"初···\">初步实现</strong>。",
-                  "text": "西安事变的和平解决成为时局转换的枢纽，十年内战局面基本结束，国内和平初步实现。",
-                  "start": 627.624,
-                  "end": 634.904
+                  "cue": "",
+                  "text_raw": "②在西安事变中，党{{独立自主}}确定了{{用和平方式解决}}西安事变的方针",
+                  "text_html": "②在西安事变中，党<strong class=\"xt-keyword cloze\" data-cloze=\"独立自主\" data-ghost=\"独···\">独立自主</strong>确定了<strong class=\"xt-keyword cloze\" data-cloze=\"用和平方式解决\" data-ghost=\"用···\">用和平方式解决</strong>西安事变的方针",
+                  "text_plain": "②在西安事变中，党独立自主确定了用和平方式解决西安事变的方针",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s4_1_lf_15",
+                  "tts_id": "pol_sp_q36_s4_1_lf_15",
+                  "start": 476.822,
+                  "end": 482.662
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "③西安事变的和平解决，",
+                  "title_html": "③西安事变的和平解决，",
+                  "title_plain": "③西安事变的和平解决，",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "决成为时局转换的枢纽",
+                      "text_html": "决成为时局转换的枢纽",
+                      "text_plain": "决成为时局转换的枢纽",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s4_1_lf_17",
+                      "tts_id": "pol_sp_q36_s4_1_lf_17",
+                      "start": 485.512,
+                      "end": 487.352
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "十年内战局面基本结束",
+                      "text_html": "十年内战局面基本结束",
+                      "text_plain": "十年内战局面基本结束",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s4_1_lf_18",
+                      "tts_id": "pol_sp_q36_s4_1_lf_18",
+                      "start": 487.722,
+                      "end": 489.402
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "国内和平初步实现",
+                      "text_html": "国内和平初步实现",
+                      "text_plain": "国内和平初步实现",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s4_1_lf_19",
+                      "tts_id": "pol_sp_q36_s4_1_lf_19",
+                      "start": 489.802,
+                      "end": 491.322
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s4_1_l2_16",
+                  "start": 483.032,
+                  "end": 485.272
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q36_s4_1_l1_13",
+              "start": 466.242,
+              "end": 472.722
             }
           ],
-          "anlang_start": 543.248,
-          "anlang_end": 635.16
+          "lead_start": 418.252,
+          "lead_end": 420.892,
+          "anlang_start": 418.252,
+          "anlang_end": 491.564
         },
         {
           "id": "pol_sp_q36_s4_2",
@@ -46811,100 +48922,189 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套四",
           "question": "弘扬伟大长征精神、走好新的长征路，为什么“必须加快把人民军队建成世界一流军队”？",
           "approach": "军队建设的必要性、地位、作用",
-          "triggers": "军队建设的必要性、地位、作用",
-          "lead_start": 635.96,
-          "lead_end": 640.52,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【是什么】",
-              "levels": [
-                "是什么"
-              ],
-              "depth": 0,
-              "label_start": 641.02,
-              "label_end": 641.908,
-              "html": "人民军队<strong class=\"xt-keyword cloze\" data-cloze=\"是执行党的政治任务的\" data-ghost=\"是···\">是执行党的政治任务的</strong>武装集团。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "是什么",
+              "title_html": "是什么",
+              "title_plain": "是什么",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s4_2_s1",
-                  "html": "人民军队<strong class=\"xt-keyword cloze\" data-cloze=\"是执行党的政治任务的\" data-ghost=\"是···\">是执行党的政治任务的</strong>武装集团。",
-                  "text": "人民军队是执行党的政治任务的武装集团。",
-                  "start": 642.288,
-                  "end": 645.488
+                  "cue": "",
+                  "text_raw": "人民军队{{是执行党的政治任务}}的武装集团",
+                  "text_html": "人民军队<strong class=\"xt-keyword cloze\" data-cloze=\"是执行党的政治任务\" data-ghost=\"是···\">是执行党的政治任务</strong>的武装集团",
+                  "text_plain": "人民军队是执行党的政治任务的武装集团",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s4_2_lf_2",
+                  "tts_id": "pol_sp_q36_s4_2_lf_2",
+                  "start": 498.372,
+                  "end": 501.484
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q36_s4_2_l1_1",
+              "start": 497.004,
+              "end": 498.364
             },
             {
-              "label": "【为什么】",
-              "levels": [
-                "为什么"
-              ],
-              "depth": 0,
-              "label_start": 646.308,
-              "label_end": 647.364,
-              "html": "①中华民族<strong class=\"xt-keyword cloze\" data-cloze=\"走出苦难\" data-ghost=\"走···\">走出苦难</strong>、中国人民<strong class=\"xt-keyword cloze\" data-cloze=\"实现解放\" data-ghost=\"实···\">实现解放</strong>，有赖于一支英雄的人民军队。②中华民族<strong class=\"xt-keyword cloze\" data-cloze=\"实现伟大复兴\" data-ghost=\"实···\">实现伟大复兴</strong>、中国人民<strong class=\"xt-keyword cloze\" data-cloze=\"实现更加美好生活\" data-ghost=\"实···\">实现更加美好生活</strong>，必须加快把人民军队建设成为世界一流军队。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "为什么",
+              "title_html": "为什么",
+              "title_plain": "为什么",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s4_2_s2",
-                  "html": "①中华民族<strong class=\"xt-keyword cloze\" data-cloze=\"走出苦难\" data-ghost=\"走···\">走出苦难</strong>、中国人民<strong class=\"xt-keyword cloze\" data-cloze=\"实现解放\" data-ghost=\"实···\">实现解放</strong>，有赖于一支英雄的人民军队。",
-                  "text": "①中华民族走出苦难、中国人民实现解放，有赖于一支英雄的人民军队。",
-                  "start": 647.744,
-                  "end": 653.664
+                  "cue": "",
+                  "text_raw": "①中华民族{{走出苦难}}、中国人民{{实现解放}}，有赖于一支英雄的人民军队",
+                  "text_html": "①中华民族<strong class=\"xt-keyword cloze\" data-cloze=\"走出苦难\" data-ghost=\"走···\">走出苦难</strong>、中国人民<strong class=\"xt-keyword cloze\" data-cloze=\"实现解放\" data-ghost=\"实···\">实现解放</strong>，有赖于一支英雄的人民军队",
+                  "text_plain": "①中华民族走出苦难、中国人民实现解放，有赖于一支英雄的人民军队",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s4_2_lf_4",
+                  "tts_id": "pol_sp_q36_s4_2_lf_4",
+                  "start": 503.382,
+                  "end": 509.374
                 },
                 {
-                  "id": "pol_sp_q36_s4_2_s3",
-                  "html": "②中华民族<strong class=\"xt-keyword cloze\" data-cloze=\"实现伟大复兴\" data-ghost=\"实···\">实现伟大复兴</strong>、中国人民<strong class=\"xt-keyword cloze\" data-cloze=\"实现更加美好生活\" data-ghost=\"实···\">实现更加美好生活</strong>，必须加快把人民军队建设成为世界一流军队。",
-                  "text": "②中华民族实现伟大复兴、中国人民实现更加美好生活，必须加快把人民军队建设成为世界一流军队。",
-                  "start": 654.064,
-                  "end": 662.224
+                  "cue": "",
+                  "text_raw": "②中华民族{{实现伟大复兴}}、中国人民{{实现更加美好生活}}，必须加快把人民军队建设成为世界一流军队",
+                  "text_html": "②中华民族<strong class=\"xt-keyword cloze\" data-cloze=\"实现伟大复兴\" data-ghost=\"实···\">实现伟大复兴</strong>、中国人民<strong class=\"xt-keyword cloze\" data-cloze=\"实现更加美好生活\" data-ghost=\"实···\">实现更加美好生活</strong>，必须加快把人民军队建设成为世界一流军队",
+                  "text_plain": "②中华民族实现伟大复兴、中国人民实现更加美好生活，必须加快把人民军队建设成为世界一流军队",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q36_s4_2_lf_5",
+                  "tts_id": "pol_sp_q36_s4_2_lf_5",
+                  "start": 509.824,
+                  "end": 517.264
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q36_s4_2_l1_3",
+              "start": 501.774,
+              "end": 503.374
             },
             {
-              "label": "【地位与作用 → ①地位】",
-              "levels": [
-                "地位与作用",
-                "①地位"
-              ],
-              "depth": 1,
-              "label_start": 662.972,
-              "label_end": 665.54,
-              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"巩固国防和强大人民军队\" data-ghost=\"巩···\">巩固国防和强大人民军队</strong>是新时代<strong class=\"xt-keyword cloze\" data-cloze=\"坚持和发展中国特色社会主义\" data-ghost=\"坚···\">坚持和发展中国特色社会主义</strong>、实现<strong class=\"xt-keyword cloze\" data-cloze=\"中华民族伟大复兴\" data-ghost=\"中···\">中华民族伟大复兴</strong>的战略支撑。",
-              "clauses": [
+              "idx": 3,
+              "title_raw": "地位与作用",
+              "title_html": "地位与作用",
+              "title_plain": "地位与作用",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q36_s4_2_s4",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"巩固国防和强大人民军队\" data-ghost=\"巩···\">巩固国防和强大人民军队</strong>是新时代<strong class=\"xt-keyword cloze\" data-cloze=\"坚持和发展中国特色社会主义\" data-ghost=\"坚···\">坚持和发展中国特色社会主义</strong>、实现<strong class=\"xt-keyword cloze\" data-cloze=\"中华民族伟大复兴\" data-ghost=\"中···\">中华民族伟大复兴</strong>的战略支撑。",
-                  "text": "巩固国防和强大人民军队是新时代坚持和发展中国特色社会主义、实现中华民族伟大复兴的战略支撑。",
-                  "start": 665.92,
-                  "end": 674.48
-                }
-              ]
-            },
-            {
-              "label": "【地位与作用 → ②作用】",
-              "levels": [
-                "地位与作用",
-                "②作用"
-              ],
-              "depth": 1,
-              "label_start": 675.316,
-              "label_end": 677.644,
-              "html": "只有军队强大，<strong class=\"xt-keyword cloze\" data-cloze=\"国家安全\" data-ghost=\"国···\">国家安全</strong>和<strong class=\"xt-keyword cloze\" data-cloze=\"人民幸福\" data-ghost=\"人···\">人民幸福</strong>才有保障，国家发展的<strong class=\"xt-keyword cloze\" data-cloze=\"主动权\" data-ghost=\"主···\">主动权</strong>才能牢牢掌握在自己手中。",
-              "clauses": [
+                  "kind": "l2_box",
+                  "title_raw": "①地位：{{巩固国防和强大人民军队是}}",
+                  "title_html": "①地位：<strong class=\"xt-keyword cloze\" data-cloze=\"巩固国防和强大人民军队是\" data-ghost=\"巩···\">巩固国防和强大人民军队是</strong>",
+                  "title_plain": "①地位：巩固国防和强大人民军队是",
+                  "bridge_raw": "汇总：的战略支撑",
+                  "bridge_html": "汇总：的战略支撑",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "新时代坚持和发展中国特色社会主义",
+                      "text_html": "新时代坚持和发展中国特色社会主义",
+                      "text_plain": "新时代坚持和发展中国特色社会主义",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s4_2_lf_8",
+                      "tts_id": "pol_sp_q36_s4_2_lf_8",
+                      "start": 524.324,
+                      "end": 527.044
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "实现中华民族伟大复兴",
+                      "text_html": "实现中华民族伟大复兴",
+                      "text_plain": "实现中华民族伟大复兴",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s4_2_lf_9",
+                      "tts_id": "pol_sp_q36_s4_2_lf_9",
+                      "start": 527.494,
+                      "end": 529.174
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s4_2_l2_7",
+                  "start": 519.314,
+                  "end": 523.874
+                },
                 {
-                  "id": "pol_sp_q36_s4_2_s5",
-                  "html": "只有军队强大，<strong class=\"xt-keyword cloze\" data-cloze=\"国家安全\" data-ghost=\"国···\">国家安全</strong>和<strong class=\"xt-keyword cloze\" data-cloze=\"人民幸福\" data-ghost=\"人···\">人民幸福</strong>才有保障，国家发展的<strong class=\"xt-keyword cloze\" data-cloze=\"主动权\" data-ghost=\"主···\">主动权</strong>才能牢牢掌握在自己手中。",
-                  "text": "只有军队强大，国家安全和人民幸福才有保障，国家发展的主动权才能牢牢掌握在自己手中。",
-                  "start": 678.024,
-                  "end": 684.584
+                  "kind": "l2_box",
+                  "title_raw": "②作用：只有军队强大，",
+                  "title_html": "②作用：只有军队强大，",
+                  "title_plain": "②作用：只有军队强大，",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "{{国家安全和人民幸福}}才有保障",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"国家安全和人民幸福\" data-ghost=\"国···\">国家安全和人民幸福</strong>才有保障",
+                      "text_plain": "国家安全和人民幸福才有保障",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s4_2_lf_11",
+                      "tts_id": "pol_sp_q36_s4_2_lf_11",
+                      "start": 532.264,
+                      "end": 534.664
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "国家发展的{{主动权}}才能牢牢掌握在自己手中",
+                      "text_html": "国家发展的<strong class=\"xt-keyword cloze\" data-cloze=\"主动权\" data-ghost=\"主···\">主动权</strong>才能牢牢掌握在自己手中",
+                      "text_plain": "国家发展的主动权才能牢牢掌握在自己手中",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q36_s4_2_lf_12",
+                      "tts_id": "pol_sp_q36_s4_2_lf_12",
+                      "start": 535.034,
+                      "end": 538.474
+                    }
+                  ],
+                  "tts_id": "pol_sp_q36_s4_2_l2_10",
+                  "start": 529.734,
+                  "end": 531.974
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q36_s4_2_l1_6",
+              "start": 517.634,
+              "end": 518.914
             }
           ],
-          "anlang_start": 635.96,
-          "anlang_end": 684.904
+          "lead_start": 492.394,
+          "lead_end": 496.714,
+          "anlang_start": 492.394,
+          "anlang_end": 538.73
         }
-      ]
+      ],
+      "duration_sec": 539
     },
     {
       "id": "pol_sp_q37",
@@ -46912,13 +49112,10 @@ window.KAOYAN_POL_DATA = {
       "day": 4,
       "question_num": 37,
       "subject": "思法",
-      "title": "第 37 题 · 苏一肖四思法导图速背",
-      "subtitle": "12.11–12.15 优先滚熟套一/二，12.16–12.18 补套三/四",
-      "cadence": "12.11–12.15 优先滚熟套一/二，12.16–12.18 补套三/四",
-      "iron_rule": "苏一《27肖四》导图听背法：先记导图层级树（【一级→二级】），再默核心红字采分点，闭眼磨耳朵同步复现全图骨架。",
-      "module_notes": [],
-      "reserved_hot_note": "",
-      "duration_sec": 463,
+      "title": "第 37 题 · 苏一思法助记小图图",
+      "subtitle": "优先滚熟套一/二，再过套三/四",
+      "cadence": "优先滚熟套一/二，再过套三/四",
+      "iron_rule": "苏一【助记小图图】B版纵向分层导图卡：先看设问与思路，再按 1/2/3/4 主干卡折叠自测、点击红字挖空、极速导图听背。",
       "audio": "audio_sprint/sp_q37.mp3",
       "points": [
         {
@@ -46929,103 +49126,285 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套一",
           "question": "学习、继承、发扬孙中山先生的宝贵精神，应如何“高扬爱国主义精神、奋力实现祖国繁荣富强”？",
           "approach": "如何高扬爱国主义精神→原理（发扬爱国主义精神，做新时代的忠诚爱国者）",
-          "triggers": "如何高扬爱国主义精神→原理（发扬爱国主义精神，做新时代的忠诚爱国者）",
-          "lead_start": 0.08,
-          "lead_end": 2.336,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【是什么】",
-              "levels": [
-                "是什么"
-              ],
-              "depth": 0,
-              "label_start": 2.836,
-              "label_end": 3.724,
-              "html": "爱国主义体现了<strong class=\"xt-keyword cloze\" data-cloze=\"人们对自己祖国的深厚感情\" data-ghost=\"人···\">人们对自己祖国的深厚感情</strong>，揭示了<strong class=\"xt-keyword cloze\" data-cloze=\"个人对祖国的依存关系\" data-ghost=\"个···\">个人对祖国的依存关系</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"民族情感与文化认同\" data-ghost=\"民···\">民族情感与文化认同</strong>的集中体现。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "是什么",
+              "title_html": "是什么",
+              "title_plain": "是什么",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s1_1_s1",
-                  "html": "爱国主义体现了<strong class=\"xt-keyword cloze\" data-cloze=\"人们对自己祖国的深厚感情\" data-ghost=\"人···\">人们对自己祖国的深厚感情</strong>，",
-                  "text": "爱国主义体现了人们对自己祖国的深厚感情，",
-                  "start": 4.104,
-                  "end": 7.144
+                  "cue": "",
+                  "text_raw": "①体现了人们对祖国的{{深厚感情}}",
+                  "text_html": "①体现了人们对祖国的<strong class=\"xt-keyword cloze\" data-cloze=\"深厚感情\" data-ghost=\"深···\">深厚感情</strong>",
+                  "text_plain": "①体现了人们对祖国的深厚感情",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s1_1_lf_2",
+                  "tts_id": "pol_sp_q37_s1_1_lf_2",
+                  "start": 3.658,
+                  "end": 6.93
                 },
                 {
-                  "id": "pol_sp_q37_s1_1_s2",
-                  "html": "揭示了<strong class=\"xt-keyword cloze\" data-cloze=\"个人对祖国的依存关系\" data-ghost=\"个···\">个人对祖国的依存关系</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"民族情感与文化认同\" data-ghost=\"民···\">民族情感与文化认同</strong>的集中体现。",
-                  "text": "揭示了个人对祖国的依存关系，是民族情感与文化认同的集中体现。",
-                  "start": 7.464,
-                  "end": 12.664
-                }
-              ]
-            },
-            {
-              "label": "【有啥作用】",
-              "levels": [
-                "有啥作用"
-              ],
-              "depth": 0,
-              "label_start": 13.5,
-              "label_end": 14.796,
-              "html": "以爱国主义<strong class=\"xt-keyword cloze\" data-cloze=\"为核心的民族精神\" data-ghost=\"为···\">为核心的民族精神</strong>，为中国人民<strong class=\"xt-keyword cloze\" data-cloze=\"克服艰难险阻、实现中华民族伟大复兴\" data-ghost=\"克···\">克服艰难险阻、实现中华民族伟大复兴</strong>提供了强大精神动力。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q37_s1_1_s3",
-                  "html": "以爱国主义<strong class=\"xt-keyword cloze\" data-cloze=\"为核心的民族精神\" data-ghost=\"为···\">为核心的民族精神</strong>，为中国人民<strong class=\"xt-keyword cloze\" data-cloze=\"克服艰难险阻、实现中华民族伟大复兴\" data-ghost=\"克···\">克服艰难险阻、实现中华民族伟大复兴</strong>提供了强大精神动力。",
-                  "text": "以爱国主义为核心的民族精神，为中国人民克服艰难险阻、实现中华民族伟大复兴提供了强大精神动力。",
-                  "start": 15.176,
-                  "end": 23.336
-                }
-              ]
-            },
-            {
-              "label": "【要求（4个必须）】",
-              "levels": [
-                "要求（4个必须）"
-              ],
-              "depth": 0,
-              "label_start": 24.092,
-              "label_end": 25.94,
-              "html": "大力弘扬新时代爱国主义，必须坚持<strong class=\"xt-keyword cloze\" data-cloze=\"爱国爱党爱社会主义\" data-ghost=\"爱···\">爱国爱党爱社会主义</strong>相统一、维护<strong class=\"xt-keyword cloze\" data-cloze=\"祖国统一和民族团结\" data-ghost=\"祖···\">祖国统一和民族团结</strong>、尊重和传承<strong class=\"xt-keyword cloze\" data-cloze=\"中华民族历史文化\" data-ghost=\"中···\">中华民族历史文化</strong>、坚持立足<strong class=\"xt-keyword cloze\" data-cloze=\"中国又面向世界\" data-ghost=\"中···\">中国又面向世界</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q37_s1_1_s4",
-                  "html": "大力弘扬新时代爱国主义，必须坚持<strong class=\"xt-keyword cloze\" data-cloze=\"爱国爱党爱社会主义\" data-ghost=\"爱···\">爱国爱党爱社会主义</strong>相统一、维护<strong class=\"xt-keyword cloze\" data-cloze=\"祖国统一和民族团结\" data-ghost=\"祖···\">祖国统一和民族团结</strong>、尊重和传承<strong class=\"xt-keyword cloze\" data-cloze=\"中华民族历史文化\" data-ghost=\"中···\">中华民族历史文化</strong>、坚持立足<strong class=\"xt-keyword cloze\" data-cloze=\"中国又面向世界\" data-ghost=\"中···\">中国又面向世界</strong>。",
-                  "text": "大力弘扬新时代爱国主义，必须坚持爱国爱党爱社会主义相统一、维护祖国统一和民族团结、尊重和传承中华民族历史文化、坚持立足中国又面向世界。",
-                  "start": 26.32,
-                  "end": 39.12
-                }
-              ]
-            },
-            {
-              "label": "【青年如何做】",
-              "levels": [
-                "青年如何做"
-              ],
-              "depth": 0,
-              "label_start": 39.868,
-              "label_end": 41.164,
-              "html": "新时代青年应该<strong class=\"xt-keyword cloze\" data-cloze=\"肩负历史使命\" data-ghost=\"肩···\">肩负历史使命</strong>，把个人的命运<strong class=\"xt-keyword cloze\" data-cloze=\"与国家和人民的命运\" data-ghost=\"与···\">与国家和人民的命运</strong>联系在一起，在<strong class=\"xt-keyword cloze\" data-cloze=\"服务人民、奉献社会\" data-ghost=\"服···\">服务人民、奉献社会</strong>中收获成长和进步。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q37_s1_1_s5",
-                  "html": "新时代青年应该<strong class=\"xt-keyword cloze\" data-cloze=\"肩负历史使命\" data-ghost=\"肩···\">肩负历史使命</strong>，把个人的命运<strong class=\"xt-keyword cloze\" data-cloze=\"与国家和人民的命运\" data-ghost=\"与···\">与国家和人民的命运</strong>联系在一起，",
-                  "text": "新时代青年应该肩负历史使命，把个人的命运与国家和人民的命运联系在一起，",
-                  "start": 41.624,
-                  "end": 47.624
+                  "cue": "",
+                  "text_raw": "②揭示了个人对祖国的{{依存关系}}",
+                  "text_html": "②揭示了个人对祖国的<strong class=\"xt-keyword cloze\" data-cloze=\"依存关系\" data-ghost=\"依···\">依存关系</strong>",
+                  "text_plain": "②揭示了个人对祖国的依存关系",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s1_1_lf_3",
+                  "tts_id": "pol_sp_q37_s1_1_lf_3",
+                  "start": 7.38,
+                  "end": 10.02
                 },
                 {
-                  "id": "pol_sp_q37_s1_1_s6",
-                  "html": "在<strong class=\"xt-keyword cloze\" data-cloze=\"服务人民、奉献社会\" data-ghost=\"服···\">服务人民、奉献社会</strong>中收获成长和进步。",
-                  "text": "在服务人民、奉献社会中收获成长和进步。",
-                  "start": 48.024,
-                  "end": 51.624
+                  "cue": "",
+                  "text_raw": "③是民族情感与文化认同的{{集中体现}}",
+                  "text_html": "③是民族情感与文化认同的<strong class=\"xt-keyword cloze\" data-cloze=\"集中体现\" data-ghost=\"集···\">集中体现</strong>",
+                  "text_plain": "③是民族情感与文化认同的集中体现",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s1_1_lf_4",
+                  "tts_id": "pol_sp_q37_s1_1_lf_4",
+                  "start": 10.47,
+                  "end": 14.07
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q37_s1_1_l1_1",
+              "start": 2.29,
+              "end": 3.65
+            },
+            {
+              "idx": 2,
+              "title_raw": "有啥作用",
+              "title_html": "有啥作用",
+              "title_plain": "有啥作用",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
+                {
+                  "kind": "l2_box",
+                  "title_raw": "以爱国主义为核心的民族精神，为",
+                  "title_html": "以爱国主义为核心的民族精神，为",
+                  "title_plain": "以爱国主义为核心的民族精神，为",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "中国人民克服艰难险阻",
+                      "text_html": "中国人民克服艰难险阻",
+                      "text_plain": "中国人民克服艰难险阻",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s1_1_lf_7",
+                      "tts_id": "pol_sp_q37_s1_1_lf_7",
+                      "start": 18.81,
+                      "end": 20.73
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "实现中华民族伟大复兴",
+                      "text_html": "实现中华民族伟大复兴",
+                      "text_plain": "实现中华民族伟大复兴",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s1_1_lf_8",
+                      "tts_id": "pol_sp_q37_s1_1_lf_8",
+                      "start": 21.05,
+                      "end": 22.73
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "→ {{提供了强大精神动力}}",
+                      "text_html": "→ <strong class=\"xt-keyword cloze\" data-cloze=\"提供了强大精神动力\" data-ghost=\"提···\">提供了强大精神动力</strong>",
+                      "text_plain": "→ 提供了强大精神动力",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s1_1_lf_9",
+                      "tts_id": "pol_sp_q37_s1_1_lf_9",
+                      "start": 23.1,
+                      "end": 24.78
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s1_1_l2_6",
+                  "start": 15.88,
+                  "end": 18.44
+                }
+              ],
+              "tts_id": "pol_sp_q37_s1_1_l1_5",
+              "start": 14.36,
+              "end": 15.56
+            },
+            {
+              "idx": 3,
+              "title_raw": "要求（4个必须）",
+              "title_html": "要求（4个必须）",
+              "title_plain": "要求（4个必须）",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
+                {
+                  "kind": "l2_box",
+                  "title_raw": "大力弘扬新时代爱国主义，必须：",
+                  "title_html": "大力弘扬新时代爱国主义，必须：",
+                  "title_plain": "大力弘扬新时代爱国主义，必须：",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①{{坚持3爱}}：爱国、爱党、爱社会主义相统一",
+                      "text_html": "①<strong class=\"xt-keyword cloze\" data-cloze=\"坚持3爱\" data-ghost=\"坚···\">坚持3爱</strong>：爱国、爱党、爱社会主义相统一",
+                      "text_plain": "①坚持3爱：爱国、爱党、爱社会主义相统一",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s1_1_lf_12",
+                      "tts_id": "pol_sp_q37_s1_1_lf_12",
+                      "start": 30.48,
+                      "end": 34.88
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②{{维护}}祖国统一和民族团结",
+                      "text_html": "②<strong class=\"xt-keyword cloze\" data-cloze=\"维护\" data-ghost=\"维···\">维护</strong>祖国统一和民族团结",
+                      "text_plain": "②维护祖国统一和民族团结",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s1_1_lf_13",
+                      "tts_id": "pol_sp_q37_s1_1_lf_13",
+                      "start": 35.33,
+                      "end": 38.05
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "③{{尊重和传承}}中华民族历史文化",
+                      "text_html": "③<strong class=\"xt-keyword cloze\" data-cloze=\"尊重和传承\" data-ghost=\"尊···\">尊重和传承</strong>中华民族历史文化",
+                      "text_plain": "③尊重和传承中华民族历史文化",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s1_1_lf_14",
+                      "tts_id": "pol_sp_q37_s1_1_lf_14",
+                      "start": 38.42,
+                      "end": 41.46
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "④{{坚持立足}}中国又面向世界",
+                      "text_html": "④<strong class=\"xt-keyword cloze\" data-cloze=\"坚持立足\" data-ghost=\"坚···\">坚持立足</strong>中国又面向世界",
+                      "text_plain": "④坚持立足中国又面向世界",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s1_1_lf_15",
+                      "tts_id": "pol_sp_q37_s1_1_lf_15",
+                      "start": 41.75,
+                      "end": 44.71
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s1_1_l2_11",
+                  "start": 27.55,
+                  "end": 30.11
+                }
+              ],
+              "tts_id": "pol_sp_q37_s1_1_l1_10",
+              "start": 25.18,
+              "end": 27.18
+            },
+            {
+              "idx": 4,
+              "title_raw": "青年如何做",
+              "title_html": "青年如何做",
+              "title_plain": "青年如何做",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
+                {
+                  "cue": "",
+                  "text_raw": "①{{肩负}}历史使命",
+                  "text_html": "①<strong class=\"xt-keyword cloze\" data-cloze=\"肩负\" data-ghost=\"肩···\">肩负</strong>历史使命",
+                  "text_plain": "①肩负历史使命",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s1_1_lf_17",
+                  "tts_id": "pol_sp_q37_s1_1_lf_17",
+                  "start": 47.24,
+                  "end": 48.92
+                },
+                {
+                  "cue": "",
+                  "text_raw": "②把个人的命运与国家和人民的命运{{联系在一起}}",
+                  "text_html": "②把个人的命运与国家和人民的命运<strong class=\"xt-keyword cloze\" data-cloze=\"联系在一起\" data-ghost=\"联···\">联系在一起</strong>",
+                  "text_plain": "②把个人的命运与国家和人民的命运联系在一起",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s1_1_lf_18",
+                  "tts_id": "pol_sp_q37_s1_1_lf_18",
+                  "start": 49.37,
+                  "end": 53.61
+                },
+                {
+                  "cue": "",
+                  "text_raw": "③在{{服务人民、奉献社会}}中收获成长和进步",
+                  "text_html": "③在<strong class=\"xt-keyword cloze\" data-cloze=\"服务人民、奉献社会\" data-ghost=\"服···\">服务人民、奉献社会</strong>中收获成长和进步",
+                  "text_plain": "③在服务人民、奉献社会中收获成长和进步",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s1_1_lf_19",
+                  "tts_id": "pol_sp_q37_s1_1_lf_19",
+                  "start": 53.98,
+                  "end": 57.98
+                }
+              ],
+              "tts_id": "pol_sp_q37_s1_1_l1_16",
+              "start": 44.92,
+              "end": 46.68
             }
           ],
-          "anlang_start": 0.08,
-          "anlang_end": 51.88
+          "lead_start": 0.16,
+          "lead_end": 2.0,
+          "anlang_start": 0.16,
+          "anlang_end": 58.232
         },
         {
           "id": "pol_sp_q37_s1_2",
@@ -47035,128 +49414,215 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套一",
           "question": "孙中山先生一生百折不挠，不为暂时失败所动摇。在实现“振兴中华”理想的路上，我们应如何面对各种挑战？",
           "approach": "实现“振兴中华”理想的路上、如何面对各种挑战→回答：理想实现的长期性、艰巨性和曲折性；正确看待挫折与失败",
-          "triggers": "实现“振兴中华”理想的路上、如何面对各种挑战→回答：理想实现的长期性、艰巨性和曲折性；正确看待挫折与失败",
-          "lead_start": 52.68,
-          "lead_end": 56.856,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【理想的实现 → 特点】",
-              "levels": [
-                "理想的实现",
-                "特点"
-              ],
-              "depth": 1,
-              "label_start": 57.356,
-              "label_end": 59.204,
-              "html": "理想的实现<strong class=\"xt-keyword cloze\" data-cloze=\"具有长期性、艰巨性和曲折性\" data-ghost=\"具···\">具有长期性、艰巨性和曲折性</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "理想的实现",
+              "title_html": "理想的实现",
+              "title_plain": "理想的实现",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s1_2_s1",
-                  "html": "理想的实现<strong class=\"xt-keyword cloze\" data-cloze=\"具有长期性、艰巨性和曲折性\" data-ghost=\"具···\">具有长期性、艰巨性和曲折性</strong>。",
-                  "text": "理想的实现具有长期性、艰巨性和曲折性。",
-                  "start": 59.584,
-                  "end": 62.784
+                  "kind": "l2_box",
+                  "title_raw": "特点",
+                  "title_html": "特点",
+                  "title_plain": "特点",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "理想的实现具有{{长期性、艰巨性和曲折性}}",
+                      "text_html": "理想的实现具有<strong class=\"xt-keyword cloze\" data-cloze=\"长期性、艰巨性和曲折性\" data-ghost=\"长···\">长期性、艰巨性和曲折性</strong>",
+                      "text_plain": "理想的实现具有长期性、艰巨性和曲折性",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s1_2_lf_3",
+                      "tts_id": "pol_sp_q37_s1_2_lf_3",
+                      "start": 65.76,
+                      "end": 69.832
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s1_2_l2_2",
+                  "start": 65.28,
+                  "end": 65.752
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "条件",
+                  "title_html": "条件",
+                  "title_plain": "条件",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①实现理想必须有战胜各种困难的{{坚定信心、坚忍毅力}}",
+                      "text_html": "①实现理想必须有战胜各种困难的<strong class=\"xt-keyword cloze\" data-cloze=\"坚定信心、坚忍毅力\" data-ghost=\"坚···\">坚定信心、坚忍毅力</strong>",
+                      "text_plain": "①实现理想必须有战胜各种困难的坚定信心、坚忍毅力",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s1_2_lf_5",
+                      "tts_id": "pol_sp_q37_s1_2_lf_5",
+                      "start": 70.762,
+                      "end": 75.802
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②{{艰苦奋斗}}是实现理想的重要条件",
+                      "text_html": "②<strong class=\"xt-keyword cloze\" data-cloze=\"艰苦奋斗\" data-ghost=\"艰···\">艰苦奋斗</strong>是实现理想的重要条件",
+                      "text_plain": "②艰苦奋斗是实现理想的重要条件",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s1_2_lf_6",
+                      "tts_id": "pol_sp_q37_s1_2_lf_6",
+                      "start": 76.172,
+                      "end": 79.132
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s1_2_l2_4",
+                  "start": 69.962,
+                  "end": 70.362
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q37_s1_2_l1_1",
+              "start": 63.592,
+              "end": 65.272
             },
             {
-              "label": "【理想的实现 → 条件】",
-              "levels": [
-                "理想的实现",
-                "条件"
-              ],
-              "depth": 1,
-              "label_start": 63.532,
-              "label_end": 65.38,
-              "html": "实现理想<strong class=\"xt-keyword cloze\" data-cloze=\"必须有战胜各种困难\" data-ghost=\"必···\">必须有战胜各种困难</strong>的坚定信心、坚忍毅力。<strong class=\"xt-keyword cloze\" data-cloze=\"艰苦奋斗\" data-ghost=\"艰···\">艰苦奋斗</strong>是实现理想的<strong class=\"xt-keyword cloze\" data-cloze=\"重要条件\" data-ghost=\"重···\">重要条件</strong>。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "正确看待挫折与失败（2个正确态度）",
+              "title_html": "正确看待挫折与失败（2个正确态度）",
+              "title_plain": "正确看待挫折与失败（2个正确态度）",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s1_2_s2",
-                  "html": "实现理想<strong class=\"xt-keyword cloze\" data-cloze=\"必须有战胜各种困难\" data-ghost=\"必···\">必须有战胜各种困难</strong>的坚定信心、坚忍毅力。",
-                  "text": "实现理想必须有战胜各种困难的坚定信心、坚忍毅力。",
-                  "start": 65.84,
-                  "end": 69.92
+                  "kind": "l2_box",
+                  "title_raw": "看待得与失",
+                  "title_html": "看待得与失",
+                  "title_plain": "看待得与失",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①要以{{积极进取}}的态度去面对生活中的成败得失",
+                      "text_html": "①要以<strong class=\"xt-keyword cloze\" data-cloze=\"积极进取\" data-ghost=\"积···\">积极进取</strong>的态度去面对生活中的成败得失",
+                      "text_plain": "①要以积极进取的态度去面对生活中的成败得失",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s1_2_lf_9",
+                      "tts_id": "pol_sp_q37_s1_2_lf_9",
+                      "start": 84.752,
+                      "end": 88.512
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②在失意之际坚持不懈，在坎坷之时不断努力",
+                      "text_html": "②在失意之际坚持不懈，在坎坷之时不断努力",
+                      "text_plain": "②在失意之际坚持不懈，在坎坷之时不断努力",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s1_2_lf_10",
+                      "tts_id": "pol_sp_q37_s1_2_lf_10",
+                      "start": 88.882,
+                      "end": 93.362
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s1_2_l2_8",
+                  "start": 83.392,
+                  "end": 84.272
                 },
                 {
-                  "id": "pol_sp_q37_s1_2_s3",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"艰苦奋斗\" data-ghost=\"艰···\">艰苦奋斗</strong>是实现理想的<strong class=\"xt-keyword cloze\" data-cloze=\"重要条件\" data-ghost=\"重···\">重要条件</strong>。",
-                  "text": "艰苦奋斗是实现理想的重要条件。",
-                  "start": 70.24,
-                  "end": 72.64
+                  "kind": "l2_box",
+                  "title_raw": "看待顺与逆",
+                  "title_html": "看待顺与逆",
+                  "title_plain": "看待顺与逆",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①无论顺境还是逆境，对人生的作用{{都可能是双面的}}",
+                      "text_html": "①无论顺境还是逆境，对人生的作用<strong class=\"xt-keyword cloze\" data-cloze=\"都可能是双面的\" data-ghost=\"都···\">都可能是双面的</strong>",
+                      "text_plain": "①无论顺境还是逆境，对人生的作用都可能是双面的",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s1_2_lf_12",
+                      "tts_id": "pol_sp_q37_s1_2_lf_12",
+                      "start": 94.852,
+                      "end": 99.012
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②要正确的认识和对待它们",
+                      "text_html": "②要正确的认识和对待它们",
+                      "text_plain": "②要正确的认识和对待它们",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s1_2_lf_13",
+                      "tts_id": "pol_sp_q37_s1_2_lf_13",
+                      "start": 99.222,
+                      "end": 101.622
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "③身处{{逆境}}时要{{迎难而上，将压力变成动力}}",
+                      "text_html": "③身处<strong class=\"xt-keyword cloze\" data-cloze=\"逆境\" data-ghost=\"逆···\">逆境</strong>时要<strong class=\"xt-keyword cloze\" data-cloze=\"迎难而上，将压力变成动力\" data-ghost=\"迎···\">迎难而上，将压力变成动力</strong>",
+                      "text_plain": "③身处逆境时要迎难而上，将压力变成动力",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s1_2_lf_14",
+                      "tts_id": "pol_sp_q37_s1_2_lf_14",
+                      "start": 101.63,
+                      "end": 105.622
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s1_2_l2_11",
+                  "start": 93.652,
+                  "end": 94.612
                 }
-              ]
-            },
-            {
-              "label": "【正确看待挫折与失败（2个正确态度） → 看待得与失】",
-              "levels": [
-                "正确看待挫折与失败（2个正确态度）",
-                "看待得与失"
               ],
-              "depth": 1,
-              "label_start": 73.476,
-              "label_end": 78.036,
-              "html": "①要正确看待得与失。要以<strong class=\"xt-keyword cloze\" data-cloze=\"积极进取的态度\" data-ghost=\"积···\">积极进取的态度</strong>去面对生活中的<strong class=\"xt-keyword cloze\" data-cloze=\"成败得失\" data-ghost=\"成···\">成败得失</strong>。在失意之际<strong class=\"xt-keyword cloze\" data-cloze=\"坚持不懈\" data-ghost=\"坚···\">坚持不懈</strong>，在坎坷之时<strong class=\"xt-keyword cloze\" data-cloze=\"不断努力\" data-ghost=\"不···\">不断努力</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q37_s1_2_s4",
-                  "html": "①要正确看待得与失。",
-                  "text": "①要正确看待得与失。",
-                  "start": 78.416,
-                  "end": 80.576
-                },
-                {
-                  "id": "pol_sp_q37_s1_2_s5",
-                  "html": "要以<strong class=\"xt-keyword cloze\" data-cloze=\"积极进取的态度\" data-ghost=\"积···\">积极进取的态度</strong>去面对生活中的<strong class=\"xt-keyword cloze\" data-cloze=\"成败得失\" data-ghost=\"成···\">成败得失</strong>。",
-                  "text": "要以积极进取的态度去面对生活中的成败得失。",
-                  "start": 80.976,
-                  "end": 84.736
-                },
-                {
-                  "id": "pol_sp_q37_s1_2_s6",
-                  "html": "在失意之际<strong class=\"xt-keyword cloze\" data-cloze=\"坚持不懈\" data-ghost=\"坚···\">坚持不懈</strong>，在坎坷之时<strong class=\"xt-keyword cloze\" data-cloze=\"不断努力\" data-ghost=\"不···\">不断努力</strong>。",
-                  "text": "在失意之际坚持不懈，在坎坷之时不断努力。",
-                  "start": 85.136,
-                  "end": 88.656
-                }
-              ]
-            },
-            {
-              "label": "【正确看待挫折与失败（2个正确态度） → 看待顺与逆】",
-              "levels": [
-                "正确看待挫折与失败（2个正确态度）",
-                "看待顺与逆"
-              ],
-              "depth": 1,
-              "label_start": 89.396,
-              "label_end": 94.124,
-              "html": "②要正确看待顺与逆。无论<strong class=\"xt-keyword cloze\" data-cloze=\"顺境还是逆境\" data-ghost=\"顺···\">顺境还是逆境</strong>，对人生的作用<strong class=\"xt-keyword cloze\" data-cloze=\"都可能是双面的\" data-ghost=\"都···\">都可能是双面的</strong>，关键是怎样去<strong class=\"xt-keyword cloze\" data-cloze=\"认识和对待它们\" data-ghost=\"认···\">认识和对待它们</strong>。身处逆境时要<strong class=\"xt-keyword cloze\" data-cloze=\"迎难而上\" data-ghost=\"迎···\">迎难而上</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"将压力变成动力\" data-ghost=\"将···\">将压力变成动力</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q37_s1_2_s7",
-                  "html": "②要正确看待顺与逆。",
-                  "text": "②要正确看待顺与逆。",
-                  "start": 94.504,
-                  "end": 96.744
-                },
-                {
-                  "id": "pol_sp_q37_s1_2_s8",
-                  "html": "无论<strong class=\"xt-keyword cloze\" data-cloze=\"顺境还是逆境\" data-ghost=\"顺···\">顺境还是逆境</strong>，对人生的作用<strong class=\"xt-keyword cloze\" data-cloze=\"都可能是双面的\" data-ghost=\"都···\">都可能是双面的</strong>，关键是怎样去<strong class=\"xt-keyword cloze\" data-cloze=\"认识和对待它们\" data-ghost=\"认···\">认识和对待它们</strong>。",
-                  "text": "无论顺境还是逆境，对人生的作用都可能是双面的，关键是怎样去认识和对待它们。",
-                  "start": 97.064,
-                  "end": 103.224
-                },
-                {
-                  "id": "pol_sp_q37_s1_2_s9",
-                  "html": "身处逆境时要<strong class=\"xt-keyword cloze\" data-cloze=\"迎难而上\" data-ghost=\"迎···\">迎难而上</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"将压力变成动力\" data-ghost=\"将···\">将压力变成动力</strong>。",
-                  "text": "身处逆境时要迎难而上，将压力变成动力。",
-                  "start": 103.232,
-                  "end": 106.584
-                }
-              ]
+              "tts_id": "pol_sp_q37_s1_2_l1_7",
+              "start": 79.502,
+              "end": 83.022
             }
           ],
-          "anlang_start": 52.68,
-          "anlang_end": 106.832
+          "lead_start": 59.062,
+          "lead_end": 63.302,
+          "anlang_start": 59.062,
+          "anlang_end": 105.878
         },
         {
           "id": "pol_sp_q37_s2_1",
@@ -47166,119 +49632,284 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套二",
           "question": "如何理解“革命理想、革命信念能够迸发出克顽敌、撼山岳的无穷力量”？",
           "approach": "革命理想、革命信念、无穷力量→原理：理想信念",
-          "triggers": "革命理想、革命信念、无穷力量→原理：理想信念",
-          "lead_start": 107.632,
-          "lead_end": 109.888,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【理想信念 → 是什么】",
-              "levels": [
-                "理想信念",
-                "是什么"
-              ],
-              "depth": 1,
-              "label_start": 110.388,
-              "label_end": 112.164,
-              "html": "①理想<strong class=\"xt-keyword cloze\" data-cloze=\"指引\" data-ghost=\"指···\">指引</strong>人生方向，信念<strong class=\"xt-keyword cloze\" data-cloze=\"决定\" data-ghost=\"决···\">决定</strong>事业成败。②理想信念是人的精神世界的<strong class=\"xt-keyword cloze\" data-cloze=\"核心\" data-ghost=\"核···\">核心</strong>，是精神之<strong class=\"xt-keyword cloze\" data-cloze=\"“钙”\" data-ghost=\"钙···\">“钙”</strong>，会产生巨大的<strong class=\"xt-keyword cloze\" data-cloze=\"精神力量\" data-ghost=\"精···\">精神力量</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "理想信念",
+              "title_html": "理想信念",
+              "title_plain": "理想信念",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s2_1_s1",
-                  "html": "①理想<strong class=\"xt-keyword cloze\" data-cloze=\"指引\" data-ghost=\"指···\">指引</strong>人生方向，信念<strong class=\"xt-keyword cloze\" data-cloze=\"决定\" data-ghost=\"决···\">决定</strong>事业成败。",
-                  "text": "①理想指引人生方向，信念决定事业成败。",
-                  "start": 112.544,
-                  "end": 116.544
+                  "kind": "l2_box",
+                  "title_raw": "是什么",
+                  "title_html": "是什么",
+                  "title_plain": "是什么",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①理想{{指引}}人生方向，信念{{决定}}事业成败",
+                      "text_html": "①理想<strong class=\"xt-keyword cloze\" data-cloze=\"指引\" data-ghost=\"指···\">指引</strong>人生方向，信念<strong class=\"xt-keyword cloze\" data-cloze=\"决定\" data-ghost=\"决···\">决定</strong>事业成败",
+                      "text_plain": "①理想指引人生方向，信念决定事业成败",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s2_1_lf_3",
+                      "tts_id": "pol_sp_q37_s2_1_lf_3",
+                      "start": 111.406,
+                      "end": 115.238
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②是人的{{精神世界的核心}}，是精神之{{“钙”}}",
+                      "text_html": "②是人的<strong class=\"xt-keyword cloze\" data-cloze=\"精神世界的核心\" data-ghost=\"精···\">精神世界的核心</strong>，是精神之<strong class=\"xt-keyword cloze\" data-cloze=\"“钙”\" data-ghost=\"钙···\">“钙”</strong>",
+                      "text_plain": "②是人的精神世界的核心，是精神之“钙”",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s2_1_lf_4",
+                      "tts_id": "pol_sp_q37_s2_1_lf_4",
+                      "start": 115.608,
+                      "end": 118.968
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "③会产生巨大的{{精神力量}}",
+                      "text_html": "③会产生巨大的<strong class=\"xt-keyword cloze\" data-cloze=\"精神力量\" data-ghost=\"精···\">精神力量</strong>",
+                      "text_plain": "③会产生巨大的精神力量",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s2_1_lf_5",
+                      "tts_id": "pol_sp_q37_s2_1_lf_5",
+                      "start": 119.258,
+                      "end": 121.658
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s2_1_l2_2",
+                  "start": 110.598,
+                  "end": 111.398
                 },
                 {
-                  "id": "pol_sp_q37_s2_1_s2",
-                  "html": "②理想信念是人的精神世界的<strong class=\"xt-keyword cloze\" data-cloze=\"核心\" data-ghost=\"核···\">核心</strong>，是精神之<strong class=\"xt-keyword cloze\" data-cloze=\"“钙”\" data-ghost=\"钙···\">“钙”</strong>，会产生巨大的<strong class=\"xt-keyword cloze\" data-cloze=\"精神力量\" data-ghost=\"精···\">精神力量</strong>。",
-                  "text": "②理想信念是人的精神世界的核心，是精神之“钙”，会产生巨大的精神力量。",
-                  "start": 116.864,
-                  "end": 122.784
+                  "kind": "l2_box",
+                  "title_raw": "作用",
+                  "title_html": "作用",
+                  "title_plain": "作用",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "昭示奋斗{{目标}}",
+                      "text_html": "昭示奋斗<strong class=\"xt-keyword cloze\" data-cloze=\"目标\" data-ghost=\"目···\">目标</strong>",
+                      "text_plain": "昭示奋斗目标",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s2_1_lf_7",
+                      "tts_id": "pol_sp_q37_s2_1_lf_7",
+                      "start": 122.908,
+                      "end": 124.028
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "催生前进{{动力}}",
+                      "text_html": "催生前进<strong class=\"xt-keyword cloze\" data-cloze=\"动力\" data-ghost=\"动···\">动力</strong>",
+                      "text_plain": "催生前进动力",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s2_1_lf_8",
+                      "tts_id": "pol_sp_q37_s2_1_lf_8",
+                      "start": 124.348,
+                      "end": 125.788
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "提供精神{{支柱}}",
+                      "text_html": "提供精神<strong class=\"xt-keyword cloze\" data-cloze=\"支柱\" data-ghost=\"支···\">支柱</strong>",
+                      "text_plain": "提供精神支柱",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s2_1_lf_9",
+                      "tts_id": "pol_sp_q37_s2_1_lf_9",
+                      "start": 126.078,
+                      "end": 127.438
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "提高精神{{境界}}",
+                      "text_html": "提高精神<strong class=\"xt-keyword cloze\" data-cloze=\"境界\" data-ghost=\"境···\">境界</strong>",
+                      "text_plain": "提高精神境界",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s2_1_lf_10",
+                      "tts_id": "pol_sp_q37_s2_1_lf_10",
+                      "start": 128.158,
+                      "end": 129.438
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s2_1_l2_6",
+                  "start": 121.948,
+                  "end": 122.428
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q37_s2_1_l1_1",
+              "start": 108.918,
+              "end": 110.358
             },
             {
-              "label": "【理想信念 → 作用】",
-              "levels": [
-                "理想信念",
-                "作用"
-              ],
-              "depth": 1,
-              "label_start": 123.524,
-              "label_end": 125.3,
-              "html": "③理想信念昭示<strong class=\"xt-keyword cloze\" data-cloze=\"奋斗目标\" data-ghost=\"奋···\">奋斗目标</strong>、催生<strong class=\"xt-keyword cloze\" data-cloze=\"前进动力\" data-ghost=\"前···\">前进动力</strong>、提供<strong class=\"xt-keyword cloze\" data-cloze=\"精神支柱\" data-ghost=\"精···\">精神支柱</strong>、提高<strong class=\"xt-keyword cloze\" data-cloze=\"精神境界\" data-ghost=\"精···\">精神境界</strong>。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "信念的特点",
+              "title_html": "信念的特点",
+              "title_plain": "信念的特点",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s2_1_s3",
-                  "html": "③理想信念昭示<strong class=\"xt-keyword cloze\" data-cloze=\"奋斗目标\" data-ghost=\"奋···\">奋斗目标</strong>、催生<strong class=\"xt-keyword cloze\" data-cloze=\"前进动力\" data-ghost=\"前···\">前进动力</strong>、提供<strong class=\"xt-keyword cloze\" data-cloze=\"精神支柱\" data-ghost=\"精···\">精神支柱</strong>、提高<strong class=\"xt-keyword cloze\" data-cloze=\"精神境界\" data-ghost=\"精···\">精神境界</strong>。",
-                  "text": "③理想信念昭示奋斗目标、催生前进动力、提供精神支柱、提高精神境界。",
-                  "start": 125.68,
-                  "end": 132.48
+                  "cue": "",
+                  "text_raw": "①{{执着性}}，一旦形成就不会轻易改变",
+                  "text_html": "①<strong class=\"xt-keyword cloze\" data-cloze=\"执着性\" data-ghost=\"执···\">执着性</strong>，一旦形成就不会轻易改变",
+                  "text_plain": "①执着性，一旦形成就不会轻易改变",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s2_1_lf_12",
+                  "tts_id": "pol_sp_q37_s2_1_lf_12",
+                  "start": 131.488,
+                  "end": 134.768
+                },
+                {
+                  "cue": "",
+                  "text_raw": "②{{支撑性}}，是一个人经受实践考验而始终坚守理想的精神力量",
+                  "text_html": "②<strong class=\"xt-keyword cloze\" data-cloze=\"支撑性\" data-ghost=\"支···\">支撑性</strong>，是一个人经受实践考验而始终坚守理想的精神力量",
+                  "text_plain": "②支撑性，是一个人经受实践考验而始终坚守理想的精神力量",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s2_1_lf_13",
+                  "tts_id": "pol_sp_q37_s2_1_lf_13",
+                  "start": 135.138,
+                  "end": 140.418
+                },
+                {
+                  "cue": "",
+                  "text_raw": "③信仰是{{最高层次}}的信念，具有最大的统摄力",
+                  "text_html": "③信仰是<strong class=\"xt-keyword cloze\" data-cloze=\"最高层次\" data-ghost=\"最···\">最高层次</strong>的信念，具有最大的统摄力",
+                  "text_plain": "③信仰是最高层次的信念，具有最大的统摄力",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s2_1_lf_14",
+                  "tts_id": "pol_sp_q37_s2_1_lf_14",
+                  "start": 140.868,
+                  "end": 144.948
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q37_s2_1_l1_11",
+              "start": 129.728,
+              "end": 131.248
             },
             {
-              "label": "【信念的特点】",
-              "levels": [
-                "信念的特点"
-              ],
-              "depth": 0,
-              "label_start": 133.228,
-              "label_end": 134.524,
-              "html": "①信念具有<strong class=\"xt-keyword cloze\" data-cloze=\"执着性\" data-ghost=\"执···\">执着性</strong>，一旦形成就不会轻易改变。②信念具有<strong class=\"xt-keyword cloze\" data-cloze=\"支撑性\" data-ghost=\"支···\">支撑性</strong>，是一个人<strong class=\"xt-keyword cloze\" data-cloze=\"经受实践考验而始终坚守理想\" data-ghost=\"经···\">经受实践考验而始终坚守理想</strong>的精神力量。③信仰是<strong class=\"xt-keyword cloze\" data-cloze=\"最高层次\" data-ghost=\"最···\">最高层次</strong>的信念，具有最大的统摄力。",
-              "clauses": [
+              "idx": 3,
+              "title_raw": "青年如何做",
+              "title_html": "青年如何做",
+              "title_plain": "青年如何做",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s2_1_s4",
-                  "html": "①信念具有<strong class=\"xt-keyword cloze\" data-cloze=\"执着性\" data-ghost=\"执···\">执着性</strong>，一旦形成就不会轻易改变。",
-                  "text": "①信念具有执着性，一旦形成就不会轻易改变。",
-                  "start": 134.904,
-                  "end": 138.897
+                  "cue": "",
+                  "text_raw": "①走好新时代的长征路，要{{坚定理想信念}}",
+                  "text_html": "①走好新时代的长征路，要<strong class=\"xt-keyword cloze\" data-cloze=\"坚定理想信念\" data-ghost=\"坚···\">坚定理想信念</strong>",
+                  "text_plain": "①走好新时代的长征路，要坚定理想信念",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s2_1_lf_16",
+                  "tts_id": "pol_sp_q37_s2_1_lf_16",
+                  "start": 147.078,
+                  "end": 150.998
                 },
                 {
-                  "id": "pol_sp_q37_s2_1_s5",
-                  "html": "②信念具有<strong class=\"xt-keyword cloze\" data-cloze=\"支撑性\" data-ghost=\"支···\">支撑性</strong>，是一个人<strong class=\"xt-keyword cloze\" data-cloze=\"经受实践考验而始终坚守理想\" data-ghost=\"经···\">经受实践考验而始终坚守理想</strong>的精神力量。",
-                  "text": "②信念具有支撑性，是一个人经受实践考验而始终坚守理想的精神力量。",
-                  "start": 138.905,
-                  "end": 145.223
+                  "cue": "",
+                  "text_raw": "②要自觉做共产主义远大理想的{{坚定信仰者}}",
+                  "text_html": "②要自觉做共产主义远大理想的<strong class=\"xt-keyword cloze\" data-cloze=\"坚定信仰者\" data-ghost=\"坚···\">坚定信仰者</strong>",
+                  "text_plain": "②要自觉做共产主义远大理想的坚定信仰者",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s2_1_lf_17",
+                  "tts_id": "pol_sp_q37_s2_1_lf_17",
+                  "start": 151.288,
+                  "end": 155.208
                 },
                 {
-                  "id": "pol_sp_q37_s2_1_s6",
-                  "html": "③信仰是<strong class=\"xt-keyword cloze\" data-cloze=\"最高层次\" data-ghost=\"最···\">最高层次</strong>的信念，具有最大的统摄力。",
-                  "text": "③信仰是最高层次的信念，具有最大的统摄力。",
-                  "start": 145.231,
-                  "end": 149.304
+                  "cue": "",
+                  "text_raw": "③要做中国特色社会主义共同理想的{{实践者}}",
+                  "text_html": "③要做中国特色社会主义共同理想的<strong class=\"xt-keyword cloze\" data-cloze=\"实践者\" data-ghost=\"实···\">实践者</strong>",
+                  "text_plain": "③要做中国特色社会主义共同理想的实践者",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s2_1_lf_18",
+                  "tts_id": "pol_sp_q37_s2_1_lf_18",
+                  "start": 155.578,
+                  "end": 159.418
+                },
+                {
+                  "cue": "",
+                  "text_raw": "④要将个人理想{{融入党和国家事业}}之中",
+                  "text_html": "④要将个人理想<strong class=\"xt-keyword cloze\" data-cloze=\"融入党和国家事业\" data-ghost=\"融···\">融入党和国家事业</strong>之中",
+                  "text_plain": "④要将个人理想融入党和国家事业之中",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s2_1_lf_19",
+                  "tts_id": "pol_sp_q37_s2_1_lf_19",
+                  "start": 159.708,
+                  "end": 163.148
                 }
-              ]
-            },
-            {
-              "label": "【青年如何做】",
-              "levels": [
-                "青年如何做"
               ],
-              "depth": 0,
-              "label_start": 149.892,
-              "label_end": 151.188,
-              "html": "走好新时代的长征路，<strong class=\"xt-keyword cloze\" data-cloze=\"要坚定理想信念\" data-ghost=\"要···\">要坚定理想信念</strong>，要自觉做<strong class=\"xt-keyword cloze\" data-cloze=\"共产主义远大理想和中国特色社会主义共同理想\" data-ghost=\"共···\">共产主义远大理想和中国特色社会主义共同理想</strong>的坚定信仰者、实践者，要将个人理想<strong class=\"xt-keyword cloze\" data-cloze=\"融入党和国家事业之中\" data-ghost=\"融···\">融入党和国家事业之中</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q37_s2_1_s7",
-                  "html": "走好新时代的长征路，<strong class=\"xt-keyword cloze\" data-cloze=\"要坚定理想信念\" data-ghost=\"要···\">要坚定理想信念</strong>，",
-                  "text": "走好新时代的长征路，要坚定理想信念，",
-                  "start": 151.568,
-                  "end": 155.088
-                },
-                {
-                  "id": "pol_sp_q37_s2_1_s8",
-                  "html": "要自觉做<strong class=\"xt-keyword cloze\" data-cloze=\"共产主义远大理想和中国特色社会主义共同理想\" data-ghost=\"共···\">共产主义远大理想和中国特色社会主义共同理想</strong>的坚定信仰者、实践者，要将个人理想<strong class=\"xt-keyword cloze\" data-cloze=\"融入党和国家事业之中\" data-ghost=\"融···\">融入党和国家事业之中</strong>。",
-                  "text": "要自觉做共产主义远大理想和中国特色社会主义共同理想的坚定信仰者、实践者，要将个人理想融入党和国家事业之中。",
-                  "start": 155.328,
-                  "end": 164.688
-                }
-              ]
+              "tts_id": "pol_sp_q37_s2_1_l1_15",
+              "start": 145.318,
+              "end": 146.758
             }
           ],
-          "anlang_start": 107.632,
-          "anlang_end": 165.024
+          "lead_start": 106.708,
+          "lead_end": 108.548,
+          "anlang_start": 106.708,
+          "anlang_end": 163.484
         },
         {
           "id": "pol_sp_q37_s2_2",
@@ -47288,87 +49919,226 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套二",
           "question": "从传承红色基因和中国革命道德的当代价值的角度，说明为什么要弘扬伟大长征精神。",
           "approach": "传承红色基因，发扬中国革命道德的当代价值；弘扬伟大长征精神",
-          "triggers": "传承红色基因，发扬中国革命道德的当代价值；弘扬伟大长征精神",
-          "lead_start": 165.824,
-          "lead_end": 169.664,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【中国革命道德 → 是什么】",
-              "levels": [
-                "中国革命道德",
-                "是什么"
-              ],
-              "depth": 1,
-              "label_start": 170.164,
-              "label_end": 172.252,
-              "html": "①中国革命道德是<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义道德\" data-ghost=\"社···\">社会主义道德</strong>的红色基因，是中国共产党领导全体人民<strong class=\"xt-keyword cloze\" data-cloze=\"实现民族独立、人民解放\" data-ghost=\"实···\">实现民族独立、人民解放</strong>的精神支撑。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "中国革命道德",
+              "title_html": "中国革命道德",
+              "title_plain": "中国革命道德",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s2_2_s1",
-                  "html": "①中国革命道德是<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义道德\" data-ghost=\"社···\">社会主义道德</strong>的红色基因，是中国共产党领导全体人民<strong class=\"xt-keyword cloze\" data-cloze=\"实现民族独立、人民解放\" data-ghost=\"实···\">实现民族独立、人民解放</strong>的精神支撑。",
-                  "text": "①中国革命道德是社会主义道德的红色基因，是中国共产党领导全体人民实现民族独立、人民解放的精神支撑。",
-                  "start": 172.632,
-                  "end": 182.392
-                }
-              ]
-            },
-            {
-              "label": "【中国革命道德 → 意义】",
-              "levels": [
-                "中国革命道德",
-                "意义"
-              ],
-              "depth": 1,
-              "label_start": 183.228,
-              "label_end": 185.388,
-              "html": "②继承和弘扬中国革命道德，有利于加强和巩固<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义和共产主义\" data-ghost=\"社···\">社会主义和共产主义</strong>的理想信念，有利于培育和践行<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义核心价值观\" data-ghost=\"社···\">社会主义核心价值观</strong>，有利于引导人们<strong class=\"xt-keyword cloze\" data-cloze=\"树立正确的道德观\" data-ghost=\"树···\">树立正确的道德观</strong>，有利于培育良好的<strong class=\"xt-keyword cloze\" data-cloze=\"社会道德风尚\" data-ghost=\"社···\">社会道德风尚</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q37_s2_2_s2",
-                  "html": "②继承和弘扬中国革命道德，有利于加强和巩固<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义和共产主义\" data-ghost=\"社···\">社会主义和共产主义</strong>的理想信念，",
-                  "text": "②继承和弘扬中国革命道德，有利于加强和巩固社会主义和共产主义的理想信念，",
-                  "start": 185.768,
-                  "end": 192.328
+                  "kind": "l2_box",
+                  "title_raw": "是什么",
+                  "title_html": "是什么",
+                  "title_plain": "是什么",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①是社会主义道德的{{红色基因}}",
+                      "text_html": "①是社会主义道德的<strong class=\"xt-keyword cloze\" data-cloze=\"红色基因\" data-ghost=\"红···\">红色基因</strong>",
+                      "text_plain": "①是社会主义道德的红色基因",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s2_2_lf_3",
+                      "tts_id": "pol_sp_q37_s2_2_lf_3",
+                      "start": 170.574,
+                      "end": 173.134
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②是党领导人民{{实现民族独立、人民解放}}的精神支撑",
+                      "text_html": "②是党领导人民<strong class=\"xt-keyword cloze\" data-cloze=\"实现民族独立、人民解放\" data-ghost=\"实···\">实现民族独立、人民解放</strong>的精神支撑",
+                      "text_plain": "②是党领导人民实现民族独立、人民解放的精神支撑",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s2_2_lf_4",
+                      "tts_id": "pol_sp_q37_s2_2_lf_4",
+                      "start": 173.504,
+                      "end": 178.224
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s2_2_l2_2",
+                  "start": 169.804,
+                  "end": 170.444
                 },
                 {
-                  "id": "pol_sp_q37_s2_2_s3",
-                  "html": "有利于培育和践行<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义核心价值观\" data-ghost=\"社···\">社会主义核心价值观</strong>，有利于引导人们<strong class=\"xt-keyword cloze\" data-cloze=\"树立正确的道德观\" data-ghost=\"树···\">树立正确的道德观</strong>，有利于培育良好的<strong class=\"xt-keyword cloze\" data-cloze=\"社会道德风尚\" data-ghost=\"社···\">社会道德风尚</strong>。",
-                  "text": "有利于培育和践行社会主义核心价值观，有利于引导人们树立正确的道德观，有利于培育良好的社会道德风尚。",
-                  "start": 192.568,
-                  "end": 200.408
+                  "kind": "l2_box",
+                  "title_raw": "意义",
+                  "title_html": "意义",
+                  "title_plain": "意义",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "继承和弘扬中国革命道德，有利于：",
+                      "title_html": "继承和弘扬中国革命道德，有利于：",
+                      "title_plain": "继承和弘扬中国革命道德，有利于：",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "",
+                          "text_raw": "①加强和巩固{{社会主义和共产主义}}的理想信念",
+                          "text_html": "①加强和巩固<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义和共产主义\" data-ghost=\"社···\">社会主义和共产主义</strong>的理想信念",
+                          "text_plain": "①加强和巩固社会主义和共产主义的理想信念",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q37_s2_2_lf_7",
+                          "tts_id": "pol_sp_q37_s2_2_lf_7",
+                          "start": 182.724,
+                          "end": 186.724
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "②培育和践行{{社会主义核心价值观}}",
+                          "text_html": "②培育和践行<strong class=\"xt-keyword cloze\" data-cloze=\"社会主义核心价值观\" data-ghost=\"社···\">社会主义核心价值观</strong>",
+                          "text_plain": "②培育和践行社会主义核心价值观",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q37_s2_2_lf_8",
+                          "tts_id": "pol_sp_q37_s2_2_lf_8",
+                          "start": 187.094,
+                          "end": 189.894
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "③引导人们{{树立正确的道德观}}",
+                          "text_html": "③引导人们<strong class=\"xt-keyword cloze\" data-cloze=\"树立正确的道德观\" data-ghost=\"树···\">树立正确的道德观</strong>",
+                          "text_plain": "③引导人们树立正确的道德观",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q37_s2_2_lf_9",
+                          "tts_id": "pol_sp_q37_s2_2_lf_9",
+                          "start": 190.264,
+                          "end": 192.904
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "④培育良好的{{社会道德风尚}}",
+                          "text_html": "④培育良好的<strong class=\"xt-keyword cloze\" data-cloze=\"社会道德风尚\" data-ghost=\"社···\">社会道德风尚</strong>",
+                          "text_plain": "④培育良好的社会道德风尚",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q37_s2_2_lf_10",
+                          "tts_id": "pol_sp_q37_s2_2_lf_10",
+                          "start": 193.354,
+                          "end": 195.594
+                        }
+                      ],
+                      "tts_id": "pol_sp_q37_s2_2_l3_6",
+                      "start": 179.154,
+                      "end": 182.434
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s2_2_l2_5",
+                  "start": 178.514,
+                  "end": 178.914
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q37_s2_2_l1_1",
+              "start": 168.124,
+              "end": 169.484
             },
             {
-              "label": "【伟大长征精神 → 是什么 / 意义】",
-              "levels": [
-                "伟大长征精神",
-                "是什么 / 意义"
-              ],
-              "depth": 1,
-              "label_start": 201.164,
-              "label_end": 204.14,
-              "html": "伟大长征精神是中国共产党人<strong class=\"xt-keyword cloze\" data-cloze=\"红色基因和精神谱系\" data-ghost=\"红···\">红色基因和精神谱系</strong>的重要组成部分，永远是激励我们<strong class=\"xt-keyword cloze\" data-cloze=\"战胜困难、勇往直前\" data-ghost=\"战···\">战胜困难、勇往直前</strong>的宝贵财富和强大动力。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "伟大长征精神",
+              "title_html": "伟大长征精神",
+              "title_plain": "伟大长征精神",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s2_2_s4",
-                  "html": "伟大长征精神是中国共产党人<strong class=\"xt-keyword cloze\" data-cloze=\"红色基因和精神谱系\" data-ghost=\"红···\">红色基因和精神谱系</strong>的重要组成部分，",
-                  "text": "伟大长征精神是中国共产党人红色基因和精神谱系的重要组成部分，",
-                  "start": 204.52,
-                  "end": 209.8
+                  "kind": "l2_box",
+                  "title_raw": "是什么",
+                  "title_html": "是什么",
+                  "title_plain": "是什么",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "是中国共产党人{{红色基因和精神谱系}}的重要组成部分",
+                      "text_html": "是中国共产党人<strong class=\"xt-keyword cloze\" data-cloze=\"红色基因和精神谱系\" data-ghost=\"红···\">红色基因和精神谱系</strong>的重要组成部分",
+                      "text_plain": "是中国共产党人红色基因和精神谱系的重要组成部分",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s2_2_lf_13",
+                      "tts_id": "pol_sp_q37_s2_2_lf_13",
+                      "start": 198.974,
+                      "end": 203.134
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s2_2_l2_12",
+                  "start": 198.124,
+                  "end": 198.764
                 },
                 {
-                  "id": "pol_sp_q37_s2_2_s5",
-                  "html": "永远是激励我们<strong class=\"xt-keyword cloze\" data-cloze=\"战胜困难、勇往直前\" data-ghost=\"战···\">战胜困难、勇往直前</strong>的宝贵财富和强大动力。",
-                  "text": "永远是激励我们战胜困难、勇往直前的宝贵财富和强大动力。",
-                  "start": 210.12,
-                  "end": 215.0
+                  "kind": "l2_box",
+                  "title_raw": "意义",
+                  "title_html": "意义",
+                  "title_plain": "意义",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "是激励我们{{战胜困难、勇往直前}}的宝贵财富和强大动力",
+                      "text_html": "是激励我们<strong class=\"xt-keyword cloze\" data-cloze=\"战胜困难、勇往直前\" data-ghost=\"战···\">战胜困难、勇往直前</strong>的宝贵财富和强大动力",
+                      "text_plain": "是激励我们战胜困难、勇往直前的宝贵财富和强大动力",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s2_2_lf_15",
+                      "tts_id": "pol_sp_q37_s2_2_lf_15",
+                      "start": 204.144,
+                      "end": 208.224
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s2_2_l2_14",
+                  "start": 203.424,
+                  "end": 203.824
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q37_s2_2_l1_11",
+              "start": 195.884,
+              "end": 197.884
             }
           ],
-          "anlang_start": 165.824,
-          "anlang_end": 215.24
+          "lead_start": 164.314,
+          "lead_end": 167.754,
+          "anlang_start": 164.314,
+          "anlang_end": 208.466
         },
         {
           "id": "pol_sp_q37_s3_1",
@@ -47378,159 +50148,367 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套三",
           "question": "处在大好年华的青年，应如何“接过历史的‘接力棒’，把个人故事书写进时代篇章”？",
           "approach": "把个人故事书写进时代篇章→个人理想与社会理想、人生追求",
-          "triggers": "把个人故事书写进时代篇章→个人理想与社会理想、人生追求",
-          "lead_start": 216.04,
-          "lead_end": 218.368,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【人生价值 → 衡量标准（今天）】",
-              "levels": [
-                "人生价值",
-                "衡量标准（今天）"
-              ],
-              "depth": 1,
-              "label_start": 218.868,
-              "label_end": 221.844,
-              "html": "①在今天，衡量人生价值的标准，<strong class=\"xt-keyword cloze\" data-cloze=\"最重要的\" data-ghost=\"最···\">最重要的</strong>就是看一个人<strong class=\"xt-keyword cloze\" data-cloze=\"是否用自己的劳动和聪明才智为国家和社会真诚奉献\" data-ghost=\"是···\">是否用自己的劳动和聪明才智为国家和社会真诚奉献</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"为人民群众尽心尽力服务\" data-ghost=\"为···\">为人民群众尽心尽力服务</strong>。只要踏实劳动，在平凡岗位上也能干出不平凡的业绩。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "人生价值",
+              "title_html": "人生价值",
+              "title_plain": "人生价值",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s3_1_s1",
-                  "html": "①在今天，衡量人生价值的标准，<strong class=\"xt-keyword cloze\" data-cloze=\"最重要的\" data-ghost=\"最···\">最重要的</strong>就是看一个人<strong class=\"xt-keyword cloze\" data-cloze=\"是否用自己的劳动和聪明才智为国家和社会真诚奉献\" data-ghost=\"是···\">是否用自己的劳动和聪明才智为国家和社会真诚奉献</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"为人民群众尽心尽力服务\" data-ghost=\"为···\">为人民群众尽心尽力服务</strong>。",
-                  "text": "①在今天，衡量人生价值的标准，最重要的就是看一个人是否用自己的劳动和聪明才智为国家和社会真诚奉献，为人民群众尽心尽力服务。",
-                  "start": 222.224,
-                  "end": 233.744
+                  "kind": "l2_box",
+                  "title_raw": "衡量标准（今天）",
+                  "title_html": "衡量标准（今天）",
+                  "title_plain": "衡量标准（今天）",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "看一个人是否用自己的劳动和聪明才智：",
+                      "title_html": "看一个人是否用自己的劳动和聪明才智：",
+                      "title_plain": "看一个人是否用自己的劳动和聪明才智：",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "",
+                          "text_raw": "①为国家和社会{{真诚奉献}}",
+                          "text_html": "①为国家和社会<strong class=\"xt-keyword cloze\" data-cloze=\"真诚奉献\" data-ghost=\"真···\">真诚奉献</strong>",
+                          "text_plain": "①为国家和社会真诚奉献",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q37_s3_1_lf_4",
+                          "tts_id": "pol_sp_q37_s3_1_lf_4",
+                          "start": 218.086,
+                          "end": 220.486
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "②为人民群众尽心尽力{{服务}}",
+                          "text_html": "②为人民群众尽心尽力<strong class=\"xt-keyword cloze\" data-cloze=\"服务\" data-ghost=\"服···\">服务</strong>",
+                          "text_plain": "②为人民群众尽心尽力服务",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q37_s3_1_lf_5",
+                          "tts_id": "pol_sp_q37_s3_1_lf_5",
+                          "start": 220.856,
+                          "end": 223.656
+                        }
+                      ],
+                      "tts_id": "pol_sp_q37_s3_1_l3_3",
+                      "start": 214.756,
+                      "end": 217.716
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "只要踏实劳动，在平凡岗位上也能干出不平凡的业绩",
+                      "text_html": "只要踏实劳动，在平凡岗位上也能干出不平凡的业绩",
+                      "text_plain": "只要踏实劳动，在平凡岗位上也能干出不平凡的业绩",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s3_1_lf_6",
+                      "tts_id": "pol_sp_q37_s3_1_lf_6",
+                      "start": 223.866,
+                      "end": 228.186
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s3_1_l2_2",
+                  "start": 213.266,
+                  "end": 214.386
                 },
                 {
-                  "id": "pol_sp_q37_s3_1_s2",
-                  "html": "只要踏实劳动，在平凡岗位上也能干出不平凡的业绩。",
-                  "text": "只要踏实劳动，在平凡岗位上也能干出不平凡的业绩。",
-                  "start": 234.144,
-                  "end": 238.304
+                  "kind": "l2_box",
+                  "title_raw": "青年怎么做",
+                  "title_html": "青年怎么做",
+                  "title_plain": "青年怎么做",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "①2个融入：要把自己的小我",
+                      "title_html": "①2个融入：要把自己的小我",
+                      "title_plain": "①2个融入：要把自己的小我",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "",
+                          "text_raw": "融入{{祖国的大我}}",
+                          "text_html": "融入<strong class=\"xt-keyword cloze\" data-cloze=\"祖国的大我\" data-ghost=\"祖···\">祖国的大我</strong>",
+                          "text_plain": "融入祖国的大我",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q37_s3_1_lf_9",
+                          "tts_id": "pol_sp_q37_s3_1_lf_9",
+                          "start": 232.846,
+                          "end": 234.526
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "融入{{人民的大我}}",
+                          "text_html": "融入<strong class=\"xt-keyword cloze\" data-cloze=\"人民的大我\" data-ghost=\"人···\">人民的大我</strong>",
+                          "text_plain": "融入人民的大我",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q37_s3_1_lf_10",
+                          "tts_id": "pol_sp_q37_s3_1_lf_10",
+                          "start": 234.534,
+                          "end": 236.046
+                        }
+                      ],
+                      "tts_id": "pol_sp_q37_s3_1_l3_8",
+                      "start": 229.836,
+                      "end": 232.556
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②3个同：与历史{{同向}}、与祖国{{同行}}、与人民{{同在}}",
+                      "text_html": "②3个同：与历史<strong class=\"xt-keyword cloze\" data-cloze=\"同向\" data-ghost=\"同···\">同向</strong>、与祖国<strong class=\"xt-keyword cloze\" data-cloze=\"同行\" data-ghost=\"同···\">同行</strong>、与人民<strong class=\"xt-keyword cloze\" data-cloze=\"同在\" data-ghost=\"同···\">同在</strong>",
+                      "text_plain": "②3个同：与历史同向、与祖国同行、与人民同在",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s3_1_lf_11",
+                      "tts_id": "pol_sp_q37_s3_1_lf_11",
+                      "start": 236.336,
+                      "end": 241.056
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s3_1_l2_7",
+                  "start": 228.556,
+                  "end": 229.516
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q37_s3_1_l1_1",
+              "start": 211.586,
+              "end": 213.026
             },
             {
-              "label": "【人生价值 → 青年怎么做】",
-              "levels": [
-                "人生价值",
-                "青年怎么做"
-              ],
-              "depth": 1,
-              "label_start": 239.132,
-              "label_end": 241.388,
-              "html": "②青年要<strong class=\"xt-keyword cloze\" data-cloze=\"把自己的小我融入祖国的大我、人民的大我\" data-ghost=\"把···\">把自己的小我融入祖国的大我、人民的大我</strong>之中，与<strong class=\"xt-keyword cloze\" data-cloze=\"历史同向\" data-ghost=\"历···\">历史同向</strong>、与<strong class=\"xt-keyword cloze\" data-cloze=\"祖国同行\" data-ghost=\"祖···\">祖国同行</strong>、与<strong class=\"xt-keyword cloze\" data-cloze=\"人民同在\" data-ghost=\"人···\">人民同在</strong>，最大限度地实现人生价值。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "人生追求",
+              "title_html": "人生追求",
+              "title_plain": "人生追求",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s3_1_s3",
-                  "html": "②青年要<strong class=\"xt-keyword cloze\" data-cloze=\"把自己的小我融入祖国的大我、人民的大我\" data-ghost=\"把···\">把自己的小我融入祖国的大我、人民的大我</strong>之中，",
-                  "text": "②青年要把自己的小我融入祖国的大我、人民的大我之中，",
-                  "start": 241.768,
-                  "end": 246.808
+                  "kind": "l2_box",
+                  "title_raw": "是什么",
+                  "title_html": "是什么",
+                  "title_plain": "是什么",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "{{“服务人民、奉献社会”}}代表了人类社会迄今最先进的人生追求",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"“服务人民、奉献社会”\" data-ghost=\"服···\">“服务人民、奉献社会”</strong>代表了人类社会迄今最先进的人生追求",
+                      "text_plain": "“服务人民、奉献社会”代表了人类社会迄今最先进的人生追求",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s3_1_lf_14",
+                      "tts_id": "pol_sp_q37_s3_1_lf_14",
+                      "start": 243.834,
+                      "end": 248.306
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s3_1_l2_13",
+                  "start": 243.026,
+                  "end": 243.826
                 },
                 {
-                  "id": "pol_sp_q37_s3_1_s4",
-                  "html": "与<strong class=\"xt-keyword cloze\" data-cloze=\"历史同向\" data-ghost=\"历···\">历史同向</strong>、与<strong class=\"xt-keyword cloze\" data-cloze=\"祖国同行\" data-ghost=\"祖···\">祖国同行</strong>、与<strong class=\"xt-keyword cloze\" data-cloze=\"人民同在\" data-ghost=\"人···\">人民同在</strong>，最大限度地实现人生价值。",
-                  "text": "与历史同向、与祖国同行、与人民同在，最大限度地实现人生价值。",
-                  "start": 247.128,
-                  "end": 252.968
+                  "kind": "l2_box",
+                  "title_raw": "重要性",
+                  "title_html": "重要性",
+                  "title_plain": "重要性",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "只有确立了服务人民、奉献社会的人生追求",
+                      "title_html": "只有确立了服务人民、奉献社会的人生追求",
+                      "title_plain": "只有确立了服务人民、奉献社会的人生追求",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "",
+                          "text_raw": "①才能{{把握}}人生目标",
+                          "text_html": "①才能<strong class=\"xt-keyword cloze\" data-cloze=\"把握\" data-ghost=\"把···\">把握</strong>人生目标",
+                          "text_plain": "①才能把握人生目标",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q37_s3_1_lf_17",
+                          "tts_id": "pol_sp_q37_s3_1_lf_17",
+                          "start": 253.206,
+                          "end": 254.726
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "②才能以正确的人生态度{{对待人生}}",
+                          "text_html": "②才能以正确的人生态度<strong class=\"xt-keyword cloze\" data-cloze=\"对待人生\" data-ghost=\"对···\">对待人生</strong>",
+                          "text_plain": "②才能以正确的人生态度对待人生",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q37_s3_1_lf_18",
+                          "tts_id": "pol_sp_q37_s3_1_lf_18",
+                          "start": 255.126,
+                          "end": 257.846
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "③才能{{掌握}}正确的人生价值标准",
+                          "text_html": "③才能<strong class=\"xt-keyword cloze\" data-cloze=\"掌握\" data-ghost=\"掌···\">掌握</strong>正确的人生价值标准",
+                          "text_plain": "③才能掌握正确的人生价值标准",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q37_s3_1_lf_19",
+                          "tts_id": "pol_sp_q37_s3_1_lf_19",
+                          "start": 258.216,
+                          "end": 260.936
+                        }
+                      ],
+                      "tts_id": "pol_sp_q37_s3_1_l3_16",
+                      "start": 249.476,
+                      "end": 252.916
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s3_1_l2_15",
+                  "start": 248.676,
+                  "end": 249.236
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q37_s3_1_l1_12",
+              "start": 241.346,
+              "end": 242.706
             },
             {
-              "label": "【人生追求 → 是什么】",
-              "levels": [
-                "人生追求",
-                "是什么"
-              ],
-              "depth": 1,
-              "label_start": 253.708,
-              "label_end": 255.796,
-              "html": "①“<strong class=\"xt-keyword cloze\" data-cloze=\"服务人民、奉献社会\" data-ghost=\"服···\">服务人民、奉献社会</strong>”代表了人类社会迄今<strong class=\"xt-keyword cloze\" data-cloze=\"最先进\" data-ghost=\"最···\">最先进</strong>的人生追求。",
-              "clauses": [
+              "idx": 3,
+              "title_raw": "个人理想与社会理想",
+              "title_html": "个人理想与社会理想",
+              "title_plain": "个人理想与社会理想",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s3_1_s5",
-                  "html": "①“<strong class=\"xt-keyword cloze\" data-cloze=\"服务人民、奉献社会\" data-ghost=\"服···\">服务人民、奉献社会</strong>”代表了人类社会迄今<strong class=\"xt-keyword cloze\" data-cloze=\"最先进\" data-ghost=\"最···\">最先进</strong>的人生追求。",
-                  "text": "①“服务人民、奉献社会”代表了人类社会迄今最先进的人生追求。",
-                  "start": 256.176,
-                  "end": 261.696
-                }
-              ]
-            },
-            {
-              "label": "【人生追求 → 重要性】",
-              "levels": [
-                "人生追求",
-                "重要性"
-              ],
-              "depth": 1,
-              "label_start": 262.524,
-              "label_end": 264.444,
-              "html": "②只有确立了服务人民、奉献社会的人生追求，<strong class=\"xt-keyword cloze\" data-cloze=\"才能把握\" data-ghost=\"才···\">才能把握</strong>人生目标，<strong class=\"xt-keyword cloze\" data-cloze=\"才能以正确的人生态度\" data-ghost=\"才···\">才能以正确的人生态度</strong>对待人生，<strong class=\"xt-keyword cloze\" data-cloze=\"才能掌握\" data-ghost=\"才···\">才能掌握</strong>正确的人生价值标准。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q37_s3_1_s6",
-                  "html": "②只有确立了服务人民、奉献社会的人生追求，<strong class=\"xt-keyword cloze\" data-cloze=\"才能把握\" data-ghost=\"才···\">才能把握</strong>人生目标，",
-                  "text": "②只有确立了服务人民、奉献社会的人生追求，才能把握人生目标，",
-                  "start": 264.824,
-                  "end": 270.024
+                  "cue": "",
+                  "text_raw": "①要坚持{{个人奋斗目标与国家奋斗目标}}相统一",
+                  "text_html": "①要坚持<strong class=\"xt-keyword cloze\" data-cloze=\"个人奋斗目标与国家奋斗目标\" data-ghost=\"个···\">个人奋斗目标与国家奋斗目标</strong>相统一",
+                  "text_plain": "①要坚持个人奋斗目标与国家奋斗目标相统一",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s3_1_lf_21",
+                  "tts_id": "pol_sp_q37_s3_1_lf_21",
+                  "start": 263.786,
+                  "end": 267.946
                 },
                 {
-                  "id": "pol_sp_q37_s3_1_s7",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"才能以正确的人生态度\" data-ghost=\"才···\">才能以正确的人生态度</strong>对待人生，<strong class=\"xt-keyword cloze\" data-cloze=\"才能掌握\" data-ghost=\"才···\">才能掌握</strong>正确的人生价值标准。",
-                  "text": "才能以正确的人生态度对待人生，才能掌握正确的人生价值标准。",
-                  "start": 270.264,
-                  "end": 274.984
+                  "cue": "",
+                  "text_raw": "②把个人理想{{融入社会理想}}之中，在为社会理想奋斗的过程中实现个人理想",
+                  "text_html": "②把个人理想<strong class=\"xt-keyword cloze\" data-cloze=\"融入社会理想\" data-ghost=\"融···\">融入社会理想</strong>之中，在为社会理想奋斗的过程中实现个人理想",
+                  "text_plain": "②把个人理想融入社会理想之中，在为社会理想奋斗的过程中实现个人理想",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s3_1_lf_22",
+                  "tts_id": "pol_sp_q37_s3_1_lf_22",
+                  "start": 268.316,
+                  "end": 274.476
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q37_s3_1_l1_20",
+              "start": 261.226,
+              "end": 263.466
             },
             {
-              "label": "【个人理想与社会理想】",
-              "levels": [
-                "个人理想与社会理想"
-              ],
-              "depth": 0,
-              "label_start": 275.732,
-              "label_end": 277.892,
-              "html": "要坚持<strong class=\"xt-keyword cloze\" data-cloze=\"个人奋斗目标与国家奋斗目标\" data-ghost=\"个···\">个人奋斗目标与国家奋斗目标</strong>相统一，<strong class=\"xt-keyword cloze\" data-cloze=\"把个人理想融入社会理想之中\" data-ghost=\"把···\">把个人理想融入社会理想之中</strong>，在为社会理想奋斗的过程中实现个人理想。",
-              "clauses": [
+              "idx": 4,
+              "title_raw": "正确的择业观",
+              "title_html": "正确的择业观",
+              "title_plain": "正确的择业观",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s3_1_s8",
-                  "html": "要坚持<strong class=\"xt-keyword cloze\" data-cloze=\"个人奋斗目标与国家奋斗目标\" data-ghost=\"个···\">个人奋斗目标与国家奋斗目标</strong>相统一，",
-                  "text": "要坚持个人奋斗目标与国家奋斗目标相统一，",
-                  "start": 278.352,
-                  "end": 281.837
+                  "cue": "",
+                  "text_raw": "①要{{树立正确的}}择业观和创业观",
+                  "text_html": "①要<strong class=\"xt-keyword cloze\" data-cloze=\"树立正确的\" data-ghost=\"树···\">树立正确的</strong>择业观和创业观",
+                  "text_plain": "①要树立正确的择业观和创业观",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s3_1_lf_24",
+                  "tts_id": "pol_sp_q37_s3_1_lf_24",
+                  "start": 276.614,
+                  "end": 279.406
                 },
                 {
-                  "id": "pol_sp_q37_s3_1_s9",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"把个人理想融入社会理想之中\" data-ghost=\"把···\">把个人理想融入社会理想之中</strong>，在为社会理想奋斗的过程中实现个人理想。",
-                  "text": "把个人理想融入社会理想之中，在为社会理想奋斗的过程中实现个人理想。",
-                  "start": 281.845,
-                  "end": 287.552
+                  "cue": "",
+                  "text_raw": "②把对职业的期望与{{社会的需要、现实的可能}}结合起来",
+                  "text_html": "②把对职业的期望与<strong class=\"xt-keyword cloze\" data-cloze=\"社会的需要、现实的可能\" data-ghost=\"社···\">社会的需要、现实的可能</strong>结合起来",
+                  "text_plain": "②把对职业的期望与社会的需要、现实的可能结合起来",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s3_1_lf_25",
+                  "tts_id": "pol_sp_q37_s3_1_lf_25",
+                  "start": 279.616,
+                  "end": 284.016
                 }
-              ]
-            },
-            {
-              "label": "【正确的择业观】",
-              "levels": [
-                "正确的择业观"
               ],
-              "depth": 0,
-              "label_start": 288.148,
-              "label_end": 289.684,
-              "html": "要树立<strong class=\"xt-keyword cloze\" data-cloze=\"正确的择业观和创业观\" data-ghost=\"正···\">正确的择业观和创业观</strong>，把对职业的期望<strong class=\"xt-keyword cloze\" data-cloze=\"与社会的需要、现实的可能\" data-ghost=\"与···\">与社会的需要、现实的可能</strong>结合起来。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q37_s3_1_s10",
-                  "html": "要树立<strong class=\"xt-keyword cloze\" data-cloze=\"正确的择业观和创业观\" data-ghost=\"正···\">正确的择业观和创业观</strong>，把对职业的期望<strong class=\"xt-keyword cloze\" data-cloze=\"与社会的需要、现实的可能\" data-ghost=\"与···\">与社会的需要、现实的可能</strong>结合起来。",
-                  "text": "要树立正确的择业观和创业观，把对职业的期望与社会的需要、现实的可能结合起来。",
-                  "start": 290.064,
-                  "end": 296.704
-                }
-              ]
+              "tts_id": "pol_sp_q37_s3_1_l1_23",
+              "start": 274.846,
+              "end": 276.606
             }
           ],
-          "anlang_start": 216.04,
-          "anlang_end": 296.944
+          "lead_start": 209.296,
+          "lead_end": 211.296,
+          "anlang_start": 209.296,
+          "anlang_end": 284.192
         },
         {
           "id": "pol_sp_q37_s3_2",
@@ -47540,126 +50518,273 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套三",
           "question": "“一诺千金的坚守、一片森林的成长、一场重逢的喜悦，这是最动人的绿色故事”，殷玉珍和赛考斯的故事为我们提供了哪些启示？",
           "approach": "一诺千金→诚信；一片森林的成长→奋斗精神；一场重逢的喜悦→友善",
-          "triggers": "一诺千金→诚信；一片森林的成长→奋斗精神；一场重逢的喜悦→友善",
-          "lead_start": 297.744,
-          "lead_end": 300.792,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【诚信 → 是什么（2个规范）】",
-              "levels": [
-                "诚信",
-                "是什么（2个规范）"
-              ],
-              "depth": 1,
-              "label_start": 301.292,
-              "label_end": 304.1,
-              "html": "诚信是<strong class=\"xt-keyword cloze\" data-cloze=\"个人\" data-ghost=\"个···\">个人</strong>立身处世的<strong class=\"xt-keyword cloze\" data-cloze=\"基本价值规范\" data-ghost=\"基···\">基本价值规范</strong>，也是<strong class=\"xt-keyword cloze\" data-cloze=\"职业生活\" data-ghost=\"职···\">职业生活</strong>中的<strong class=\"xt-keyword cloze\" data-cloze=\"基本道德规范\" data-ghost=\"基···\">基本道德规范</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "诚信",
+              "title_html": "诚信",
+              "title_plain": "诚信",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s3_2_s1",
-                  "html": "诚信是<strong class=\"xt-keyword cloze\" data-cloze=\"个人\" data-ghost=\"个···\">个人</strong>立身处世的<strong class=\"xt-keyword cloze\" data-cloze=\"基本价值规范\" data-ghost=\"基···\">基本价值规范</strong>，也是<strong class=\"xt-keyword cloze\" data-cloze=\"职业生活\" data-ghost=\"职···\">职业生活</strong>中的<strong class=\"xt-keyword cloze\" data-cloze=\"基本道德规范\" data-ghost=\"基···\">基本道德规范</strong>。",
-                  "text": "诚信是个人立身处世的基本价值规范，也是职业生活中的基本道德规范。",
-                  "start": 304.48,
-                  "end": 310.16
-                }
-              ]
-            },
-            {
-              "label": "【诚信 → 启示】",
-              "levels": [
-                "诚信",
-                "启示"
-              ],
-              "depth": 1,
-              "label_start": 310.9,
-              "label_end": 312.676,
-              "html": "它启示我们，一定要<strong class=\"xt-keyword cloze\" data-cloze=\"老老实实做人、踏踏实实做事\" data-ghost=\"老···\">老老实实做人、踏踏实实做事</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q37_s3_2_s2",
-                  "html": "它启示我们，一定要<strong class=\"xt-keyword cloze\" data-cloze=\"老老实实做人、踏踏实实做事\" data-ghost=\"老···\">老老实实做人、踏踏实实做事</strong>。",
-                  "text": "它启示我们，一定要老老实实做人、踏踏实实做事。",
-                  "start": 313.056,
-                  "end": 316.976
-                }
-              ]
-            },
-            {
-              "label": "【奋斗 → 是什么】",
-              "levels": [
-                "奋斗",
-                "是什么"
-              ],
-              "depth": 1,
-              "label_start": 317.724,
-              "label_end": 319.404,
-              "html": "①伟大奋斗精神<strong class=\"xt-keyword cloze\" data-cloze=\"是中国精神的生动体现\" data-ghost=\"是···\">是中国精神的生动体现</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q37_s3_2_s3",
-                  "html": "①伟大奋斗精神<strong class=\"xt-keyword cloze\" data-cloze=\"是中国精神的生动体现\" data-ghost=\"是···\">是中国精神的生动体现</strong>。",
-                  "text": "①伟大奋斗精神是中国精神的生动体现。",
-                  "start": 319.784,
-                  "end": 323.464
-                }
-              ]
-            },
-            {
-              "label": "【奋斗 → 作用（中国精神）】",
-              "levels": [
-                "奋斗",
-                "作用（中国精神）"
-              ],
-              "depth": 1,
-              "label_start": 324.284,
-              "label_end": 326.924,
-              "html": "②中国精神是<strong class=\"xt-keyword cloze\" data-cloze=\"兴国强国之魂\" data-ghost=\"兴···\">兴国强国之魂</strong>，是凝聚中国力量的<strong class=\"xt-keyword cloze\" data-cloze=\"精神纽带\" data-ghost=\"精···\">精神纽带</strong>，是激发创新创造的<strong class=\"xt-keyword cloze\" data-cloze=\"精神动力\" data-ghost=\"精···\">精神动力</strong>，是推进复兴伟业的<strong class=\"xt-keyword cloze\" data-cloze=\"精神支柱\" data-ghost=\"精···\">精神支柱</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q37_s3_2_s4",
-                  "html": "②中国精神是<strong class=\"xt-keyword cloze\" data-cloze=\"兴国强国之魂\" data-ghost=\"兴···\">兴国强国之魂</strong>，是凝聚中国力量的<strong class=\"xt-keyword cloze\" data-cloze=\"精神纽带\" data-ghost=\"精···\">精神纽带</strong>，",
-                  "text": "②中国精神是兴国强国之魂，是凝聚中国力量的精神纽带，",
-                  "start": 327.304,
-                  "end": 332.504
+                  "kind": "l2_box",
+                  "title_raw": "是什么（2个规范）",
+                  "title_html": "是什么（2个规范）",
+                  "title_plain": "是什么（2个规范）",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "是个人{{立身处世}}的基本价值规范",
+                      "text_html": "是个人<strong class=\"xt-keyword cloze\" data-cloze=\"立身处世\" data-ghost=\"立···\">立身处世</strong>的基本价值规范",
+                      "text_plain": "是个人立身处世的基本价值规范",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s3_2_lf_3",
+                      "tts_id": "pol_sp_q37_s3_2_lf_3",
+                      "start": 290.882,
+                      "end": 293.442
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "是{{职业生活中}}的基本道德规范",
+                      "text_html": "是<strong class=\"xt-keyword cloze\" data-cloze=\"职业生活中\" data-ghost=\"职···\">职业生活中</strong>的基本道德规范",
+                      "text_plain": "是职业生活中的基本道德规范",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s3_2_lf_4",
+                      "tts_id": "pol_sp_q37_s3_2_lf_4",
+                      "start": 293.812,
+                      "end": 295.892
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s3_2_l2_2",
+                  "start": 289.152,
+                  "end": 290.512
                 },
                 {
-                  "id": "pol_sp_q37_s3_2_s5",
-                  "html": "是激发创新创造的<strong class=\"xt-keyword cloze\" data-cloze=\"精神动力\" data-ghost=\"精···\">精神动力</strong>，是推进复兴伟业的<strong class=\"xt-keyword cloze\" data-cloze=\"精神支柱\" data-ghost=\"精···\">精神支柱</strong>。",
-                  "text": "是激发创新创造的精神动力，是推进复兴伟业的精神支柱。",
-                  "start": 332.904,
-                  "end": 337.784
+                  "kind": "l2_box",
+                  "title_raw": "启示",
+                  "title_html": "启示",
+                  "title_plain": "启示",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "一定要老老实实做人、踏踏实实做事",
+                      "text_html": "一定要老老实实做人、踏踏实实做事",
+                      "text_plain": "一定要老老实实做人、踏踏实实做事",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s3_2_lf_6",
+                      "tts_id": "pol_sp_q37_s3_2_lf_6",
+                      "start": 297.142,
+                      "end": 299.782
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s3_2_l2_5",
+                  "start": 296.262,
+                  "end": 296.662
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q37_s3_2_l1_1",
+              "start": 287.952,
+              "end": 288.992
             },
             {
-              "label": "【友善】",
-              "levels": [
-                "友善"
-              ],
-              "depth": 0,
-              "label_start": 338.524,
-              "label_end": 339.484,
-              "html": "友善是维系良好人际关系和社会关系的<strong class=\"xt-keyword cloze\" data-cloze=\"基本价值准则\" data-ghost=\"基···\">基本价值准则</strong>，要求人们<strong class=\"xt-keyword cloze\" data-cloze=\"善待亲友、他人\" data-ghost=\"善···\">善待亲友、他人</strong>，对社会<strong class=\"xt-keyword cloze\" data-cloze=\"抱有善意\" data-ghost=\"抱···\">抱有善意</strong>，与自然和谐共处。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "奋斗",
+              "title_html": "奋斗",
+              "title_plain": "奋斗",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s3_2_s6",
-                  "html": "友善是维系良好人际关系和社会关系的<strong class=\"xt-keyword cloze\" data-cloze=\"基本价值准则\" data-ghost=\"基···\">基本价值准则</strong>，",
-                  "text": "友善是维系良好人际关系和社会关系的基本价值准则，",
-                  "start": 339.864,
-                  "end": 343.944
+                  "kind": "l2_box",
+                  "title_raw": "是什么",
+                  "title_html": "是什么",
+                  "title_plain": "是什么",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "伟大奋斗精神是{{中国精神}}的生动体现",
+                      "text_html": "伟大奋斗精神是<strong class=\"xt-keyword cloze\" data-cloze=\"中国精神\" data-ghost=\"中···\">中国精神</strong>的生动体现",
+                      "text_plain": "伟大奋斗精神是中国精神的生动体现",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s3_2_lf_9",
+                      "tts_id": "pol_sp_q37_s3_2_lf_9",
+                      "start": 302.0,
+                      "end": 304.792
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s3_2_l2_8",
+                  "start": 301.2,
+                  "end": 301.992
                 },
                 {
-                  "id": "pol_sp_q37_s3_2_s7",
-                  "html": "要求人们<strong class=\"xt-keyword cloze\" data-cloze=\"善待亲友、他人\" data-ghost=\"善···\">善待亲友、他人</strong>，对社会<strong class=\"xt-keyword cloze\" data-cloze=\"抱有善意\" data-ghost=\"抱···\">抱有善意</strong>，与自然和谐共处。",
-                  "text": "要求人们善待亲友、他人，对社会抱有善意，与自然和谐共处。",
-                  "start": 344.344,
-                  "end": 349.384
+                  "kind": "l2_box",
+                  "title_raw": "作用（中国精神）",
+                  "title_html": "作用（中国精神）",
+                  "title_plain": "作用（中国精神）",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①是{{兴国强国之魂}}，是凝聚中国力量的{{精神纽带}}",
+                      "text_html": "①是<strong class=\"xt-keyword cloze\" data-cloze=\"兴国强国之魂\" data-ghost=\"兴···\">兴国强国之魂</strong>，是凝聚中国力量的<strong class=\"xt-keyword cloze\" data-cloze=\"精神纽带\" data-ghost=\"精···\">精神纽带</strong>",
+                      "text_plain": "①是兴国强国之魂，是凝聚中国力量的精神纽带",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s3_2_lf_11",
+                      "tts_id": "pol_sp_q37_s3_2_lf_11",
+                      "start": 306.762,
+                      "end": 311.562
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②是激发创新创造的{{精神动力}}，是推进复兴伟业的{{精神支柱}}",
+                      "text_html": "②是激发创新创造的<strong class=\"xt-keyword cloze\" data-cloze=\"精神动力\" data-ghost=\"精···\">精神动力</strong>，是推进复兴伟业的<strong class=\"xt-keyword cloze\" data-cloze=\"精神支柱\" data-ghost=\"精···\">精神支柱</strong>",
+                      "text_plain": "②是激发创新创造的精神动力，是推进复兴伟业的精神支柱",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s3_2_lf_12",
+                      "tts_id": "pol_sp_q37_s3_2_lf_12",
+                      "start": 311.852,
+                      "end": 316.812
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s3_2_l2_10",
+                  "start": 305.082,
+                  "end": 306.442
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q37_s3_2_l1_7",
+              "start": 300.072,
+              "end": 301.192
+            },
+            {
+              "idx": 3,
+              "title_raw": "友善",
+              "title_html": "友善",
+              "title_plain": "友善",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
+                {
+                  "kind": "l2_box",
+                  "title_raw": "①是维系良好………",
+                  "title_html": "①是维系良好………",
+                  "title_plain": "①是维系良好………",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "{{人际关系}}",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"人际关系\" data-ghost=\"人···\">人际关系</strong>",
+                      "text_plain": "人际关系",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s3_2_lf_15",
+                      "tts_id": "pol_sp_q37_s3_2_lf_15",
+                      "start": 320.672,
+                      "end": 321.872
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "{{和社会关系}}",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"和社会关系\" data-ghost=\"和···\">和社会关系</strong>",
+                      "text_plain": "和社会关系",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s3_2_lf_16",
+                      "tts_id": "pol_sp_q37_s3_2_lf_16",
+                      "start": 321.88,
+                      "end": 322.912
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "→ 的基本价值准则",
+                      "text_html": "→ 的基本价值准则",
+                      "text_plain": "→ 的基本价值准则",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s3_2_lf_17",
+                      "tts_id": "pol_sp_q37_s3_2_lf_17",
+                      "start": 323.072,
+                      "end": 324.272
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s3_2_l2_14",
+                  "start": 318.542,
+                  "end": 320.542
+                },
+                {
+                  "cue": "",
+                  "text_raw": "②要求人们{{善待}}亲友、他人，对社会{{抱有善意}}，与自然和谐共处",
+                  "text_html": "②要求人们<strong class=\"xt-keyword cloze\" data-cloze=\"善待\" data-ghost=\"善···\">善待</strong>亲友、他人，对社会<strong class=\"xt-keyword cloze\" data-cloze=\"抱有善意\" data-ghost=\"抱···\">抱有善意</strong>，与自然和谐共处",
+                  "text_plain": "②要求人们善待亲友、他人，对社会抱有善意，与自然和谐共处",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q37_s3_2_lf_18",
+                  "tts_id": "pol_sp_q37_s3_2_lf_18",
+                  "start": 324.642,
+                  "end": 330.482
+                }
+              ],
+              "tts_id": "pol_sp_q37_s3_2_l1_13",
+              "start": 317.182,
+              "end": 318.142
             }
           ],
-          "anlang_start": 297.744,
-          "anlang_end": 349.72
+          "lead_start": 285.022,
+          "lead_end": 287.582,
+          "anlang_start": 285.022,
+          "anlang_end": 330.806
         },
         {
           "id": "pol_sp_q37_s4_1",
@@ -47669,100 +50794,215 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套四",
           "question": "如何理解“公共空间需要分寸感”，“自由止于他人的权利边界”？",
           "approach": "公共空间需要分寸感、权利边界→公共生活与公共秩序；依法行使权利",
-          "triggers": "公共空间需要分寸感、权利边界→公共生活与公共秩序；依法行使权利",
-          "lead_start": 350.52,
-          "lead_end": 353.736,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【有序的公共生活 → 是什么】",
-              "levels": [
-                "有序的公共生活",
-                "是什么"
-              ],
-              "depth": 1,
-              "label_start": 354.236,
-              "label_end": 356.636,
-              "html": "①公共生活<strong class=\"xt-keyword cloze\" data-cloze=\"需要公共秩序\" data-ghost=\"需···\">需要公共秩序</strong>。有序的公共生活是<strong class=\"xt-keyword cloze\" data-cloze=\"社会生产活动的重要基础\" data-ghost=\"社···\">社会生产活动的重要基础</strong>，是提高生活质量的<strong class=\"xt-keyword cloze\" data-cloze=\"基本保障\" data-ghost=\"基···\">基本保障</strong>，更是社会文明的<strong class=\"xt-keyword cloze\" data-cloze=\"重要标志\" data-ghost=\"重···\">重要标志</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "有序的公共生活",
+              "title_html": "有序的公共生活",
+              "title_plain": "有序的公共生活",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s4_1_s1",
-                  "html": "①公共生活<strong class=\"xt-keyword cloze\" data-cloze=\"需要公共秩序\" data-ghost=\"需···\">需要公共秩序</strong>。",
-                  "text": "①公共生活需要公共秩序。",
-                  "start": 357.016,
-                  "end": 359.576
+                  "kind": "l2_box",
+                  "title_raw": "是什么",
+                  "title_html": "是什么",
+                  "title_plain": "是什么",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①是社会生产活动的{{重要基础}}",
+                      "text_html": "①是社会生产活动的<strong class=\"xt-keyword cloze\" data-cloze=\"重要基础\" data-ghost=\"重···\">重要基础</strong>",
+                      "text_plain": "①是社会生产活动的重要基础",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s4_1_lf_3",
+                      "tts_id": "pol_sp_q37_s4_1_lf_3",
+                      "start": 337.896,
+                      "end": 340.216
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②是提高生活质量的{{基本保障}}",
+                      "text_html": "②是提高生活质量的<strong class=\"xt-keyword cloze\" data-cloze=\"基本保障\" data-ghost=\"基···\">基本保障</strong>",
+                      "text_plain": "②是提高生活质量的基本保障",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s4_1_lf_4",
+                      "tts_id": "pol_sp_q37_s4_1_lf_4",
+                      "start": 340.666,
+                      "end": 343.386
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "③更是社会文明的{{重要标志}}",
+                      "text_html": "③更是社会文明的<strong class=\"xt-keyword cloze\" data-cloze=\"重要标志\" data-ghost=\"重···\">重要标志</strong>",
+                      "text_plain": "③更是社会文明的重要标志",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s4_1_lf_5",
+                      "tts_id": "pol_sp_q37_s4_1_lf_5",
+                      "start": 343.756,
+                      "end": 346.076
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s4_1_l2_2",
+                  "start": 337.046,
+                  "end": 337.766
                 },
                 {
-                  "id": "pol_sp_q37_s4_1_s2",
-                  "html": "有序的公共生活是<strong class=\"xt-keyword cloze\" data-cloze=\"社会生产活动的重要基础\" data-ghost=\"社···\">社会生产活动的重要基础</strong>，是提高生活质量的<strong class=\"xt-keyword cloze\" data-cloze=\"基本保障\" data-ghost=\"基···\">基本保障</strong>，更是社会文明的<strong class=\"xt-keyword cloze\" data-cloze=\"重要标志\" data-ghost=\"重···\">重要标志</strong>。",
-                  "text": "有序的公共生活是社会生产活动的重要基础，是提高生活质量的基本保障，更是社会文明的重要标志。",
-                  "start": 359.896,
-                  "end": 368.456
+                  "kind": "l2_box",
+                  "title_raw": "怎么做",
+                  "title_html": "怎么做",
+                  "title_plain": "怎么做",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "人们在社会交往和公共生活中{{都应遵守社会公德}}",
+                      "text_html": "人们在社会交往和公共生活中<strong class=\"xt-keyword cloze\" data-cloze=\"都应遵守社会公德\" data-ghost=\"都···\">都应遵守社会公德</strong>",
+                      "text_plain": "人们在社会交往和公共生活中都应遵守社会公德",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s4_1_lf_7",
+                      "tts_id": "pol_sp_q37_s4_1_lf_7",
+                      "start": 347.326,
+                      "end": 351.246
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s4_1_l2_6",
+                  "start": 346.476,
+                  "end": 346.956
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q37_s4_1_l1_1",
+              "start": 335.046,
+              "end": 336.806
             },
             {
-              "label": "【有序的公共生活 → 怎么做】",
-              "levels": [
-                "有序的公共生活",
-                "怎么做"
-              ],
-              "depth": 1,
-              "label_start": 369.196,
-              "label_end": 371.596,
-              "html": "②人们在社会交往和公共生活中<strong class=\"xt-keyword cloze\" data-cloze=\"都应遵守社会公德\" data-ghost=\"都···\">都应遵守社会公德</strong>。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "遵纪守法",
+              "title_html": "遵纪守法",
+              "title_plain": "遵纪守法",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s4_1_s3",
-                  "html": "②人们在社会交往和公共生活中<strong class=\"xt-keyword cloze\" data-cloze=\"都应遵守社会公德\" data-ghost=\"都···\">都应遵守社会公德</strong>。",
-                  "text": "②人们在社会交往和公共生活中都应遵守社会公德。",
-                  "start": 371.976,
-                  "end": 376.776
-                }
-              ]
-            },
-            {
-              "label": "【遵纪守法 → 是什么】",
-              "levels": [
-                "遵纪守法",
-                "是什么"
-              ],
-              "depth": 1,
-              "label_start": 377.532,
-              "label_end": 379.38,
-              "html": "①遵纪守法是<strong class=\"xt-keyword cloze\" data-cloze=\"全体公民\" data-ghost=\"全···\">全体公民</strong>都必须遵循的<strong class=\"xt-keyword cloze\" data-cloze=\"基本行为准则\" data-ghost=\"基···\">基本行为准则</strong>，是维护<strong class=\"xt-keyword cloze\" data-cloze=\"公共生活秩序\" data-ghost=\"公···\">公共生活秩序</strong>的重要条件。",
-              "clauses": [
+                  "kind": "l2_box",
+                  "title_raw": "是什么",
+                  "title_html": "是什么",
+                  "title_plain": "是什么",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①是{{全体公民}}都必须遵循的{{基本}}行为准则",
+                      "text_html": "①是<strong class=\"xt-keyword cloze\" data-cloze=\"全体公民\" data-ghost=\"全···\">全体公民</strong>都必须遵循的<strong class=\"xt-keyword cloze\" data-cloze=\"基本\" data-ghost=\"基···\">基本</strong>行为准则",
+                      "text_plain": "①是全体公民都必须遵循的基本行为准则",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s4_1_lf_10",
+                      "tts_id": "pol_sp_q37_s4_1_lf_10",
+                      "start": 354.066,
+                      "end": 357.906
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②是维护{{公共生活秩序}}的重要条件",
+                      "text_html": "②是维护<strong class=\"xt-keyword cloze\" data-cloze=\"公共生活秩序\" data-ghost=\"公···\">公共生活秩序</strong>的重要条件",
+                      "text_plain": "②是维护公共生活秩序的重要条件",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s4_1_lf_11",
+                      "tts_id": "pol_sp_q37_s4_1_lf_11",
+                      "start": 358.276,
+                      "end": 361.076
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s4_1_l2_9",
+                  "start": 353.216,
+                  "end": 353.936
+                },
                 {
-                  "id": "pol_sp_q37_s4_1_s4",
-                  "html": "①遵纪守法是<strong class=\"xt-keyword cloze\" data-cloze=\"全体公民\" data-ghost=\"全···\">全体公民</strong>都必须遵循的<strong class=\"xt-keyword cloze\" data-cloze=\"基本行为准则\" data-ghost=\"基···\">基本行为准则</strong>，是维护<strong class=\"xt-keyword cloze\" data-cloze=\"公共生活秩序\" data-ghost=\"公···\">公共生活秩序</strong>的重要条件。",
-                  "text": "①遵纪守法是全体公民都必须遵循的基本行为准则，是维护公共生活秩序的重要条件。",
-                  "start": 379.76,
-                  "end": 387.28
+                  "kind": "l2_box",
+                  "title_raw": "怎么做",
+                  "title_html": "怎么做",
+                  "title_plain": "怎么做",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "任何权利的行使{{都不是绝对的}}，都有其{{相应的限度}}",
+                      "text_html": "任何权利的行使<strong class=\"xt-keyword cloze\" data-cloze=\"都不是绝对的\" data-ghost=\"都···\">都不是绝对的</strong>，都有其<strong class=\"xt-keyword cloze\" data-cloze=\"相应的限度\" data-ghost=\"相···\">相应的限度</strong>",
+                      "text_plain": "任何权利的行使都不是绝对的，都有其相应的限度",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s4_1_lf_13",
+                      "tts_id": "pol_sp_q37_s4_1_lf_13",
+                      "start": 362.166,
+                      "end": 366.246
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "必须{{依照法律规定}}的限度来行使权利",
+                      "text_html": "必须<strong class=\"xt-keyword cloze\" data-cloze=\"依照法律规定\" data-ghost=\"依···\">依照法律规定</strong>的限度来行使权利",
+                      "text_plain": "必须依照法律规定的限度来行使权利",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s4_1_lf_14",
+                      "tts_id": "pol_sp_q37_s4_1_lf_14",
+                      "start": 366.536,
+                      "end": 369.336
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s4_1_l2_12",
+                  "start": 361.366,
+                  "end": 361.846
                 }
-              ]
-            },
-            {
-              "label": "【遵纪守法 → 怎么做】",
-              "levels": [
-                "遵纪守法",
-                "怎么做"
               ],
-              "depth": 1,
-              "label_start": 388.1,
-              "label_end": 390.02,
-              "html": "②任何权利的行使<strong class=\"xt-keyword cloze\" data-cloze=\"都不是绝对的\" data-ghost=\"都···\">都不是绝对的</strong>，都有其<strong class=\"xt-keyword cloze\" data-cloze=\"相应的限度\" data-ghost=\"相···\">相应的限度</strong>，必须<strong class=\"xt-keyword cloze\" data-cloze=\"依照法律规定的限度\" data-ghost=\"依···\">依照法律规定的限度</strong>来行使权利。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q37_s4_1_s5",
-                  "html": "②任何权利的行使<strong class=\"xt-keyword cloze\" data-cloze=\"都不是绝对的\" data-ghost=\"都···\">都不是绝对的</strong>，都有其<strong class=\"xt-keyword cloze\" data-cloze=\"相应的限度\" data-ghost=\"相···\">相应的限度</strong>，必须<strong class=\"xt-keyword cloze\" data-cloze=\"依照法律规定的限度\" data-ghost=\"依···\">依照法律规定的限度</strong>来行使权利。",
-                  "text": "②任何权利的行使都不是绝对的，都有其相应的限度，必须依照法律规定的限度来行使权利。",
-                  "start": 390.4,
-                  "end": 397.76
-                }
-              ]
+              "tts_id": "pol_sp_q37_s4_1_l1_8",
+              "start": 351.616,
+              "end": 352.896
             }
           ],
-          "anlang_start": 350.52,
-          "anlang_end": 397.928
+          "lead_start": 331.636,
+          "lead_end": 334.756,
+          "anlang_start": 331.636,
+          "anlang_end": 369.668
         },
         {
           "id": "pol_sp_q37_s4_2",
@@ -47772,138 +51012,244 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套四",
           "question": "一次全国人大会议同时审议通过三部法律，在立法史上留下浓墨重彩的一笔。新时代以来，以宪法为核心的中国特色社会主义法律体系日臻完善，夯实了“中国之治”的制度根基。说明我国为什么如此重视科学立法。",
           "approach": "三部法律、以宪法为核心的中国特色社会主义法律体系、重视科学立法→法治的地位与作用；科学立法的重要性",
-          "triggers": "三部法律、以宪法为核心的中国特色社会主义法律体系、重视科学立法→法治的地位与作用；科学立法的重要性",
-          "lead_start": 398.728,
-          "lead_end": 401.296,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【法治 → 地位】",
-              "levels": [
-                "法治",
-                "地位"
-              ],
-              "depth": 1,
-              "label_start": 401.796,
-              "label_end": 403.332,
-              "html": "①法治是中国式现代化的<strong class=\"xt-keyword cloze\" data-cloze=\"重要保障\" data-ghost=\"重···\">重要保障</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "法治",
+              "title_html": "法治",
+              "title_plain": "法治",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s4_2_s1",
-                  "html": "①法治是中国式现代化的<strong class=\"xt-keyword cloze\" data-cloze=\"重要保障\" data-ghost=\"重···\">重要保障</strong>。",
-                  "text": "①法治是中国式现代化的重要保障。",
-                  "start": 403.712,
-                  "end": 406.832
-                }
-              ]
-            },
-            {
-              "label": "【法治 → 作用】",
-              "levels": [
-                "法治",
-                "作用"
-              ],
-              "depth": 1,
-              "label_start": 407.66,
-              "label_end": 409.1,
-              "html": "②法治具有<strong class=\"xt-keyword cloze\" data-cloze=\"重要作用\" data-ghost=\"重···\">重要作用</strong>，是国家治理体系和治理能力的<strong class=\"xt-keyword cloze\" data-cloze=\"重要依托\" data-ghost=\"重···\">重要依托</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"治国理政\" data-ghost=\"治···\">治国理政</strong>不可或缺的<strong class=\"xt-keyword cloze\" data-cloze=\"重要手段\" data-ghost=\"重···\">重要手段</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q37_s4_2_s2",
-                  "html": "②法治具有<strong class=\"xt-keyword cloze\" data-cloze=\"重要作用\" data-ghost=\"重···\">重要作用</strong>，是国家治理体系和治理能力的<strong class=\"xt-keyword cloze\" data-cloze=\"重要依托\" data-ghost=\"重···\">重要依托</strong>，是<strong class=\"xt-keyword cloze\" data-cloze=\"治国理政\" data-ghost=\"治···\">治国理政</strong>不可或缺的<strong class=\"xt-keyword cloze\" data-cloze=\"重要手段\" data-ghost=\"重···\">重要手段</strong>。",
-                  "text": "②法治具有重要作用，是国家治理体系和治理能力的重要依托，是治国理政不可或缺的重要手段。",
-                  "start": 409.48,
-                  "end": 417.24
-                }
-              ]
-            },
-            {
-              "label": "【科学立法 → 地位】",
-              "levels": [
-                "科学立法",
-                "地位"
-              ],
-              "depth": 1,
-              "label_start": 417.988,
-              "label_end": 419.668,
-              "html": "①科学立法是<strong class=\"xt-keyword cloze\" data-cloze=\"全面依法治国的前提\" data-ghost=\"全···\">全面依法治国的前提</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q37_s4_2_s3",
-                  "html": "①科学立法是<strong class=\"xt-keyword cloze\" data-cloze=\"全面依法治国的前提\" data-ghost=\"全···\">全面依法治国的前提</strong>。",
-                  "text": "①科学立法是全面依法治国的前提。",
-                  "start": 420.048,
-                  "end": 423.328
-                }
-              ]
-            },
-            {
-              "label": "【科学立法 → 怎么做 → ①立法要积极回应人民群众的新要求新期待】",
-              "levels": [
-                "科学立法",
-                "怎么做",
-                "①立法要积极回应人民群众的新要求新期待"
-              ],
-              "depth": 2,
-              "label_start": 424.068,
-              "label_end": 430.476,
-              "html": "②立法要<strong class=\"xt-keyword cloze\" data-cloze=\"积极回应人民群众\" data-ghost=\"积···\">积极回应人民群众</strong>的新要求新期待，不断增强人民群众<strong class=\"xt-keyword cloze\" data-cloze=\"获得感，幸福感、安全感\" data-ghost=\"获···\">获得感，幸福感、安全感</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"用法治保障\" data-ghost=\"用···\">用法治保障</strong>人民安居乐业。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q37_s4_2_s4",
-                  "html": "②立法要<strong class=\"xt-keyword cloze\" data-cloze=\"积极回应人民群众\" data-ghost=\"积···\">积极回应人民群众</strong>的新要求新期待，",
-                  "text": "②立法要积极回应人民群众的新要求新期待，",
-                  "start": 430.856,
-                  "end": 434.776
+                  "kind": "l2_box",
+                  "title_raw": "地位",
+                  "title_html": "地位",
+                  "title_plain": "地位",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "法治是中国式现代化的重要保障",
+                      "text_html": "法治是中国式现代化的重要保障",
+                      "text_plain": "法治是中国式现代化的重要保障",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s4_2_lf_3",
+                      "tts_id": "pol_sp_q37_s4_2_lf_3",
+                      "start": 375.588,
+                      "end": 378.228
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s4_2_l2_2",
+                  "start": 374.796,
+                  "end": 375.268
                 },
                 {
-                  "id": "pol_sp_q37_s4_2_s5",
-                  "html": "不断增强人民群众<strong class=\"xt-keyword cloze\" data-cloze=\"获得感，幸福感、安全感\" data-ghost=\"获···\">获得感，幸福感、安全感</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"用法治保障\" data-ghost=\"用···\">用法治保障</strong>人民安居乐业。",
-                  "text": "不断增强人民群众获得感，幸福感、安全感，用法治保障人民安居乐业。",
-                  "start": 435.096,
-                  "end": 441.176
+                  "kind": "l2_box",
+                  "title_raw": "作用",
+                  "title_html": "作用",
+                  "title_plain": "作用",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①是{{国家治理体系和治理能力}}的重要依托",
+                      "text_html": "①是<strong class=\"xt-keyword cloze\" data-cloze=\"国家治理体系和治理能力\" data-ghost=\"国···\">国家治理体系和治理能力</strong>的重要依托",
+                      "text_plain": "①是国家治理体系和治理能力的重要依托",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s4_2_lf_5",
+                      "tts_id": "pol_sp_q37_s4_2_lf_5",
+                      "start": 379.238,
+                      "end": 382.598
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②是{{治国理政}}不可或缺的重要手段",
+                      "text_html": "②是<strong class=\"xt-keyword cloze\" data-cloze=\"治国理政\" data-ghost=\"治···\">治国理政</strong>不可或缺的重要手段",
+                      "text_plain": "②是治国理政不可或缺的重要手段",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s4_2_lf_6",
+                      "tts_id": "pol_sp_q37_s4_2_lf_6",
+                      "start": 383.048,
+                      "end": 385.928
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s4_2_l2_4",
+                  "start": 378.518,
+                  "end": 378.918
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q37_s4_2_l1_1",
+              "start": 373.268,
+              "end": 374.788
             },
             {
-              "label": "【科学立法 → 怎么做 → ②立法要与改革决策相衔接】",
-              "levels": [
-                "科学立法",
-                "怎么做",
-                "②立法要与改革决策相衔接"
-              ],
-              "depth": 2,
-              "label_start": 442.004,
-              "label_end": 447.044,
-              "html": "③立法要<strong class=\"xt-keyword cloze\" data-cloze=\"与改革决策相衔接\" data-ghost=\"与···\">与改革决策相衔接</strong>。重大改革<strong class=\"xt-keyword cloze\" data-cloze=\"要有法律依据\" data-ghost=\"要···\">要有法律依据</strong>，立法要<strong class=\"xt-keyword cloze\" data-cloze=\"适应改革与经济社会发展\" data-ghost=\"适···\">适应改革与经济社会发展</strong>的需求。不断提高<strong class=\"xt-keyword cloze\" data-cloze=\"立法质量和效率\" data-ghost=\"立···\">立法质量和效率</strong>，以<strong class=\"xt-keyword cloze\" data-cloze=\"高质量立法保障\" data-ghost=\"高···\">高质量立法保障</strong>高质量发展、推动<strong class=\"xt-keyword cloze\" data-cloze=\"全面深化改革\" data-ghost=\"全···\">全面深化改革</strong>、维护<strong class=\"xt-keyword cloze\" data-cloze=\"社会稳定\" data-ghost=\"社···\">社会稳定</strong>。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "科学立法",
+              "title_html": "科学立法",
+              "title_plain": "科学立法",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q37_s4_2_s6",
-                  "html": "③立法要<strong class=\"xt-keyword cloze\" data-cloze=\"与改革决策相衔接\" data-ghost=\"与···\">与改革决策相衔接</strong>。",
-                  "text": "③立法要与改革决策相衔接。",
-                  "start": 447.424,
-                  "end": 450.304
+                  "kind": "l2_box",
+                  "title_raw": "地位",
+                  "title_html": "地位",
+                  "title_plain": "地位",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "是全面依法治国的{{前提}}",
+                      "text_html": "是全面依法治国的<strong class=\"xt-keyword cloze\" data-cloze=\"前提\" data-ghost=\"前···\">前提</strong>",
+                      "text_plain": "是全面依法治国的前提",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q37_s4_2_lf_9",
+                      "tts_id": "pol_sp_q37_s4_2_lf_9",
+                      "start": 388.298,
+                      "end": 390.218
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s4_2_l2_8",
+                  "start": 387.658,
+                  "end": 388.058
                 },
                 {
-                  "id": "pol_sp_q37_s4_2_s7",
-                  "html": "重大改革<strong class=\"xt-keyword cloze\" data-cloze=\"要有法律依据\" data-ghost=\"要···\">要有法律依据</strong>，立法要<strong class=\"xt-keyword cloze\" data-cloze=\"适应改革与经济社会发展\" data-ghost=\"适···\">适应改革与经济社会发展</strong>的需求。",
-                  "text": "重大改革要有法律依据，立法要适应改革与经济社会发展的需求。",
-                  "start": 450.544,
-                  "end": 455.264
-                },
-                {
-                  "id": "pol_sp_q37_s4_2_s8",
-                  "html": "不断提高<strong class=\"xt-keyword cloze\" data-cloze=\"立法质量和效率\" data-ghost=\"立···\">立法质量和效率</strong>，以<strong class=\"xt-keyword cloze\" data-cloze=\"高质量立法保障\" data-ghost=\"高···\">高质量立法保障</strong>高质量发展、推动<strong class=\"xt-keyword cloze\" data-cloze=\"全面深化改革\" data-ghost=\"全···\">全面深化改革</strong>、维护<strong class=\"xt-keyword cloze\" data-cloze=\"社会稳定\" data-ghost=\"社···\">社会稳定</strong>。",
-                  "text": "不断提高立法质量和效率，以高质量立法保障高质量发展、推动全面深化改革、维护社会稳定。",
-                  "start": 455.664,
-                  "end": 462.944
+                  "kind": "l2_box",
+                  "title_raw": "怎么做",
+                  "title_html": "怎么做",
+                  "title_plain": "怎么做",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "①立法要积极回应人民群众的新要求新期待",
+                      "title_html": "①立法要积极回应人民群众的新要求新期待",
+                      "title_plain": "①立法要积极回应人民群众的新要求新期待",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "",
+                          "text_raw": "不断增强人民群众获得感，幸福感、安全感",
+                          "text_html": "不断增强人民群众获得感，幸福感、安全感",
+                          "text_plain": "不断增强人民群众获得感，幸福感、安全感",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q37_s4_2_lf_12",
+                          "tts_id": "pol_sp_q37_s4_2_lf_12",
+                          "start": 395.438,
+                          "end": 398.958
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "用法治{{保障}}人民安居乐业",
+                          "text_html": "用法治<strong class=\"xt-keyword cloze\" data-cloze=\"保障\" data-ghost=\"保···\">保障</strong>人民安居乐业",
+                          "text_plain": "用法治保障人民安居乐业",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q37_s4_2_lf_13",
+                          "tts_id": "pol_sp_q37_s4_2_lf_13",
+                          "start": 399.248,
+                          "end": 401.488
+                        }
+                      ],
+                      "tts_id": "pol_sp_q37_s4_2_l3_11",
+                      "start": 391.228,
+                      "end": 395.148
+                    },
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "②立法要与改革决策{{相衔接}}",
+                      "title_html": "②立法要与改革决策<strong class=\"xt-keyword cloze\" data-cloze=\"相衔接\" data-ghost=\"相···\">相衔接</strong>",
+                      "title_plain": "②立法要与改革决策相衔接",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "",
+                          "text_raw": "改革：重大改革要有{{法律依据}}",
+                          "text_html": "改革：重大改革要有<strong class=\"xt-keyword cloze\" data-cloze=\"法律依据\" data-ghost=\"法···\">法律依据</strong>",
+                          "text_plain": "改革：重大改革要有法律依据",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q37_s4_2_lf_15",
+                          "tts_id": "pol_sp_q37_s4_2_lf_15",
+                          "start": 404.818,
+                          "end": 407.698
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "立法：立法要{{适应}}改革与经济社会发展的{{需求}}",
+                          "text_html": "立法：立法要<strong class=\"xt-keyword cloze\" data-cloze=\"适应\" data-ghost=\"适···\">适应</strong>改革与经济社会发展的<strong class=\"xt-keyword cloze\" data-cloze=\"需求\" data-ghost=\"需···\">需求</strong>",
+                          "text_plain": "立法：立法要适应改革与经济社会发展的需求",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q37_s4_2_lf_16",
+                          "tts_id": "pol_sp_q37_s4_2_lf_16",
+                          "start": 408.068,
+                          "end": 411.908
+                        }
+                      ],
+                      "tts_id": "pol_sp_q37_s4_2_l3_14",
+                      "start": 401.728,
+                      "end": 404.448
+                    }
+                  ],
+                  "tts_id": "pol_sp_q37_s4_2_l2_10",
+                  "start": 390.588,
+                  "end": 391.068
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q37_s4_2_l1_7",
+              "start": 386.218,
+              "end": 387.338
             }
           ],
-          "anlang_start": 398.728,
-          "anlang_end": 463.184
+          "lead_start": 370.498,
+          "lead_end": 372.978,
+          "anlang_start": 370.498,
+          "anlang_end": 412.226
         }
-      ]
+      ],
+      "duration_sec": 412
     },
     {
       "id": "pol_sp_q38",
@@ -47911,13 +51257,10 @@ window.KAOYAN_POL_DATA = {
       "day": 5,
       "question_num": 38,
       "subject": "当代",
-      "title": "第 38 题 · 苏一肖四当代导图速背",
-      "subtitle": "12.11–12.15 优先滚熟套一/二，12.16–12.18 补套三/四",
-      "cadence": "12.11–12.15 优先滚熟套一/二，12.16–12.18 补套三/四",
-      "iron_rule": "苏一《27肖四》导图听背法：先记导图层级树（【一级→二级】），再默核心红字采分点，闭眼磨耳朵同步复现全图骨架。",
-      "module_notes": [],
-      "reserved_hot_note": "",
-      "duration_sec": 765,
+      "title": "第 38 题 · 苏一当代助记小图图",
+      "subtitle": "优先滚熟套一/二，再过套三/四",
+      "cadence": "优先滚熟套一/二，再过套三/四",
+      "iron_rule": "苏一【助记小图图】B版纵向分层导图卡：先看设问与思路，再按 1/2/3/4 主干卡折叠自测、点击红字挖空、极速导图听背。",
       "audio": "audio_sprint/sp_q38.mp3",
       "points": [
         {
@@ -47926,223 +51269,300 @@ window.KAOYAN_POL_DATA = {
           "num": 1,
           "title": "套一问1 · 中国角色的变化",
           "priority": "★肖四套一",
-          "question": "结合三次主办APEC会议中国角色的变化，说明中国为推动亚太共同体建设以及世界经贸合作做出的贡献。(或:如何理解加入世界贸易组织以来“中国与世界的互动格局实现了历史性重塑”?)",
-          "approach": "题干就是在问：中国在亚太合作和世界经济贸易方面做了什么？以总分总结构来回答：①总：角色的变化；②分：三次会议中的中国行动和角色；③总：25年中国的行动和作用。",
-          "triggers": "题干就是在问：中国在亚太合作和世界经济贸易方面做了什么？以总分总结构来回答：①总：角色的变化；②分：三次会议中的中国行动和角色；③总：25年中国的行动和作用。",
-          "lead_start": 0.08,
-          "lead_end": 2.576,
-          "segments": [
+          "question": "结合三次主办 APEC 会议中国角色的变化，说明中国为推动亚太共同体建设以及世界经贸合作做出的贡献。(或:如何理解加入世界贸易组织以来“中国与世界的互动格局实现了历史性重塑”?)",
+          "approach": "题干就是在问：中国在亚太合作和世界经济贸易方面做了什么？以总分总结构来回答：①总：角色的变化；②分：三次会议中的中国行动和角色；③总：25 年中国的行动和作用。",
+          "pre_links": [
             {
-              "label": "【中国怎么做 → 【总】中国的角色】",
-              "levels": [
-                "中国怎么做",
-                "【总】中国的角色"
-              ],
-              "depth": 1,
-              "label_start": 3.076,
-              "label_end": 5.716,
-              "html": "三次APEC“中国时刻”，映射着中国扎根亚太，<strong class=\"xt-keyword cloze\" data-cloze=\"主动融入、全面推动、正向引领经济全球化\" data-ghost=\"主···\">主动融入、全面推动、正向引领经济全球化</strong>的时代足迹。中国的角色，也实现了<strong class=\"xt-keyword cloze\" data-cloze=\"从参与者、贡献者到引领者\" data-ghost=\"从···\">从参与者、贡献者到引领者</strong>的转变。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s1_1_s1",
-                  "html": "三次APEC“中国时刻”，映射着中国扎根亚太，<strong class=\"xt-keyword cloze\" data-cloze=\"主动融入、全面推动、正向引领经济全球化\" data-ghost=\"主···\">主动融入、全面推动、正向引领经济全球化</strong>的时代足迹。",
-                  "text": "三次APEC“中国时刻”，映射着中国扎根亚太，主动融入、全面推动、正向引领经济全球化的时代足迹。",
-                  "start": 6.096,
-                  "end": 14.816
-                },
-                {
-                  "id": "pol_sp_q38_s1_1_s2",
-                  "html": "中国的角色，也实现了<strong class=\"xt-keyword cloze\" data-cloze=\"从参与者、贡献者到引领者\" data-ghost=\"从···\">从参与者、贡献者到引领者</strong>的转变。",
-                  "text": "中国的角色，也实现了从参与者、贡献者到引领者的转变。",
-                  "start": 15.216,
-                  "end": 19.936
-                }
-              ]
-            },
-            {
-              "label": "【中国怎么做 → 【分】三次会议 → 【2001年上海-开始融入】（【做了啥】 / 【角色】）】",
-              "levels": [
-                "中国怎么做",
-                "【分】三次会议",
-                "【2001年上海-开始融入】（【做了啥】 / 【角色】）"
-              ],
-              "depth": 2,
-              "label_start": 20.676,
-              "label_end": 26.676,
-              "html": "2001年上海之约，是中国<strong class=\"xt-keyword cloze\" data-cloze=\"全面融入全球化\" data-ghost=\"全···\">全面融入全球化</strong>的历史宣告。①行动：同年12月，中国<strong class=\"xt-keyword cloze\" data-cloze=\"正式加入世界贸易组织\" data-ghost=\"正···\">正式加入世界贸易组织</strong>，②角色：开始加速融入全球经济。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s1_1_s3",
-                  "html": "2001年上海之约，是中国<strong class=\"xt-keyword cloze\" data-cloze=\"全面融入全球化\" data-ghost=\"全···\">全面融入全球化</strong>的历史宣告。",
-                  "text": "2001年上海之约，是中国全面融入全球化的历史宣告。",
-                  "start": 27.136,
-                  "end": 31.536
-                },
-                {
-                  "id": "pol_sp_q38_s1_1_s4",
-                  "html": "①行动：同年12月，中国<strong class=\"xt-keyword cloze\" data-cloze=\"正式加入世界贸易组织\" data-ghost=\"正···\">正式加入世界贸易组织</strong>，②角色：开始加速融入全球经济。",
-                  "text": "①行动：同年12月，中国正式加入世界贸易组织，②角色：开始加速融入全球经济。",
-                  "start": 31.696,
-                  "end": 38.736
-                }
-              ]
-            },
-            {
-              "label": "【中国怎么做 → 【分】三次会议 → 【2014年北京-开始引领】（【做了啥】 / 【角色】）】",
-              "levels": [
-                "中国怎么做",
-                "【分】三次会议",
-                "【2014年北京-开始引领】（【做了啥】 / 【角色】）"
-              ],
-              "depth": 2,
-              "label_start": 39.476,
-              "label_end": 45.404,
-              "html": "2014年北京之约，是中国<strong class=\"xt-keyword cloze\" data-cloze=\"引领区域合作\" data-ghost=\"引···\">引领区域合作</strong>的角色跃升。①行动：<strong class=\"xt-keyword cloze\" data-cloze=\"共建“一带一路”\" data-ghost=\"共···\">共建“一带一路”</strong>倡议应时而生，②角色：中国主动把自身发展优势转化为区域公共产品，开始从经济全球化参与者<strong class=\"xt-keyword cloze\" data-cloze=\"向建设性引领者转变\" data-ghost=\"向···\">向建设性引领者转变</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s1_1_s5",
-                  "html": "2014年北京之约，是中国<strong class=\"xt-keyword cloze\" data-cloze=\"引领区域合作\" data-ghost=\"引···\">引领区域合作</strong>的角色跃升。",
-                  "text": "2014年北京之约，是中国引领区域合作的角色跃升。",
-                  "start": 45.864,
-                  "end": 49.784
-                },
-                {
-                  "id": "pol_sp_q38_s1_1_s6",
-                  "html": "①行动：<strong class=\"xt-keyword cloze\" data-cloze=\"共建“一带一路”\" data-ghost=\"共···\">共建“一带一路”</strong>倡议应时而生，②角色：",
-                  "text": "①行动：共建“一带一路”倡议应时而生，②角色：",
-                  "start": 50.104,
-                  "end": 54.664
-                },
-                {
-                  "id": "pol_sp_q38_s1_1_s7",
-                  "html": "中国主动把自身发展优势转化为区域公共产品，开始从经济全球化参与者<strong class=\"xt-keyword cloze\" data-cloze=\"向建设性引领者转变\" data-ghost=\"向···\">向建设性引领者转变</strong>。",
-                  "text": "中国主动把自身发展优势转化为区域公共产品，开始从经济全球化参与者向建设性引领者转变。",
-                  "start": 54.904,
-                  "end": 62.744
-                }
-              ]
-            },
-            {
-              "label": "【中国怎么做 → 【分】三次会议 → 【2026年深圳-赋能新篇】（【做了啥】 / 【角色】）】",
-              "levels": [
-                "中国怎么做",
-                "【分】三次会议",
-                "【2026年深圳-赋能新篇】（【做了啥】 / 【角色】）"
-              ],
-              "depth": 2,
-              "label_start": 63.484,
-              "label_end": 70.132,
-              "html": "2026年深圳之约，是中国<strong class=\"xt-keyword cloze\" data-cloze=\"赋能亚太发展\" data-ghost=\"赋···\">赋能亚太发展</strong>的时代新篇。①角色：此时的中国，<strong class=\"xt-keyword cloze\" data-cloze=\"已经成为引领亚太合作的中坚力量\" data-ghost=\"已···\">已经成为引领亚太合作的中坚力量</strong>。②行动：会议聚焦建设亚太共同体，明确亚太合作的<strong class=\"xt-keyword cloze\" data-cloze=\"正确方向\" data-ghost=\"正···\">正确方向</strong>，搭建亚太共同体的<strong class=\"xt-keyword cloze\" data-cloze=\"“四梁八柱”\" data-ghost=\"四···\">“四梁八柱”</strong>，绘就了<strong class=\"xt-keyword cloze\" data-cloze=\"实施路线图\" data-ghost=\"实···\">实施路线图</strong>，推动亚太共同体迈入<strong class=\"xt-keyword cloze\" data-cloze=\"实质性推进的新阶段\" data-ghost=\"实···\">实质性推进的新阶段</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s1_1_s8",
-                  "html": "2026年深圳之约，是中国<strong class=\"xt-keyword cloze\" data-cloze=\"赋能亚太发展\" data-ghost=\"赋···\">赋能亚太发展</strong>的时代新篇。",
-                  "text": "2026年深圳之约，是中国赋能亚太发展的时代新篇。",
-                  "start": 70.512,
-                  "end": 74.832
-                },
-                {
-                  "id": "pol_sp_q38_s1_1_s9",
-                  "html": "①角色：此时的中国，<strong class=\"xt-keyword cloze\" data-cloze=\"已经成为引领亚太合作的中坚力量\" data-ghost=\"已···\">已经成为引领亚太合作的中坚力量</strong>。",
-                  "text": "①角色：此时的中国，已经成为引领亚太合作的中坚力量。",
-                  "start": 75.232,
-                  "end": 80.272
-                },
-                {
-                  "id": "pol_sp_q38_s1_1_s10",
-                  "html": "②行动：会议聚焦建设亚太共同体，明确亚太合作的<strong class=\"xt-keyword cloze\" data-cloze=\"正确方向\" data-ghost=\"正···\">正确方向</strong>，搭建亚太共同体的<strong class=\"xt-keyword cloze\" data-cloze=\"“四梁八柱”\" data-ghost=\"四···\">“四梁八柱”</strong>，",
-                  "text": "②行动：会议聚焦建设亚太共同体，明确亚太合作的正确方向，搭建亚太共同体的“四梁八柱”，",
-                  "start": 80.592,
-                  "end": 88.512
-                },
-                {
-                  "id": "pol_sp_q38_s1_1_s11",
-                  "html": "绘就了<strong class=\"xt-keyword cloze\" data-cloze=\"实施路线图\" data-ghost=\"实···\">实施路线图</strong>，推动亚太共同体迈入<strong class=\"xt-keyword cloze\" data-cloze=\"实质性推进的新阶段\" data-ghost=\"实···\">实质性推进的新阶段</strong>。",
-                  "text": "绘就了实施路线图，推动亚太共同体迈入实质性推进的新阶段。",
-                  "start": 88.752,
-                  "end": 93.872
-                }
-              ]
-            },
-            {
-              "label": "【中国怎么做 → 【总】中国的行动与作用】",
-              "levels": [
-                "中国怎么做",
-                "【总】中国的行动与作用"
-              ],
-              "depth": 1,
-              "label_start": 94.62,
-              "label_end": 97.836,
-              "html": "25年来，中国全面履行“入世”承诺，在实现自身发展的同时同世界各国<strong class=\"xt-keyword cloze\" data-cloze=\"共享机遇、共促发展\" data-ghost=\"共···\">共享机遇、共促发展</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s1_1_s12",
-                  "html": "25年来，中国全面履行“入世”承诺，在实现自身发展的同时同世界各国<strong class=\"xt-keyword cloze\" data-cloze=\"共享机遇、共促发展\" data-ghost=\"共···\">共享机遇、共促发展</strong>。",
-                  "text": "25年来，中国全面履行“入世”承诺，在实现自身发展的同时同世界各国共享机遇、共促发展。",
-                  "start": 98.296,
-                  "end": 106.056
-                }
-              ]
-            },
-            {
-              "label": "【中国怎么做 → 【总】中国的行动与作用 → ①【注入确定性】】",
-              "levels": [
-                "中国怎么做",
-                "【总】中国的行动与作用",
-                "①【注入确定性】"
-              ],
-              "depth": 2,
-              "label_start": 106.892,
-              "label_end": 111.932,
-              "html": "面对单边主义、保护主义冲击，中国始终践行<strong class=\"xt-keyword cloze\" data-cloze=\"真正的多边主义\" data-ghost=\"真···\">真正的多边主义</strong>，为世界经济增长和国际经贸合作<strong class=\"xt-keyword cloze\" data-cloze=\"注入稳定性和确定性\" data-ghost=\"注···\">注入稳定性和确定性</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s1_1_s13",
-                  "html": "面对单边主义、保护主义冲击，中国始终践行<strong class=\"xt-keyword cloze\" data-cloze=\"真正的多边主义\" data-ghost=\"真···\">真正的多边主义</strong>，",
-                  "text": "面对单边主义、保护主义冲击，中国始终践行真正的多边主义，",
-                  "start": 112.312,
-                  "end": 117.272
-                },
-                {
-                  "id": "pol_sp_q38_s1_1_s14",
-                  "html": "为世界经济增长和国际经贸合作<strong class=\"xt-keyword cloze\" data-cloze=\"注入稳定性和确定性\" data-ghost=\"注···\">注入稳定性和确定性</strong>。",
-                  "text": "为世界经济增长和国际经贸合作注入稳定性和确定性。",
-                  "start": 117.512,
-                  "end": 122.072
-                }
-              ]
-            },
-            {
-              "label": "【中国怎么做 → 【总】中国的行动与作用 → ② 三个决心不会变（【开放】 / 【机遇】 / 【方向】）】",
-              "levels": [
-                "中国怎么做",
-                "【总】中国的行动与作用",
-                "② 三个决心不会变（【开放】 / 【机遇】 / 【方向】）"
-              ],
-              "depth": 2,
-              "label_start": 122.812,
-              "label_end": 129.772,
-              "html": "无论国际风云如何变幻，中国<strong class=\"xt-keyword cloze\" data-cloze=\"扩大高水平开放\" data-ghost=\"扩···\">扩大高水平开放</strong>的决心不会变（开放），同世界<strong class=\"xt-keyword cloze\" data-cloze=\"分享发展机遇\" data-ghost=\"分···\">分享发展机遇</strong>的决心不会变（机遇），推动经济全球化朝着<strong class=\"xt-keyword cloze\" data-cloze=\"更加开放、包容、普惠、平衡、共赢方向发展\" data-ghost=\"更···\">更加开放、包容、普惠、平衡、共赢方向发展</strong>的决心不会变（方向）。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s1_1_s15",
-                  "html": "无论国际风云如何变幻，中国<strong class=\"xt-keyword cloze\" data-cloze=\"扩大高水平开放\" data-ghost=\"扩···\">扩大高水平开放</strong>的决心不会变（开放），同世界<strong class=\"xt-keyword cloze\" data-cloze=\"分享发展机遇\" data-ghost=\"分···\">分享发展机遇</strong>的决心不会变（机遇），",
-                  "text": "无论国际风云如何变幻，中国扩大高水平开放的决心不会变（开放），同世界分享发展机遇的决心不会变（机遇），",
-                  "start": 130.152,
-                  "end": 138.683
-                },
-                {
-                  "id": "pol_sp_q38_s1_1_s16",
-                  "html": "推动经济全球化朝着<strong class=\"xt-keyword cloze\" data-cloze=\"更加开放、包容、普惠、平衡、共赢方向发展\" data-ghost=\"更···\">更加开放、包容、普惠、平衡、共赢方向发展</strong>的决心不会变（方向）。",
-                  "text": "推动经济全球化朝着更加开放、包容、普惠、平衡、共赢方向发展的决心不会变（方向）。",
-                  "start": 138.691,
-                  "end": 145.352
-                }
-              ]
+              "raw": "世界怎么了【背景】 ⇢ 中国怎么看【理念】 ⇢ 中国怎么做（虚线箭头引导）",
+              "html": "世界怎么了【背景】 ⇢ 中国怎么看【理念】 ⇢ 中国怎么做（虚线箭头引导）",
+              "plain": "世界怎么了【背景】 ⇢ 中国怎么看【理念】 ⇢ 中国怎么做（虚线箭头引导）"
             }
           ],
-          "anlang_start": 0.08,
-          "anlang_end": 145.432
+          "branches": [
+            {
+              "idx": 1,
+              "title_raw": "中国怎么做",
+              "title_html": "中国怎么做",
+              "title_plain": "中国怎么做",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
+                {
+                  "kind": "l2_box",
+                  "title_raw": "【总】中国的角色",
+                  "title_html": "【总】中国的角色",
+                  "title_plain": "【总】中国的角色",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①中国{{扎根亚太，主动融入、全面推动、正向引领经济全球化}}",
+                      "text_html": "①中国<strong class=\"xt-keyword cloze\" data-cloze=\"扎根亚太，主动融入、全面推动、正向引领经济全球化\" data-ghost=\"扎···\">扎根亚太，主动融入、全面推动、正向引领经济全球化</strong>",
+                      "text_plain": "①中国扎根亚太，主动融入、全面推动、正向引领经济全球化",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s1_1_lf_3",
+                      "tts_id": "pol_sp_q38_s1_1_lf_3",
+                      "start": 5.78,
+                      "end": 11.06
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②实现了{{从参与者、贡献者到引领者的转变}}",
+                      "text_html": "②实现了<strong class=\"xt-keyword cloze\" data-cloze=\"从参与者、贡献者到引领者的转变\" data-ghost=\"从···\">从参与者、贡献者到引领者的转变</strong>",
+                      "text_plain": "②实现了从参与者、贡献者到引领者的转变",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s1_1_lf_4",
+                      "tts_id": "pol_sp_q38_s1_1_lf_4",
+                      "start": 11.51,
+                      "end": 15.43
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s1_1_l2_2",
+                  "start": 4.21,
+                  "end": 5.41
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "【分】三次会议",
+                  "title_html": "【分】三次会议",
+                  "title_plain": "【分】三次会议",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "【2001年上海-开始融入】",
+                      "title_html": "【2001年上海-开始融入】",
+                      "title_plain": "【2001年上海-开始融入】",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "【做了啥】",
+                          "text_raw": "① 同年12月，中国{{正式加入世界贸易组织}}",
+                          "text_html": "① 同年12月，中国<strong class=\"xt-keyword cloze\" data-cloze=\"正式加入世界贸易组织\" data-ghost=\"正···\">正式加入世界贸易组织</strong>",
+                          "text_plain": "【做了啥】 ① 同年12月，中国正式加入世界贸易组织",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s1_1_lf_7",
+                          "tts_id": "pol_sp_q38_s1_1_lf_7",
+                          "start": 19.727,
+                          "end": 24.25
+                        },
+                        {
+                          "cue": "【角色】",
+                          "text_raw": "② {{开始}}加速融入全球经济",
+                          "text_html": "② <strong class=\"xt-keyword cloze\" data-cloze=\"开始\" data-ghost=\"开···\">开始</strong>加速融入全球经济",
+                          "text_plain": "【角色】 ② 开始加速融入全球经济",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s1_1_lf_8",
+                          "tts_id": "pol_sp_q38_s1_1_lf_8",
+                          "start": 24.38,
+                          "end": 27.58
+                        }
+                      ],
+                      "tts_id": "pol_sp_q38_s1_1_l3_6",
+                      "start": 17.24,
+                      "end": 19.32
+                    },
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "【2014年北京-开始引领】",
+                      "title_html": "【2014年北京-开始引领】",
+                      "title_plain": "【2014年北京-开始引领】",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "【做了啥】",
+                          "text_raw": "① 共建{{“一带一路”}}倡议应时而生",
+                          "text_html": "① 共建<strong class=\"xt-keyword cloze\" data-cloze=\"“一带一路”\" data-ghost=\"一···\">“一带一路”</strong>倡议应时而生",
+                          "text_plain": "【做了啥】 ① 共建“一带一路”倡议应时而生",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s1_1_lf_10",
+                          "tts_id": "pol_sp_q38_s1_1_lf_10",
+                          "start": 30.03,
+                          "end": 33.63
+                        },
+                        {
+                          "cue": "【角色】",
+                          "text_raw": "② 开始从经济全球化参与者{{向建设性引领者转变}}",
+                          "text_html": "② 开始从经济全球化参与者<strong class=\"xt-keyword cloze\" data-cloze=\"向建设性引领者转变\" data-ghost=\"向···\">向建设性引领者转变</strong>",
+                          "text_plain": "【角色】 ② 开始从经济全球化参与者向建设性引领者转变",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s1_1_lf_11",
+                          "tts_id": "pol_sp_q38_s1_1_lf_11",
+                          "start": 33.92,
+                          "end": 39.04
+                        }
+                      ],
+                      "tts_id": "pol_sp_q38_s1_1_l3_9",
+                      "start": 27.87,
+                      "end": 29.71
+                    },
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "【2026年深圳-赋能新篇】",
+                      "title_html": "【2026年深圳-赋能新篇】",
+                      "title_plain": "【2026年深圳-赋能新篇】",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "【做了啥】",
+                          "text_raw": "① 明确亚太合作的{{正确方向}}，搭建亚太共同体的{{“四梁八柱”}}",
+                          "text_html": "① 明确亚太合作的<strong class=\"xt-keyword cloze\" data-cloze=\"正确方向\" data-ghost=\"正···\">正确方向</strong>，搭建亚太共同体的<strong class=\"xt-keyword cloze\" data-cloze=\"“四梁八柱”\" data-ghost=\"四···\">“四梁八柱”</strong>",
+                          "text_plain": "【做了啥】 ① 明确亚太合作的正确方向，搭建亚太共同体的“四梁八柱”",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s1_1_lf_13",
+                          "tts_id": "pol_sp_q38_s1_1_lf_13",
+                          "start": 42.05,
+                          "end": 47.57
+                        },
+                        {
+                          "cue": "【角色】",
+                          "text_raw": "② 已经成为引领亚太合作的{{中坚力量}}",
+                          "text_html": "② 已经成为引领亚太合作的<strong class=\"xt-keyword cloze\" data-cloze=\"中坚力量\" data-ghost=\"中···\">中坚力量</strong>",
+                          "text_plain": "【角色】 ② 已经成为引领亚太合作的中坚力量",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s1_1_lf_14",
+                          "tts_id": "pol_sp_q38_s1_1_lf_14",
+                          "start": 47.86,
+                          "end": 51.14
+                        }
+                      ],
+                      "tts_id": "pol_sp_q38_s1_1_l3_12",
+                      "start": 39.33,
+                      "end": 41.57
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s1_1_l2_5",
+                  "start": 15.72,
+                  "end": 16.92
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "【总】中国的行动与作用",
+                  "title_html": "【总】中国的行动与作用",
+                  "title_plain": "【总】中国的行动与作用",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "①【注入确定性】",
+                      "text_raw": "中国始终践行{{真正的多边主义}}",
+                      "text_html": "中国始终践行<strong class=\"xt-keyword cloze\" data-cloze=\"真正的多边主义\" data-ghost=\"真···\">真正的多边主义</strong>",
+                      "text_plain": "①【注入确定性】 中国始终践行真正的多边主义",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s1_1_lf_16",
+                      "tts_id": "pol_sp_q38_s1_1_lf_16",
+                      "start": 53.75,
+                      "end": 57.67
+                    },
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "② 三个决心不会变",
+                      "title_html": "② 三个决心不会变",
+                      "title_plain": "② 三个决心不会变",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "【开放】",
+                          "text_raw": "①扩大{{高水平开放}}的决心不会变",
+                          "text_html": "①扩大<strong class=\"xt-keyword cloze\" data-cloze=\"高水平开放\" data-ghost=\"高···\">高水平开放</strong>的决心不会变",
+                          "text_plain": "【开放】 ①扩大高水平开放的决心不会变",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s1_1_lf_18",
+                          "tts_id": "pol_sp_q38_s1_1_lf_18",
+                          "start": 60.12,
+                          "end": 63.72
+                        },
+                        {
+                          "cue": "【机遇】",
+                          "text_raw": "② 同世界{{分享发展机遇}}的决心不会变",
+                          "text_html": "② 同世界<strong class=\"xt-keyword cloze\" data-cloze=\"分享发展机遇\" data-ghost=\"分···\">分享发展机遇</strong>的决心不会变",
+                          "text_plain": "【机遇】 ② 同世界分享发展机遇的决心不会变",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s1_1_lf_19",
+                          "tts_id": "pol_sp_q38_s1_1_lf_19",
+                          "start": 64.01,
+                          "end": 67.93
+                        },
+                        {
+                          "cue": "【方向】",
+                          "text_raw": "③ 推动经济全球化朝着{{更加开放、包容、普惠、平衡、共赢方向}}发展的决心不会变",
+                          "text_html": "③ 推动经济全球化朝着<strong class=\"xt-keyword cloze\" data-cloze=\"更加开放、包容、普惠、平衡、共赢方向\" data-ghost=\"更···\">更加开放、包容、普惠、平衡、共赢方向</strong>发展的决心不会变",
+                          "text_plain": "【方向】 ③ 推动经济全球化朝着更加开放、包容、普惠、平衡、共赢方向发展的决心不会变",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s1_1_lf_20",
+                          "tts_id": "pol_sp_q38_s1_1_lf_20",
+                          "start": 68.22,
+                          "end": 76.06
+                        }
+                      ],
+                      "tts_id": "pol_sp_q38_s1_1_l3_17",
+                      "start": 57.96,
+                      "end": 59.64
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s1_1_l2_15",
+                  "start": 51.51,
+                  "end": 53.59
+                }
+              ],
+              "tts_id": "pol_sp_q38_s1_1_l1_1",
+              "start": 2.53,
+              "end": 3.81
+            }
+          ],
+          "lead_start": 0.16,
+          "lead_end": 2.24,
+          "anlang_start": 0.16,
+          "anlang_end": 76.376
         },
         {
           "id": "pol_sp_q38_s1_2",
@@ -48150,185 +51570,340 @@ window.KAOYAN_POL_DATA = {
           "num": 2,
           "title": "套一问2 · 中俄美三国元首会晤与大国关系",
           "priority": "★肖四套一",
-          "question": "在深圳APEC会议期间，中国作为东道主促成中俄美三国元首实现开创性的会晤。从大国关系的重要性的角度，分析此次会晤不是“大国共治”“雅尔塔体系2.0”，以及中国在维护世界和平、促进大国关系战略稳定上起到的作用。",
+          "question": "在深圳 APEC 会议期间，中国作为东道主促成中俄美三国元首实现开创性的会晤。从大国关系的重要性的角度，分析此次会晤不是“大国共治”“雅尔塔体系 2.0”，以及中国在维护世界和平、促进大国关系战略稳定上起到的作用。",
           "approach": "题干就是在问：中俄美三国元首会晤的意义，以及中国起到的作用。答题时按照三层逻辑：①大国关系是什么，此次会晤对大国关系有什么意义；②世界怎么了；③中国怎么做。",
-          "triggers": "题干就是在问：中俄美三国元首会晤的意义，以及中国起到的作用。答题时按照三层逻辑：①大国关系是什么，此次会晤对大国关系有什么意义；②世界怎么了；③中国怎么做。",
-          "lead_start": 146.232,
-          "lead_end": 149.928,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【世界怎么了】",
-              "levels": [
-                "世界怎么了"
-              ],
-              "depth": 0,
-              "label_start": 150.428,
-              "label_end": 151.724,
-              "html": "当前，<strong class=\"xt-keyword cloze\" data-cloze=\"世界百年变局加速演进\" data-ghost=\"世···\">世界百年变局加速演进</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"各种风险挑战层出不穷\" data-ghost=\"各···\">各种风险挑战层出不穷</strong>。国际社会对<strong class=\"xt-keyword cloze\" data-cloze=\"和平与稳定\" data-ghost=\"和···\">和平与稳定</strong>的期盼日益强烈，对<strong class=\"xt-keyword cloze\" data-cloze=\"大国加强沟通协调\" data-ghost=\"大···\">大国加强沟通协调</strong>的呼声日益高涨。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "世界怎么了",
+              "title_html": "世界怎么了",
+              "title_plain": "世界怎么了",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q38_s1_2_s1",
-                  "html": "当前，<strong class=\"xt-keyword cloze\" data-cloze=\"世界百年变局加速演进\" data-ghost=\"世···\">世界百年变局加速演进</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"各种风险挑战层出不穷\" data-ghost=\"各···\">各种风险挑战层出不穷</strong>。",
-                  "text": "当前，世界百年变局加速演进，各种风险挑战层出不穷。",
-                  "start": 152.104,
-                  "end": 156.504
+                  "cue": "",
+                  "text_raw": "当前，{{世界百年变局}}加速演进，各种{{风险挑战}}层出不穷",
+                  "text_html": "当前，<strong class=\"xt-keyword cloze\" data-cloze=\"世界百年变局\" data-ghost=\"世···\">世界百年变局</strong>加速演进，各种<strong class=\"xt-keyword cloze\" data-cloze=\"风险挑战\" data-ghost=\"风···\">风险挑战</strong>层出不穷",
+                  "text_plain": "当前，世界百年变局加速演进，各种风险挑战层出不穷",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q38_s1_2_lf_2",
+                  "tts_id": "pol_sp_q38_s1_2_lf_2",
+                  "start": 82.456,
+                  "end": 87.336
                 },
                 {
-                  "id": "pol_sp_q38_s1_2_s2",
-                  "html": "国际社会对<strong class=\"xt-keyword cloze\" data-cloze=\"和平与稳定\" data-ghost=\"和···\">和平与稳定</strong>的期盼日益强烈，对<strong class=\"xt-keyword cloze\" data-cloze=\"大国加强沟通协调\" data-ghost=\"大···\">大国加强沟通协调</strong>的呼声日益高涨。",
-                  "text": "国际社会对和平与稳定的期盼日益强烈，对大国加强沟通协调的呼声日益高涨。",
-                  "start": 156.984,
-                  "end": 163.144
+                  "cue": "",
+                  "text_raw": "国际社会呼吁{{和平与稳定、大国加强沟通协调}}",
+                  "text_html": "国际社会呼吁<strong class=\"xt-keyword cloze\" data-cloze=\"和平与稳定、大国加强沟通协调\" data-ghost=\"和···\">和平与稳定、大国加强沟通协调</strong>",
+                  "text_plain": "国际社会呼吁和平与稳定、大国加强沟通协调",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q38_s1_2_lf_3",
+                  "tts_id": "pol_sp_q38_s1_2_lf_3",
+                  "start": 87.706,
+                  "end": 91.306
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q38_s1_2_l1_1",
+              "start": 80.776,
+              "end": 82.136
             },
             {
-              "label": "【中国怎么看 → 大国关系重要性】",
-              "levels": [
-                "中国怎么看",
-                "大国关系重要性"
-              ],
-              "depth": 1,
-              "label_start": 163.9,
-              "label_end": 166.636,
-              "html": "大国关系<strong class=\"xt-keyword cloze\" data-cloze=\"牵动国际格局演变，事关全球战略稳定\" data-ghost=\"牵···\">牵动国际格局演变，事关全球战略稳定</strong>。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "中国怎么看",
+              "title_html": "中国怎么看",
+              "title_plain": "中国怎么看",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q38_s1_2_s3",
-                  "html": "大国关系<strong class=\"xt-keyword cloze\" data-cloze=\"牵动国际格局演变，事关全球战略稳定\" data-ghost=\"牵···\">牵动国际格局演变，事关全球战略稳定</strong>。",
-                  "text": "大国关系牵动国际格局演变，事关全球战略稳定。",
-                  "start": 167.016,
-                  "end": 171.016
+                  "kind": "l2_box",
+                  "title_raw": "大国关系重要性",
+                  "title_html": "大国关系重要性",
+                  "title_plain": "大国关系重要性",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "大国关系牵动{{国际格局演变}}，事关{{全球战略稳定}}",
+                      "text_html": "大国关系牵动<strong class=\"xt-keyword cloze\" data-cloze=\"国际格局演变\" data-ghost=\"国···\">国际格局演变</strong>，事关<strong class=\"xt-keyword cloze\" data-cloze=\"全球战略稳定\" data-ghost=\"全···\">全球战略稳定</strong>",
+                      "text_plain": "大国关系牵动国际格局演变，事关全球战略稳定",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s1_2_lf_6",
+                      "tts_id": "pol_sp_q38_s1_2_lf_6",
+                      "start": 95.166,
+                      "end": 99.166
+                    },
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "会晤对大国关系的意义",
+                      "title_html": "会晤对大国关系的意义",
+                      "title_plain": "会晤对大国关系的意义",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "①【创纪录】",
+                          "text_raw": "{{开创了}}三国最高领导人交往的{{新纪录}}",
+                          "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"开创了\" data-ghost=\"开···\">开创了</strong>三国最高领导人交往的<strong class=\"xt-keyword cloze\" data-cloze=\"新纪录\" data-ghost=\"新···\">新纪录</strong>",
+                          "text_plain": "①【创纪录】 开创了三国最高领导人交往的新纪录",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s1_2_lf_8",
+                          "tts_id": "pol_sp_q38_s1_2_lf_8",
+                          "start": 101.776,
+                          "end": 105.776
+                        },
+                        {
+                          "cue": "②【建范式】",
+                          "text_raw": "为新时期大国互动{{构建了新范式}}",
+                          "text_html": "为新时期大国互动<strong class=\"xt-keyword cloze\" data-cloze=\"构建了新范式\" data-ghost=\"构···\">构建了新范式</strong>",
+                          "text_plain": "②【建范式】 为新时期大国互动构建了新范式",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s1_2_lf_9",
+                          "tts_id": "pol_sp_q38_s1_2_lf_9",
+                          "start": 106.146,
+                          "end": 110.546
+                        },
+                        {
+                          "cue": "③【新实践】",
+                          "text_raw": "是推进{{新型大国关系}}的新实践",
+                          "text_html": "是推进<strong class=\"xt-keyword cloze\" data-cloze=\"新型大国关系\" data-ghost=\"新···\">新型大国关系</strong>的新实践",
+                          "text_plain": "③【新实践】 是推进新型大国关系的新实践",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s1_2_lf_10",
+                          "tts_id": "pol_sp_q38_s1_2_lf_10",
+                          "start": 110.916,
+                          "end": 114.756
+                        }
+                      ],
+                      "tts_id": "pol_sp_q38_s1_2_l3_7",
+                      "start": 99.536,
+                      "end": 101.376
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s1_2_l2_5",
+                  "start": 93.596,
+                  "end": 94.876
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q38_s1_2_l1_4",
+              "start": 91.676,
+              "end": 93.276
             },
             {
-              "label": "【中国怎么看 → 大国关系重要性 → 会晤对大国关系的意义（①【创记录】 / ②【建范式】 / ③【新实践】）】",
-              "levels": [
-                "中国怎么看",
-                "大国关系重要性",
-                "会晤对大国关系的意义（①【创记录】 / ②【建范式】 / ③【新实践】）"
-              ],
-              "depth": 2,
-              "label_start": 171.852,
-              "label_end": 181.212,
-              "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"中俄美三国元首历史上首次举行面对面会晤\" data-ghost=\"中···\">中俄美三国元首历史上首次举行面对面会晤</strong>：①开创了<strong class=\"xt-keyword cloze\" data-cloze=\"三国最高领导人交往的新纪录\" data-ghost=\"三···\">三国最高领导人交往的新纪录</strong>，②为<strong class=\"xt-keyword cloze\" data-cloze=\"新时期大国互动构建了新范式\" data-ghost=\"新···\">新时期大国互动构建了新范式</strong>，③也是<strong class=\"xt-keyword cloze\" data-cloze=\"推进新型大国关系的新实践\" data-ghost=\"推···\">推进新型大国关系的新实践</strong>。",
-              "clauses": [
+              "idx": 3,
+              "title_raw": "中国怎么做",
+              "title_html": "中国怎么做",
+              "title_plain": "中国怎么做",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q38_s1_2_s4",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"中俄美三国元首历史上首次举行面对面会晤\" data-ghost=\"中···\">中俄美三国元首历史上首次举行面对面会晤</strong>：①开创了<strong class=\"xt-keyword cloze\" data-cloze=\"三国最高领导人交往的新纪录\" data-ghost=\"三···\">三国最高领导人交往的新纪录</strong>，",
-                  "text": "中俄美三国元首历史上首次举行面对面会晤：①开创了三国最高领导人交往的新纪录，",
-                  "start": 181.592,
-                  "end": 189.032
+                  "kind": "l2_box",
+                  "title_raw": "会晤的内容",
+                  "title_html": "会晤的内容",
+                  "title_plain": "会晤的内容",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "签订《中俄美元首和平宣言》",
+                      "title_html": "签订《中俄美元首和平宣言》",
+                      "title_plain": "签订《中俄美元首和平宣言》",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "",
+                          "text_raw": "①更有效{{应对全球性挑战}}，维护好{{世界和平稳定}}",
+                          "text_html": "①更有效<strong class=\"xt-keyword cloze\" data-cloze=\"应对全球性挑战\" data-ghost=\"应···\">应对全球性挑战</strong>，维护好<strong class=\"xt-keyword cloze\" data-cloze=\"世界和平稳定\" data-ghost=\"世···\">世界和平稳定</strong>",
+                          "text_plain": "①更有效应对全球性挑战，维护好世界和平稳定",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s1_2_lf_14",
+                          "tts_id": "pol_sp_q38_s1_2_lf_14",
+                          "start": 121.146,
+                          "end": 124.986
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "② 无关大国之间的“交易”",
+                          "text_html": "② 无关大国之间的“交易”",
+                          "text_plain": "② 无关大国之间的“交易”",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s1_2_lf_15",
+                          "tts_id": "pol_sp_q38_s1_2_lf_15",
+                          "start": 125.436,
+                          "end": 127.516
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "③展现了新时代中国特色大国外交的{{强大感召力}}",
+                          "text_html": "③展现了新时代中国特色大国外交的<strong class=\"xt-keyword cloze\" data-cloze=\"强大感召力\" data-ghost=\"强···\">强大感召力</strong>",
+                          "text_plain": "③展现了新时代中国特色大国外交的强大感召力",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s1_2_lf_16",
+                          "tts_id": "pol_sp_q38_s1_2_lf_16",
+                          "start": 127.916,
+                          "end": 132.156
+                        }
+                      ],
+                      "tts_id": "pol_sp_q38_s1_2_l3_13",
+                      "start": 118.376,
+                      "end": 120.616
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s1_2_l2_12",
+                  "start": 116.966,
+                  "end": 117.926
                 },
                 {
-                  "id": "pol_sp_q38_s1_2_s5",
-                  "html": "②为<strong class=\"xt-keyword cloze\" data-cloze=\"新时期大国互动构建了新范式\" data-ghost=\"新···\">新时期大国互动构建了新范式</strong>，③也是<strong class=\"xt-keyword cloze\" data-cloze=\"推进新型大国关系的新实践\" data-ghost=\"推···\">推进新型大国关系的新实践</strong>。",
-                  "text": "②为新时期大国互动构建了新范式，③也是推进新型大国关系的新实践。",
-                  "start": 189.352,
-                  "end": 196.072
+                  "kind": "l2_box",
+                  "title_raw": "大国关系方面",
+                  "title_html": "大国关系方面",
+                  "title_plain": "大国关系方面",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "【中俄】",
+                      "text_raw": "①推进中俄新时代{{全面战略协作伙伴}}关系",
+                      "text_html": "①推进中俄新时代<strong class=\"xt-keyword cloze\" data-cloze=\"全面战略协作伙伴\" data-ghost=\"全···\">全面战略协作伙伴</strong>关系",
+                      "text_plain": "【中俄】 ①推进中俄新时代全面战略协作伙伴关系",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s1_2_lf_18",
+                      "tts_id": "pol_sp_q38_s1_2_lf_18",
+                      "start": 133.806,
+                      "end": 138.286
+                    },
+                    {
+                      "cue": "【中美】",
+                      "text_raw": "②积极构建中美{{建设性战略稳定}}关系",
+                      "text_html": "②积极构建中美<strong class=\"xt-keyword cloze\" data-cloze=\"建设性战略稳定\" data-ghost=\"建···\">建设性战略稳定</strong>关系",
+                      "text_plain": "【中美】 ②积极构建中美建设性战略稳定关系",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s1_2_lf_19",
+                      "tts_id": "pol_sp_q38_s1_2_lf_19",
+                      "start": 138.656,
+                      "end": 142.096
+                    },
+                    {
+                      "cue": "【总体】",
+                      "text_raw": "③推动形成{{和平共处、总体稳定、均衡发展}}的大国关系格局",
+                      "text_html": "③推动形成<strong class=\"xt-keyword cloze\" data-cloze=\"和平共处、总体稳定、均衡发展\" data-ghost=\"和···\">和平共处、总体稳定、均衡发展</strong>的大国关系格局",
+                      "text_plain": "【总体】 ③推动形成和平共处、总体稳定、均衡发展的大国关系格局",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s1_2_lf_20",
+                      "tts_id": "pol_sp_q38_s1_2_lf_20",
+                      "start": 142.386,
+                      "end": 148.466
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s1_2_l2_17",
+                  "start": 132.366,
+                  "end": 133.326
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "中国始终【万能结尾】",
+                  "title_html": "中国始终【万能结尾】",
+                  "title_plain": "中国始终【万能结尾】",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "以{{人类前途}}为怀、以{{人民福祉}}为念，{{积极推动}}大国良性互动",
+                      "text_html": "以<strong class=\"xt-keyword cloze\" data-cloze=\"人类前途\" data-ghost=\"人···\">人类前途</strong>为怀、以<strong class=\"xt-keyword cloze\" data-cloze=\"人民福祉\" data-ghost=\"人···\">人民福祉</strong>为念，<strong class=\"xt-keyword cloze\" data-cloze=\"积极推动\" data-ghost=\"积···\">积极推动</strong>大国良性互动",
+                      "text_plain": "以人类前途为怀、以人民福祉为念，积极推动大国良性互动",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s1_2_lf_22",
+                      "tts_id": "pol_sp_q38_s1_2_lf_22",
+                      "start": 150.996,
+                      "end": 156.276
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "不断为人类和平与发展的崇高事业{{贡献中国智慧、中国力量}}",
+                      "text_html": "不断为人类和平与发展的崇高事业<strong class=\"xt-keyword cloze\" data-cloze=\"贡献中国智慧、中国力量\" data-ghost=\"贡···\">贡献中国智慧、中国力量</strong>",
+                      "text_plain": "不断为人类和平与发展的崇高事业贡献中国智慧、中国力量",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s1_2_lf_23",
+                      "tts_id": "pol_sp_q38_s1_2_lf_23",
+                      "start": 156.566,
+                      "end": 161.526
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s1_2_l2_21",
+                  "start": 148.756,
+                  "end": 150.596
                 }
-              ]
-            },
-            {
-              "label": "【中国怎么做 → 会晤的内容 → 签订《中俄美元首和平宣言》】",
-              "levels": [
-                "中国怎么做",
-                "会晤的内容",
-                "签订《中俄美元首和平宣言》"
               ],
-              "depth": 2,
-              "label_start": 196.82,
-              "label_end": 201.716,
-              "html": "会晤发布的<strong class=\"xt-keyword cloze\" data-cloze=\"《中俄美元首和平宣言》\" data-ghost=\"中···\">《中俄美元首和平宣言》</strong>凝聚了三方共识：①对更有效<strong class=\"xt-keyword cloze\" data-cloze=\"应对全球性挑战，维护好世界和平稳定具有重大积极意义\" data-ghost=\"应···\">应对全球性挑战，维护好世界和平稳定具有重大积极意义</strong>。②此次会晤，<strong class=\"xt-keyword cloze\" data-cloze=\"无关大国之间的“交易”\" data-ghost=\"无···\">无关大国之间的“交易”</strong>，不是“大国共治”“雅尔塔体系2.0”。③中俄美三国元首开创性的会晤，展现了<strong class=\"xt-keyword cloze\" data-cloze=\"新时代中国特色大国外交的强大感召力\" data-ghost=\"新···\">新时代中国特色大国外交的强大感召力</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s1_2_s6",
-                  "html": "会晤发布的<strong class=\"xt-keyword cloze\" data-cloze=\"《中俄美元首和平宣言》\" data-ghost=\"中···\">《中俄美元首和平宣言》</strong>凝聚了三方共识：",
-                  "text": "会晤发布的《中俄美元首和平宣言》凝聚了三方共识：",
-                  "start": 202.096,
-                  "end": 205.856
-                },
-                {
-                  "id": "pol_sp_q38_s1_2_s7",
-                  "html": "①对更有效<strong class=\"xt-keyword cloze\" data-cloze=\"应对全球性挑战，维护好世界和平稳定具有重大积极意义\" data-ghost=\"应···\">应对全球性挑战，维护好世界和平稳定具有重大积极意义</strong>。",
-                  "text": "①对更有效应对全球性挑战，维护好世界和平稳定具有重大积极意义。",
-                  "start": 206.256,
-                  "end": 212.416
-                },
-                {
-                  "id": "pol_sp_q38_s1_2_s8",
-                  "html": "②此次会晤，<strong class=\"xt-keyword cloze\" data-cloze=\"无关大国之间的“交易”\" data-ghost=\"无···\">无关大国之间的“交易”</strong>，不是“大国共治”“雅尔塔体系2.0”。",
-                  "text": "②此次会晤，无关大国之间的“交易”，不是“大国共治”“雅尔塔体系2.0”。",
-                  "start": 212.656,
-                  "end": 218.256
-                },
-                {
-                  "id": "pol_sp_q38_s1_2_s9",
-                  "html": "③中俄美三国元首开创性的会晤，展现了<strong class=\"xt-keyword cloze\" data-cloze=\"新时代中国特色大国外交的强大感召力\" data-ghost=\"新···\">新时代中国特色大国外交的强大感召力</strong>。",
-                  "text": "③中俄美三国元首开创性的会晤，展现了新时代中国特色大国外交的强大感召力。",
-                  "start": 218.496,
-                  "end": 225.616
-                }
-              ]
-            },
-            {
-              "label": "【中国怎么做 → 大国关系方面（【中俄】 / 【中美】 / 【总体】）】",
-              "levels": [
-                "中国怎么做",
-                "大国关系方面（【中俄】 / 【中美】 / 【总体】）"
-              ],
-              "depth": 1,
-              "label_start": 226.372,
-              "label_end": 230.548,
-              "html": "中国近年来：①推进<strong class=\"xt-keyword cloze\" data-cloze=\"中俄新时代全面战略协作伙伴关系\" data-ghost=\"中···\">中俄新时代全面战略协作伙伴关系</strong>，②积极构建<strong class=\"xt-keyword cloze\" data-cloze=\"中美建设性战略稳定关系\" data-ghost=\"中···\">中美建设性战略稳定关系</strong>，③推动形成<strong class=\"xt-keyword cloze\" data-cloze=\"和平共处、总体稳定、均衡发展的大国关系格局\" data-ghost=\"和···\">和平共处、总体稳定、均衡发展的大国关系格局</strong>，既惠及彼此，又造福世界。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s1_2_s10",
-                  "html": "中国近年来：①推进<strong class=\"xt-keyword cloze\" data-cloze=\"中俄新时代全面战略协作伙伴关系\" data-ghost=\"中···\">中俄新时代全面战略协作伙伴关系</strong>，②积极构建<strong class=\"xt-keyword cloze\" data-cloze=\"中美建设性战略稳定关系\" data-ghost=\"中···\">中美建设性战略稳定关系</strong>，",
-                  "text": "中国近年来：①推进中俄新时代全面战略协作伙伴关系，②积极构建中美建设性战略稳定关系，",
-                  "start": 230.928,
-                  "end": 239.168
-                },
-                {
-                  "id": "pol_sp_q38_s1_2_s11",
-                  "html": "③推动形成<strong class=\"xt-keyword cloze\" data-cloze=\"和平共处、总体稳定、均衡发展的大国关系格局\" data-ghost=\"和···\">和平共处、总体稳定、均衡发展的大国关系格局</strong>，既惠及彼此，又造福世界。",
-                  "text": "③推动形成和平共处、总体稳定、均衡发展的大国关系格局，既惠及彼此，又造福世界。",
-                  "start": 239.488,
-                  "end": 246.688
-                }
-              ]
-            },
-            {
-              "label": "【中国怎么做 → 中国始终【万能结尾】】",
-              "levels": [
-                "中国怎么做",
-                "中国始终【万能结尾】"
-              ],
-              "depth": 1,
-              "label_start": 247.524,
-              "label_end": 250.5,
-              "html": "④中国始终<strong class=\"xt-keyword cloze\" data-cloze=\"以人类前途为怀、以人民福祉为念\" data-ghost=\"以···\">以人类前途为怀、以人民福祉为念</strong>，积极推动大国良性互动，不断为人类和平与发展的崇高事业贡献中国智慧、中国力量。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s1_2_s12",
-                  "html": "④中国始终<strong class=\"xt-keyword cloze\" data-cloze=\"以人类前途为怀、以人民福祉为念\" data-ghost=\"以···\">以人类前途为怀、以人民福祉为念</strong>，积极推动大国良性互动，",
-                  "text": "④中国始终以人类前途为怀、以人民福祉为念，积极推动大国良性互动，",
-                  "start": 250.88,
-                  "end": 257.44
-                },
-                {
-                  "id": "pol_sp_q38_s1_2_s13",
-                  "html": "不断为人类和平与发展的崇高事业贡献中国智慧、中国力量。",
-                  "text": "不断为人类和平与发展的崇高事业贡献中国智慧、中国力量。",
-                  "start": 257.76,
-                  "end": 262.56
-                }
-              ]
+              "tts_id": "pol_sp_q38_s1_2_l1_11",
+              "start": 115.046,
+              "end": 116.486
             }
           ],
-          "anlang_start": 146.232,
-          "anlang_end": 262.8
+          "lead_start": 77.206,
+          "lead_end": 80.406,
+          "anlang_start": 77.206,
+          "anlang_end": 161.774
         },
         {
           "id": "pol_sp_q38_s2_1",
@@ -48338,162 +51913,262 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套二",
           "question": "“没有规则的世界就像没有红绿灯的十字路口，混乱、失序不可避免”，如何防止世界滑向“无规则”深渊?",
           "approach": "题干就是在问：国际秩序为什么重要，要怎么维护国际秩序。分两个方面作答：①中国怎么看（国际规则是什么、为什么重要）；②中国怎么做。",
-          "triggers": "题干就是在问：国际秩序为什么重要，要怎么维护国际秩序。分两个方面作答：①中国怎么看（国际规则是什么、为什么重要）；②中国怎么做。",
-          "lead_start": 263.6,
-          "lead_end": 265.52,
-          "segments": [
+          "pre_links": [
             {
-              "label": "【中国怎么看】",
-              "levels": [
-                "中国怎么看"
-              ],
-              "depth": 0,
-              "label_start": 266.02,
-              "label_end": 267.316,
-              "html": "历史和现实昭示，<strong class=\"xt-keyword cloze\" data-cloze=\"国际规则是维护国际秩序的基石\" data-ghost=\"国···\">国际规则是维护国际秩序的基石</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s2_1_s1",
-                  "html": "历史和现实昭示，<strong class=\"xt-keyword cloze\" data-cloze=\"国际规则是维护国际秩序的基石\" data-ghost=\"国···\">国际规则是维护国际秩序的基石</strong>。",
-                  "text": "历史和现实昭示，国际规则是维护国际秩序的基石。",
-                  "start": 267.696,
-                  "end": 272.096
-                }
-              ]
-            },
-            {
-              "label": "【中国怎么看 → 失去国际规则】",
-              "levels": [
-                "中国怎么看",
-                "失去国际规则"
-              ],
-              "depth": 1,
-              "label_start": 272.916,
-              "label_end": 275.556,
-              "html": "一个失去国际规则约束的世界，<strong class=\"xt-keyword cloze\" data-cloze=\"和平与发展\" data-ghost=\"和···\">和平与发展</strong>的根基必将动摇，<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾冲突\" data-ghost=\"矛···\">矛盾冲突</strong>将日益显现。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s2_1_s2",
-                  "html": "一个失去国际规则约束的世界，<strong class=\"xt-keyword cloze\" data-cloze=\"和平与发展\" data-ghost=\"和···\">和平与发展</strong>的根基必将动摇，<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾冲突\" data-ghost=\"矛···\">矛盾冲突</strong>将日益显现。",
-                  "text": "一个失去国际规则约束的世界，和平与发展的根基必将动摇，矛盾冲突将日益显现。",
-                  "start": 275.936,
-                  "end": 283.136
-                }
-              ]
-            },
-            {
-              "label": "【中国怎么做 → ①必须捍卫国际法治 → 以联合国宪章宗旨和原则为核心的国际法和国际关系基本准则】",
-              "levels": [
-                "中国怎么做",
-                "①必须捍卫国际法治",
-                "以联合国宪章宗旨和原则为核心的国际法和国际关系基本准则"
-              ],
-              "depth": 2,
-              "label_start": 283.892,
-              "label_end": 292.7,
-              "html": "必须捍卫<strong class=\"xt-keyword cloze\" data-cloze=\"国际法治\" data-ghost=\"国···\">国际法治</strong>。以<strong class=\"xt-keyword cloze\" data-cloze=\"联合国宪章宗旨和原则为核心\" data-ghost=\"联···\">联合国宪章宗旨和原则为核心</strong>的国际法和国际关系基本准则，是<strong class=\"xt-keyword cloze\" data-cloze=\"世界和平\" data-ghost=\"世···\">世界和平</strong>稳定所系，也是<strong class=\"xt-keyword cloze\" data-cloze=\"解决国际争端\" data-ghost=\"解···\">解决国际争端</strong>的重要依据。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s2_1_s3",
-                  "html": "必须捍卫<strong class=\"xt-keyword cloze\" data-cloze=\"国际法治\" data-ghost=\"国···\">国际法治</strong>。",
-                  "text": "必须捍卫国际法治。",
-                  "start": 293.08,
-                  "end": 294.44
-                },
-                {
-                  "id": "pol_sp_q38_s2_1_s4",
-                  "html": "以<strong class=\"xt-keyword cloze\" data-cloze=\"联合国宪章宗旨和原则为核心\" data-ghost=\"联···\">联合国宪章宗旨和原则为核心</strong>的国际法和国际关系基本准则，",
-                  "text": "以联合国宪章宗旨和原则为核心的国际法和国际关系基本准则，",
-                  "start": 294.92,
-                  "end": 299.72
-                },
-                {
-                  "id": "pol_sp_q38_s2_1_s5",
-                  "html": "是<strong class=\"xt-keyword cloze\" data-cloze=\"世界和平\" data-ghost=\"世···\">世界和平</strong>稳定所系，也是<strong class=\"xt-keyword cloze\" data-cloze=\"解决国际争端\" data-ghost=\"解···\">解决国际争端</strong>的重要依据。",
-                  "text": "是世界和平稳定所系，也是解决国际争端的重要依据。",
-                  "start": 300.04,
-                  "end": 304.2
-                }
-              ]
-            },
-            {
-              "label": "【中国怎么做 → ②必须重拾团结精神】",
-              "levels": [
-                "中国怎么做",
-                "②必须重拾团结精神"
-              ],
-              "depth": 1,
-              "label_start": 304.948,
-              "label_end": 308.236,
-              "html": "必须重拾<strong class=\"xt-keyword cloze\" data-cloze=\"团结精神\" data-ghost=\"团···\">团结精神</strong>。各国应共同<strong class=\"xt-keyword cloze\" data-cloze=\"抵御霸权主义\" data-ghost=\"抵···\">抵御霸权主义</strong>与强权政治的挑战，践行<strong class=\"xt-keyword cloze\" data-cloze=\"真正的多边主义\" data-ghost=\"真···\">真正的多边主义</strong>，推进<strong class=\"xt-keyword cloze\" data-cloze=\"平等有序的世界多极化、普惠包容的经济全球化\" data-ghost=\"平···\">平等有序的世界多极化、普惠包容的经济全球化</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s2_1_s6",
-                  "html": "必须重拾<strong class=\"xt-keyword cloze\" data-cloze=\"团结精神\" data-ghost=\"团···\">团结精神</strong>。",
-                  "text": "必须重拾团结精神。",
-                  "start": 308.616,
-                  "end": 310.136
-                },
-                {
-                  "id": "pol_sp_q38_s2_1_s7",
-                  "html": "各国应共同<strong class=\"xt-keyword cloze\" data-cloze=\"抵御霸权主义\" data-ghost=\"抵···\">抵御霸权主义</strong>与强权政治的挑战，践行<strong class=\"xt-keyword cloze\" data-cloze=\"真正的多边主义\" data-ghost=\"真···\">真正的多边主义</strong>，",
-                  "text": "各国应共同抵御霸权主义与强权政治的挑战，践行真正的多边主义，",
-                  "start": 310.456,
-                  "end": 315.736
-                },
-                {
-                  "id": "pol_sp_q38_s2_1_s8",
-                  "html": "推进<strong class=\"xt-keyword cloze\" data-cloze=\"平等有序的世界多极化、普惠包容的经济全球化\" data-ghost=\"平···\">平等有序的世界多极化、普惠包容的经济全球化</strong>。",
-                  "text": "推进平等有序的世界多极化、普惠包容的经济全球化。",
-                  "start": 315.896,
-                  "end": 319.976
-                }
-              ]
-            },
-            {
-              "label": "【中国怎么做 → ③必须捍卫二战后建立的国际秩序（【体系】 / 【秩序】 / 【准则】）】",
-              "levels": [
-                "中国怎么做",
-                "③必须捍卫二战后建立的国际秩序（【体系】 / 【秩序】 / 【准则】）"
-              ],
-              "depth": 1,
-              "label_start": 320.724,
-              "label_end": 327.612,
-              "html": "必须捍卫二战后建立的<strong class=\"xt-keyword cloze\" data-cloze=\"国际秩序\" data-ghost=\"国···\">国际秩序</strong>。世界只有一个体系，就是以联合国为核心的<strong class=\"xt-keyword cloze\" data-cloze=\"国际体系\" data-ghost=\"国···\">国际体系</strong>；只有一个秩序，就是以国际法为基础的<strong class=\"xt-keyword cloze\" data-cloze=\"国际秩序\" data-ghost=\"国···\">国际秩序</strong>；只有一套规则，就是以联合国宪章宗旨和原则为基础的<strong class=\"xt-keyword cloze\" data-cloze=\"国际关系基本准则\" data-ghost=\"国···\">国际关系基本准则</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s2_1_s9",
-                  "html": "必须捍卫二战后建立的<strong class=\"xt-keyword cloze\" data-cloze=\"国际秩序\" data-ghost=\"国···\">国际秩序</strong>。",
-                  "text": "必须捍卫二战后建立的国际秩序。",
-                  "start": 327.992,
-                  "end": 330.377
-                },
-                {
-                  "id": "pol_sp_q38_s2_1_s10",
-                  "html": "世界只有一个体系，就是以联合国为核心的<strong class=\"xt-keyword cloze\" data-cloze=\"国际体系\" data-ghost=\"国···\">国际体系</strong>；",
-                  "text": "世界只有一个体系，就是以联合国为核心的国际体系；",
-                  "start": 330.385,
-                  "end": 334.697
-                },
-                {
-                  "id": "pol_sp_q38_s2_1_s11",
-                  "html": "只有一个秩序，就是以国际法为基础的<strong class=\"xt-keyword cloze\" data-cloze=\"国际秩序\" data-ghost=\"国···\">国际秩序</strong>；",
-                  "text": "只有一个秩序，就是以国际法为基础的国际秩序；",
-                  "start": 334.705,
-                  "end": 338.625
-                },
-                {
-                  "id": "pol_sp_q38_s2_1_s12",
-                  "html": "只有一套规则，就是以联合国宪章宗旨和原则为基础的<strong class=\"xt-keyword cloze\" data-cloze=\"国际关系基本准则\" data-ghost=\"国···\">国际关系基本准则</strong>。",
-                  "text": "只有一套规则，就是以联合国宪章宗旨和原则为基础的国际关系基本准则。",
-                  "start": 338.633,
-                  "end": 344.712
-                }
-              ]
+              "raw": "世界怎么了 ↓ 中国怎么看：（绿色箭头引导）",
+              "html": "世界怎么了 ↓ 中国怎么看：（绿色箭头引导）",
+              "plain": "世界怎么了 ↓ 中国怎么看：（绿色箭头引导）"
             }
           ],
-          "anlang_start": 263.6,
-          "anlang_end": 344.808
+          "branches": [
+            {
+              "idx": 1,
+              "title_raw": "中国怎么看：",
+              "title_html": "中国怎么看：",
+              "title_plain": "中国怎么看：",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
+                {
+                  "cue": "",
+                  "text_raw": "国际规则是{{维护国际秩序}}的基石",
+                  "text_html": "国际规则是<strong class=\"xt-keyword cloze\" data-cloze=\"维护国际秩序\" data-ghost=\"维···\">维护国际秩序</strong>的基石",
+                  "text_plain": "国际规则是维护国际秩序的基石",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q38_s2_1_lf_2",
+                  "tts_id": "pol_sp_q38_s2_1_lf_2",
+                  "start": 166.094,
+                  "end": 168.654
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "失去国际规则",
+                  "title_html": "失去国际规则",
+                  "title_plain": "失去国际规则",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①{{和平与发展}}的根基必将动摇",
+                      "text_html": "①<strong class=\"xt-keyword cloze\" data-cloze=\"和平与发展\" data-ghost=\"和···\">和平与发展</strong>的根基必将动摇",
+                      "text_plain": "①和平与发展的根基必将动摇",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s2_1_lf_4",
+                      "tts_id": "pol_sp_q38_s2_1_lf_4",
+                      "start": 170.704,
+                      "end": 173.504
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②{{矛盾冲突}}将日益显现",
+                      "text_html": "②<strong class=\"xt-keyword cloze\" data-cloze=\"矛盾冲突\" data-ghost=\"矛···\">矛盾冲突</strong>将日益显现",
+                      "text_plain": "②矛盾冲突将日益显现",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s2_1_lf_5",
+                      "tts_id": "pol_sp_q38_s2_1_lf_5",
+                      "start": 173.954,
+                      "end": 176.034
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s2_1_l2_3",
+                  "start": 169.104,
+                  "end": 170.224
+                }
+              ],
+              "tts_id": "pol_sp_q38_s2_1_l1_1",
+              "start": 164.494,
+              "end": 165.694
+            },
+            {
+              "idx": 2,
+              "title_raw": "中国怎么做：",
+              "title_html": "中国怎么做：",
+              "title_plain": "中国怎么做：",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
+                {
+                  "kind": "l2_box",
+                  "title_raw": "①必须捍卫{{国际法治}}",
+                  "title_html": "①必须捍卫<strong class=\"xt-keyword cloze\" data-cloze=\"国际法治\" data-ghost=\"国···\">国际法治</strong>",
+                  "title_plain": "①必须捍卫国际法治",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "以{{联合国宪章宗旨和原则为核心}}的国际法和国际关系基本准则",
+                      "title_html": "以<strong class=\"xt-keyword cloze\" data-cloze=\"联合国宪章宗旨和原则为核心\" data-ghost=\"联···\">联合国宪章宗旨和原则为核心</strong>的国际法和国际关系基本准则",
+                      "title_plain": "以联合国宪章宗旨和原则为核心的国际法和国际关系基本准则",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "",
+                          "text_raw": "①是{{世界和平稳定}}所系",
+                          "text_html": "①是<strong class=\"xt-keyword cloze\" data-cloze=\"世界和平稳定\" data-ghost=\"世···\">世界和平稳定</strong>所系",
+                          "text_plain": "①是世界和平稳定所系",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s2_1_lf_9",
+                          "tts_id": "pol_sp_q38_s2_1_lf_9",
+                          "start": 185.944,
+                          "end": 188.104
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "②是{{解决国际争端}}的重要依据",
+                          "text_html": "②是<strong class=\"xt-keyword cloze\" data-cloze=\"解决国际争端\" data-ghost=\"解···\">解决国际争端</strong>的重要依据",
+                          "text_plain": "②是解决国际争端的重要依据",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s2_1_lf_10",
+                          "tts_id": "pol_sp_q38_s2_1_lf_10",
+                          "start": 188.344,
+                          "end": 190.824
+                        }
+                      ],
+                      "tts_id": "pol_sp_q38_s2_1_l3_8",
+                      "start": 180.534,
+                      "end": 185.654
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s2_1_l2_7",
+                  "start": 178.164,
+                  "end": 180.164
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "②必须重拾{{团结精神}}",
+                  "title_html": "②必须重拾<strong class=\"xt-keyword cloze\" data-cloze=\"团结精神\" data-ghost=\"团···\">团结精神</strong>",
+                  "title_plain": "②必须重拾团结精神",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "{{践行真正的多边主义}}",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"践行真正的多边主义\" data-ghost=\"践···\">践行真正的多边主义</strong>",
+                      "text_plain": "践行真正的多边主义",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s2_1_lf_12",
+                      "tts_id": "pol_sp_q38_s2_1_lf_12",
+                      "start": 193.404,
+                      "end": 195.244
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "推进{{平等有序的世界多极化、普惠包容的经济全球化}}",
+                      "text_html": "推进<strong class=\"xt-keyword cloze\" data-cloze=\"平等有序的世界多极化、普惠包容的经济全球化\" data-ghost=\"平···\">平等有序的世界多极化、普惠包容的经济全球化</strong>",
+                      "text_plain": "推进平等有序的世界多极化、普惠包容的经济全球化",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s2_1_lf_13",
+                      "tts_id": "pol_sp_q38_s2_1_lf_13",
+                      "start": 195.564,
+                      "end": 200.684
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s2_1_l2_11",
+                  "start": 191.194,
+                  "end": 193.114
+                },
+                {
+                  "kind": "l2_box",
+                  "title_raw": "③必须捍卫{{二战后建立的国际秩序}}",
+                  "title_html": "③必须捍卫<strong class=\"xt-keyword cloze\" data-cloze=\"二战后建立的国际秩序\" data-ghost=\"二···\">二战后建立的国际秩序</strong>",
+                  "title_plain": "③必须捍卫二战后建立的国际秩序",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "【体系】",
+                      "text_raw": "{{以联合国为核心}}的国际体系",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"以联合国为核心\" data-ghost=\"以···\">以联合国为核心</strong>的国际体系",
+                      "text_plain": "【体系】 以联合国为核心的国际体系",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s2_1_lf_15",
+                      "tts_id": "pol_sp_q38_s2_1_lf_15",
+                      "start": 204.144,
+                      "end": 207.104
+                    },
+                    {
+                      "cue": "【秩序】",
+                      "text_raw": "{{以国际法为基础}}的国际秩序",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"以国际法为基础\" data-ghost=\"以···\">以国际法为基础</strong>的国际秩序",
+                      "text_plain": "【秩序】 以国际法为基础的国际秩序",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s2_1_lf_16",
+                      "tts_id": "pol_sp_q38_s2_1_lf_16",
+                      "start": 207.394,
+                      "end": 210.514
+                    },
+                    {
+                      "cue": "【准则】",
+                      "text_raw": "{{以联合国宪章宗旨和原则为基础}}的国际关系基本准则",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"以联合国宪章宗旨和原则为基础\" data-ghost=\"以···\">以联合国宪章宗旨和原则为基础</strong>的国际关系基本准则",
+                      "text_plain": "【准则】 以联合国宪章宗旨和原则为基础的国际关系基本准则",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s2_1_lf_17",
+                      "tts_id": "pol_sp_q38_s2_1_lf_17",
+                      "start": 210.804,
+                      "end": 215.684
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s2_1_l2_14",
+                  "start": 200.894,
+                  "end": 203.854
+                }
+              ],
+              "tts_id": "pol_sp_q38_s2_1_l1_6",
+              "start": 176.324,
+              "end": 177.604
+            }
+          ],
+          "lead_start": 162.604,
+          "lead_end": 164.124,
+          "anlang_start": 162.604,
+          "anlang_end": 215.924
         },
         {
           "id": "pol_sp_q38_s2_2",
@@ -48501,170 +52176,231 @@ window.KAOYAN_POL_DATA = {
           "num": 4,
           "title": "套二问2 · 扩大高水平对外开放",
           "priority": "★肖四套二",
-          "question": "深圳APEC会议期间，习近平主席生动讲述中国“机遇清单”、发出合作邀约。分析中国扩大高水平对外开放的原因以及“中国机遇”对世界的意义。",
+          "question": "深圳 APEC 会议期间，习近平主席生动讲述中国“机遇清单”、发出合作邀约。分析中国扩大高水平对外开放的原因以及“中国机遇”对世界的意义。",
           "approach": "题干就是在问：中国扩大高水平对外开放有什么重要意义。分三个方面作答：①世界经济怎么了；②中国怎么看（对中国、世界分别有什么意义）；③中国怎么做。",
-          "triggers": "题干就是在问：中国扩大高水平对外开放有什么重要意义。分三个方面作答：①世界经济怎么了；②中国怎么看（对中国、世界分别有什么意义）；③中国怎么做。",
-          "lead_start": 345.608,
-          "lead_end": 348.896,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【世界怎么了】",
-              "levels": [
-                "世界怎么了"
-              ],
-              "depth": 0,
-              "label_start": 349.396,
-              "label_end": 351.076,
-              "html": "近年来经济全球化遭遇逆流，<strong class=\"xt-keyword cloze\" data-cloze=\"单边主义、保护主义、孤立主义上升\" data-ghost=\"单···\">单边主义、保护主义、孤立主义上升</strong>，但是<strong class=\"xt-keyword cloze\" data-cloze=\"开放合作仍然是历史潮流\" data-ghost=\"开···\">开放合作仍然是历史潮流</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"经济全球化\" data-ghost=\"经···\">经济全球化</strong>的历史大势不可逆转。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "世界怎么了",
+              "title_html": "世界怎么了",
+              "title_plain": "世界怎么了",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q38_s2_2_s1",
-                  "html": "近年来经济全球化遭遇逆流，<strong class=\"xt-keyword cloze\" data-cloze=\"单边主义、保护主义、孤立主义上升\" data-ghost=\"单···\">单边主义、保护主义、孤立主义上升</strong>，",
-                  "text": "近年来经济全球化遭遇逆流，单边主义、保护主义、孤立主义上升，",
-                  "start": 351.456,
-                  "end": 356.496
+                  "cue": "",
+                  "text_raw": "近年来经济{{全球化遭遇逆流}}，单边主义、保护主义、孤立主义上升",
+                  "text_html": "近年来经济<strong class=\"xt-keyword cloze\" data-cloze=\"全球化遭遇逆流\" data-ghost=\"全···\">全球化遭遇逆流</strong>，单边主义、保护主义、孤立主义上升",
+                  "text_plain": "近年来经济全球化遭遇逆流，单边主义、保护主义、孤立主义上升",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q38_s2_2_lf_2",
+                  "tts_id": "pol_sp_q38_s2_2_lf_2",
+                  "start": 221.364,
+                  "end": 225.924
                 },
                 {
-                  "id": "pol_sp_q38_s2_2_s2",
-                  "html": "但是<strong class=\"xt-keyword cloze\" data-cloze=\"开放合作仍然是历史潮流\" data-ghost=\"开···\">开放合作仍然是历史潮流</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"经济全球化\" data-ghost=\"经···\">经济全球化</strong>的历史大势不可逆转。",
-                  "text": "但是开放合作仍然是历史潮流，经济全球化的历史大势不可逆转。",
-                  "start": 356.656,
-                  "end": 361.376
+                  "cue": "",
+                  "text_raw": "但是{{开放合作}}仍然是历史潮流，{{经济全球化}}的历史大势不可逆转",
+                  "text_html": "但是<strong class=\"xt-keyword cloze\" data-cloze=\"开放合作\" data-ghost=\"开···\">开放合作</strong>仍然是历史潮流，<strong class=\"xt-keyword cloze\" data-cloze=\"经济全球化\" data-ghost=\"经···\">经济全球化</strong>的历史大势不可逆转",
+                  "text_plain": "但是开放合作仍然是历史潮流，经济全球化的历史大势不可逆转",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q38_s2_2_lf_3",
+                  "tts_id": "pol_sp_q38_s2_2_lf_3",
+                  "start": 226.214,
+                  "end": 231.414
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q38_s2_2_l1_1",
+              "start": 219.764,
+              "end": 221.124
             },
             {
-              "label": "【中国怎么看（扩大开放）】",
-              "levels": [
-                "中国怎么看（扩大开放）"
-              ],
-              "depth": 0,
-              "label_start": 362.124,
-              "label_end": 364.284,
-              "html": "扩大高水平对外开放，既是全面<strong class=\"xt-keyword cloze\" data-cloze=\"推动高质量发展的强大动力\" data-ghost=\"推···\">推动高质量发展的强大动力</strong>（对中国），也是<strong class=\"xt-keyword cloze\" data-cloze=\"构建人类命运共同体的重要举措\" data-ghost=\"构···\">构建人类命运共同体的重要举措</strong>（对世界）。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "中国怎么看（扩大开放）",
+              "title_html": "中国怎么看（扩大开放）",
+              "title_plain": "中国怎么看（扩大开放）",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q38_s2_2_s3",
-                  "html": "扩大高水平对外开放，既是全面<strong class=\"xt-keyword cloze\" data-cloze=\"推动高质量发展的强大动力\" data-ghost=\"推···\">推动高质量发展的强大动力</strong>（对中国），",
-                  "text": "扩大高水平对外开放，既是全面推动高质量发展的强大动力（对中国），",
-                  "start": 364.664,
-                  "end": 370.024
+                  "cue": "",
+                  "text_raw": "中国的发展{{离不开}}世界，世界的繁荣也需要中国",
+                  "text_html": "中国的发展<strong class=\"xt-keyword cloze\" data-cloze=\"离不开\" data-ghost=\"离···\">离不开</strong>世界，世界的繁荣也需要中国",
+                  "text_plain": "中国的发展离不开世界，世界的繁荣也需要中国",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q38_s2_2_lf_5",
+                  "tts_id": "pol_sp_q38_s2_2_lf_5",
+                  "start": 234.592,
+                  "end": 238.024
                 },
                 {
-                  "id": "pol_sp_q38_s2_2_s4",
-                  "html": "也是<strong class=\"xt-keyword cloze\" data-cloze=\"构建人类命运共同体的重要举措\" data-ghost=\"构···\">构建人类命运共同体的重要举措</strong>（对世界）。",
-                  "text": "也是构建人类命运共同体的重要举措（对世界）。",
-                  "start": 370.344,
-                  "end": 373.704
-                }
-              ]
-            },
-            {
-              "label": "【中国怎么看（扩大开放） → 【对中国】①既是全面推动高质量发展的强大动力】",
-              "levels": [
-                "中国怎么看（扩大开放）",
-                "【对中国】①既是全面推动高质量发展的强大动力"
-              ],
-              "depth": 1,
-              "label_start": 374.54,
-              "label_end": 380.78,
-              "html": "扩大高水平对外开放是全面<strong class=\"xt-keyword cloze\" data-cloze=\"推动高质量发展的强大动力\" data-ghost=\"推···\">推动高质量发展的强大动力</strong>。开放是<strong class=\"xt-keyword cloze\" data-cloze=\"人类文明进步\" data-ghost=\"人···\">人类文明进步</strong>的重要动力，也是当代中国和中国式现代化的<strong class=\"xt-keyword cloze\" data-cloze=\"鲜明标识\" data-ghost=\"鲜···\">鲜明标识</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s2_2_s5",
-                  "html": "扩大高水平对外开放是全面<strong class=\"xt-keyword cloze\" data-cloze=\"推动高质量发展的强大动力\" data-ghost=\"推···\">推动高质量发展的强大动力</strong>。",
-                  "text": "扩大高水平对外开放是全面推动高质量发展的强大动力。",
-                  "start": 381.16,
-                  "end": 385.56
+                  "kind": "l2_box",
+                  "title_raw": "【对中国】①既是全面推动高质量发展的{{强大动力}}",
+                  "title_html": "【对中国】①既是全面推动高质量发展的<strong class=\"xt-keyword cloze\" data-cloze=\"强大动力\" data-ghost=\"强···\">强大动力</strong>",
+                  "title_plain": "【对中国】①既是全面推动高质量发展的强大动力",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "{{开放}}：人类文明进步的{{重要动力}}，也是当代中国和中国式现代化的{{鲜明标识}}",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"开放\" data-ghost=\"开···\">开放</strong>：人类文明进步的<strong class=\"xt-keyword cloze\" data-cloze=\"重要动力\" data-ghost=\"重···\">重要动力</strong>，也是当代中国和中国式现代化的<strong class=\"xt-keyword cloze\" data-cloze=\"鲜明标识\" data-ghost=\"鲜···\">鲜明标识</strong>",
+                      "text_plain": "开放：人类文明进步的重要动力，也是当代中国和中国式现代化的鲜明标识",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s2_2_lf_7",
+                      "tts_id": "pol_sp_q38_s2_2_lf_7",
+                      "start": 242.844,
+                      "end": 248.764
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s2_2_l2_6",
+                  "start": 238.394,
+                  "end": 242.554
                 },
                 {
-                  "id": "pol_sp_q38_s2_2_s6",
-                  "html": "开放是<strong class=\"xt-keyword cloze\" data-cloze=\"人类文明进步\" data-ghost=\"人···\">人类文明进步</strong>的重要动力，也是当代中国和中国式现代化的<strong class=\"xt-keyword cloze\" data-cloze=\"鲜明标识\" data-ghost=\"鲜···\">鲜明标识</strong>。",
-                  "text": "开放是人类文明进步的重要动力，也是当代中国和中国式现代化的鲜明标识。",
-                  "start": 385.8,
-                  "end": 391.64
+                  "kind": "l2_box",
+                  "title_raw": "【对世界】②也是构建人类命运共同体的{{重要举措}}",
+                  "title_html": "【对世界】②也是构建人类命运共同体的<strong class=\"xt-keyword cloze\" data-cloze=\"重要举措\" data-ghost=\"重···\">重要举措</strong>",
+                  "title_plain": "【对世界】②也是构建人类命运共同体的重要举措",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "是{{经济全球化}}时代繁荣进步的{{必由之路}}",
+                      "text_html": "是<strong class=\"xt-keyword cloze\" data-cloze=\"经济全球化\" data-ghost=\"经···\">经济全球化</strong>时代繁荣进步的<strong class=\"xt-keyword cloze\" data-cloze=\"必由之路\" data-ghost=\"必···\">必由之路</strong>",
+                      "text_plain": "是经济全球化时代繁荣进步的必由之路",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s2_2_lf_9",
+                      "tts_id": "pol_sp_q38_s2_2_lf_9",
+                      "start": 253.424,
+                      "end": 256.464
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "是为了同世界各国{{共享机遇、共创繁荣}}",
+                      "text_html": "是为了同世界各国<strong class=\"xt-keyword cloze\" data-cloze=\"共享机遇、共创繁荣\" data-ghost=\"共···\">共享机遇、共创繁荣</strong>",
+                      "text_plain": "是为了同世界各国共享机遇、共创繁荣",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s2_2_lf_10",
+                      "tts_id": "pol_sp_q38_s2_2_lf_10",
+                      "start": 256.754,
+                      "end": 260.194
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s2_2_l2_8",
+                  "start": 249.134,
+                  "end": 253.054
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q38_s2_2_l1_4",
+              "start": 231.704,
+              "end": 234.584
             },
             {
-              "label": "【中国怎么看（扩大开放） → 【对世界】②也是构建人类命运共同体的重要举措 → 是经济全球化时代繁荣进步的必由之路】",
-              "levels": [
-                "中国怎么看（扩大开放）",
-                "【对世界】②也是构建人类命运共同体的重要举措",
-                "是经济全球化时代繁荣进步的必由之路"
-              ],
-              "depth": 2,
-              "label_start": 392.38,
-              "label_end": 402.388,
-              "html": "①经济全球化时代：扩大高水平对外开放是<strong class=\"xt-keyword cloze\" data-cloze=\"经济全球化时代繁荣进步\" data-ghost=\"经···\">经济全球化时代繁荣进步</strong>的必由之路。<strong class=\"xt-keyword cloze\" data-cloze=\"只有\" data-ghost=\"只···\">只有</strong>通过高水平开放，<strong class=\"xt-keyword cloze\" data-cloze=\"才能\" data-ghost=\"才···\">才能</strong>充分利用一切人类文明成果，利用全球生产要素、全球市场、全球规模经济。",
-              "clauses": [
+              "idx": 3,
+              "title_raw": "中国怎么做（扩大开放）",
+              "title_html": "中国怎么做（扩大开放）",
+              "title_plain": "中国怎么做（扩大开放）",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q38_s2_2_s7",
-                  "html": "①经济全球化时代：扩大高水平对外开放是<strong class=\"xt-keyword cloze\" data-cloze=\"经济全球化时代繁荣进步\" data-ghost=\"经···\">经济全球化时代繁荣进步</strong>的必由之路。",
-                  "text": "①经济全球化时代：扩大高水平对外开放是经济全球化时代繁荣进步的必由之路。",
-                  "start": 402.768,
-                  "end": 410.208
-                },
-                {
-                  "id": "pol_sp_q38_s2_2_s8",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"只有\" data-ghost=\"只···\">只有</strong>通过高水平开放，<strong class=\"xt-keyword cloze\" data-cloze=\"才能\" data-ghost=\"才···\">才能</strong>充分利用一切人类文明成果，利用全球生产要素、全球市场、全球规模经济。",
-                  "text": "只有通过高水平开放，才能充分利用一切人类文明成果，利用全球生产要素、全球市场、全球规模经济。",
-                  "start": 410.608,
-                  "end": 419.088
+                  "kind": "l2_box",
+                  "title_raw": "中国为世界各国提供",
+                  "title_html": "中国为世界各国提供",
+                  "title_plain": "中国为世界各国提供",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "超大规模的{{开放市场}}",
+                      "text_html": "超大规模的<strong class=\"xt-keyword cloze\" data-cloze=\"开放市场\" data-ghost=\"开···\">开放市场</strong>",
+                      "text_plain": "超大规模的开放市场",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s2_2_lf_13",
+                      "tts_id": "pol_sp_q38_s2_2_lf_13",
+                      "start": 265.414,
+                      "end": 267.014
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "前景广阔的{{发展空间}}",
+                      "text_html": "前景广阔的<strong class=\"xt-keyword cloze\" data-cloze=\"发展空间\" data-ghost=\"发···\">发展空间</strong>",
+                      "text_plain": "前景广阔的发展空间",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s2_2_lf_14",
+                      "tts_id": "pol_sp_q38_s2_2_lf_14",
+                      "start": 267.384,
+                      "end": 269.064
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "互促共进的{{合作环境}}",
+                      "text_html": "互促共进的<strong class=\"xt-keyword cloze\" data-cloze=\"合作环境\" data-ghost=\"合···\">合作环境</strong>",
+                      "text_plain": "互促共进的合作环境",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s2_2_lf_15",
+                      "tts_id": "pol_sp_q38_s2_2_lf_15",
+                      "start": 269.304,
+                      "end": 270.984
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s2_2_l2_12",
+                  "start": 263.254,
+                  "end": 264.934
                 }
-              ]
-            },
-            {
-              "label": "【中国怎么看（扩大开放） → 【对世界】②也是构建人类命运共同体的重要举措 → 是为了同世界各国共享机遇、共创繁荣】",
-              "levels": [
-                "中国怎么看（扩大开放）",
-                "【对世界】②也是构建人类命运共同体的重要举措",
-                "是为了同世界各国共享机遇、共创繁荣"
               ],
-              "depth": 2,
-              "label_start": 419.844,
-              "label_end": 429.204,
-              "html": "②共享共创：扩大高水平对外开放是为了同世界各国<strong class=\"xt-keyword cloze\" data-cloze=\"共享机遇、共创繁荣\" data-ghost=\"共···\">共享机遇、共创繁荣</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s2_2_s9",
-                  "html": "②共享共创：扩大高水平对外开放是为了同世界各国<strong class=\"xt-keyword cloze\" data-cloze=\"共享机遇、共创繁荣\" data-ghost=\"共···\">共享机遇、共创繁荣</strong>。",
-                  "text": "②共享共创：扩大高水平对外开放是为了同世界各国共享机遇、共创繁荣。",
-                  "start": 429.584,
-                  "end": 436.224
-                }
-              ]
-            },
-            {
-              "label": "【中国怎么做（扩大开放） → 中国为世界各国提供】",
-              "levels": [
-                "中国怎么做（扩大开放）",
-                "中国为世界各国提供"
-              ],
-              "depth": 1,
-              "label_start": 437.06,
-              "label_end": 440.9,
-              "html": "中国开放的大门越开越大，为世界各国提供<strong class=\"xt-keyword cloze\" data-cloze=\"超大规模的开放市场、前景广阔的发展空间、互促共进的合作环境\" data-ghost=\"超···\">超大规模的开放市场、前景广阔的发展空间、互促共进的合作环境</strong>，让世界共享中国式现代化机遇，同世界各国共创繁荣。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s2_2_s10",
-                  "html": "中国开放的大门越开越大，为世界各国提供<strong class=\"xt-keyword cloze\" data-cloze=\"超大规模的开放市场、前景广阔的发展空间、互促共进的合作环境\" data-ghost=\"超···\">超大规模的开放市场、前景广阔的发展空间、互促共进的合作环境</strong>，",
-                  "text": "中国开放的大门越开越大，为世界各国提供超大规模的开放市场、前景广阔的发展空间、互促共进的合作环境，",
-                  "start": 441.28,
-                  "end": 450.48
-                },
-                {
-                  "id": "pol_sp_q38_s2_2_s11",
-                  "html": "让世界共享中国式现代化机遇，同世界各国共创繁荣。",
-                  "text": "让世界共享中国式现代化机遇，同世界各国共创繁荣。",
-                  "start": 450.8,
-                  "end": 455.6
-                }
-              ]
+              "tts_id": "pol_sp_q38_s2_2_l1_11",
+              "start": 260.564,
+              "end": 262.884
             }
           ],
-          "anlang_start": 345.608,
-          "anlang_end": 455.84
+          "lead_start": 216.754,
+          "lead_end": 219.474,
+          "anlang_start": 216.754,
+          "anlang_end": 271.226
         },
         {
           "id": "pol_sp_q38_s3_1",
@@ -48674,174 +52410,244 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套三",
           "question": "中美关系新定位“反映了中美关系的现实，也体现了对未来的期许，是迈向两国正确相处之道的重要一步”。分析中美关系新定位如何彰显了对国际责任的大国担当。",
           "approach": "题干就是在问：中美关系新定位的重要意义是什么。从两个角度作答：①对中美两国的意义；②对世界的意义。",
-          "triggers": "题干就是在问：中美关系新定位的重要意义是什么。从两个角度作答：①对中美两国的意义；②对世界的意义。",
-          "lead_start": 456.64,
-          "lead_end": 459.52,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【对中美的意义 → ①反映了中美关系的现实（【关系】 / 【方向】）】",
-              "levels": [
-                "对中美的意义",
-                "①反映了中美关系的现实（【关系】 / 【方向】）"
-              ],
-              "depth": 1,
-              "label_start": 460.02,
-              "label_end": 465.468,
-              "html": "中美关系新定位<strong class=\"xt-keyword cloze\" data-cloze=\"反映了中美关系的现实\" data-ghost=\"反···\">反映了中美关系的现实</strong>。①说明关系：中美作为<strong class=\"xt-keyword cloze\" data-cloze=\"世界前两大经济体，你中有我、我中有你\" data-ghost=\"世···\">世界前两大经济体，你中有我、我中有你</strong>，谁也离不开谁，合则两利、斗则俱伤。②明确方向：新定位明确朝着<strong class=\"xt-keyword cloze\" data-cloze=\"合作为主、竞争有度、分歧可控、和平可期的方向\" data-ghost=\"合···\">合作为主、竞争有度、分歧可控、和平可期的方向</strong>努力，反映了中美关系的现实。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "对中美的意义",
+              "title_html": "对中美的意义",
+              "title_plain": "对中美的意义",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q38_s3_1_s1",
-                  "html": "中美关系新定位<strong class=\"xt-keyword cloze\" data-cloze=\"反映了中美关系的现实\" data-ghost=\"反···\">反映了中美关系的现实</strong>。",
-                  "text": "中美关系新定位反映了中美关系的现实。",
-                  "start": 465.848,
-                  "end": 468.808
+                  "kind": "l2_box",
+                  "title_raw": "①反映了中美关系的现实",
+                  "title_html": "①反映了中美关系的现实",
+                  "title_plain": "①反映了中美关系的现实",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "【关系】",
+                      "text_raw": "{{你中有我、我中有你}}，谁也离不开谁，合则两利、斗则俱伤",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"你中有我、我中有你\" data-ghost=\"你···\">你中有我、我中有你</strong>，谁也离不开谁，合则两利、斗则俱伤",
+                      "text_plain": "【关系】 你中有我、我中有你，谁也离不开谁，合则两利、斗则俱伤",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s3_1_lf_3",
+                      "tts_id": "pol_sp_q38_s3_1_lf_3",
+                      "start": 279.036,
+                      "end": 284.556
+                    },
+                    {
+                      "cue": "【方向】",
+                      "text_raw": "明确朝着{{合作为主、竞争有度、分歧可控、和平可期}}的方向努力",
+                      "text_html": "明确朝着<strong class=\"xt-keyword cloze\" data-cloze=\"合作为主、竞争有度、分歧可控、和平可期\" data-ghost=\"合···\">合作为主、竞争有度、分歧可控、和平可期</strong>的方向努力",
+                      "text_plain": "【方向】 明确朝着合作为主、竞争有度、分歧可控、和平可期的方向努力",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s3_1_lf_4",
+                      "tts_id": "pol_sp_q38_s3_1_lf_4",
+                      "start": 284.926,
+                      "end": 290.766
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s3_1_l2_2",
+                  "start": 276.506,
+                  "end": 278.666
                 },
                 {
-                  "id": "pol_sp_q38_s3_1_s2",
-                  "html": "①说明关系：中美作为<strong class=\"xt-keyword cloze\" data-cloze=\"世界前两大经济体，你中有我、我中有你\" data-ghost=\"世···\">世界前两大经济体，你中有我、我中有你</strong>，谁也离不开谁，合则两利、斗则俱伤。",
-                  "text": "①说明关系：中美作为世界前两大经济体，你中有我、我中有你，谁也离不开谁，合则两利、斗则俱伤。",
-                  "start": 469.208,
-                  "end": 477.768
+                  "kind": "l2_box",
+                  "title_raw": "②体现了对未来的期许",
+                  "title_html": "②体现了对未来的期许",
+                  "title_plain": "②体现了对未来的期许",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "【回答】",
+                      "text_raw": "“中美到底是对手还是伙伴”这一{{根本性问题}}",
+                      "text_html": "“中美到底是对手还是伙伴”这一<strong class=\"xt-keyword cloze\" data-cloze=\"根本性问题\" data-ghost=\"根···\">根本性问题</strong>",
+                      "text_plain": "【回答】 “中美到底是对手还是伙伴”这一根本性问题",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s3_1_lf_6",
+                      "tts_id": "pol_sp_q38_s3_1_lf_6",
+                      "start": 293.456,
+                      "end": 297.216
+                    },
+                    {
+                      "cue": "【战略】",
+                      "text_raw": "为未来中美关系提供了{{战略指引}}",
+                      "text_html": "为未来中美关系提供了<strong class=\"xt-keyword cloze\" data-cloze=\"战略指引\" data-ghost=\"战···\">战略指引</strong>",
+                      "text_plain": "【战略】 为未来中美关系提供了战略指引",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s3_1_lf_7",
+                      "tts_id": "pol_sp_q38_s3_1_lf_7",
+                      "start": 297.586,
+                      "end": 300.626
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s3_1_l2_5",
+                  "start": 291.216,
+                  "end": 293.136
                 },
                 {
-                  "id": "pol_sp_q38_s3_1_s3",
-                  "html": "②明确方向：新定位明确朝着<strong class=\"xt-keyword cloze\" data-cloze=\"合作为主、竞争有度、分歧可控、和平可期的方向\" data-ghost=\"合···\">合作为主、竞争有度、分歧可控、和平可期的方向</strong>努力，反映了中美关系的现实。",
-                  "text": "②明确方向：新定位明确朝着合作为主、竞争有度、分歧可控、和平可期的方向努力，反映了中美关系的现实。",
-                  "start": 478.168,
-                  "end": 487.368
+                  "kind": "l2_box",
+                  "title_raw": "③迈向两国相处正路",
+                  "title_html": "③迈向两国相处正路",
+                  "title_plain": "③迈向两国相处正路",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "【原则】",
+                      "text_raw": "契合{{相互尊重、和平共处、合作共赢三原则}}",
+                      "text_html": "契合<strong class=\"xt-keyword cloze\" data-cloze=\"相互尊重、和平共处、合作共赢三原则\" data-ghost=\"相···\">相互尊重、和平共处、合作共赢三原则</strong>",
+                      "text_plain": "【原则】 契合相互尊重、和平共处、合作共赢三原则",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s3_1_lf_9",
+                      "tts_id": "pol_sp_q38_s3_1_lf_9",
+                      "start": 303.316,
+                      "end": 307.556
+                    },
+                    {
+                      "cue": "【发展】",
+                      "text_raw": "推动两国关系{{稳定、健康、可持续发展}}",
+                      "text_html": "推动两国关系<strong class=\"xt-keyword cloze\" data-cloze=\"稳定、健康、可持续发展\" data-ghost=\"稳···\">稳定、健康、可持续发展</strong>",
+                      "text_plain": "【发展】 推动两国关系稳定、健康、可持续发展",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s3_1_lf_10",
+                      "tts_id": "pol_sp_q38_s3_1_lf_10",
+                      "start": 307.926,
+                      "end": 311.286
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s3_1_l2_8",
+                  "start": 300.996,
+                  "end": 302.916
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q38_s3_1_l1_1",
+              "start": 274.826,
+              "end": 276.346
             },
             {
-              "label": "【对中美的意义 → ②体现了对未来的期许（【回答】 / 【战略】）】",
-              "levels": [
-                "对中美的意义",
-                "②体现了对未来的期许（【回答】 / 【战略】）"
-              ],
-              "depth": 1,
-              "label_start": 488.204,
-              "label_end": 493.004,
-              "html": "中美关系新定位<strong class=\"xt-keyword cloze\" data-cloze=\"体现了对未来的期许\" data-ghost=\"体···\">体现了对未来的期许</strong>。①回答问题：新定位正面回答了<strong class=\"xt-keyword cloze\" data-cloze=\"“中美到底是对手还是伙伴”这一根本性问题\" data-ghost=\"中···\">“中美到底是对手还是伙伴”这一根本性问题</strong>，②战略指引：为未来中美关系提供了战略指引。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "对世界的意义",
+              "title_html": "对世界的意义",
+              "title_plain": "对世界的意义",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q38_s3_1_s4",
-                  "html": "中美关系新定位<strong class=\"xt-keyword cloze\" data-cloze=\"体现了对未来的期许\" data-ghost=\"体···\">体现了对未来的期许</strong>。",
-                  "text": "中美关系新定位体现了对未来的期许。",
-                  "start": 493.384,
-                  "end": 496.184
+                  "kind": "l2_box",
+                  "title_raw": "①关系本身",
+                  "title_html": "①关系本身",
+                  "title_plain": "①关系本身",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "就是对世界和平与发展的{{最大贡献}}",
+                      "text_html": "就是对世界和平与发展的<strong class=\"xt-keyword cloze\" data-cloze=\"最大贡献\" data-ghost=\"最···\">最大贡献</strong>",
+                      "text_plain": "就是对世界和平与发展的最大贡献",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s3_1_lf_13",
+                      "tts_id": "pol_sp_q38_s3_1_lf_13",
+                      "start": 315.226,
+                      "end": 318.106
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s3_1_l2_12",
+                  "start": 313.576,
+                  "end": 314.856
                 },
                 {
-                  "id": "pol_sp_q38_s3_1_s5",
-                  "html": "①回答问题：新定位正面回答了<strong class=\"xt-keyword cloze\" data-cloze=\"“中美到底是对手还是伙伴”这一根本性问题\" data-ghost=\"中···\">“中美到底是对手还是伙伴”这一根本性问题</strong>，",
-                  "text": "①回答问题：新定位正面回答了“中美到底是对手还是伙伴”这一根本性问题，",
-                  "start": 496.584,
-                  "end": 502.664
-                },
-                {
-                  "id": "pol_sp_q38_s3_1_s6",
-                  "html": "②战略指引：为未来中美关系提供了战略指引。",
-                  "text": "②战略指引：为未来中美关系提供了战略指引。",
-                  "start": 503.144,
-                  "end": 507.064
+                  "kind": "l2_box",
+                  "title_raw": "②国际格局",
+                  "title_html": "②国际格局",
+                  "title_plain": "②国际格局",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "{{深刻影响国际格局演进}}",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"深刻影响国际格局演进\" data-ghost=\"深···\">深刻影响国际格局演进</strong>",
+                      "text_plain": "深刻影响国际格局演进",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s3_1_lf_15",
+                      "tts_id": "pol_sp_q38_s3_1_lf_15",
+                      "start": 320.084,
+                      "end": 321.996
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "{{为世界注入确定性}}",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"为世界注入确定性\" data-ghost=\"为···\">为世界注入确定性</strong>",
+                      "text_plain": "为世界注入确定性",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s3_1_lf_16",
+                      "tts_id": "pol_sp_q38_s3_1_lf_16",
+                      "start": 322.286,
+                      "end": 323.886
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s3_1_l2_14",
+                  "start": 318.476,
+                  "end": 320.076
                 }
-              ]
-            },
-            {
-              "label": "【对中美的意义 → ③迈向两国相处正路（【原则】 / 【发展】）】",
-              "levels": [
-                "对中美的意义",
-                "③迈向两国相处正路（【原则】 / 【发展】）"
               ],
-              "depth": 1,
-              "label_start": 507.82,
-              "label_end": 512.956,
-              "html": "中美关系新定位是<strong class=\"xt-keyword cloze\" data-cloze=\"迈向两国正确相处之道的重要一步\" data-ghost=\"迈···\">迈向两国正确相处之道的重要一步</strong>。①契合原则：新定位完全契合中方一贯坚持的<strong class=\"xt-keyword cloze\" data-cloze=\"相互尊重、和平共处、合作共赢三原则\" data-ghost=\"相···\">相互尊重、和平共处、合作共赢三原则</strong>，②推动发展：有助于推动两国关系<strong class=\"xt-keyword cloze\" data-cloze=\"稳定、健康、可持续发展\" data-ghost=\"稳···\">稳定、健康、可持续发展</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s3_1_s7",
-                  "html": "中美关系新定位是<strong class=\"xt-keyword cloze\" data-cloze=\"迈向两国正确相处之道的重要一步\" data-ghost=\"迈···\">迈向两国正确相处之道的重要一步</strong>。",
-                  "text": "中美关系新定位是迈向两国正确相处之道的重要一步。",
-                  "start": 513.336,
-                  "end": 517.336
-                },
-                {
-                  "id": "pol_sp_q38_s3_1_s8",
-                  "html": "①契合原则：新定位完全契合中方一贯坚持的<strong class=\"xt-keyword cloze\" data-cloze=\"相互尊重、和平共处、合作共赢三原则\" data-ghost=\"相···\">相互尊重、和平共处、合作共赢三原则</strong>，",
-                  "text": "①契合原则：新定位完全契合中方一贯坚持的相互尊重、和平共处、合作共赢三原则，",
-                  "start": 517.736,
-                  "end": 524.856
-                },
-                {
-                  "id": "pol_sp_q38_s3_1_s9",
-                  "html": "②推动发展：有助于推动两国关系<strong class=\"xt-keyword cloze\" data-cloze=\"稳定、健康、可持续发展\" data-ghost=\"稳···\">稳定、健康、可持续发展</strong>。",
-                  "text": "②推动发展：有助于推动两国关系稳定、健康、可持续发展。",
-                  "start": 525.096,
-                  "end": 529.896
-                }
-              ]
-            },
-            {
-              "label": "【对世界的意义】",
-              "levels": [
-                "对世界的意义"
-              ],
-              "depth": 0,
-              "label_start": 530.652,
-              "label_end": 531.948,
-              "html": "中美关系新定位彰显了<strong class=\"xt-keyword cloze\" data-cloze=\"对国际责任的大国担当\" data-ghost=\"对···\">对国际责任的大国担当</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s3_1_s10",
-                  "html": "中美关系新定位彰显了<strong class=\"xt-keyword cloze\" data-cloze=\"对国际责任的大国担当\" data-ghost=\"对···\">对国际责任的大国担当</strong>。",
-                  "text": "中美关系新定位彰显了对国际责任的大国担当。",
-                  "start": 532.328,
-                  "end": 536.168
-                }
-              ]
-            },
-            {
-              "label": "【对世界的意义 → ①关系本身】",
-              "levels": [
-                "对世界的意义",
-                "①关系本身"
-              ],
-              "depth": 1,
-              "label_start": 536.996,
-              "label_end": 540.044,
-              "html": "一个稳定的中美关系，本身就是<strong class=\"xt-keyword cloze\" data-cloze=\"对世界和平与发展的最大贡献\" data-ghost=\"对···\">对世界和平与发展的最大贡献</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s3_1_s11",
-                  "html": "一个稳定的中美关系，本身就是<strong class=\"xt-keyword cloze\" data-cloze=\"对世界和平与发展的最大贡献\" data-ghost=\"对···\">对世界和平与发展的最大贡献</strong>。",
-                  "text": "一个稳定的中美关系，本身就是对世界和平与发展的最大贡献。",
-                  "start": 540.424,
-                  "end": 545.064
-                }
-              ]
-            },
-            {
-              "label": "【对世界的意义 → ②国际格局】",
-              "levels": [
-                "对世界的意义",
-                "②国际格局"
-              ],
-              "depth": 1,
-              "label_start": 545.884,
-              "label_end": 549.172,
-              "html": "构建<strong class=\"xt-keyword cloze\" data-cloze=\"中美建设性战略稳定关系\" data-ghost=\"中···\">中美建设性战略稳定关系</strong>，将深刻影响国际格局演进，为动荡不安的世界<strong class=\"xt-keyword cloze\" data-cloze=\"注入弥足珍贵的确定性\" data-ghost=\"注···\">注入弥足珍贵的确定性</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s3_1_s12",
-                  "html": "构建<strong class=\"xt-keyword cloze\" data-cloze=\"中美建设性战略稳定关系\" data-ghost=\"中···\">中美建设性战略稳定关系</strong>，将深刻影响国际格局演进，为动荡不安的世界<strong class=\"xt-keyword cloze\" data-cloze=\"注入弥足珍贵的确定性\" data-ghost=\"注···\">注入弥足珍贵的确定性</strong>。",
-                  "text": "构建中美建设性战略稳定关系，将深刻影响国际格局演进，为动荡不安的世界注入弥足珍贵的确定性。",
-                  "start": 549.552,
-                  "end": 558.272
-                }
-              ]
+              "tts_id": "pol_sp_q38_s3_1_l1_11",
+              "start": 311.576,
+              "end": 313.176
             }
           ],
-          "anlang_start": 456.64,
-          "anlang_end": 558.592
+          "lead_start": 272.056,
+          "lead_end": 274.536,
+          "anlang_start": 272.056,
+          "anlang_end": 324.08
         },
         {
           "id": "pol_sp_q38_s3_2",
@@ -48851,134 +52657,212 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套三",
           "question": "说明元首外交和民间外交在中美关系中各自发挥的作用。",
           "approach": "分两个方面作答：①中国怎么看（是什么）；②中国怎么做。",
-          "triggers": "分两个方面作答：①中国怎么看（是什么）；②中国怎么做。",
-          "lead_start": 559.392,
-          "lead_end": 562.608,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【中国怎么看】",
-              "levels": [
-                "中国怎么看"
-              ],
-              "depth": 0,
-              "label_start": 563.108,
-              "label_end": 564.404,
-              "html": "中国始终高度重视<strong class=\"xt-keyword cloze\" data-cloze=\"人文交流和民间交往\" data-ghost=\"人···\">人文交流和民间交往</strong>。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "中国怎么看",
+              "title_html": "中国怎么看",
+              "title_plain": "中国怎么看",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q38_s3_2_s1",
-                  "html": "中国始终高度重视<strong class=\"xt-keyword cloze\" data-cloze=\"人文交流和民间交往\" data-ghost=\"人···\">人文交流和民间交往</strong>。",
-                  "text": "中国始终高度重视人文交流和民间交往。",
-                  "start": 564.784,
-                  "end": 568.064
-                }
-              ]
-            },
-            {
-              "label": "【中国怎么看 → 元首外交是什么】",
-              "levels": [
-                "中国怎么看",
-                "元首外交是什么"
-              ],
-              "depth": 1,
-              "label_start": 568.9,
-              "label_end": 571.78,
-              "html": "①<strong class=\"xt-keyword cloze\" data-cloze=\"元首外交是中美关系的“定盘星”\" data-ghost=\"元···\">元首外交是中美关系的“定盘星”</strong>。②两国元首保持密切的交往，形成了<strong class=\"xt-keyword cloze\" data-cloze=\"彼此尊重、真诚相待的相处模式\" data-ghost=\"彼···\">彼此尊重、真诚相待的相处模式</strong>，成为中美关系<strong class=\"xt-keyword cloze\" data-cloze=\"最宝贵的战略资产\" data-ghost=\"最···\">最宝贵的战略资产</strong>。③近年来，中美关系历经跌宕起伏后呈现总体稳定，<strong class=\"xt-keyword cloze\" data-cloze=\"元首外交发挥着不可替代的战略引领作用\" data-ghost=\"元···\">元首外交发挥着不可替代的战略引领作用</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s3_2_s2",
-                  "html": "①<strong class=\"xt-keyword cloze\" data-cloze=\"元首外交是中美关系的“定盘星”\" data-ghost=\"元···\">元首外交是中美关系的“定盘星”</strong>。",
-                  "text": "①元首外交是中美关系的“定盘星”。",
-                  "start": 572.16,
-                  "end": 575.12
+                  "cue": "",
+                  "text_raw": "高度重视{{人文交流和民间交往}}",
+                  "text_html": "高度重视<strong class=\"xt-keyword cloze\" data-cloze=\"人文交流和民间交往\" data-ghost=\"人···\">人文交流和民间交往</strong>",
+                  "text_plain": "高度重视人文交流和民间交往",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q38_s3_2_lf_2",
+                  "tts_id": "pol_sp_q38_s3_2_lf_2",
+                  "start": 329.6,
+                  "end": 332.0
                 },
                 {
-                  "id": "pol_sp_q38_s3_2_s3",
-                  "html": "②两国元首保持密切的交往，形成了<strong class=\"xt-keyword cloze\" data-cloze=\"彼此尊重、真诚相待的相处模式\" data-ghost=\"彼···\">彼此尊重、真诚相待的相处模式</strong>，成为中美关系<strong class=\"xt-keyword cloze\" data-cloze=\"最宝贵的战略资产\" data-ghost=\"最···\">最宝贵的战略资产</strong>。",
-                  "text": "②两国元首保持密切的交往，形成了彼此尊重、真诚相待的相处模式，成为中美关系最宝贵的战略资产。",
-                  "start": 575.52,
-                  "end": 583.52
+                  "kind": "l2_box",
+                  "title_raw": "元首外交是什么",
+                  "title_html": "元首外交是什么",
+                  "title_plain": "元首外交是什么",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①中美关系的{{“定盘星”}}（助记：圆（元）盘）",
+                      "text_html": "①中美关系的<strong class=\"xt-keyword cloze\" data-cloze=\"“定盘星”\" data-ghost=\"定···\">“定盘星”</strong>（助记：圆（元）盘）",
+                      "text_plain": "①中美关系的“定盘星”（助记：圆（元）盘）",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s3_2_lf_4",
+                      "tts_id": "pol_sp_q38_s3_2_lf_4",
+                      "start": 333.978,
+                      "end": 338.37
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②中美关系{{最宝贵的战略资产}}：彼此尊重、真诚相待的相处模式",
+                      "text_html": "②中美关系<strong class=\"xt-keyword cloze\" data-cloze=\"最宝贵的战略资产\" data-ghost=\"最···\">最宝贵的战略资产</strong>：彼此尊重、真诚相待的相处模式",
+                      "text_plain": "②中美关系最宝贵的战略资产：彼此尊重、真诚相待的相处模式",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s3_2_lf_5",
+                      "tts_id": "pol_sp_q38_s3_2_lf_5",
+                      "start": 338.82,
+                      "end": 343.94
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "③元首外交发挥着不可替代的{{战略引领作用}}（助记：首领）",
+                      "text_html": "③元首外交发挥着不可替代的<strong class=\"xt-keyword cloze\" data-cloze=\"战略引领作用\" data-ghost=\"战···\">战略引领作用</strong>（助记：首领）",
+                      "text_plain": "③元首外交发挥着不可替代的战略引领作用（助记：首领）",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s3_2_lf_6",
+                      "tts_id": "pol_sp_q38_s3_2_lf_6",
+                      "start": 344.39,
+                      "end": 349.51
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s3_2_l2_3",
+                  "start": 332.29,
+                  "end": 333.97
                 },
                 {
-                  "id": "pol_sp_q38_s3_2_s4",
-                  "html": "③近年来，中美关系历经跌宕起伏后呈现总体稳定，<strong class=\"xt-keyword cloze\" data-cloze=\"元首外交发挥着不可替代的战略引领作用\" data-ghost=\"元···\">元首外交发挥着不可替代的战略引领作用</strong>。",
-                  "text": "③近年来，中美关系历经跌宕起伏后呈现总体稳定，元首外交发挥着不可替代的战略引领作用。",
-                  "start": 583.76,
-                  "end": 591.84
+                  "kind": "l2_box",
+                  "title_raw": "民间外交是什么",
+                  "title_html": "民间外交是什么",
+                  "title_plain": "民间外交是什么",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "①两者关系",
+                      "title_html": "①两者关系",
+                      "title_plain": "①两者关系",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "",
+                          "text_raw": "既需要元首外交，也需要民间外交",
+                          "text_html": "既需要元首外交，也需要民间外交",
+                          "text_plain": "既需要元首外交，也需要民间外交",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s3_2_lf_9",
+                          "tts_id": "pol_sp_q38_s3_2_lf_9",
+                          "start": 352.97,
+                          "end": 355.69
+                        }
+                      ],
+                      "tts_id": "pol_sp_q38_s3_2_l3_8",
+                      "start": 351.488,
+                      "end": 352.68
+                    },
+                    {
+                      "kind": "l3_group",
+                      "title_raw": "②作用",
+                      "title_html": "②作用",
+                      "title_plain": "②作用",
+                      "bridge_raw": "",
+                      "bridge_html": "",
+                      "link_raw": "",
+                      "link_html": "",
+                      "leaves": [
+                        {
+                          "cue": "",
+                          "text_raw": "{{民心相通}}为中美关系发展提供了{{坚实力量和持久动能}}",
+                          "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"民心相通\" data-ghost=\"民···\">民心相通</strong>为中美关系发展提供了<strong class=\"xt-keyword cloze\" data-cloze=\"坚实力量和持久动能\" data-ghost=\"坚···\">坚实力量和持久动能</strong>",
+                          "text_plain": "民心相通为中美关系发展提供了坚实力量和持久动能",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s3_2_lf_11",
+                          "tts_id": "pol_sp_q38_s3_2_lf_11",
+                          "start": 357.18,
+                          "end": 361.74
+                        },
+                        {
+                          "cue": "",
+                          "text_raw": "{{人民友好}}始终是中美关系发展的{{力量源泉}}",
+                          "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"人民友好\" data-ghost=\"人···\">人民友好</strong>始终是中美关系发展的<strong class=\"xt-keyword cloze\" data-cloze=\"力量源泉\" data-ghost=\"力···\">力量源泉</strong>",
+                          "text_plain": "人民友好始终是中美关系发展的力量源泉",
+                          "link_raw": "",
+                          "link_html": "",
+                          "is_note": false,
+                          "id": "pol_sp_q38_s3_2_lf_12",
+                          "tts_id": "pol_sp_q38_s3_2_lf_12",
+                          "start": 362.03,
+                          "end": 365.47
+                        }
+                      ],
+                      "tts_id": "pol_sp_q38_s3_2_l3_10",
+                      "start": 355.93,
+                      "end": 356.81
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s3_2_l2_7",
+                  "start": 349.8,
+                  "end": 351.48
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q38_s3_2_l1_1",
+              "start": 328.08,
+              "end": 329.36
             },
             {
-              "label": "【中国怎么看 → 民间外交是什么 → ①两者关系】",
-              "levels": [
-                "中国怎么看",
-                "民间外交是什么",
-                "①两者关系"
-              ],
-              "depth": 2,
-              "label_start": 592.596,
-              "label_end": 596.532,
-              "html": "①中美关系继续前行，既需要元首层面的“握手”，也需要普通民众的“牵手”。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "中国怎么做",
+              "title_html": "中国怎么做",
+              "title_plain": "中国怎么做",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q38_s3_2_s5",
-                  "html": "①中美关系继续前行，既需要元首层面的“握手”，也需要普通民众的“牵手”。",
-                  "text": "①中美关系继续前行，既需要元首层面的“握手”，也需要普通民众的“牵手”。",
-                  "start": 596.912,
-                  "end": 602.672
+                  "cue": "",
+                  "text_raw": "坚持促进{{人民友谊，多领域、多渠道、多层次}}开展民间外交",
+                  "text_html": "坚持促进<strong class=\"xt-keyword cloze\" data-cloze=\"人民友谊，多领域、多渠道、多层次\" data-ghost=\"人···\">人民友谊，多领域、多渠道、多层次</strong>开展民间外交",
+                  "text_plain": "坚持促进人民友谊，多领域、多渠道、多层次开展民间外交",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q38_s3_2_lf_14",
+                  "tts_id": "pol_sp_q38_s3_2_lf_14",
+                  "start": 367.36,
+                  "end": 372.24
                 }
-              ]
-            },
-            {
-              "label": "【中国怎么看 → 民间外交是什么 → ②作用】",
-              "levels": [
-                "中国怎么看",
-                "民间外交是什么",
-                "②作用"
               ],
-              "depth": 2,
-              "label_start": 603.428,
-              "label_end": 607.124,
-              "html": "②<strong class=\"xt-keyword cloze\" data-cloze=\"民心相通\" data-ghost=\"民···\">民心相通</strong>为中美关系发展<strong class=\"xt-keyword cloze\" data-cloze=\"提供了坚实力量和持久动能\" data-ghost=\"提···\">提供了坚实力量和持久动能</strong>，③<strong class=\"xt-keyword cloze\" data-cloze=\"人民友好\" data-ghost=\"人···\">人民友好</strong>始终是中美关系发展的<strong class=\"xt-keyword cloze\" data-cloze=\"力量源泉\" data-ghost=\"力···\">力量源泉</strong>。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s3_2_s6",
-                  "html": "②<strong class=\"xt-keyword cloze\" data-cloze=\"民心相通\" data-ghost=\"民···\">民心相通</strong>为中美关系发展<strong class=\"xt-keyword cloze\" data-cloze=\"提供了坚实力量和持久动能\" data-ghost=\"提···\">提供了坚实力量和持久动能</strong>，③<strong class=\"xt-keyword cloze\" data-cloze=\"人民友好\" data-ghost=\"人···\">人民友好</strong>始终是中美关系发展的<strong class=\"xt-keyword cloze\" data-cloze=\"力量源泉\" data-ghost=\"力···\">力量源泉</strong>。",
-                  "text": "②民心相通为中美关系发展提供了坚实力量和持久动能，③人民友好始终是中美关系发展的力量源泉。",
-                  "start": 607.504,
-                  "end": 616.384
-                }
-              ]
-            },
-            {
-              "label": "【中国怎么做】",
-              "levels": [
-                "中国怎么做"
-              ],
-              "depth": 0,
-              "label_start": 617.212,
-              "label_end": 618.34,
-              "html": "坚持<strong class=\"xt-keyword cloze\" data-cloze=\"促进人民友谊，多领域、多渠道、多层次开展民间外交\" data-ghost=\"促···\">促进人民友谊，多领域、多渠道、多层次开展民间外交</strong>，以友为桥、以心相交，让人民友好的涓涓细流汇聚起促进世界和平与发展的强大力量。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s3_2_s7",
-                  "html": "坚持<strong class=\"xt-keyword cloze\" data-cloze=\"促进人民友谊，多领域、多渠道、多层次开展民间外交\" data-ghost=\"促···\">促进人民友谊，多领域、多渠道、多层次开展民间外交</strong>，以友为桥、以心相交，",
-                  "text": "坚持促进人民友谊，多领域、多渠道、多层次开展民间外交，以友为桥、以心相交，",
-                  "start": 618.72,
-                  "end": 625.36
-                },
-                {
-                  "id": "pol_sp_q38_s3_2_s8",
-                  "html": "让人民友好的涓涓细流汇聚起促进世界和平与发展的强大力量。",
-                  "text": "让人民友好的涓涓细流汇聚起促进世界和平与发展的强大力量。",
-                  "start": 625.76,
-                  "end": 630.88
-                }
-              ]
+              "tts_id": "pol_sp_q38_s3_2_l1_13",
+              "start": 365.84,
+              "end": 367.04
             }
           ],
-          "anlang_start": 559.392,
-          "anlang_end": 631.12
+          "lead_start": 324.91,
+          "lead_end": 327.79,
+          "anlang_start": 324.91,
+          "anlang_end": 372.494
         },
         {
           "id": "pol_sp_q38_s4_1",
@@ -48988,99 +52872,185 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套四",
           "question": "说明中国如何以人工智能开源开放践行“赋能型大国”的大国担当。",
           "approach": "题干就是在问：在人工智能开源开放领域，中国做了什么。分三个方面作答：①世界怎么了；②中国怎么看（是什么）；③中国怎么做。",
-          "triggers": "题干就是在问：在人工智能开源开放领域，中国做了什么。分三个方面作答：①世界怎么了；②中国怎么看（是什么）；③中国怎么做。",
-          "lead_start": 631.92,
-          "lead_end": 636.168,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【世界怎么了】",
-              "levels": [
-                "世界怎么了"
-              ],
-              "depth": 0,
-              "label_start": 636.668,
-              "label_end": 638.348,
-              "html": "当前，人工智能技术正处于<strong class=\"xt-keyword cloze\" data-cloze=\"加速演进的关键阶段\" data-ghost=\"加···\">加速演进的关键阶段</strong>，各国利益交融、命运与共。<strong class=\"xt-keyword cloze\" data-cloze=\"开放生态是激发创新活力的重要源泉\" data-ghost=\"开···\">开放生态是激发创新活力的重要源泉</strong>，封闭排他只会固化垄断格局、抑制技术进步。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "世界怎么了",
+              "title_html": "世界怎么了",
+              "title_plain": "世界怎么了",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q38_s4_1_s1",
-                  "html": "当前，人工智能技术正处于<strong class=\"xt-keyword cloze\" data-cloze=\"加速演进的关键阶段\" data-ghost=\"加···\">加速演进的关键阶段</strong>，各国利益交融、命运与共。",
-                  "text": "当前，人工智能技术正处于加速演进的关键阶段，各国利益交融、命运与共。",
-                  "start": 638.728,
-                  "end": 644.728
+                  "cue": "",
+                  "text_raw": "①人工智能技术正处于{{加速演进的关键阶段}}",
+                  "text_html": "①人工智能技术正处于<strong class=\"xt-keyword cloze\" data-cloze=\"加速演进的关键阶段\" data-ghost=\"加···\">加速演进的关键阶段</strong>",
+                  "text_plain": "①人工智能技术正处于加速演进的关键阶段",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q38_s4_1_lf_2",
+                  "tts_id": "pol_sp_q38_s4_1_lf_2",
+                  "start": 379.294,
+                  "end": 382.974
                 },
                 {
-                  "id": "pol_sp_q38_s4_1_s2",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"开放生态是激发创新活力的重要源泉\" data-ghost=\"开···\">开放生态是激发创新活力的重要源泉</strong>，封闭排他只会固化垄断格局、抑制技术进步。",
-                  "text": "开放生态是激发创新活力的重要源泉，封闭排他只会固化垄断格局、抑制技术进步。",
-                  "start": 645.128,
-                  "end": 651.928
+                  "cue": "",
+                  "text_raw": "②各国利益交融、命运与共",
+                  "text_html": "②各国利益交融、命运与共",
+                  "text_plain": "②各国利益交融、命运与共",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q38_s4_1_lf_3",
+                  "tts_id": "pol_sp_q38_s4_1_lf_3",
+                  "start": 383.424,
+                  "end": 385.824
+                },
+                {
+                  "cue": "",
+                  "text_raw": "③{{开放生态是激发创新活力的}}重要源泉，封闭排他只会固化垄断格局、抑制技术进步（助记：开源）",
+                  "text_html": "③<strong class=\"xt-keyword cloze\" data-cloze=\"开放生态是激发创新活力的\" data-ghost=\"开···\">开放生态是激发创新活力的</strong>重要源泉，封闭排他只会固化垄断格局、抑制技术进步（助记：开源）",
+                  "text_plain": "③开放生态是激发创新活力的重要源泉，封闭排他只会固化垄断格局、抑制技术进步（助记：开源）",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q38_s4_1_lf_4",
+                  "tts_id": "pol_sp_q38_s4_1_lf_4",
+                  "start": 386.194,
+                  "end": 394.514
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q38_s4_1_l1_1",
+              "start": 377.534,
+              "end": 378.894
             },
             {
-              "label": "【中国怎么看 → 开源开放是什么（【模式】 / 【理念与行动】）】",
-              "levels": [
-                "中国怎么看",
-                "开源开放是什么（【模式】 / 【理念与行动】）"
-              ],
-              "depth": 1,
-              "label_start": 652.684,
-              "label_end": 657.1,
-              "html": "开源开放不只是一种<strong class=\"xt-keyword cloze\" data-cloze=\"技术发展模式\" data-ghost=\"技···\">技术发展模式</strong>，更是<strong class=\"xt-keyword cloze\" data-cloze=\"协作共生的发展理念、合作共享的发展行动\" data-ghost=\"协···\">协作共生的发展理念、合作共享的发展行动</strong>。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "中国怎么看",
+              "title_html": "中国怎么看",
+              "title_plain": "中国怎么看",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q38_s4_1_s3",
-                  "html": "开源开放不只是一种<strong class=\"xt-keyword cloze\" data-cloze=\"技术发展模式\" data-ghost=\"技···\">技术发展模式</strong>，更是<strong class=\"xt-keyword cloze\" data-cloze=\"协作共生的发展理念、合作共享的发展行动\" data-ghost=\"协···\">协作共生的发展理念、合作共享的发展行动</strong>。",
-                  "text": "开源开放不只是一种技术发展模式，更是协作共生的发展理念、合作共享的发展行动。",
-                  "start": 657.48,
-                  "end": 664.2
+                  "kind": "l2_box",
+                  "title_raw": "开源开放是什么",
+                  "title_html": "开源开放是什么",
+                  "title_plain": "开源开放是什么",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "【模式】",
+                      "text_raw": "①不只是一种{{技术发展模式}}",
+                      "text_html": "①不只是一种<strong class=\"xt-keyword cloze\" data-cloze=\"技术发展模式\" data-ghost=\"技···\">技术发展模式</strong>",
+                      "text_plain": "【模式】 ①不只是一种技术发展模式",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s4_1_lf_7",
+                      "tts_id": "pol_sp_q38_s4_1_lf_7",
+                      "start": 398.054,
+                      "end": 400.774
+                    },
+                    {
+                      "cue": "【理念与行动】",
+                      "text_raw": "②更是{{协作共生的发展理念、合作共享的发展行动}}",
+                      "text_html": "②更是<strong class=\"xt-keyword cloze\" data-cloze=\"协作共生的发展理念、合作共享的发展行动\" data-ghost=\"协···\">协作共生的发展理念、合作共享的发展行动</strong>",
+                      "text_plain": "【理念与行动】 ②更是协作共生的发展理念、合作共享的发展行动",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s4_1_lf_8",
+                      "tts_id": "pol_sp_q38_s4_1_lf_8",
+                      "start": 401.064,
+                      "end": 406.904
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s4_1_l2_6",
+                  "start": 396.564,
+                  "end": 397.924
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q38_s4_1_l1_5",
+              "start": 394.964,
+              "end": 396.244
             },
             {
-              "label": "【中国怎么做】",
-              "levels": [
-                "中国怎么做"
-              ],
-              "depth": 0,
-              "label_start": 664.956,
-              "label_end": 666.084,
-              "html": "（1）中国高举构建人类命运共同体旗帜，<strong class=\"xt-keyword cloze\" data-cloze=\"带头践行真正的多边主义\" data-ghost=\"带···\">带头践行真正的多边主义</strong>，提出并<strong class=\"xt-keyword cloze\" data-cloze=\"高质量共建“一带一路”\" data-ghost=\"高···\">高质量共建“一带一路”</strong>，提出四大全球倡议，积极推动构建<strong class=\"xt-keyword cloze\" data-cloze=\"更加公正合理的全球治理体系\" data-ghost=\"更···\">更加公正合理的全球治理体系</strong>，以实际行动为解决当代人类面临的难题贡献中国智慧和中国力量，（2）始终不渝做<strong class=\"xt-keyword cloze\" data-cloze=\"世界和平的建设者、全球发展的贡献者、国际秩序的维护者、公共产品的提供者\" data-ghost=\"世···\">世界和平的建设者、全球发展的贡献者、国际秩序的维护者、公共产品的提供者</strong>，体现了大国担当。",
-              "clauses": [
+              "idx": 3,
+              "title_raw": "中国怎么做",
+              "title_html": "中国怎么做",
+              "title_plain": "中国怎么做",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q38_s4_1_s4",
-                  "html": "（1）中国高举构建人类命运共同体旗帜，<strong class=\"xt-keyword cloze\" data-cloze=\"带头践行真正的多边主义\" data-ghost=\"带···\">带头践行真正的多边主义</strong>，",
-                  "text": "（1）中国高举构建人类命运共同体旗帜，带头践行真正的多边主义，",
-                  "start": 666.464,
-                  "end": 671.424
+                  "cue": "",
+                  "text_raw": "①高举构建人类命运共同体旗帜，带头{{践行真正的多边主义}}",
+                  "text_html": "①高举构建人类命运共同体旗帜，带头<strong class=\"xt-keyword cloze\" data-cloze=\"践行真正的多边主义\" data-ghost=\"践···\">践行真正的多边主义</strong>",
+                  "text_plain": "①高举构建人类命运共同体旗帜，带头践行真正的多边主义",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q38_s4_1_lf_10",
+                  "tts_id": "pol_sp_q38_s4_1_lf_10",
+                  "start": 408.794,
+                  "end": 413.994
                 },
                 {
-                  "id": "pol_sp_q38_s4_1_s5",
-                  "html": "提出并<strong class=\"xt-keyword cloze\" data-cloze=\"高质量共建“一带一路”\" data-ghost=\"高···\">高质量共建“一带一路”</strong>，提出四大全球倡议，积极推动构建<strong class=\"xt-keyword cloze\" data-cloze=\"更加公正合理的全球治理体系\" data-ghost=\"更···\">更加公正合理的全球治理体系</strong>，",
-                  "text": "提出并高质量共建“一带一路”，提出四大全球倡议，积极推动构建更加公正合理的全球治理体系，",
-                  "start": 671.584,
-                  "end": 678.304
+                  "cue": "",
+                  "text_raw": "②提出并{{高质量共建“一带一路”}}，提出{{四大全球倡议}}，积极推动构建{{更加公正合理的全球治理体系}}",
+                  "text_html": "②提出并<strong class=\"xt-keyword cloze\" data-cloze=\"高质量共建“一带一路”\" data-ghost=\"高···\">高质量共建“一带一路”</strong>，提出<strong class=\"xt-keyword cloze\" data-cloze=\"四大全球倡议\" data-ghost=\"四···\">四大全球倡议</strong>，积极推动构建<strong class=\"xt-keyword cloze\" data-cloze=\"更加公正合理的全球治理体系\" data-ghost=\"更···\">更加公正合理的全球治理体系</strong>",
+                  "text_plain": "②提出并高质量共建“一带一路”，提出四大全球倡议，积极推动构建更加公正合理的全球治理体系",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q38_s4_1_lf_11",
+                  "tts_id": "pol_sp_q38_s4_1_lf_11",
+                  "start": 414.444,
+                  "end": 422.524
                 },
                 {
-                  "id": "pol_sp_q38_s4_1_s6",
-                  "html": "以实际行动为解决当代人类面临的难题贡献中国智慧和中国力量，",
-                  "text": "以实际行动为解决当代人类面临的难题贡献中国智慧和中国力量，",
-                  "start": 678.312,
-                  "end": 682.864
-                },
-                {
-                  "id": "pol_sp_q38_s4_1_s7",
-                  "html": "（2）始终不渝做<strong class=\"xt-keyword cloze\" data-cloze=\"世界和平的建设者、全球发展的贡献者、国际秩序的维护者、公共产品的提供者\" data-ghost=\"世···\">世界和平的建设者、全球发展的贡献者、国际秩序的维护者、公共产品的提供者</strong>，体现了大国担当。",
-                  "text": "（2）始终不渝做世界和平的建设者、全球发展的贡献者、国际秩序的维护者、公共产品的提供者，体现了大国担当。",
-                  "start": 683.024,
-                  "end": 690.944
+                  "cue": "",
+                  "text_raw": "③始终不渝做{{世界和平的建设者、全球发展的贡献者、国际秩序的维护者、公共产品的提供者}}",
+                  "text_html": "③始终不渝做<strong class=\"xt-keyword cloze\" data-cloze=\"世界和平的建设者、全球发展的贡献者、国际秩序的维护者、公共产品的提供者\" data-ghost=\"世···\">世界和平的建设者、全球发展的贡献者、国际秩序的维护者、公共产品的提供者</strong>",
+                  "text_plain": "③始终不渝做世界和平的建设者、全球发展的贡献者、国际秩序的维护者、公共产品的提供者",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q38_s4_1_lf_12",
+                  "tts_id": "pol_sp_q38_s4_1_lf_12",
+                  "start": 422.894,
+                  "end": 430.654
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q38_s4_1_l1_9",
+              "start": 407.034,
+              "end": 408.474
             }
           ],
-          "anlang_start": 631.92,
-          "anlang_end": 691.272
+          "lead_start": 373.324,
+          "lead_end": 377.244,
+          "anlang_start": 373.324,
+          "anlang_end": 430.892
         },
         {
           "id": "pol_sp_q38_s4_2",
@@ -49090,123 +53060,188 @@ window.KAOYAN_POL_DATA = {
           "priority": "★肖四套四",
           "question": "在世界百年变局加速演进、“文明冲突论”甚嚣尘上的当下，中国积极推动全球文明对话的理念和实践，对于我们认识文明多样性和全人类共同价值有何启示?",
           "approach": "题干就是在问：中国对于文明多样性和全人类共同价值，有哪些观点和行动。分两个方面作答：①中国怎么看（是什么）；②中国怎么做。",
-          "triggers": "题干就是在问：中国对于文明多样性和全人类共同价值，有哪些观点和行动。分两个方面作答：①中国怎么看（是什么）；②中国怎么做。",
-          "lead_start": 692.072,
-          "lead_end": 694.16,
-          "segments": [
+          "pre_links": [],
+          "branches": [
             {
-              "label": "【中国怎么看】",
-              "levels": [
-                "中国怎么看"
-              ],
-              "depth": 0,
-              "label_start": 694.66,
-              "label_end": 695.956,
-              "html": "中国积极推动全球文明对话的理念和实践启示我们，<strong class=\"xt-keyword cloze\" data-cloze=\"不同文明各美其美，但文明发展的根基和共同价值是一致的\" data-ghost=\"不···\">不同文明各美其美，但文明发展的根基和共同价值是一致的</strong>。文明是<strong class=\"xt-keyword cloze\" data-cloze=\"多彩\" data-ghost=\"多···\">多彩</strong>的，文明是<strong class=\"xt-keyword cloze\" data-cloze=\"平等\" data-ghost=\"平···\">平等</strong>的，文明是<strong class=\"xt-keyword cloze\" data-cloze=\"包容\" data-ghost=\"包···\">包容</strong>的，文明是<strong class=\"xt-keyword cloze\" data-cloze=\"发展\" data-ghost=\"发···\">发展</strong>的。",
-              "clauses": [
+              "idx": 1,
+              "title_raw": "中国怎么看",
+              "title_html": "中国怎么看",
+              "title_plain": "中国怎么看",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q38_s4_2_s1",
-                  "html": "中国积极推动全球文明对话的理念和实践启示我们，",
-                  "text": "中国积极推动全球文明对话的理念和实践启示我们，",
-                  "start": 696.336,
-                  "end": 700.176
+                  "cue": "",
+                  "text_raw": "①不同文明各美其美，但文明发展的根基和共同价值是一致的。",
+                  "text_html": "①不同文明各美其美，但文明发展的根基和共同价值是一致的。",
+                  "text_plain": "①不同文明各美其美，但文明发展的根基和共同价值是一致的。",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q38_s4_2_lf_2",
+                  "tts_id": "pol_sp_q38_s4_2_lf_2",
+                  "start": 435.372,
+                  "end": 440.172
                 },
                 {
-                  "id": "pol_sp_q38_s4_2_s2",
-                  "html": "<strong class=\"xt-keyword cloze\" data-cloze=\"不同文明各美其美，但文明发展的根基和共同价值是一致的\" data-ghost=\"不···\">不同文明各美其美，但文明发展的根基和共同价值是一致的</strong>。",
-                  "text": "不同文明各美其美，但文明发展的根基和共同价值是一致的。",
-                  "start": 700.496,
-                  "end": 705.216
-                },
-                {
-                  "id": "pol_sp_q38_s4_2_s3",
-                  "html": "文明是<strong class=\"xt-keyword cloze\" data-cloze=\"多彩\" data-ghost=\"多···\">多彩</strong>的，文明是<strong class=\"xt-keyword cloze\" data-cloze=\"平等\" data-ghost=\"平···\">平等</strong>的，文明是<strong class=\"xt-keyword cloze\" data-cloze=\"包容\" data-ghost=\"包···\">包容</strong>的，文明是<strong class=\"xt-keyword cloze\" data-cloze=\"发展\" data-ghost=\"发···\">发展</strong>的。",
-                  "text": "文明是多彩的，文明是平等的，文明是包容的，文明是发展的。",
-                  "start": 705.456,
-                  "end": 710.416
+                  "cue": "",
+                  "text_raw": "②文明是{{多彩的、平等的、包容的、发展的}}",
+                  "text_html": "②文明是<strong class=\"xt-keyword cloze\" data-cloze=\"多彩的、平等的、包容的、发展的\" data-ghost=\"多···\">多彩的、平等的、包容的、发展的</strong>",
+                  "text_plain": "②文明是多彩的、平等的、包容的、发展的",
+                  "link_raw": "",
+                  "link_html": "",
+                  "is_note": false,
+                  "kind": "leaf",
+                  "id": "pol_sp_q38_s4_2_lf_3",
+                  "tts_id": "pol_sp_q38_s4_2_lf_3",
+                  "start": 440.542,
+                  "end": 444.382
                 }
-              ]
+              ],
+              "tts_id": "pol_sp_q38_s4_2_l1_1",
+              "start": 433.772,
+              "end": 435.132
             },
             {
-              "label": "【中国怎么做 → 尊重世界文明多样性】",
-              "levels": [
-                "中国怎么做",
-                "尊重世界文明多样性"
-              ],
-              "depth": 1,
-              "label_start": 711.156,
-              "label_end": 714.204,
-              "html": "①要尊重世界文明多样性，倡导并坚持<strong class=\"xt-keyword cloze\" data-cloze=\"平等、互鉴、对话、包容的文明观\" data-ghost=\"平···\">平等、互鉴、对话、包容的文明观</strong>，②以文明<strong class=\"xt-keyword cloze\" data-cloze=\"交流\" data-ghost=\"交···\">交流</strong>超越文明隔阂、文明<strong class=\"xt-keyword cloze\" data-cloze=\"互鉴\" data-ghost=\"互···\">互鉴</strong>超越文明冲突、文明<strong class=\"xt-keyword cloze\" data-cloze=\"共存\" data-ghost=\"共···\">共存</strong>超越文明优越。③中国提出<strong class=\"xt-keyword cloze\" data-cloze=\"全球文明倡议\" data-ghost=\"全···\">全球文明倡议</strong>，旨在<strong class=\"xt-keyword cloze\" data-cloze=\"推动不同文明交流互鉴，共同推动人类文明发展进步\" data-ghost=\"推···\">推动不同文明交流互鉴，共同推动人类文明发展进步</strong>。",
-              "clauses": [
+              "idx": 2,
+              "title_raw": "中国怎么做",
+              "title_html": "中国怎么做",
+              "title_plain": "中国怎么做",
+              "bridge_raw": "",
+              "bridge_html": "",
+              "link_raw": "",
+              "link_html": "",
+              "items": [
                 {
-                  "id": "pol_sp_q38_s4_2_s4",
-                  "html": "①要尊重世界文明多样性，倡导并坚持<strong class=\"xt-keyword cloze\" data-cloze=\"平等、互鉴、对话、包容的文明观\" data-ghost=\"平···\">平等、互鉴、对话、包容的文明观</strong>，",
-                  "text": "①要尊重世界文明多样性，倡导并坚持平等、互鉴、对话、包容的文明观，",
-                  "start": 714.584,
-                  "end": 721.224
+                  "kind": "l2_box",
+                  "title_raw": "尊重世界文明多样性",
+                  "title_html": "尊重世界文明多样性",
+                  "title_plain": "尊重世界文明多样性",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①要{{尊重世界文明多样性}}，{{倡导}}并坚持平等、互鉴、对话、包容的{{文明观}}",
+                      "text_html": "①要<strong class=\"xt-keyword cloze\" data-cloze=\"尊重世界文明多样性\" data-ghost=\"尊···\">尊重世界文明多样性</strong>，<strong class=\"xt-keyword cloze\" data-cloze=\"倡导\" data-ghost=\"倡···\">倡导</strong>并坚持平等、互鉴、对话、包容的<strong class=\"xt-keyword cloze\" data-cloze=\"文明观\" data-ghost=\"文···\">文明观</strong>",
+                      "text_plain": "①要尊重世界文明多样性，倡导并坚持平等、互鉴、对话、包容的文明观",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s4_2_lf_6",
+                      "tts_id": "pol_sp_q38_s4_2_lf_6",
+                      "start": 448.082,
+                      "end": 454.642
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②要以文明{{交流超越文明隔阂}}、文明{{互鉴超越文明冲突}}、文明{{共存超越文明优越}}",
+                      "text_html": "②要以文明<strong class=\"xt-keyword cloze\" data-cloze=\"交流超越文明隔阂\" data-ghost=\"交···\">交流超越文明隔阂</strong>、文明<strong class=\"xt-keyword cloze\" data-cloze=\"互鉴超越文明冲突\" data-ghost=\"互···\">互鉴超越文明冲突</strong>、文明<strong class=\"xt-keyword cloze\" data-cloze=\"共存超越文明优越\" data-ghost=\"共···\">共存超越文明优越</strong>",
+                      "text_plain": "②要以文明交流超越文明隔阂、文明互鉴超越文明冲突、文明共存超越文明优越",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s4_2_lf_7",
+                      "tts_id": "pol_sp_q38_s4_2_lf_7",
+                      "start": 455.012,
+                      "end": 462.932
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "③中国{{提出全球文明倡议}}，旨在推动不同文明交流互鉴，共同推动人类文明发展进步",
+                      "text_html": "③中国<strong class=\"xt-keyword cloze\" data-cloze=\"提出全球文明倡议\" data-ghost=\"提···\">提出全球文明倡议</strong>，旨在推动不同文明交流互鉴，共同推动人类文明发展进步",
+                      "text_plain": "③中国提出全球文明倡议，旨在推动不同文明交流互鉴，共同推动人类文明发展进步",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s4_2_lf_8",
+                      "tts_id": "pol_sp_q38_s4_2_lf_8",
+                      "start": 463.142,
+                      "end": 470.342
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s4_2_l2_5",
+                  "start": 446.192,
+                  "end": 447.792
                 },
                 {
-                  "id": "pol_sp_q38_s4_2_s5",
-                  "html": "②以文明<strong class=\"xt-keyword cloze\" data-cloze=\"交流\" data-ghost=\"交···\">交流</strong>超越文明隔阂、文明<strong class=\"xt-keyword cloze\" data-cloze=\"互鉴\" data-ghost=\"互···\">互鉴</strong>超越文明冲突、文明<strong class=\"xt-keyword cloze\" data-cloze=\"共存\" data-ghost=\"共···\">共存</strong>超越文明优越。",
-                  "text": "②以文明交流超越文明隔阂、文明互鉴超越文明冲突、文明共存超越文明优越。",
-                  "start": 721.464,
-                  "end": 728.584
-                },
-                {
-                  "id": "pol_sp_q38_s4_2_s6",
-                  "html": "③中国提出<strong class=\"xt-keyword cloze\" data-cloze=\"全球文明倡议\" data-ghost=\"全···\">全球文明倡议</strong>，旨在<strong class=\"xt-keyword cloze\" data-cloze=\"推动不同文明交流互鉴，共同推动人类文明发展进步\" data-ghost=\"推···\">推动不同文明交流互鉴，共同推动人类文明发展进步</strong>。",
-                  "text": "③中国提出全球文明倡议，旨在推动不同文明交流互鉴，共同推动人类文明发展进步。",
-                  "start": 728.744,
-                  "end": 736.024
+                  "kind": "l2_box",
+                  "title_raw": "提出全人类共同价值",
+                  "title_html": "提出全人类共同价值",
+                  "title_plain": "提出全人类共同价值",
+                  "bridge_raw": "",
+                  "bridge_html": "",
+                  "link_raw": "",
+                  "link_html": "",
+                  "items": [
+                    {
+                      "cue": "",
+                      "text_raw": "①深刻揭示当今世界不同制度、不同文明、不同国家间的{{最大价值公约数}}",
+                      "text_html": "①深刻揭示当今世界不同制度、不同文明、不同国家间的<strong class=\"xt-keyword cloze\" data-cloze=\"最大价值公约数\" data-ghost=\"最···\">最大价值公约数</strong>",
+                      "text_plain": "①深刻揭示当今世界不同制度、不同文明、不同国家间的最大价值公约数",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s4_2_lf_10",
+                      "tts_id": "pol_sp_q38_s4_2_lf_10",
+                      "start": 472.872,
+                      "end": 479.352
+                    },
+                    {
+                      "cue": "",
+                      "text_raw": "②是各国{{共同的精神财富}}，也是破解当今时代难题的钥匙",
+                      "text_html": "②是各国<strong class=\"xt-keyword cloze\" data-cloze=\"共同的精神财富\" data-ghost=\"共···\">共同的精神财富</strong>，也是破解当今时代难题的钥匙",
+                      "text_plain": "②是各国共同的精神财富，也是破解当今时代难题的钥匙",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s4_2_lf_11",
+                      "tts_id": "pol_sp_q38_s4_2_lf_11",
+                      "start": 479.802,
+                      "end": 484.922
+                    },
+                    {
+                      "cue": "③【行动】",
+                      "text_raw": "{{以全人类共同价值为普遍遵循}}，推动构建人类命运共同体",
+                      "text_html": "<strong class=\"xt-keyword cloze\" data-cloze=\"以全人类共同价值为普遍遵循\" data-ghost=\"以···\">以全人类共同价值为普遍遵循</strong>，推动构建人类命运共同体",
+                      "text_plain": "③【行动】 以全人类共同价值为普遍遵循，推动构建人类命运共同体",
+                      "link_raw": "",
+                      "link_html": "",
+                      "is_note": false,
+                      "kind": "leaf",
+                      "id": "pol_sp_q38_s4_2_lf_12",
+                      "tts_id": "pol_sp_q38_s4_2_lf_12",
+                      "start": 485.212,
+                      "end": 491.052
+                    }
+                  ],
+                  "tts_id": "pol_sp_q38_s4_2_l2_9",
+                  "start": 470.632,
+                  "end": 472.472
                 }
-              ]
-            },
-            {
-              "label": "【中国怎么做 → 提出全人类共同价值】",
-              "levels": [
-                "中国怎么做",
-                "提出全人类共同价值"
               ],
-              "depth": 1,
-              "label_start": 736.772,
-              "label_end": 739.988,
-              "html": "①观点/重要性：深刻揭示当今世界不同制度、不同文明、不同国家间的<strong class=\"xt-keyword cloze\" data-cloze=\"最大价值公约数\" data-ghost=\"最···\">最大价值公约数</strong>，是各国<strong class=\"xt-keyword cloze\" data-cloze=\"共同的精神财富\" data-ghost=\"共···\">共同的精神财富</strong>，也是破解当今时代难题的钥匙。弘扬全人类共同价值，才能凝聚最广泛的国际共识，实现最广泛的国际团结。②行动：我们要以<strong class=\"xt-keyword cloze\" data-cloze=\"全人类共同价值为普遍遵循\" data-ghost=\"全···\">全人类共同价值为普遍遵循</strong>，推动构建人类命运共同体。",
-              "clauses": [
-                {
-                  "id": "pol_sp_q38_s4_2_s7",
-                  "html": "①观点/重要性：深刻揭示当今世界不同制度、不同文明、不同国家间的<strong class=\"xt-keyword cloze\" data-cloze=\"最大价值公约数\" data-ghost=\"最···\">最大价值公约数</strong>，",
-                  "text": "①观点/重要性：深刻揭示当今世界不同制度、不同文明、不同国家间的最大价值公约数，",
-                  "start": 740.368,
-                  "end": 747.328
-                },
-                {
-                  "id": "pol_sp_q38_s4_2_s8",
-                  "html": "是各国<strong class=\"xt-keyword cloze\" data-cloze=\"共同的精神财富\" data-ghost=\"共···\">共同的精神财富</strong>，也是破解当今时代难题的钥匙。",
-                  "text": "是各国共同的精神财富，也是破解当今时代难题的钥匙。",
-                  "start": 747.648,
-                  "end": 751.808
-                },
-                {
-                  "id": "pol_sp_q38_s4_2_s9",
-                  "html": "弘扬全人类共同价值，才能凝聚最广泛的国际共识，实现最广泛的国际团结。",
-                  "text": "弘扬全人类共同价值，才能凝聚最广泛的国际共识，实现最广泛的国际团结。",
-                  "start": 752.128,
-                  "end": 758.521
-                },
-                {
-                  "id": "pol_sp_q38_s4_2_s10",
-                  "html": "②行动：我们要以<strong class=\"xt-keyword cloze\" data-cloze=\"全人类共同价值为普遍遵循\" data-ghost=\"全···\">全人类共同价值为普遍遵循</strong>，推动构建人类命运共同体。",
-                  "text": "②行动：我们要以全人类共同价值为普遍遵循，推动构建人类命运共同体。",
-                  "start": 758.529,
-                  "end": 764.928
-                }
-              ]
+              "tts_id": "pol_sp_q38_s4_2_l1_4",
+              "start": 444.592,
+              "end": 445.792
             }
           ],
-          "anlang_start": 692.072,
-          "anlang_end": 765.008
+          "lead_start": 431.722,
+          "lead_end": 433.402,
+          "anlang_start": 431.722,
+          "anlang_end": 491.378
         }
-      ]
+      ],
+      "duration_sec": 492
     }
   ]
 };

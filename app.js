@@ -2490,8 +2490,8 @@
         headerText = '腿姐 · 11天冲刺带背原声';
         pillText = '腿姐 · 冲刺';
       } else if (mode === 'sprint5') {
-        headerText = '龙安朗 · 冲刺大题轨 · 苏一肖四导图版';
-        pillText = '龙安朗 · 苏一导图版';
+        headerText = '龙安朗 · 冲刺大题轨 · 苏一助记小图图';
+        pillText = '龙安朗 · 助记小图图';
       } else {
         headerText = isT1 ? '龙安朗 · 整章原书清爽通读' : '龙安朗 · 名师微考点精析';
         pillText = isT1 ? '整章背诵' : '微考点精析';
@@ -2749,7 +2749,7 @@
         const isXt = state.polSubMode === 'xutao16';
         const isSp5 = state.polSubMode === 'sprint5';
         const subCount = (item.track2 && item.track2.subCards) ? item.track2.subCards.length : 0;
-        const tagText = isRecite47 ? (item.importance || '必背') : (isXt ? '26天带背' : (isSp5 ? '苏一导图' : '冲刺背诵'));
+        const tagText = isRecite47 ? (item.importance || '必背') : (isXt ? '26天带背' : (isSp5 ? '助记小图图' : '冲刺背诵'));
         const scoreText = isRecite47 ? (item.chapterNum || `第${idx+1}章`) : (isSp5 ? (item.module_id || `Sprint-Q${item.question_num}`) : `Day ${item.day}`);
         const descText = isRecite47
           ? `${item.categoryName || '考研政治'} · ${subCount}微考点`
@@ -4083,7 +4083,7 @@
       }
       selectItem(picked.id, true);
     }
-    showToast(`已为你抽查【${picked.level || picked.importance || (picked.polMode === 'xutao16' ? '徐涛26天' : (picked.polMode === 'sprint5' ? '苏一导图' : '腿姐11天')) || '必背'}】${picked.title}，立即开始磨耳背诵！`, 3000);
+    showToast(`已为你抽查【${picked.level || picked.importance || (picked.polMode === 'xutao16' ? '徐涛26天' : (picked.polMode === 'sprint5' ? '助记小图图' : '腿姐11天')) || '必背'}】${picked.title}，立即开始磨耳背诵！`, 3000);
   }
 
   // 权威时间戳净化引擎：严格确保递增、数值合法、0-based连续idx，且每句 end 决不越过下句 start
@@ -4526,6 +4526,9 @@
         if (state.clozeMode === 'keyword' && (e.target.closest('.cloze') || e.target.closest('.kw-red') || e.target.closest('.stream-kw'))) {
           return;
         }
+        if (state.clozeMode === 'off' && e.target.closest('.layout-B .xt-keyword.cloze')) {
+          return;
+        }
         const clickedTimedSent = e.target.closest('[data-sent-idx], [data-sent-id], [data-linked-sent-idx], .t1-linked-sent, .recite-sent[data-start], .recite-sent-item[data-start], .recite-sentence[data-start], .tj-sent-span[data-start]');
         if (clickedTimedSent) {
           return;
@@ -4896,6 +4899,7 @@
       if (elItem.dataset.clickBound === '1') return;
       elItem.dataset.clickBound = '1';
       elItem.addEventListener('click', (e) => {
+        if (elItem.classList.contains('sp-b-l1-text')) return;
         if (hasActiveTextSelection()) return;
         if (e.target.closest('.card-ai-btn, .card-relay-btn, .relay-toolbar, .relay-t1-drawer, .relay-t1-chain-bar, .relay-origin-drawer')) return;
         if (e.target.closest('.relay-sent.masked')) return;
@@ -4907,6 +4911,7 @@
         );
         if (!isRangePicking) {
           if (state.clozeMode === 'keyword' && (e.target.closest('.cloze') || e.target.closest('.kw-red') || e.target.closest('.stream-kw'))) return;
+          if (state.clozeMode === 'off' && e.target.closest('.layout-B .xt-keyword.cloze')) return;
           if (state.clozeMode === 'body') {
             const isAlreadyVisible = elItem.classList.contains('cloze-revealed') || elItem.classList.contains('active-spotlight');
             if (!isAlreadyVisible) {
@@ -6135,6 +6140,10 @@
       if (!isSameSet) {
         const isLoopMode = state.playMode === 'sentence';
         newSpotlightEls.forEach(node => {
+          if (state.polSubMode === 'sprint5') {
+            const collapsedL1 = node.closest('.l1-card.collapsed');
+            if (collapsedL1) collapsedL1.classList.remove('collapsed');
+          }
           node.classList.add('active-spotlight');
           if (isLoopMode) {
             node.classList.add('loop-sent-active');
@@ -6251,7 +6260,7 @@
         showToast('当前为腿姐冲刺讲义伴读模式', 2000);
         return;
       } else if (state.polSubMode === 'sprint5') {
-        showToast('当前为冲刺大题轨 · 苏一肖四导图版分级听背模式', 2000);
+        showToast('当前为冲刺大题轨 · 苏一助记小图图极速听背模式', 2000);
         return;
       }
     }
@@ -6484,10 +6493,10 @@
         const titleEl = card.querySelector('.stream-card-title, h4, h3');
         desc = titleEl ? titleEl.textContent.trim() : '';
       } else if (card.classList.contains('sp-micro-card')) {
-        const tagEl = card.querySelector('.sp-code-tag');
+        const tagEl = card.querySelector('.sp-code-tag, .q-id-pill');
         const spTitleEl = card.querySelector('.sp-card-title');
         badge = tagEl ? tagEl.textContent.trim() : `卡 ${idx + 1}`;
-        desc = spTitleEl ? spTitleEl.textContent.trim() : '苏一肖四导图核心题卡';
+        desc = spTitleEl ? spTitleEl.textContent.trim() : '苏一助记小图图核心题卡';
       } else if (card.classList.contains('xt-day-point-card')) {
         const tagEl = card.querySelector('.xt-point-num-tag');
         const spTitleEl = card.querySelector('.sp-card-title');
@@ -6518,7 +6527,7 @@
         secType = 'conclusion';
       }
 
-      const thesisSentEl = card.querySelector('.thesis-sent, .teacher-explain-row .recite-sent, .sp-sent-span, .recite-sent[data-sent-id], .recite-sent[data-sent-idx], .recite-sent');
+      const thesisSentEl = card.querySelector('.thesis-sent, .teacher-explain-row .recite-sent, .sp-b-leaf, .sp-sent-span, .recite-sent[data-sent-id], .recite-sent[data-sent-idx], .recite-sent');
       const thesisText = thesisSentEl ? thesisSentEl.textContent.replace(/【[^】]+】/g, '').trim() : '';
 
       currentFrameworkSections.push({
@@ -6651,7 +6660,7 @@
         } else if (state.polSubMode === 'xutao16') {
           trackLabel = state.polXtVoice === 'anlang' ? '龙安朗 · AI干货' : '徐涛 · 原声带背';
         } else if (state.polSubMode === 'sprint5') {
-          trackLabel = '龙安朗 · 苏一导图版';
+          trackLabel = '龙安朗 · 助记小图图';
         } else {
           trackLabel = '腿姐 · 冲刺讲义';
         }
@@ -6783,7 +6792,7 @@
     if (state.currentSubject === 'pol') {
       if (state.polSubMode === 'recite47') trackLabel = isT1 ? '轨一·原书背诵' : '轨二·微考点伴读';
       else if (state.polSubMode === 'xutao16') trackLabel = state.polXtVoice === 'anlang' ? '龙安朗·AI干货' : '徐涛·原声带背';
-      else if (state.polSubMode === 'sprint5') trackLabel = '龙安朗·苏一导图版';
+      else if (state.polSubMode === 'sprint5') trackLabel = '龙安朗·助记小图图';
       else trackLabel = '腿姐·冲刺讲义';
     } else if (state.currentSubject === 'en') {
       trackLabel = isT1 ? '轨一·磨耳版' : '轨二·拓展版';
@@ -6987,7 +6996,7 @@
         } else if (state.polSubMode === 'xutao16') {
           el.drawerTrackBadge.textContent = state.polXtVoice === 'anlang' ? '徐涛26天 · AI干货' : '徐涛26天 · 原声带背';
         } else if (state.polSubMode === 'sprint5') {
-          el.drawerTrackBadge.textContent = '冲刺大题轨 · 苏一导图版';
+          el.drawerTrackBadge.textContent = '冲刺大题轨 · 助记小图图';
         } else {
           el.drawerTrackBadge.textContent = '腿姐11天 · 冲刺讲义';
         }
@@ -9537,7 +9546,7 @@
   // ==========================================
   // PWA 自动热更新与版本检视服务
   // ==========================================
-  const APP_BUILD_ID = '3.5.24';
+  const APP_BUILD_ID = '3.5.25';
   let latestUpdatePayload = null;
 
   function showToast(msg, duration = 2500, actionOpt = null) {
@@ -10284,13 +10293,31 @@
     sp5.forEach(sp => {
       if (!sp || !sp.id) return;
       const title = String(sp.title || sp.id);
-      const category = '冲刺大题轨 · 苏一肖四导图版';
+      const category = '冲刺大题轨 · 苏一助记小图图';
       const pts = Array.isArray(sp.points) ? sp.points : [];
       const notesText = (sp.module_notes || []).map(n => `${n.label || ''} ${n.text || ''}`).join(' ');
       const metaText = [title, sp.module_id, sp.subject, sp.cadence, category, sp.iron_rule, notesText].filter(Boolean).join(' ');
+      const extractBranchSearchText = (branches) => {
+        if (!Array.isArray(branches)) return '';
+        return branches.map(b => {
+          const itemTxt = (b.items || []).map(it => {
+            if (it.kind === 'l2_box') {
+              const subTxt = (it.items || []).map(sub => {
+                if (sub.kind === 'l3_group') {
+                  return `${sub.title_plain || ''} ${(sub.leaves || []).map(l => l.text_plain || '').join(' ')}`;
+                }
+                return sub.text_plain || '';
+              }).join(' ');
+              return `${it.title_plain || ''} ${it.bridge_raw || ''} ${subTxt}`;
+            }
+            return it.text_plain || '';
+          }).join(' ');
+          return `${b.title_plain || ''} ${b.bridge_raw || ''} ${itemTxt}`;
+        }).join(' ');
+      };
       const bodyText = pts.map(p => {
-        const segText = (p.segments || []).map(s => `${s.label || ''} ${stripHtmlToPlainText(s.html)}`).join(' ');
-        return `${p.code || ''} ${p.title || ''} ${p.priority || ''} ${p.question || ''} ${p.approach || ''} ${p.triggers || ''} ${segText}`;
+        const treeText = Array.isArray(p.branches) ? extractBranchSearchText(p.branches) : (p.segments || []).map(s => `${s.label || ''} ${stripHtmlToPlainText(s.html)}`).join(' ');
+        return `${p.code || ''} ${p.title || ''} ${p.priority || ''} ${p.question || ''} ${p.approach || ''} ${p.triggers || ''} ${treeText}`;
       }).join(' ').replace(/\s+/g, ' ').trim();
       index.push({
         id: String(sp.id),
@@ -10403,7 +10430,7 @@
     pushList(pol?.chapters47, 'pol', '47题背诵');
     pushList(pol?.xutao16, 'pol', '徐涛26天');
     pushList(pol?.tuijie11, 'pol', '腿姐11页');
-    pushList(pol?.sprint5pages, 'pol', '冲刺大题轨 · 苏一肖四导图版');
+    pushList(pol?.sprint5pages, 'pol', '冲刺大题轨 · 苏一助记小图图');
     return res;
   }
 
@@ -10880,7 +10907,7 @@
       el.stageTier.textContent = '题眼';
       el.stageTier.className = 'tier-badge tier-T1';
     } else if (state.polSubMode === 'sprint5') {
-      el.stageTopic.textContent = '冲刺大题轨 · 苏一肖四导图版';
+      el.stageTopic.textContent = '冲刺大题轨 · 苏一助记小图图';
       el.stageScore.textContent = item.module_id || `Sprint-Q${item.question_num}`;
       el.stageTier.textContent = `${(item.points || []).length}卡`;
       el.stageTier.className = 'tier-badge tier-T0';
@@ -11511,14 +11538,18 @@
 
     const points = Array.isArray(modItem.points) ? modItem.points : [];
     const isMastered = getMasteryStatus(modItem.id) === 'mastered';
+    const CHEV_SVG = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>`;
+    const LINK_SVG = `<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>`;
+    const PLAY_SVG = `<svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.6-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></svg>`;
+
     const topBarHtml = `
       <div class="sp-top-header">
         <div>
           <div class="sp-track-title">
             <svg class="pol-btn-svg" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-            <span>冲刺大题轨 · 苏一肖四导图版（${escapeHtml(modItem.module_id || '')} · ${points.length} 张导图卡）</span>
+            <span>冲刺大题轨 · 苏一助记小图图（${escapeHtml(modItem.module_id || '')} · ${points.length} 张 B 版导图卡）</span>
           </div>
-          <div class="sp-track-meta">${escapeHtml(modItem.cadence || modItem.subtitle || '')} · 龙安朗按导图层级播音</div>
+          <div class="sp-track-meta">${escapeHtml(modItem.cadence || modItem.subtitle || '')} · 龙安朗极速导图听背</div>
         </div>
         <button type="button" class="seal-btn ${isMastered ? 'sealed' : ''}" id="sealBtn_${modItem.id}">
           <span class="seal-mark">研毕</span>
@@ -11526,26 +11557,36 @@
         </button>
       </div>`;
 
-    const ironRuleText = modItem.iron_rule || '苏一《27肖四》导图听背法：先记导图层级树（【一级→二级】），再默核心红字采分点，闭眼磨耳朵同步复现全图骨架。';
+    const ironRuleText = modItem.iron_rule || '苏一【助记小图图】B版纵向分层导图卡：先看设问与思路，再按 1/2/3/4 主干卡折叠自测、点击红字挖空、极速导图听背。';
     const ironRuleHtml = `
       <div class="sp-iron-banner">
         <svg class="sp-iron-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
         <span>${escapeHtml(ironRuleText)}</span>
       </div>`;
 
-    const modNotes = Array.isArray(modItem.module_notes) ? modItem.module_notes : [];
-    const notesHtml = modNotes.length > 0
-      ? `<div class="sp-notes-box">${modNotes.map(n => `<div><span class="sp-note-label">${escapeHtml(n.label || '')}：</span><span>${escapeHtml(n.text || '')}</span></div>`).join('')}</div>`
-      : '';
-
     const allSentences = [];
+    const renderLeafItemHtml = (lf, pFallbackStart) => {
+      const lfId = lf.tts_id || lf.id;
+      const st = typeof lf.start === 'number' ? lf.start : pFallbackStart;
+      const ed = typeof lf.end === 'number' ? lf.end : st + 0.5;
+      allSentences.push({
+        id: lfId,
+        start: st,
+        end: ed,
+        text: lf.text_plain || ''
+      });
+      const cueHtml = lf.cue ? `<span class="cue-tag">${escapeHtml(lf.cue)}</span>` : '';
+      const linkHtml = lf.link_html ? `<span class="link-chip">${LINK_SVG}${lf.link_html}</span>` : '';
+      return `<div class="leaf recite-sent sp-b-leaf${lf.is_note ? ' is-note' : ''}" data-sent-id="${escapeHtml(lfId)}" data-start="${st}" data-end="${ed}">${cueHtml}${lf.text_html || ''}${linkHtml}</div>`;
+    };
+
     const cardsHtml = `
       <div class="xt-day-points-grid sp-cards-grid" id="spCardsGrid">
         ${points.map((p, idx) => {
           const isStar = String(p.priority || '').includes('★');
-          const segs = Array.isArray(p.segments) ? p.segments : [];
           const hasLeadAudio = typeof p.lead_start === 'number' && typeof p.lead_end === 'number' && p.lead_end > p.lead_start;
           const leadId = `${p.id}_lead`;
+          const fbStart = typeof p.anlang_start === 'number' ? p.anlang_start : 0;
           if (hasLeadAudio) {
             allSentences.push({
               id: leadId,
@@ -11554,97 +11595,134 @@
               text: `${p.code || ''} ${p.title || ''}`.trim()
             });
           }
-          const bodyHtml = segs.map((seg, sIdx) => {
-            const levels = Array.isArray(seg.levels) && seg.levels.length > 0 ? seg.levels : null;
-            const depth = Math.min(3, Math.max(0, typeof seg.depth === 'number' ? seg.depth : (levels ? levels.length - 1 : 0)));
-            const hasLabelAudio = typeof seg.label_start === 'number' && typeof seg.label_end === 'number' && seg.label_end > seg.label_start;
-            const lblId = `${p.id}_b${sIdx}_lbl`;
-            if (hasLabelAudio) {
-              allSentences.push({
-                id: lblId,
-                start: seg.label_start,
-                end: seg.label_end,
-                text: seg.label || ''
-              });
-            }
-            const labelInner = levels
-              ? levels.map(lv => `<span>${escapeHtml(lv)}</span>`).join('<span class="sp-tree-sep">→</span>')
-              : escapeHtml(seg.label || '');
-            const branchPillHtml = hasLabelAudio
-              ? `<span class="recite-sent sp-branch-pill" data-sent-id="${escapeHtml(lblId)}" data-start="${seg.label_start}" data-end="${seg.label_end}">${labelInner}</span>`
-              : `<span class="sp-branch-pill">${labelInner}</span>`;
 
-            const clauses = Array.isArray(seg.clauses) && seg.clauses.length > 0 ? seg.clauses : null;
-            let segInnerHtml = '';
-            if (clauses) {
-              segInnerHtml = clauses.map((cl, cIdx) => {
-                const clId = cl.id || `${p.id}_s${sIdx}_c${cIdx}`;
-                const st = typeof cl.start === 'number' ? cl.start : (typeof p.anlang_start === 'number' ? p.anlang_start : 0);
-                const ed = typeof cl.end === 'number' ? cl.end : (typeof p.anlang_end === 'number' ? p.anlang_end : st + 1);
+          const preLinks = Array.isArray(p.pre_links) ? p.pre_links : [];
+          const preLinkHtml = preLinks.map(pl => `
+            <div class="sp-b-prelink">
+              <span class="link-chip">${LINK_SVG}前置联动</span>
+              <span>${pl.html || escapeHtml(pl.raw || '')}</span>
+            </div>`).join('');
+
+          const branches = Array.isArray(p.branches) ? p.branches : [];
+          const l1CardsHtml = branches.map((b, bIdx) => {
+            const bSt = typeof b.start === 'number' ? b.start : fbStart;
+            const bEd = typeof b.end === 'number' ? b.end : bSt + 0.5;
+            const bId = b.tts_id || `${p.id}_l1_${bIdx}`;
+            allSentences.push({
+              id: bId,
+              start: bSt,
+              end: bEd,
+              text: b.title_plain || ''
+            });
+            const bBridge = b.bridge_html ? `<span class="bridge-note">${b.bridge_html}</span>` : '';
+            const bLink = b.link_html ? `<span class="link-chip">${LINK_SVG}${b.link_html}</span>` : '';
+
+            const itemsHtml = (b.items || []).map((it, iIdx) => {
+              if (it.kind === 'l2_box') {
+                const l2St = typeof it.start === 'number' ? it.start : fbStart;
+                const l2Ed = typeof it.end === 'number' ? it.end : l2St + 0.5;
+                const l2Id = it.tts_id || `${p.id}_l2_${bIdx}_${iIdx}`;
                 allSentences.push({
-                  id: clId,
-                  start: st,
-                  end: ed,
-                  text: cl.text || ''
+                  id: l2Id,
+                  start: l2St,
+                  end: l2Ed,
+                  text: it.title_plain || ''
                 });
-                return `<span class="recite-sent sp-sent-span" data-sent-id="${escapeHtml(clId)}" data-start="${st}" data-end="${ed}">${cl.html || ''}</span>`;
-              }).join('');
-            } else {
-              const fbId = `${p.id}_s${sIdx}`;
-              const st = typeof p.anlang_start === 'number' ? p.anlang_start : 0;
-              const ed = typeof p.anlang_end === 'number' ? p.anlang_end : st + 1;
-              allSentences.push({
-                id: fbId,
-                start: st,
-                end: ed,
-                text: seg.label || ''
-              });
-              segInnerHtml = `<span class="recite-sent sp-sent-span" data-sent-id="${escapeHtml(fbId)}" data-start="${st}" data-end="${ed}">${seg.html || ''}</span>`;
-            }
+                const l2Bridge = it.bridge_html ? `<span class="bridge-note">${it.bridge_html}</span>` : '';
+                const l2Link = it.link_html ? `<span class="link-chip">${LINK_SVG}${it.link_html}</span>` : '';
+                const subItemsHtml = (it.items || []).map((sub, sIdx) => {
+                  if (sub.kind === 'l3_group') {
+                    const l3St = typeof sub.start === 'number' ? sub.start : fbStart;
+                    const l3Ed = typeof sub.end === 'number' ? sub.end : l3St + 0.5;
+                    const l3Id = sub.tts_id || `${p.id}_l3_${bIdx}_${iIdx}_${sIdx}`;
+                    allSentences.push({
+                      id: l3Id,
+                      start: l3St,
+                      end: l3Ed,
+                      text: sub.title_plain || ''
+                    });
+                    const l3Bridge = sub.bridge_html ? `<span class="bridge-note">${sub.bridge_html}</span>` : '';
+                    const l3Link = sub.link_html ? `<span class="link-chip">${LINK_SVG}${sub.link_html}</span>` : '';
+                    return `
+                      <div class="l3-group">
+                        <div class="l3-head recite-sent sp-b-l3-head" data-sent-id="${escapeHtml(l3Id)}" data-start="${l3St}" data-end="${l3Ed}">
+                          <span>${sub.title_html || ''}</span>${l3Bridge}${l3Link}
+                        </div>
+                        <div class="l3-list">
+                          ${(sub.leaves || []).map(lf => renderLeafItemHtml(lf, fbStart)).join('')}
+                        </div>
+                      </div>`;
+                  }
+                  return renderLeafItemHtml(sub, fbStart);
+                }).join('');
+                return `
+                  <div class="l2-box">
+                    <div class="l2-head recite-sent sp-b-l2-head" data-sent-id="${escapeHtml(l2Id)}" data-start="${l2St}" data-end="${l2Ed}">
+                      <span>${it.title_html || ''}</span>${l2Bridge}${l2Link}
+                    </div>
+                    <div class="l2-list">
+                      ${subItemsHtml}
+                    </div>
+                  </div>`;
+              }
+              return renderLeafItemHtml(it, fbStart);
+            }).join('');
+
             return `
-            <div class="sp-tree-node" data-tree-depth="${depth}">
-              <div class="sp-tree-branch-head">
-                <span class="sp-tree-dot" aria-hidden="true"></span>
-                ${branchPillHtml}
-              </div>
-              <div class="sp-tree-answer">${segInnerHtml}</div>
-            </div>`;
+              <div class="l1-card" data-bi="${bIdx}">
+                <div class="l1-head" data-action="toggle-b-card">
+                  <span class="l1-title">
+                    <span class="l1-idx">${escapeHtml(String(b.idx || (bIdx + 1)))}</span>
+                    <span class="sp-b-l1-text recite-sent" data-sent-id="${escapeHtml(bId)}" data-start="${bSt}" data-end="${bEd}">${b.title_html || ''}</span>
+                    ${bBridge}${bLink}
+                  </span>
+                  <span class="l1-head-actions">
+                    <button type="button" class="b-node-play-btn" title="从本主干开始听背" aria-label="从本主干开始听背">${PLAY_SVG}</button>
+                    <span class="b-chev">${CHEV_SVG}</span>
+                  </span>
+                </div>
+                <div class="l1-body">
+                  ${itemsHtml}
+                </div>
+              </div>`;
           }).join('');
+
           const titleTag = hasLeadAudio
             ? `<span class="sp-card-title recite-sent" data-sent-id="${escapeHtml(leadId)}" data-start="${p.lead_start}" data-end="${p.lead_end}">${escapeHtml(p.title || '')}</span>`
             : `<span class="sp-card-title">${escapeHtml(p.title || '')}</span>`;
-          const frontMetaHtml = (p.question || p.approach)
-            ? `
-            <div class="sp-front-meta">
-              ${p.question ? `<div class="sp-meta-row sp-question-row"><span class="sp-meta-badge sp-q-badge">原题设问</span><span class="sp-meta-text">${escapeHtml(p.question)}</span></div>` : ''}
-              ${p.approach ? `<div class="sp-meta-row sp-approach-row"><span class="sp-meta-badge sp-a-badge">解题思路</span><span class="sp-meta-text">${escapeHtml(p.approach)}</span></div>` : ''}
-            </div>`
-            : (p.triggers ? `
-            <div class="sp-card-triggers">
-              <span class="sp-trigger-label">审题触发</span>
-              <span class="sp-trigger-text">${escapeHtml(p.triggers)}</span>
-            </div>` : '');
+
+          const promptBarHtml = (p.question || p.approach) ? `
+            <div class="prompt-bar sp-b-prompt-bar" data-action="toggle-prompt" role="button" tabindex="0" aria-expanded="false">
+              <div class="prompt-bar-head">
+                <span class="prompt-preview"><strong>设问与思路</strong>${escapeHtml(p.question || p.approach || '')}</span>
+                <span class="prompt-chev">${CHEV_SVG}</span>
+              </div>
+              <div class="prompt-detail">
+                ${p.question ? `<p><b>原题设问：</b>${escapeHtml(p.question)}</p>` : ''}
+                ${p.approach ? `<p><b>苏一思路：</b>${escapeHtml(p.approach)}</p>` : ''}
+              </div>
+            </div>` : '';
+
           return `
-          <article class="sp-micro-card" data-point-id="${escapeHtml(p.id)}" data-point-idx="${idx}" data-card-code="${escapeHtml(p.code || '')}">
-            <div class="sp-micro-card-header">
-              <span class="xt-point-num-tag sp-code-tag">${escapeHtml(p.code || `#${idx + 1}`)}</span>
-              ${titleTag}
-              ${p.priority ? `<span class="sp-priority-pill ${isStar ? 'is-star' : ''}">${escapeHtml(p.priority)}</span>` : ''}
-              <span class="xt-point-jump-hint">点击分支或原句跳播</span>
+          <article class="sp-micro-card sp-b-qcard" data-point-id="${escapeHtml(p.id)}" data-point-idx="${idx}" data-card-code="${escapeHtml(p.code || '')}">
+            <div class="sp-micro-card-header sp-b-head">
+              <div class="sp-b-title-row">
+                <span class="q-id-pill sp-code-tag">${escapeHtml(p.code || `#${idx + 1}`)}</span>
+                ${titleTag}
+                ${p.priority ? `<span class="sp-priority-pill ${isStar ? 'is-star' : ''}">${escapeHtml(p.priority)}</span>` : ''}
+                <button type="button" class="sp-b-q-play" title="从本题标题开始极速导图听背">${PLAY_SVG}<span>听背本题</span></button>
+              </div>
+              ${promptBarHtml}
             </div>
-            ${frontMetaHtml}
-            <div class="xt-point-content sp-card-body sp-tree-list">
-              ${bodyHtml}
+            ${preLinkHtml}
+            <div class="xt-point-content sp-card-body layout-B">
+              ${l1CardsHtml}
             </div>
           </article>`;
         }).join('')}
       </div>`;
 
-    const reservedHtml = modItem.reserved_hot_note
-      ? `<div class="sp-reserved-hot-box"><span class="sp-reserved-hot-badge">预留增量位</span><span>${escapeHtml(modItem.reserved_hot_note)}</span></div>`
-      : '';
-
-    el.paperContent.innerHTML = `${topBarHtml}${ironRuleHtml}${notesHtml}${cardsHtml}${reservedHtml}`;
+    el.paperContent.innerHTML = `${topBarHtml}${ironRuleHtml}${cardsHtml}`;
 
     if (modItem.audio) {
       assignAudioSource(modItem.audio, autoPlay);
@@ -11663,6 +11741,59 @@
       }
     }
     updatePlayBtnUI();
+
+    el.paperContent.querySelectorAll('.sp-b-prompt-bar').forEach(bar => {
+      bar.addEventListener('click', (e) => {
+        e.stopPropagation();
+        bar.classList.toggle('open');
+        bar.setAttribute('aria-expanded', bar.classList.contains('open') ? 'true' : 'false');
+      });
+    });
+
+    el.paperContent.querySelectorAll('.layout-B .l1-head[data-action="toggle-b-card"]').forEach(head => {
+      head.addEventListener('click', (e) => {
+        if (e.target.closest('.xt-keyword.cloze, .b-node-play-btn')) return;
+        e.stopPropagation();
+        const card = head.closest('.l1-card');
+        if (card) card.classList.toggle('collapsed');
+      });
+    });
+
+    el.paperContent.querySelectorAll('.layout-B .b-node-play-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const l1Card = btn.closest('.l1-card');
+        if (l1Card) l1Card.classList.remove('collapsed');
+        const l1TextEl = l1Card ? l1Card.querySelector('.sp-b-l1-text') : null;
+        if (l1TextEl) {
+          const sIdx = l1TextEl.dataset.sentIdx !== undefined ? parseInt(l1TextEl.dataset.sentIdx, 10) : NaN;
+          const st = parseFloat(l1TextEl.dataset.start);
+          if (!isNaN(sIdx)) seekToSentence(sIdx, isNaN(st) ? undefined : st);
+        }
+      });
+    });
+
+    el.paperContent.querySelectorAll('.sp-b-q-play').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const qCard = btn.closest('.sp-b-qcard');
+        const titleEl = qCard ? qCard.querySelector('.sp-card-title') : null;
+        if (titleEl) {
+          const sIdx = titleEl.dataset.sentIdx !== undefined ? parseInt(titleEl.dataset.sentIdx, 10) : NaN;
+          const st = parseFloat(titleEl.dataset.start);
+          if (!isNaN(sIdx)) seekToSentence(sIdx, isNaN(st) ? undefined : st);
+        }
+      });
+    });
+
+    el.paperContent.querySelectorAll('.layout-B .xt-keyword.cloze').forEach(kw => {
+      kw.addEventListener('click', (e) => {
+        if (state.clozeMode !== 'off') return;
+        e.stopPropagation();
+        e.preventDefault();
+        kw.classList.toggle('solo-masked');
+      });
+    });
 
     bindSentenceClickHandlers(el.paperContent);
     bindCardSectionClickHandlers(el.paperContent);

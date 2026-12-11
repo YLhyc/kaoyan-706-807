@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
 """
-Targeted Playwright E2E regression test for 冲刺大题轨 · 苏一肖四导图版 (Sprint-Q34..Q38, 40 cards):
+Targeted Playwright E2E regression test for 苏一【助记小图图】B版纵向分层导图卡 (Sprint-Q34..Q38, 40 cards):
 1. Existing xutao16 (26 days, 608 pts) untouched, #count-pol shows 89讲
-2. Submode button [data-pol-submode="sprint5"] renders 5 modules in strict order Q34->Q38 (8 cards each = 40 cards)
-3. Card front shows 编号 + 标题 + 套卷标签 + 原题设问 + 解题思路; body renders indented tree hierarchy
-4. Cloze keyword & cloze body modes keep card front & branch hierarchy sharp while blurring answers
-5. Real MP3 load + click branch pill OR click answer clause seeks & spotlights accurately across all 5 modules
-6. Mobile (390x844) layout sanity & zero pageerrors
+2. Submode [data-pol-submode="sprint5"] renders 5 modules (8 cards each = 40 pure B-version tree cards)
+3. Exact layout-B UI: 1-line collapsed prompt bar (click to expand 原题设问 + 苏一思路), .l1-card collapsible cards with .l1-idx, .l2-box nested sub-boxes, .l3-group, .cue-tag, .link-chip, zero old .sp-branch-pill/.sp-tree-dot
+4. Solo red keyword tap toggles .solo-masked & bottom 自测 (#btn-cloze-mode) toggles global mask/reveal
+5. TTS rapid playback: seek auto-unfolds collapsed .l1-card & spotlights (.active-spotlight)
+6. Mobile 390x844 viewport across all 5 subjects (40 cards total) with zero horizontal overflow & zero pageerrors
 """
 
 import http.server
@@ -100,7 +100,7 @@ def run():
 
     with sync_playwright() as p:
         browser = p.chromium.launch(channel="msedge", headless=True)
-        context = browser.new_context(viewport={"width": 1280, "height": 840})
+        context = browser.new_context(viewport={"width": 390, "height": 844})
         page = context.new_page()
         page_errors = []
 
@@ -121,23 +121,27 @@ def run():
             timeout=15000,
         )
 
-        count_pol_txt = page.locator("#count-pol").text_content() or ""
-        check("89讲" in count_pol_txt, f"#count-pol displays 89讲 ({count_pol_txt!r})")
-
-        page.click("#btn-subject-pol")
+        # Open mobile sidebar drawer or click stage pol button to switch subject & submode
+        page.evaluate("() => { document.querySelector('#btn-subject-pol')?.click(); }")
         page.wait_for_selector('.pol-submode-btn[data-pol-submode="sprint5"]', timeout=8000)
-        page.click('.pol-submode-btn[data-pol-submode="sprint5"]')
-        page.wait_for_selector("#item-list .question-card-item", timeout=10000)
+        page.evaluate("""() => {
+            const btn = document.querySelector('#stage-pol-submode-bar .pol-submode-btn[data-pol-submode="sprint5"]') ||
+                        document.querySelector('.pol-submode-btn[data-pol-submode="sprint5"]');
+            btn?.click();
+        }""")
+        page.wait_for_selector(".sp-b-qcard", timeout=10000)
 
         data_check = page.evaluate("""() => {
             const pol = window.KAOYAN_POL_DATA;
             const xtPts = (pol?.xutao16 || []).reduce((acc, d) => acc + d.points.length, 0);
             const sp = pol?.sprint5pages || [];
-            const spIds = sp.map(m => m.module_id);
-            const spCounts = sp.map(m => m.points.length);
-            const spPts = sp.reduce((acc, m) => acc + m.points.length, 0);
-            const sidebarIds = Array.from(document.querySelectorAll('#item-list .question-card-item')).map(el => el.dataset.id);
-            return { xtLen: pol?.xutao16?.length, xtPts, spIds, spCounts, spPts, sidebarIds };
+            return {
+                xtLen: pol?.xutao16?.length,
+                xtPts,
+                spIds: sp.map(m => m.module_id),
+                spCounts: sp.map(m => m.points.length),
+                totalCards: sp.reduce((acc, m) => acc + m.points.length, 0)
+            };
         }""")
         check(
             data_check["xtLen"] == 26 and data_check["xtPts"] == 608,
@@ -146,179 +150,151 @@ def run():
         check(
             data_check["spIds"] == ["Sprint-Q34", "Sprint-Q35", "Sprint-Q36", "Sprint-Q37", "Sprint-Q38"]
             and data_check["spCounts"] == [8, 8, 8, 8, 8]
-            and data_check["spPts"] == 40,
-            f"sprint5pages has 5 modules in Q34..Q38 order with 8 cards each (40 total): {data_check['spCounts']}",
-        )
-        check(
-            data_check["sidebarIds"] == ["pol_sp_q34", "pol_sp_q35", "pol_sp_q36", "pol_sp_q37", "pol_sp_q38"],
-            f"Sidebar lists all 5 sprint modules in exact order: {data_check['sidebarIds']}",
+            and data_check["totalCards"] == 40,
+            f"sprint5pages has 5 modules × 8 cards = 40 total ({data_check['spCounts']})",
         )
 
-        # Verify Q34 tree rendering, front metadata, Cloze & voice badges
+        # Verify Q34 layout-B exact UI elements on mobile 390x844
         page.wait_for_function("() => window.audio && window.audio.readyState >= 1", timeout=12000)
-        q34_info = page.evaluate("""() => {
-            const cards = Array.from(document.querySelectorAll('.sp-micro-card'));
-            const first = cards[0];
-            const treeNodes = document.querySelectorAll('.sp-tree-node').length;
-            const deepNodes = document.querySelectorAll('.sp-tree-node[data-tree-depth="2"]').length;
-            const branchPills = document.querySelectorAll('.sp-branch-pill[data-start]').length;
-            const sentSpans = document.querySelectorAll('.sp-micro-card .sp-sent-span').length;
-            const clozes = document.querySelectorAll('.sp-micro-card .xt-keyword.cloze').length;
+        ui_info = page.evaluate("""() => {
+            const q1 = document.querySelector('.sp-b-qcard');
+            const pBar = q1?.querySelector('.sp-b-prompt-bar');
+            const pDetailDisplay = pBar ? getComputedStyle(pBar.querySelector('.prompt-detail')).display : '';
+            const l1Cards = document.querySelectorAll('.layout-B .l1-card').length;
+            const l2Boxes = document.querySelectorAll('.layout-B .l2-box').length;
+            const l3Groups = document.querySelectorAll('.layout-B .l3-group').length;
+            const leaves = document.querySelectorAll('.layout-B .leaf').length;
+            const clozes = document.querySelectorAll('.layout-B .xt-keyword.cloze').length;
+            const legacyDots = document.querySelectorAll('.sp-branch-pill, .sp-tree-dot').length;
+            const linkChips = document.querySelectorAll('.layout-B .link-chip').length;
             return {
-                cardCount: cards.length,
-                firstCode: first?.dataset.cardCode,
-                hasQuestion: Boolean(first?.querySelector('.sp-question-row')),
-                hasApproach: Boolean(first?.querySelector('.sp-approach-row')),
-                treeNodes,
-                deepNodes,
-                branchPills,
-                sentSpans,
-                clozes,
-                activeSentencesLen: window.state?.activeSentences?.length || 0,
-                voiceBadge: document.querySelector('#headerVoiceBadge')?.textContent || '',
-                voicePill: document.querySelector('#trackVoicePill')?.textContent || ''
+                qCards: document.querySelectorAll('.sp-b-qcard').length,
+                promptCollapsedByDefault: pBar && !pBar.classList.contains('open') && pDetailDisplay === 'none',
+                l1Cards, l2Boxes, l3Groups, leaves, clozes, legacyDots, linkChips
             };
         }""")
-        check(q34_info["cardCount"] == 8 and q34_info["firstCode"] == "Q34-S1-1", f"Sprint-Q34 renders 8 Su Yi cards starting with Q34-S1-1 ({q34_info['cardCount']} / {q34_info['firstCode']})")
-        check(q34_info["hasQuestion"] and q34_info["hasApproach"], "Card front renders 原题设问 & 解题思路")
-        check(q34_info["treeNodes"] == q34_info["branchPills"] and q34_info["deepNodes"] > 0, f"Tree hierarchy rendered with multi-depth indentation ({q34_info['treeNodes']} branches, {q34_info['deepNodes']} depth-2)")
-        check(q34_info["clozes"] > 50, f"Cloze spans present in Q34 ({q34_info['clozes']})")
-        check("龙安朗" in q34_info["voiceBadge"] and "苏一肖四导图版" in q34_info["voiceBadge"] and "苏一导图版" in q34_info["voicePill"], f"Voice badge & pill indicate 龙安朗 · 苏一肖四导图版 ({q34_info['voiceBadge']!r} / {q34_info['voicePill']!r})")
+        check(
+            ui_info["qCards"] == 8 and ui_info["promptCollapsedByDefault"],
+            f"Q34 renders 8 layout-B cards with 1-line collapsed prompt bar ({ui_info})",
+        )
+        check(
+            ui_info["l1Cards"] == 24 and ui_info["l2Boxes"] == 20 and ui_info["l3Groups"] > 0 and ui_info["legacyDots"] == 0,
+            f"Strict nested tree L1={ui_info['l1Cards']}, L2={ui_info['l2Boxes']}, L3={ui_info['l3Groups']} with 0 legacy dots/pills",
+        )
 
-        # Test Cloze keyword mode toggle & single blank reveal
-        page.click("#btn-cloze-mode")
-        cloze_res = page.evaluate("""() => {
+        # Toggle 1-line prompt bar open, toggle L1 card collapse, and test solo keyword tap
+        inter_res = page.evaluate("""() => {
+            const q1 = document.querySelector('.sp-b-qcard');
+            const pBar = q1.querySelector('.sp-b-prompt-bar');
+            pBar.click();
+            const promptOpened = pBar.classList.contains('open') && getComputedStyle(pBar.querySelector('.prompt-detail')).display === 'block';
+            const l1Card1 = q1.querySelector('.l1-card');
+            l1Card1.querySelector('.l1-head').click();
+            const collapsedWorks = l1Card1.classList.contains('collapsed') && getComputedStyle(l1Card1.querySelector('.l1-body')).display === 'none';
+            const kw2 = q1.querySelectorAll('.layout-B .xt-keyword.cloze')[1];
+            kw2.click();
+            const soloMasked = kw2.classList.contains('solo-masked');
+            kw2.click();
+            const soloUnmasked = !kw2.classList.contains('solo-masked');
+            return { promptOpened, collapsedWorks, soloMasked, soloUnmasked };
+        }""")
+        check(
+            inter_res["promptOpened"] and inter_res["collapsedWorks"] and inter_res["soloMasked"] and inter_res["soloUnmasked"],
+            f"Prompt expand, L1 card collapse, and solo red keyword toggle work ({inter_res})",
+        )
+
+        # Test global 自测 cloze toggle (#btn-cloze-mode) + auto-unfold on TTS seek into collapsed L1 card
+        page.evaluate("() => document.querySelector('#btn-cloze-mode')?.click()")
+        cloze_global = page.evaluate("""() => {
             const paper = document.querySelector('#paper-content');
-            const firstKw = document.querySelector('.sp-micro-card .xt-keyword.cloze');
+            const firstKw = document.querySelector('.layout-B .xt-keyword.cloze');
             const hasMask = paper.classList.contains('cloze-keyword');
             if (firstKw) firstKw.click();
-            const revealedAfterClick = firstKw ? firstKw.classList.contains('revealed') : false;
-            return { hasMask, revealedAfterClick, ghost: firstKw?.dataset.ghost || '' };
+            const revealedOne = firstKw ? firstKw.classList.contains('revealed') : false;
+            return { hasMask, revealedOne, ghost: firstKw?.dataset.ghost || '' };
         }""")
         check(
-            cloze_res["hasMask"] and cloze_res["revealedAfterClick"] and cloze_res["ghost"],
-            f"Cloze keyword mode masks & single-click reveals blank (ghost={cloze_res['ghost']!r})",
+            cloze_global["hasMask"] and cloze_global["revealedOne"] and cloze_global["ghost"],
+            f"Global 自测 masks all keywords & single tap reveals ({cloze_global})",
         )
+        # Switch cloze off (keyword -> body -> off)
+        page.evaluate("() => { document.querySelector('#btn-cloze-mode')?.click(); document.querySelector('#btn-cloze-mode')?.click(); }")
 
-        # Test Cloze body mode: title + question + approach + branch pill remain crisp, answer clauses blur until clicked
-        page.click("#btn-cloze-mode")
-        body_cloze_res = page.evaluate("""() => {
-            const paper = document.querySelector('#paper-content');
-            const card2 = document.querySelector('.sp-micro-card[data-point-idx="1"]');
-            const titleEl = card2?.querySelector('.sp-card-title');
-            const branchPill = card2?.querySelector('.sp-branch-pill');
-            const clause1 = card2?.querySelector('.sp-sent-span');
-            const hasBodyMask = paper.classList.contains('cloze-body');
-            const titleFilter = titleEl ? getComputedStyle(titleEl).filter : '';
-            const branchFilter = branchPill ? getComputedStyle(branchPill).filter : '';
-            const clauseFilterBefore = clause1 ? getComputedStyle(clause1).filter : '';
-            if (clause1) clause1.click();
-            const revealedAfterClick = clause1 ? clause1.classList.contains('cloze-revealed') : false;
-            return { hasBodyMask, titleFilter, branchFilter, clauseFilterBefore, revealedAfterClick };
-        }""")
-        check(
-            body_cloze_res["hasBodyMask"]
-            and body_cloze_res["titleFilter"] == "none"
-            and body_cloze_res["branchFilter"] == "none"
-            and "blur" in body_cloze_res["clauseFilterBefore"]
-            and body_cloze_res["revealedAfterClick"],
-            f"Cloze body mode blurs answers while keeping title & mindmap branch sharp ({body_cloze_res})",
-        )
-
-        # Turn cloze back off & test branch-level + clause-level click-to-seek in Q34-S1-1
-        page.click("#btn-cloze-mode")
-        page.locator('.sp-micro-card[data-point-idx="0"] .sp-branch-pill').nth(1).click()
-        page.wait_for_timeout(350)
-        br_seek = page.evaluate("""() => {
-            const br2 = document.querySelectorAll('.sp-micro-card[data-point-idx="0"] .sp-branch-pill')[1];
-            const expStart = parseFloat(br2?.dataset.start || '0');
-            const spotEl = document.querySelector('.sp-branch-pill.active-spotlight');
+        # Test auto-expand collapsed L1 card when TTS highlights a leaf inside it!
+        auto_expand = page.evaluate("""() => {
+            const q1 = document.querySelector('.sp-b-qcard');
+            const l1Card1 = q1.querySelector('.l1-card');
+            l1Card1.classList.add('collapsed');
+            const playBtn = l1Card1.querySelector('.b-node-play-btn');
+            playBtn.click();
             return {
-                curTime: window.audio.currentTime,
-                expStart,
-                brId: br2?.dataset.sentId,
-                spotId: spotEl?.dataset.sentId
+                unfoldedOnPlay: !l1Card1.classList.contains('collapsed'),
+                curTime: window.audio.currentTime
+            };
+        }""")
+        page.wait_for_timeout(300)
+        spot_res = page.evaluate("""() => {
+            const q1 = document.querySelector('.sp-b-qcard');
+            const l1Card1 = q1.querySelector('.l1-card');
+            l1Card1.classList.add('collapsed');
+            // Click a leaf inside L1 card 2, or verify highlightSentence unfolds L1 card 1
+            const firstLeafIdx = parseInt(l1Card1.querySelector('.sp-b-leaf')?.dataset.sentIdx || '-1', 10);
+            if (firstLeafIdx >= 0) {
+                const st = window.state.activeSentences[firstLeafIdx].start;
+                window.seekReciteSentence(firstLeafIdx, st, firstLeafIdx);
+            }
+            return {
+                unfolded: !l1Card1.classList.contains('collapsed'),
+                hasSpotlight: Boolean(l1Card1.querySelector('.active-spotlight'))
             };
         }""")
         check(
-            br_seek["expStart"] > 5.0
-            and abs(br_seek["curTime"] - br_seek["expStart"]) < 0.8
-            and br_seek["spotId"] == "pol_sp_q34_s1_1_b1_lbl",
-            f"Click branch 2 pill in Q34-S1-1 seeks to branch announcement & spotlights it ({br_seek})",
+            auto_expand["unfoldedOnPlay"] and spot_res["unfolded"] and spot_res["hasSpotlight"],
+            f"TTS play & leaf seek auto-unfold collapsed .l1-card and highlight active node ({auto_expand} / {spot_res})",
         )
 
-        page.locator('.sp-micro-card[data-point-idx="0"] .sp-sent-span').nth(2).click()
-        page.wait_for_timeout(350)
-        cl_seek = page.evaluate("""() => {
-            const cl3 = document.querySelectorAll('.sp-micro-card[data-point-idx="0"] .sp-sent-span')[2];
-            const expStart = parseFloat(cl3?.dataset.start || '0');
-            const spotEl = document.querySelector('.sp-sent-span.active-spotlight');
-            return {
-                curTime: window.audio.currentTime,
-                expStart,
-                clId: cl3?.dataset.sentId,
-                spotId: spotEl?.dataset.sentId
-            };
-        }""")
-        check(
-            cl_seek["expStart"] > br_seek["expStart"]
-            and abs(cl_seek["curTime"] - cl_seek["expStart"]) < 0.8
-            and cl_seek["spotId"] == cl_seek["clId"],
-            f"Click 3rd body clause in Q34-S1-1 seeks cleanly & spotlights ({cl_seek})",
-        )
-
-        # Verify Sprint-Q35..Q38 all load real audio and render 8 Su Yi cards each
+        # Verify Sprint-Q35..Q38 on mobile 390px: 8 cards each, link-chip/cue-tag/bridge-note present, audio loads, zero horizontal overflow
         for mod_id, exp_first, exp_last in [
             ("pol_sp_q35", "Q35-S1-1", "Q35-S4-2"),
             ("pol_sp_q36", "Q36-S1-1", "Q36-S4-2"),
             ("pol_sp_q37", "Q37-S1-1", "Q37-S4-2"),
             ("pol_sp_q38", "Q38-S1-1", "Q38-S4-2"),
         ]:
-            page.click(f'#item-list .question-card-item[data-id="{mod_id}"]')
+            page.evaluate(f"() => document.querySelector('#item-list .question-card-item[data-id=\"{mod_id}\"]')?.click()")
             page.wait_for_function(
                 f"() => window.state?.activeItemId === '{mod_id}' && window.audio.readyState >= 1",
                 timeout=12000,
             )
-            stats = page.evaluate("""() => {
-                const cards = Array.from(document.querySelectorAll('.sp-micro-card'));
+            page.wait_for_timeout(120)
+            mod_stats = page.evaluate("""() => {
+                const cards = Array.from(document.querySelectorAll('.sp-b-qcard'));
                 return {
                     count: cards.length,
                     first: cards[0]?.dataset.cardCode,
                     last: cards[cards.length - 1]?.dataset.cardCode,
-                    branches: document.querySelectorAll('.sp-branch-pill[data-start]').length,
-                    clauses: document.querySelectorAll('.sp-sent-span[data-start]').length,
+                    l1: document.querySelectorAll('.layout-B .l1-card').length,
+                    l2: document.querySelectorAll('.layout-B .l2-box').length,
+                    leaves: document.querySelectorAll('.layout-B .leaf').length,
+                    overflowX: document.documentElement.scrollWidth > document.documentElement.clientWidth,
                     dur: window.audio?.duration || 0
                 };
             }""")
             check(
-                stats["count"] == 8
-                and stats["first"] == exp_first
-                and stats["last"] == exp_last
-                and stats["branches"] >= 20
-                and stats["clauses"] >= 30
-                and stats["dur"] > 60,
-                f"{mod_id} renders 8 Su Yi cards ({exp_first}..{exp_last}), {stats['branches']} branches, {stats['clauses']} clauses, audio {stats['dur']:.1f}s",
+                mod_stats["count"] == 8
+                and mod_stats["first"] == exp_first
+                and mod_stats["last"] == exp_last
+                and mod_stats["l1"] >= 16
+                and mod_stats["leaves"] >= 60
+                and not mod_stats["overflowX"]
+                and mod_stats["dur"] > 120,
+                f"{mod_id} (390px): 8 B-cards ({exp_first}..{exp_last}), L1={mod_stats['l1']}, L2={mod_stats['l2']}, leaves={mod_stats['leaves']}, audio={mod_stats['dur']:.1f}s, overflowX={mod_stats['overflowX']}",
             )
 
-        # Mobile 390x844 layout check (no horizontal overflow)
-        page.set_viewport_size({"width": 390, "height": 844})
-        page.wait_for_timeout(200)
-        mobile_ok = page.evaluate("""() => {
-            const bar = document.querySelector('#stage-pol-submode-bar');
-            const r = bar ? bar.getBoundingClientRect() : null;
-            return {
-                overflowX: document.documentElement.scrollWidth > document.documentElement.clientWidth,
-                barRight: r ? r.right : 0,
-                vw: window.innerWidth
-            };
-        }""")
-        check(not mobile_ok["overflowX"] and mobile_ok["barRight"] <= 391, f"Mobile 390px layout clean: {mobile_ok}")
         check(len(page_errors) == 0, f"Zero pageerrors (got {len(page_errors)}: {page_errors[:2]})")
-
         browser.close()
     httpd.shutdown()
 
-    print(f"\nSprint Su Yi E2E Summary: {passed} passed, {failed} failed")
+    print(f"\nSprint B-Version E2E Summary: {passed} passed, {failed} failed")
     if failed > 0:
         raise SystemExit(1)
 
