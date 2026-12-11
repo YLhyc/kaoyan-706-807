@@ -2490,8 +2490,8 @@
         headerText = '腿姐 · 11天冲刺带背原声';
         pillText = '腿姐 · 冲刺';
       } else if (mode === 'sprint5') {
-        headerText = '龙安朗 · 冲刺大题轨 · 5页底座';
-        pillText = '龙安朗 · 5页底座';
+        headerText = '龙安朗 · 冲刺大题轨 · 苏一肖四导图版';
+        pillText = '龙安朗 · 苏一导图版';
       } else {
         headerText = isT1 ? '龙安朗 · 整章原书清爽通读' : '龙安朗 · 名师微考点精析';
         pillText = isT1 ? '整章背诵' : '微考点精析';
@@ -2749,7 +2749,7 @@
         const isXt = state.polSubMode === 'xutao16';
         const isSp5 = state.polSubMode === 'sprint5';
         const subCount = (item.track2 && item.track2.subCards) ? item.track2.subCards.length : 0;
-        const tagText = isRecite47 ? (item.importance || '必背') : (isXt ? '26天带背' : (isSp5 ? '5页底座' : '冲刺背诵'));
+        const tagText = isRecite47 ? (item.importance || '必背') : (isXt ? '26天带背' : (isSp5 ? '苏一导图' : '冲刺背诵'));
         const scoreText = isRecite47 ? (item.chapterNum || `第${idx+1}章`) : (isSp5 ? (item.module_id || `Sprint-Q${item.question_num}`) : `Day ${item.day}`);
         const descText = isRecite47
           ? `${item.categoryName || '考研政治'} · ${subCount}微考点`
@@ -4083,7 +4083,7 @@
       }
       selectItem(picked.id, true);
     }
-    showToast(`已为你抽查【${picked.level || picked.importance || (picked.polMode === 'xutao16' ? '徐涛26天' : (picked.polMode === 'sprint5' ? '5页底座' : '腿姐11天')) || '必背'}】${picked.title}，立即开始磨耳背诵！`, 3000);
+    showToast(`已为你抽查【${picked.level || picked.importance || (picked.polMode === 'xutao16' ? '徐涛26天' : (picked.polMode === 'sprint5' ? '苏一导图' : '腿姐11天')) || '必背'}】${picked.title}，立即开始磨耳背诵！`, 3000);
   }
 
   // 权威时间戳净化引擎：严格确保递增、数值合法、0-based连续idx，且每句 end 决不越过下句 start
@@ -6251,7 +6251,7 @@
         showToast('当前为腿姐冲刺讲义伴读模式', 2000);
         return;
       } else if (state.polSubMode === 'sprint5') {
-        showToast('当前为冲刺大题轨 · 5页底座播音带背模式', 2000);
+        showToast('当前为冲刺大题轨 · 苏一肖四导图版分级听背模式', 2000);
         return;
       }
     }
@@ -6487,7 +6487,7 @@
         const tagEl = card.querySelector('.sp-code-tag');
         const spTitleEl = card.querySelector('.sp-card-title');
         badge = tagEl ? tagEl.textContent.trim() : `卡 ${idx + 1}`;
-        desc = spTitleEl ? spTitleEl.textContent.trim() : '5页底座核心微卡';
+        desc = spTitleEl ? spTitleEl.textContent.trim() : '苏一肖四导图核心题卡';
       } else if (card.classList.contains('xt-day-point-card')) {
         const tagEl = card.querySelector('.xt-point-num-tag');
         const spTitleEl = card.querySelector('.sp-card-title');
@@ -6651,7 +6651,7 @@
         } else if (state.polSubMode === 'xutao16') {
           trackLabel = state.polXtVoice === 'anlang' ? '龙安朗 · AI干货' : '徐涛 · 原声带背';
         } else if (state.polSubMode === 'sprint5') {
-          trackLabel = '龙安朗 · 5页底座';
+          trackLabel = '龙安朗 · 苏一导图版';
         } else {
           trackLabel = '腿姐 · 冲刺讲义';
         }
@@ -6783,7 +6783,7 @@
     if (state.currentSubject === 'pol') {
       if (state.polSubMode === 'recite47') trackLabel = isT1 ? '轨一·原书背诵' : '轨二·微考点伴读';
       else if (state.polSubMode === 'xutao16') trackLabel = state.polXtVoice === 'anlang' ? '龙安朗·AI干货' : '徐涛·原声带背';
-      else if (state.polSubMode === 'sprint5') trackLabel = '龙安朗·5页底座';
+      else if (state.polSubMode === 'sprint5') trackLabel = '龙安朗·苏一导图版';
       else trackLabel = '腿姐·冲刺讲义';
     } else if (state.currentSubject === 'en') {
       trackLabel = isT1 ? '轨一·磨耳版' : '轨二·拓展版';
@@ -6987,7 +6987,7 @@
         } else if (state.polSubMode === 'xutao16') {
           el.drawerTrackBadge.textContent = state.polXtVoice === 'anlang' ? '徐涛26天 · AI干货' : '徐涛26天 · 原声带背';
         } else if (state.polSubMode === 'sprint5') {
-          el.drawerTrackBadge.textContent = '冲刺大题轨 · 5页底座';
+          el.drawerTrackBadge.textContent = '冲刺大题轨 · 苏一导图版';
         } else {
           el.drawerTrackBadge.textContent = '腿姐11天 · 冲刺讲义';
         }
@@ -9537,7 +9537,7 @@
   // ==========================================
   // PWA 自动热更新与版本检视服务
   // ==========================================
-  const APP_BUILD_ID = '3.5.23';
+  const APP_BUILD_ID = '3.5.24';
   let latestUpdatePayload = null;
 
   function showToast(msg, duration = 2500, actionOpt = null) {
@@ -10284,13 +10284,13 @@
     sp5.forEach(sp => {
       if (!sp || !sp.id) return;
       const title = String(sp.title || sp.id);
-      const category = '冲刺大题轨 · 5页底座';
+      const category = '冲刺大题轨 · 苏一肖四导图版';
       const pts = Array.isArray(sp.points) ? sp.points : [];
       const notesText = (sp.module_notes || []).map(n => `${n.label || ''} ${n.text || ''}`).join(' ');
       const metaText = [title, sp.module_id, sp.subject, sp.cadence, category, sp.iron_rule, notesText].filter(Boolean).join(' ');
       const bodyText = pts.map(p => {
         const segText = (p.segments || []).map(s => `${s.label || ''} ${stripHtmlToPlainText(s.html)}`).join(' ');
-        return `${p.code || ''} ${p.title || ''} ${p.priority || ''} ${p.triggers || ''} ${segText}`;
+        return `${p.code || ''} ${p.title || ''} ${p.priority || ''} ${p.question || ''} ${p.approach || ''} ${p.triggers || ''} ${segText}`;
       }).join(' ').replace(/\s+/g, ' ').trim();
       index.push({
         id: String(sp.id),
@@ -10403,7 +10403,7 @@
     pushList(pol?.chapters47, 'pol', '47题背诵');
     pushList(pol?.xutao16, 'pol', '徐涛26天');
     pushList(pol?.tuijie11, 'pol', '腿姐11页');
-    pushList(pol?.sprint5pages, 'pol', '冲刺大题轨 · 5页底座');
+    pushList(pol?.sprint5pages, 'pol', '冲刺大题轨 · 苏一肖四导图版');
     return res;
   }
 
@@ -10880,7 +10880,7 @@
       el.stageTier.textContent = '题眼';
       el.stageTier.className = 'tier-badge tier-T1';
     } else if (state.polSubMode === 'sprint5') {
-      el.stageTopic.textContent = '冲刺大题轨 · 5页底座';
+      el.stageTopic.textContent = '冲刺大题轨 · 苏一肖四导图版';
       el.stageScore.textContent = item.module_id || `Sprint-Q${item.question_num}`;
       el.stageTier.textContent = `${(item.points || []).length}卡`;
       el.stageTier.className = 'tier-badge tier-T0';
@@ -11516,9 +11516,9 @@
         <div>
           <div class="sp-track-title">
             <svg class="pol-btn-svg" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-            <span>冲刺大题轨 · 5页底座（${escapeHtml(modItem.module_id || '')} · ${points.length} 张微卡）</span>
+            <span>冲刺大题轨 · 苏一肖四导图版（${escapeHtml(modItem.module_id || '')} · ${points.length} 张导图卡）</span>
           </div>
-          <div class="sp-track-meta">${escapeHtml(modItem.cadence || modItem.subtitle || '')} · 龙安朗播音</div>
+          <div class="sp-track-meta">${escapeHtml(modItem.cadence || modItem.subtitle || '')} · 龙安朗按导图层级播音</div>
         </div>
         <button type="button" class="seal-btn ${isMastered ? 'sealed' : ''}" id="sealBtn_${modItem.id}">
           <span class="seal-mark">研毕</span>
@@ -11526,7 +11526,7 @@
         </button>
       </div>`;
 
-    const ironRuleText = modItem.iron_rule || '答题三铁律：①首句带题干限定词 ②并列词按分均分段落 ③每段规范语料揉进材料词';
+    const ironRuleText = modItem.iron_rule || '苏一《27肖四》导图听背法：先记导图层级树（【一级→二级】），再默核心红字采分点，闭眼磨耳朵同步复现全图骨架。';
     const ironRuleHtml = `
       <div class="sp-iron-banner">
         <svg class="sp-iron-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
@@ -11555,6 +11555,25 @@
             });
           }
           const bodyHtml = segs.map((seg, sIdx) => {
+            const levels = Array.isArray(seg.levels) && seg.levels.length > 0 ? seg.levels : null;
+            const depth = Math.min(3, Math.max(0, typeof seg.depth === 'number' ? seg.depth : (levels ? levels.length - 1 : 0)));
+            const hasLabelAudio = typeof seg.label_start === 'number' && typeof seg.label_end === 'number' && seg.label_end > seg.label_start;
+            const lblId = `${p.id}_b${sIdx}_lbl`;
+            if (hasLabelAudio) {
+              allSentences.push({
+                id: lblId,
+                start: seg.label_start,
+                end: seg.label_end,
+                text: seg.label || ''
+              });
+            }
+            const labelInner = levels
+              ? levels.map(lv => `<span>${escapeHtml(lv)}</span>`).join('<span class="sp-tree-sep">→</span>')
+              : escapeHtml(seg.label || '');
+            const branchPillHtml = hasLabelAudio
+              ? `<span class="recite-sent sp-branch-pill" data-sent-id="${escapeHtml(lblId)}" data-start="${seg.label_start}" data-end="${seg.label_end}">${labelInner}</span>`
+              : `<span class="sp-branch-pill">${labelInner}</span>`;
+
             const clauses = Array.isArray(seg.clauses) && seg.clauses.length > 0 ? seg.clauses : null;
             let segInnerHtml = '';
             if (clauses) {
@@ -11583,28 +11602,38 @@
               segInnerHtml = `<span class="recite-sent sp-sent-span" data-sent-id="${escapeHtml(fbId)}" data-start="${st}" data-end="${ed}">${seg.html || ''}</span>`;
             }
             return `
-            <div class="sp-seg-row">
-              <span class="sp-seg-label">${escapeHtml(seg.label || '')}</span>
-              <span class="sp-seg-text">${segInnerHtml}</span>
+            <div class="sp-tree-node" data-tree-depth="${depth}">
+              <div class="sp-tree-branch-head">
+                <span class="sp-tree-dot" aria-hidden="true"></span>
+                ${branchPillHtml}
+              </div>
+              <div class="sp-tree-answer">${segInnerHtml}</div>
             </div>`;
           }).join('');
           const titleTag = hasLeadAudio
             ? `<span class="sp-card-title recite-sent" data-sent-id="${escapeHtml(leadId)}" data-start="${p.lead_start}" data-end="${p.lead_end}">${escapeHtml(p.title || '')}</span>`
             : `<span class="sp-card-title">${escapeHtml(p.title || '')}</span>`;
+          const frontMetaHtml = (p.question || p.approach)
+            ? `
+            <div class="sp-front-meta">
+              ${p.question ? `<div class="sp-meta-row sp-question-row"><span class="sp-meta-badge sp-q-badge">原题设问</span><span class="sp-meta-text">${escapeHtml(p.question)}</span></div>` : ''}
+              ${p.approach ? `<div class="sp-meta-row sp-approach-row"><span class="sp-meta-badge sp-a-badge">解题思路</span><span class="sp-meta-text">${escapeHtml(p.approach)}</span></div>` : ''}
+            </div>`
+            : (p.triggers ? `
+            <div class="sp-card-triggers">
+              <span class="sp-trigger-label">审题触发</span>
+              <span class="sp-trigger-text">${escapeHtml(p.triggers)}</span>
+            </div>` : '');
           return `
           <article class="sp-micro-card" data-point-id="${escapeHtml(p.id)}" data-point-idx="${idx}" data-card-code="${escapeHtml(p.code || '')}">
             <div class="sp-micro-card-header">
               <span class="xt-point-num-tag sp-code-tag">${escapeHtml(p.code || `#${idx + 1}`)}</span>
               ${titleTag}
               ${p.priority ? `<span class="sp-priority-pill ${isStar ? 'is-star' : ''}">${escapeHtml(p.priority)}</span>` : ''}
-              <span class="xt-point-jump-hint">点击分句跳播</span>
+              <span class="xt-point-jump-hint">点击分支或原句跳播</span>
             </div>
-            ${p.triggers ? `
-            <div class="sp-card-triggers">
-              <span class="sp-trigger-label">审题触发</span>
-              <span class="sp-trigger-text">${escapeHtml(p.triggers)}</span>
-            </div>` : ''}
-            <div class="xt-point-content sp-card-body">
+            ${frontMetaHtml}
+            <div class="xt-point-content sp-card-body sp-tree-list">
               ${bodyHtml}
             </div>
           </article>`;

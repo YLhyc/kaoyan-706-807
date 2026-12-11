@@ -1,11 +1,12 @@
 # -*- coding: utf-8 -*-
 """
-Targeted Playwright E2E regression test for 冲刺大题轨 · 5页底座 (Sprint-Q34..Q38, 41 cards):
+Targeted Playwright E2E regression test for 冲刺大题轨 · 苏一肖四导图版 (Sprint-Q34..Q38, 40 cards):
 1. Existing xutao16 (26 days, 608 pts) untouched, #count-pol shows 89讲
-2. Submode button [data-pol-submode="sprint5"] renders 5 modules in strict order Q34->Q38 (41 cards)
-3. Card front (code, title, priority, triggers), iron rule banner & Cloze keyword / body modes work cleanly
-4. Real MP3 load + click-to-seek timestamp sync on Sprint-Q34 and Sprint-Q38
-5. Mobile (390x844) layout sanity & zero pageerrors
+2. Submode button [data-pol-submode="sprint5"] renders 5 modules in strict order Q34->Q38 (8 cards each = 40 cards)
+3. Card front shows 编号 + 标题 + 套卷标签 + 原题设问 + 解题思路; body renders indented tree hierarchy
+4. Cloze keyword & cloze body modes keep card front & branch hierarchy sharp while blurring answers
+5. Real MP3 load + click branch pill OR click answer clause seeks & spotlights accurately across all 5 modules
+6. Mobile (390x844) layout sanity & zero pageerrors
 """
 
 import http.server
@@ -133,9 +134,10 @@ def run():
             const xtPts = (pol?.xutao16 || []).reduce((acc, d) => acc + d.points.length, 0);
             const sp = pol?.sprint5pages || [];
             const spIds = sp.map(m => m.module_id);
+            const spCounts = sp.map(m => m.points.length);
             const spPts = sp.reduce((acc, m) => acc + m.points.length, 0);
             const sidebarIds = Array.from(document.querySelectorAll('#item-list .question-card-item')).map(el => el.dataset.id);
-            return { xtLen: pol?.xutao16?.length, xtPts, spIds, spPts, sidebarIds };
+            return { xtLen: pol?.xutao16?.length, xtPts, spIds, spCounts, spPts, sidebarIds };
         }""")
         check(
             data_check["xtLen"] == 26 and data_check["xtPts"] == 608,
@@ -143,39 +145,45 @@ def run():
         )
         check(
             data_check["spIds"] == ["Sprint-Q34", "Sprint-Q35", "Sprint-Q36", "Sprint-Q37", "Sprint-Q38"]
-            and data_check["spPts"] == 45,
-            f"sprint5pages has 5 modules in Q34..Q38 order & 45 cards ({data_check['spIds']} / {data_check['spPts']})",
+            and data_check["spCounts"] == [8, 8, 8, 8, 8]
+            and data_check["spPts"] == 40,
+            f"sprint5pages has 5 modules in Q34..Q38 order with 8 cards each (40 total): {data_check['spCounts']}",
         )
         check(
             data_check["sidebarIds"] == ["pol_sp_q34", "pol_sp_q35", "pol_sp_q36", "pol_sp_q37", "pol_sp_q38"],
             f"Sidebar lists all 5 sprint modules in exact order: {data_check['sidebarIds']}",
         )
 
-        # Verify Q34 stage rendering, Cloze keyword mode & audio seek
+        # Verify Q34 tree rendering, front metadata, Cloze & voice badges
         page.wait_for_function("() => window.audio && window.audio.readyState >= 1", timeout=12000)
         q34_info = page.evaluate("""() => {
             const cards = Array.from(document.querySelectorAll('.sp-micro-card'));
             const first = cards[0];
+            const treeNodes = document.querySelectorAll('.sp-tree-node').length;
+            const deepNodes = document.querySelectorAll('.sp-tree-node[data-tree-depth="2"]').length;
+            const branchPills = document.querySelectorAll('.sp-branch-pill[data-start]').length;
             const sentSpans = document.querySelectorAll('.sp-micro-card .sp-sent-span').length;
             const clozes = document.querySelectorAll('.sp-micro-card .xt-keyword.cloze').length;
-            const text = document.querySelector('#paper-content')?.textContent || '';
             return {
                 cardCount: cards.length,
-                sentSpans,
-                activeSentencesLen: window.state?.activeSentences?.length || 0,
                 firstCode: first?.dataset.cardCode,
-                hasIronRule: text.includes('答题三铁律'),
-                hasTriggers: Boolean(first?.querySelector('.sp-card-triggers')),
+                hasQuestion: Boolean(first?.querySelector('.sp-question-row')),
+                hasApproach: Boolean(first?.querySelector('.sp-approach-row')),
+                treeNodes,
+                deepNodes,
+                branchPills,
+                sentSpans,
                 clozes,
+                activeSentencesLen: window.state?.activeSentences?.length || 0,
                 voiceBadge: document.querySelector('#headerVoiceBadge')?.textContent || '',
                 voicePill: document.querySelector('#trackVoicePill')?.textContent || ''
             };
         }""")
-        check(q34_info["cardCount"] == 13 and q34_info["firstCode"] == "Q34-S1-1", f"Sprint-Q34 renders 13 unified cards starting with Q34-S1-1 (got {q34_info['cardCount']} / {q34_info['firstCode']})")
-        check(q34_info["sentSpans"] == 74 and q34_info["activeSentencesLen"] == 87, f"Sprint-Q34 has 74 clause spans & 87 total activeSentences (got {q34_info['sentSpans']} / {q34_info['activeSentencesLen']})")
-        check(q34_info["hasIronRule"] and q34_info["hasTriggers"], "Iron rule banner & trigger row rendered")
-        check(q34_info["clozes"] > 30, f"Cloze spans present in Q34 ({q34_info['clozes']})")
-        check("龙安朗" in q34_info["voiceBadge"] and "5页底座" in q34_info["voicePill"], f"Voice badge & pill indicate 龙安朗 · 5页底座 ({q34_info['voiceBadge']!r} / {q34_info['voicePill']!r})")
+        check(q34_info["cardCount"] == 8 and q34_info["firstCode"] == "Q34-S1-1", f"Sprint-Q34 renders 8 Su Yi cards starting with Q34-S1-1 ({q34_info['cardCount']} / {q34_info['firstCode']})")
+        check(q34_info["hasQuestion"] and q34_info["hasApproach"], "Card front renders 原题设问 & 解题思路")
+        check(q34_info["treeNodes"] == q34_info["branchPills"] and q34_info["deepNodes"] > 0, f"Tree hierarchy rendered with multi-depth indentation ({q34_info['treeNodes']} branches, {q34_info['deepNodes']} depth-2)")
+        check(q34_info["clozes"] > 50, f"Cloze spans present in Q34 ({q34_info['clozes']})")
+        check("龙安朗" in q34_info["voiceBadge"] and "苏一肖四导图版" in q34_info["voiceBadge"] and "苏一导图版" in q34_info["voicePill"], f"Voice badge & pill indicate 龙安朗 · 苏一肖四导图版 ({q34_info['voiceBadge']!r} / {q34_info['voicePill']!r})")
 
         # Test Cloze keyword mode toggle & single blank reveal
         page.click("#btn-cloze-mode")
@@ -192,33 +200,56 @@ def run():
             f"Cloze keyword mode masks & single-click reveals blank (ghost={cloze_res['ghost']!r})",
         )
 
-        # Test Cloze body mode (title & triggers crisp, individual body clauses masked until clicked)
+        # Test Cloze body mode: title + question + approach + branch pill remain crisp, answer clauses blur until clicked
         page.click("#btn-cloze-mode")
         body_cloze_res = page.evaluate("""() => {
             const paper = document.querySelector('#paper-content');
             const card2 = document.querySelector('.sp-micro-card[data-point-idx="1"]');
             const titleEl = card2?.querySelector('.sp-card-title');
+            const branchPill = card2?.querySelector('.sp-branch-pill');
             const clause1 = card2?.querySelector('.sp-sent-span');
             const hasBodyMask = paper.classList.contains('cloze-body');
             const titleFilter = titleEl ? getComputedStyle(titleEl).filter : '';
+            const branchFilter = branchPill ? getComputedStyle(branchPill).filter : '';
             const clauseFilterBefore = clause1 ? getComputedStyle(clause1).filter : '';
             if (clause1) clause1.click();
             const revealedAfterClick = clause1 ? clause1.classList.contains('cloze-revealed') : false;
-            return { hasBodyMask, titleFilter, clauseFilterBefore, revealedAfterClick };
+            return { hasBodyMask, titleFilter, branchFilter, clauseFilterBefore, revealedAfterClick };
         }""")
         check(
             body_cloze_res["hasBodyMask"]
             and body_cloze_res["titleFilter"] == "none"
+            and body_cloze_res["branchFilter"] == "none"
             and "blur" in body_cloze_res["clauseFilterBefore"]
             and body_cloze_res["revealedAfterClick"],
-            f"Cloze body mode blurs individual clauses while keeping title sharp & reveals clause on click ({body_cloze_res})",
+            f"Cloze body mode blurs answers while keeping title & mindmap branch sharp ({body_cloze_res})",
         )
 
-        # Turn cloze back off & test clause-level click-to-seek inside Q34-01 (3rd body clause) + spotlight
+        # Turn cloze back off & test branch-level + clause-level click-to-seek in Q34-S1-1
         page.click("#btn-cloze-mode")
+        page.locator('.sp-micro-card[data-point-idx="0"] .sp-branch-pill').nth(1).click()
+        page.wait_for_timeout(350)
+        br_seek = page.evaluate("""() => {
+            const br2 = document.querySelectorAll('.sp-micro-card[data-point-idx="0"] .sp-branch-pill')[1];
+            const expStart = parseFloat(br2?.dataset.start || '0');
+            const spotEl = document.querySelector('.sp-branch-pill.active-spotlight');
+            return {
+                curTime: window.audio.currentTime,
+                expStart,
+                brId: br2?.dataset.sentId,
+                spotId: spotEl?.dataset.sentId
+            };
+        }""")
+        check(
+            br_seek["expStart"] > 5.0
+            and abs(br_seek["curTime"] - br_seek["expStart"]) < 0.8
+            and br_seek["spotId"] == "pol_sp_q34_s1_1_b1_lbl",
+            f"Click branch 2 pill in Q34-S1-1 seeks to branch announcement & spotlights it ({br_seek})",
+        )
+
         page.locator('.sp-micro-card[data-point-idx="0"] .sp-sent-span').nth(2).click()
         page.wait_for_timeout(350)
-        clause_seek = page.evaluate("""() => {
+        cl_seek = page.evaluate("""() => {
             const cl3 = document.querySelectorAll('.sp-micro-card[data-point-idx="0"] .sp-sent-span')[2];
             const expStart = parseFloat(cl3?.dataset.start || '0');
             const spotEl = document.querySelector('.sp-sent-span.active-spotlight');
@@ -230,85 +261,46 @@ def run():
             };
         }""")
         check(
-            clause_seek["expStart"] > 5.0
-            and abs(clause_seek["curTime"] - clause_seek["expStart"]) < 0.8
-            and clause_seek["spotId"] == clause_seek["clId"]
-            and clause_seek["clId"] == "pol_sp_q34_s1_1_s3",
-            f"Click 3rd clause in Q34-S1-1 seeks specifically to clause timestamp & spotlights it ({clause_seek})",
+            cl_seek["expStart"] > br_seek["expStart"]
+            and abs(cl_seek["curTime"] - cl_seek["expStart"]) < 0.8
+            and cl_seek["spotId"] == cl_seek["clId"],
+            f"Click 3rd body clause in Q34-S1-1 seeks cleanly & spotlights ({cl_seek})",
         )
 
-        # Test card-level header click jump on card #3 (Q34-S2-1)
-        page.locator('.sp-micro-card[data-point-idx="2"] .sp-micro-card-header .sp-code-tag').click()
-        page.wait_for_timeout(350)
-        seek_info = page.evaluate("""() => {
-            const p3 = window.KAOYAN_POL_DATA.sprint5pages[0].points[2];
-            return {
-                curTime: window.audio.currentTime,
-                expectedStart: p3.anlang_start,
-                spotSentId: document.querySelector('.recite-sent.active-spotlight')?.dataset.sentId
-            };
-        }""")
-        check(
-            abs(seek_info["curTime"] - seek_info["expectedStart"]) < 0.8
-            and seek_info["spotSentId"] == "pol_sp_q34_s2_1_lead",
-            f"Click Q34-S2-1 header seeks audio cleanly ({seek_info['curTime']:.2f}s vs {seek_info['expectedStart']:.2f}s, spot={seek_info['spotSentId']})",
-        )
+        # Verify Sprint-Q35..Q38 all load real audio and render 8 Su Yi cards each
+        for mod_id, exp_first, exp_last in [
+            ("pol_sp_q35", "Q35-S1-1", "Q35-S4-2"),
+            ("pol_sp_q36", "Q36-S1-1", "Q36-S4-2"),
+            ("pol_sp_q37", "Q37-S1-1", "Q37-S4-2"),
+            ("pol_sp_q38", "Q38-S1-1", "Q38-S4-2"),
+        ]:
+            page.click(f'#item-list .question-card-item[data-id="{mod_id}"]')
+            page.wait_for_function(
+                f"() => window.state?.activeItemId === '{mod_id}' && window.audio.readyState >= 1",
+                timeout=12000,
+            )
+            stats = page.evaluate("""() => {
+                const cards = Array.from(document.querySelectorAll('.sp-micro-card'));
+                return {
+                    count: cards.length,
+                    first: cards[0]?.dataset.cardCode,
+                    last: cards[cards.length - 1]?.dataset.cardCode,
+                    branches: document.querySelectorAll('.sp-branch-pill[data-start]').length,
+                    clauses: document.querySelectorAll('.sp-sent-span[data-start]').length,
+                    dur: window.audio?.duration || 0
+                };
+            }""")
+            check(
+                stats["count"] == 8
+                and stats["first"] == exp_first
+                and stats["last"] == exp_last
+                and stats["branches"] >= 20
+                and stats["clauses"] >= 30
+                and stats["dur"] > 60,
+                f"{mod_id} renders 8 Su Yi cards ({exp_first}..{exp_last}), {stats['branches']} branches, {stats['clauses']} clauses, audio {stats['dur']:.1f}s",
+            )
 
-        # Open Sprint-Q35 (11 unified cards: Q35-S1-1..Q35-03, 68 body clauses), Sprint-Q36 (reserved hot slot), and Sprint-Q38
-        page.click('#item-list .question-card-item[data-id="pol_sp_q35"]')
-        page.wait_for_function("() => window.state?.activeItemId === 'pol_sp_q35' && window.audio.readyState >= 1", timeout=12000)
-        q35_stats = page.evaluate("""() => {
-            const cards = Array.from(document.querySelectorAll('.sp-micro-card'));
-            return {
-                cards: cards.length,
-                firstCode: cards[0]?.dataset.cardCode,
-                lastCode: cards[cards.length - 1]?.dataset.cardCode,
-                clauses: document.querySelectorAll('.sp-micro-card .sp-sent-span').length,
-                activeSentencesLen: window.state?.activeSentences?.length || 0,
-                hasSplitCard: cards.some(c => /[（(][上下][）)]/.test(c.querySelector('.sp-card-title')?.textContent || ''))
-            };
-        }""")
-        check(
-            q35_stats["cards"] == 11
-            and q35_stats["firstCode"] == "Q35-S1-1"
-            and q35_stats["lastCode"] == "Q35-03"
-            and q35_stats["clauses"] == 68
-            and q35_stats["activeSentencesLen"] == 79
-            and not q35_stats["hasSplitCard"],
-            f"Sprint-Q35 renders 11 unified cards (Q35-S1-1..Q35-03) & 68 clauses ({q35_stats})",
-        )
-        page.locator('.sp-micro-card[data-point-idx="0"] .sp-sent-span').nth(1).click()
-        page.wait_for_timeout(350)
-        q35_seek = page.evaluate("""() => {
-            const cl2 = document.querySelectorAll('.sp-micro-card[data-point-idx="0"] .sp-sent-span')[1];
-            return {
-                curTime: window.audio.currentTime,
-                expStart: parseFloat(cl2?.dataset.start || '0'),
-                clId: cl2?.dataset.sentId,
-                spotId: document.querySelector('.sp-sent-span.active-spotlight')?.dataset.sentId
-            };
-        }""")
-        check(
-            q35_seek["expStart"] > 3.0
-            and abs(q35_seek["curTime"] - q35_seek["expStart"]) < 0.8
-            and q35_seek["spotId"] == "pol_sp_q35_s1_1_s2",
-            f"Click 2nd clause in Q35-S1-1 seeks cleanly & spotlights ({q35_seek})",
-        )
-
-        page.click('#item-list .question-card-item[data-id="pol_sp_q36"]')
-        page.wait_for_function("() => window.state?.activeItemId === 'pol_sp_q36'", timeout=8000)
-        q36_has_hot = page.evaluate("() => Boolean(document.querySelector('.sp-reserved-hot-box'))")
-        check(q36_has_hot, "Sprint-Q36 displays reserved HOT incremental slot notice")
-
-        page.click('#item-list .question-card-item[data-id="pol_sp_q38"]')
-        page.wait_for_function("() => window.state?.activeItemId === 'pol_sp_q38' && window.audio.readyState >= 1", timeout=12000)
-        q38_stats = page.evaluate("""() => ({
-            cards: document.querySelectorAll('.sp-micro-card').length,
-            clauses: document.querySelectorAll('.sp-micro-card .sp-sent-span').length
-        })""")
-        check(q38_stats["cards"] == 10 and q38_stats["clauses"] == 46, f"Sprint-Q38 renders 10 cards & 46 clause spans and loads sp_q38.mp3 ({q38_stats})")
-
-        # Mobile 390x844 layout check (no horizontal overflow in submode bar)
+        # Mobile 390x844 layout check (no horizontal overflow)
         page.set_viewport_size({"width": 390, "height": 844})
         page.wait_for_timeout(200)
         mobile_ok = page.evaluate("""() => {
@@ -326,7 +318,7 @@ def run():
         browser.close()
     httpd.shutdown()
 
-    print(f"\nSprint 5-Pages E2E Summary: {passed} passed, {failed} failed")
+    print(f"\nSprint Su Yi E2E Summary: {passed} passed, {failed} failed")
     if failed > 0:
         raise SystemExit(1)
 
