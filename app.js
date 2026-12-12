@@ -9665,7 +9665,7 @@
   // ==========================================
   // PWA 自动热更新与版本检视服务
   // ==========================================
-  const APP_BUILD_ID = '3.5.29';
+  const APP_BUILD_ID = '3.5.30';
   let latestUpdatePayload = null;
 
   function showToast(msg, duration = 2500, actionOpt = null) {
@@ -11740,12 +11740,14 @@
           const mmImgs = Array.isArray(p.mindmap_imgs) ? p.mindmap_imgs : [];
           const mmHtml = mmImgs.length > 0 ? `
             <div class="sp-mm-stage">
-              ${mmImgs.map((src, mIdx) => `
-                <div class="sp-mm-frame" data-mm-src="${escapeHtml(src)}" data-mm-title="${escapeHtml(p.title || p.code || '')}" role="button" tabindex="0" title="点击全屏放大查看思维导图">
-                  <img class="sp-mm-img" src="${escapeHtml(src)}" alt="${escapeHtml(p.title || '苏一思维导图')} 导图${mmImgs.length > 1 ? ` ${mIdx + 1}` : ''}" loading="${idx < 2 ? 'eager' : 'lazy'}" decoding="async" />
+              ${mmImgs.map((src, mIdx) => {
+                const verSrc = `${src}?v=${APP_BUILD_ID}`;
+                return `
+                <div class="sp-mm-frame" data-mm-src="${escapeHtml(verSrc)}" data-mm-title="${escapeHtml(p.title || p.code || '')}" role="button" tabindex="0" title="点击全屏放大查看思维导图">
+                  <img class="sp-mm-img" src="${escapeHtml(verSrc)}" alt="${escapeHtml(p.title || '苏一思维导图')} 导图${mmImgs.length > 1 ? ` ${mIdx + 1}` : ''}" loading="${idx < 2 ? 'eager' : 'lazy'}" decoding="async" />
                   <span class="sp-mm-zoom-badge">${ZOOM_SVG}<span>点图放大</span></span>
-                </div>
-              `).join('')}
+                </div>`;
+              }).join('')}
             </div>` : '';
 
           const groups = Array.isArray(p.groups) ? p.groups : [];
