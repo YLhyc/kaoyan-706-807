@@ -1450,6 +1450,7 @@
       ':scope > .stream-card-label',
       ':scope > .xt-day-point-header',
       ':scope > .tj-card-header',
+      ':scope > .sp-d-head .sp-d-title-row',
       ':scope > .sp-b-head .sp-b-title-row',
       ':scope > .sp-micro-card-header',
       ':scope > .sub-card-audio-ctrl .sub-card-title-row',

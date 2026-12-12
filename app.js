@@ -4526,7 +4526,7 @@
         if (state.clozeMode === 'keyword' && (e.target.closest('.cloze') || e.target.closest('.kw-red') || e.target.closest('.stream-kw'))) {
           return;
         }
-        if (state.clozeMode === 'off' && e.target.closest('.layout-B .xt-keyword.cloze')) {
+        if (state.clozeMode === 'off' && e.target.closest('.sp-d-sent-drawer .xt-keyword.cloze')) {
           return;
         }
         const clickedTimedSent = e.target.closest('[data-sent-idx], [data-sent-id], [data-linked-sent-idx], .t1-linked-sent, .recite-sent[data-start], .recite-sent-item[data-start], .recite-sentence[data-start], .tj-sent-span[data-start]');
@@ -4899,7 +4899,7 @@
       if (elItem.dataset.clickBound === '1') return;
       elItem.dataset.clickBound = '1';
       elItem.addEventListener('click', (e) => {
-        if (elItem.classList.contains('sp-b-l1-text')) return;
+        if (elItem.classList.contains('sp-d-row') && e.target.closest('.sp-d-skel-line')) return;
         if (hasActiveTextSelection()) return;
         if (e.target.closest('.card-ai-btn, .card-relay-btn, .relay-toolbar, .relay-t1-drawer, .relay-t1-chain-bar, .relay-origin-drawer')) return;
         if (e.target.closest('.relay-sent.masked')) return;
@@ -4911,7 +4911,7 @@
         );
         if (!isRangePicking) {
           if (state.clozeMode === 'keyword' && (e.target.closest('.cloze') || e.target.closest('.kw-red') || e.target.closest('.stream-kw'))) return;
-          if (state.clozeMode === 'off' && e.target.closest('.layout-B .xt-keyword.cloze')) return;
+          if (state.clozeMode === 'off' && e.target.closest('.sp-d-sent-drawer .xt-keyword.cloze')) return;
           if (state.clozeMode === 'body') {
             const isAlreadyVisible = elItem.classList.contains('cloze-revealed') || elItem.classList.contains('active-spotlight');
             if (!isAlreadyVisible) {
@@ -6139,10 +6139,13 @@
     if (newSpotlightEls.length > 0) {
       if (!isSameSet) {
         const isLoopMode = state.playMode === 'sentence';
+        if (state.polSubMode === 'sprint5' && el.paperContent) {
+          el.paperContent.querySelectorAll('.sp-d-row.tts-auto-open').forEach(r => r.classList.remove('tts-auto-open'));
+        }
         newSpotlightEls.forEach(node => {
           if (state.polSubMode === 'sprint5') {
-            const collapsedL1 = node.closest('.l1-card.collapsed');
-            if (collapsedL1) collapsedL1.classList.remove('collapsed');
+            const spRow = node.closest('.sp-d-row');
+            if (spRow) spRow.classList.add('tts-auto-open');
           }
           node.classList.add('active-spotlight');
           if (isLoopMode) {
@@ -6527,7 +6530,7 @@
         secType = 'conclusion';
       }
 
-      const thesisSentEl = card.querySelector('.thesis-sent, .teacher-explain-row .recite-sent, .sp-b-leaf, .sp-sent-span, .recite-sent[data-sent-id], .recite-sent[data-sent-idx], .recite-sent');
+      const thesisSentEl = card.querySelector('.thesis-sent, .teacher-explain-row .recite-sent, .sp-d-row, .sp-sent-span, .recite-sent[data-sent-id], .recite-sent[data-sent-idx], .recite-sent');
       const thesisText = thesisSentEl ? thesisSentEl.textContent.replace(/【[^】]+】/g, '').trim() : '';
 
       currentFrameworkSections.push({
@@ -9546,7 +9549,7 @@
   // ==========================================
   // PWA 自动热更新与版本检视服务
   // ==========================================
-  const APP_BUILD_ID = '3.5.25';
+  const APP_BUILD_ID = '3.5.26';
   let latestUpdatePayload = null;
 
   function showToast(msg, duration = 2500, actionOpt = null) {
@@ -10293,31 +10296,15 @@
     sp5.forEach(sp => {
       if (!sp || !sp.id) return;
       const title = String(sp.title || sp.id);
-      const category = '冲刺大题轨 · 苏一助记小图图';
+      const category = '冲刺大题轨 · 苏一肖四双层速背';
       const pts = Array.isArray(sp.points) ? sp.points : [];
       const notesText = (sp.module_notes || []).map(n => `${n.label || ''} ${n.text || ''}`).join(' ');
       const metaText = [title, sp.module_id, sp.subject, sp.cadence, category, sp.iron_rule, notesText].filter(Boolean).join(' ');
-      const extractBranchSearchText = (branches) => {
-        if (!Array.isArray(branches)) return '';
-        return branches.map(b => {
-          const itemTxt = (b.items || []).map(it => {
-            if (it.kind === 'l2_box') {
-              const subTxt = (it.items || []).map(sub => {
-                if (sub.kind === 'l3_group') {
-                  return `${sub.title_plain || ''} ${(sub.leaves || []).map(l => l.text_plain || '').join(' ')}`;
-                }
-                return sub.text_plain || '';
-              }).join(' ');
-              return `${it.title_plain || ''} ${it.bridge_raw || ''} ${subTxt}`;
-            }
-            return it.text_plain || '';
-          }).join(' ');
-          return `${b.title_plain || ''} ${b.bridge_raw || ''} ${itemTxt}`;
-        }).join(' ');
-      };
       const bodyText = pts.map(p => {
-        const treeText = Array.isArray(p.branches) ? extractBranchSearchText(p.branches) : (p.segments || []).map(s => `${s.label || ''} ${stripHtmlToPlainText(s.html)}`).join(' ');
-        return `${p.code || ''} ${p.title || ''} ${p.priority || ''} ${p.question || ''} ${p.approach || ''} ${p.triggers || ''} ${treeText}`;
+        const groupText = Array.isArray(p.groups)
+          ? p.groups.map(g => `${g.title || ''} ${(g.items || []).map(it => `${it.tag || ''} ${it.sentence_plain || ''}`).join(' ')}`).join(' ')
+          : '';
+        return `${p.code || ''} ${p.title || ''} ${p.priority || ''} ${p.question || ''} ${p.approach || ''} ${groupText}`;
       }).join(' ').replace(/\s+/g, ' ').trim();
       index.push({
         id: String(sp.id),
@@ -11539,49 +11526,34 @@
     const points = Array.isArray(modItem.points) ? modItem.points : [];
     const isMastered = getMasteryStatus(modItem.id) === 'mastered';
     const CHEV_SVG = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>`;
-    const LINK_SVG = `<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>`;
     const PLAY_SVG = `<svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.6-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></svg>`;
+    const CN_NUM = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];
+    const savedDualMode = (typeof localStorage !== 'undefined' && localStorage.getItem('sp_dual_view_mode') === 'full') ? 'full' : 'skeleton';
 
     const topBarHtml = `
-      <div class="sp-top-header">
+      <div class="sp-top-header sp-d-top-header">
         <div>
           <div class="sp-track-title">
             <svg class="pol-btn-svg" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-            <span>冲刺大题轨 · 苏一助记小图图（${escapeHtml(modItem.module_id || '')} · ${points.length} 张 B 版导图卡）</span>
+            <span>冲刺大题轨 · 苏一肖四双层速背（${escapeHtml(modItem.module_id || '')} · ${points.length} 问）</span>
           </div>
-          <div class="sp-track-meta">${escapeHtml(modItem.cadence || modItem.subtitle || '')} · 龙安朗极速导图听背</div>
+          <div class="sp-track-meta">${escapeHtml(modItem.cadence || modItem.subtitle || '')} · 默看骨架 · 点展整句 · 顺口听背</div>
         </div>
-        <button type="button" class="seal-btn ${isMastered ? 'sealed' : ''}" id="sealBtn_${modItem.id}">
-          <span class="seal-mark">研毕</span>
-          <span>${isMastered ? '已完成带背' : '打卡研毕'}</span>
-        </button>
-      </div>`;
-
-    const ironRuleText = modItem.iron_rule || '苏一【助记小图图】B版纵向分层导图卡：先看设问与思路，再按 1/2/3/4 主干卡折叠自测、点击红字挖空、极速导图听背。';
-    const ironRuleHtml = `
-      <div class="sp-iron-banner">
-        <svg class="sp-iron-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-        <span>${escapeHtml(ironRuleText)}</span>
+        <div class="sp-d-top-controls">
+          <div class="sp-d-mode-seg" role="group" aria-label="视图模式切换">
+            <button type="button" class="sp-d-seg-btn ${savedDualMode === 'skeleton' ? 'is-active' : ''}" data-sp-view="skeleton">骨架</button>
+            <button type="button" class="sp-d-seg-btn ${savedDualMode === 'full' ? 'is-active' : ''}" data-sp-view="full">整句</button>
+          </div>
+          <button type="button" class="seal-btn ${isMastered ? 'sealed' : ''}" id="sealBtn_${modItem.id}">
+            <span class="seal-mark">研毕</span>
+            <span>${isMastered ? '已完成带背' : '打卡研毕'}</span>
+          </button>
+        </div>
       </div>`;
 
     const allSentences = [];
-    const renderLeafItemHtml = (lf, pFallbackStart) => {
-      const lfId = lf.tts_id || lf.id;
-      const st = typeof lf.start === 'number' ? lf.start : pFallbackStart;
-      const ed = typeof lf.end === 'number' ? lf.end : st + 0.5;
-      allSentences.push({
-        id: lfId,
-        start: st,
-        end: ed,
-        text: lf.text_plain || ''
-      });
-      const cueHtml = lf.cue ? `<span class="cue-tag">${escapeHtml(lf.cue)}</span>` : '';
-      const linkHtml = lf.link_html ? `<span class="link-chip">${LINK_SVG}${lf.link_html}</span>` : '';
-      return `<div class="leaf recite-sent sp-b-leaf${lf.is_note ? ' is-note' : ''}" data-sent-id="${escapeHtml(lfId)}" data-start="${st}" data-end="${ed}">${cueHtml}${lf.text_html || ''}${linkHtml}</div>`;
-    };
-
     const cardsHtml = `
-      <div class="xt-day-points-grid sp-cards-grid" id="spCardsGrid">
+      <div class="xt-day-points-grid sp-cards-grid sp-d-grid ${savedDualMode === 'full' ? 'view-full' : ''}" id="spCardsGrid">
         ${points.map((p, idx) => {
           const isStar = String(p.priority || '').includes('★');
           const hasLeadAudio = typeof p.lead_start === 'number' && typeof p.lead_end === 'number' && p.lead_end > p.lead_start;
@@ -11596,95 +11568,55 @@
             });
           }
 
-          const preLinks = Array.isArray(p.pre_links) ? p.pre_links : [];
-          const preLinkHtml = preLinks.map(pl => `
-            <div class="sp-b-prelink">
-              <span class="link-chip">${LINK_SVG}前置联动</span>
-              <span>${pl.html || escapeHtml(pl.raw || '')}</span>
-            </div>`).join('');
-
-          const branches = Array.isArray(p.branches) ? p.branches : [];
-          const l1CardsHtml = branches.map((b, bIdx) => {
-            const bSt = typeof b.start === 'number' ? b.start : fbStart;
-            const bEd = typeof b.end === 'number' ? b.end : bSt + 0.5;
-            const bId = b.tts_id || `${p.id}_l1_${bIdx}`;
+          const groups = Array.isArray(p.groups) ? p.groups : [];
+          const groupsHtml = groups.map((g, gIdx) => {
+            const gSt = typeof g.start === 'number' ? g.start : fbStart;
+            const gEd = typeof g.end === 'number' ? g.end : gSt + 0.5;
+            const gId = g.id || `${p.id}_g${gIdx}`;
+            const numLabel = gIdx < CN_NUM.length ? `${CN_NUM[gIdx]}、` : `${gIdx + 1}. `;
             allSentences.push({
-              id: bId,
-              start: bSt,
-              end: bEd,
-              text: b.title_plain || ''
+              id: gId,
+              start: gSt,
+              end: gEd,
+              text: g.title || ''
             });
-            const bBridge = b.bridge_html ? `<span class="bridge-note">${b.bridge_html}</span>` : '';
-            const bLink = b.link_html ? `<span class="link-chip">${LINK_SVG}${b.link_html}</span>` : '';
 
-            const itemsHtml = (b.items || []).map((it, iIdx) => {
-              if (it.kind === 'l2_box') {
-                const l2St = typeof it.start === 'number' ? it.start : fbStart;
-                const l2Ed = typeof it.end === 'number' ? it.end : l2St + 0.5;
-                const l2Id = it.tts_id || `${p.id}_l2_${bIdx}_${iIdx}`;
-                allSentences.push({
-                  id: l2Id,
-                  start: l2St,
-                  end: l2Ed,
-                  text: it.title_plain || ''
-                });
-                const l2Bridge = it.bridge_html ? `<span class="bridge-note">${it.bridge_html}</span>` : '';
-                const l2Link = it.link_html ? `<span class="link-chip">${LINK_SVG}${it.link_html}</span>` : '';
-                const subItemsHtml = (it.items || []).map((sub, sIdx) => {
-                  if (sub.kind === 'l3_group') {
-                    const l3St = typeof sub.start === 'number' ? sub.start : fbStart;
-                    const l3Ed = typeof sub.end === 'number' ? sub.end : l3St + 0.5;
-                    const l3Id = sub.tts_id || `${p.id}_l3_${bIdx}_${iIdx}_${sIdx}`;
-                    allSentences.push({
-                      id: l3Id,
-                      start: l3St,
-                      end: l3Ed,
-                      text: sub.title_plain || ''
-                    });
-                    const l3Bridge = sub.bridge_html ? `<span class="bridge-note">${sub.bridge_html}</span>` : '';
-                    const l3Link = sub.link_html ? `<span class="link-chip">${LINK_SVG}${sub.link_html}</span>` : '';
-                    return `
-                      <div class="l3-group">
-                        <div class="l3-head recite-sent sp-b-l3-head" data-sent-id="${escapeHtml(l3Id)}" data-start="${l3St}" data-end="${l3Ed}">
-                          <span>${sub.title_html || ''}</span>${l3Bridge}${l3Link}
-                        </div>
-                        <div class="l3-list">
-                          ${(sub.leaves || []).map(lf => renderLeafItemHtml(lf, fbStart)).join('')}
-                        </div>
-                      </div>`;
-                  }
-                  return renderLeafItemHtml(sub, fbStart);
-                }).join('');
-                return `
-                  <div class="l2-box">
-                    <div class="l2-head recite-sent sp-b-l2-head" data-sent-id="${escapeHtml(l2Id)}" data-start="${l2St}" data-end="${l2Ed}">
-                      <span>${it.title_html || ''}</span>${l2Bridge}${l2Link}
-                    </div>
-                    <div class="l2-list">
-                      ${subItemsHtml}
-                    </div>
-                  </div>`;
-              }
-              return renderLeafItemHtml(it, fbStart);
+            const itemsHtml = (g.items || []).map((it, iIdx) => {
+              const itId = it.id || `${gId}_i${iIdx}`;
+              const st = typeof it.start === 'number' ? it.start : gEd;
+              const ed = typeof it.end === 'number' ? it.end : st + 0.5;
+              allSentences.push({
+                id: itId,
+                start: st,
+                end: ed,
+                text: it.sentence_plain || ''
+              });
+              const cueHtml = it.tag ? `<span class="sp-d-cue">${escapeHtml(it.tag)}</span>` : '';
+              return `
+                <div class="sp-d-row recite-sent${it.is_note ? ' is-note' : ''}" data-sent-id="${escapeHtml(itId)}" data-start="${st}" data-end="${ed}">
+                  <div class="sp-d-skel-line" role="button" tabindex="0" aria-expanded="false">
+                    <div class="sp-d-skel-main">${cueHtml}<span class="sp-d-skel-text">${it.skeleton_html || ''}</span></div>
+                    <span class="sp-d-row-actions">
+                      <button type="button" class="sp-d-row-play" title="从本句开始听背" aria-label="从本句开始听背">${PLAY_SVG}</button>
+                      <span class="sp-d-row-chev" aria-hidden="true">${CHEV_SVG}</span>
+                    </span>
+                  </div>
+                  <div class="sp-d-sent-drawer">
+                    <div class="sp-d-sent-text">${it.sentence_html || ''}</div>
+                  </div>
+                </div>`;
             }).join('');
 
             return `
-              <div class="l1-card" data-bi="${bIdx}">
-                <div class="l1-head" data-action="toggle-b-card">
-                  <span class="l1-title">
-                    <span class="l1-idx">${escapeHtml(String(b.idx || (bIdx + 1)))}</span>
-                    <span class="sp-b-l1-text recite-sent" data-sent-id="${escapeHtml(bId)}" data-start="${bSt}" data-end="${bEd}">${b.title_html || ''}</span>
-                    ${bBridge}${bLink}
-                  </span>
-                  <span class="l1-head-actions">
-                    <button type="button" class="b-node-play-btn" title="从本主干开始听背" aria-label="从本主干开始听背">${PLAY_SVG}</button>
-                    <span class="b-chev">${CHEV_SVG}</span>
-                  </span>
+              <section class="sp-d-group" data-gi="${gIdx}">
+                <div class="sp-d-ghead recite-sent" data-sent-id="${escapeHtml(gId)}" data-start="${gSt}" data-end="${gEd}">
+                  <span class="sp-d-gtitle"><span class="sp-d-gnum">${numLabel}</span>${escapeHtml(g.title || '')}</span>
+                  <span class="sp-d-gplay" aria-hidden="true">${PLAY_SVG}</span>
                 </div>
-                <div class="l1-body">
+                <div class="sp-d-list">
                   ${itemsHtml}
                 </div>
-              </div>`;
+              </section>`;
           }).join('');
 
           const titleTag = hasLeadAudio
@@ -11692,7 +11624,7 @@
             : `<span class="sp-card-title">${escapeHtml(p.title || '')}</span>`;
 
           const promptBarHtml = (p.question || p.approach) ? `
-            <div class="prompt-bar sp-b-prompt-bar" data-action="toggle-prompt" role="button" tabindex="0" aria-expanded="false">
+            <div class="prompt-bar sp-d-prompt-bar" data-action="toggle-prompt" role="button" tabindex="0" aria-expanded="false">
               <div class="prompt-bar-head">
                 <span class="prompt-preview"><strong>设问与思路</strong>${escapeHtml(p.question || p.approach || '')}</span>
                 <span class="prompt-chev">${CHEV_SVG}</span>
@@ -11704,25 +11636,27 @@
             </div>` : '';
 
           return `
-          <article class="sp-micro-card sp-b-qcard" data-point-id="${escapeHtml(p.id)}" data-point-idx="${idx}" data-card-code="${escapeHtml(p.code || '')}">
-            <div class="sp-micro-card-header sp-b-head">
-              <div class="sp-b-title-row">
+          <article class="sp-micro-card sp-d-card" data-point-id="${escapeHtml(p.id)}" data-point-idx="${idx}" data-card-code="${escapeHtml(p.code || '')}">
+            <div class="sp-micro-card-header sp-d-head">
+              <div class="sp-d-title-row">
                 <span class="q-id-pill sp-code-tag">${escapeHtml(p.code || `#${idx + 1}`)}</span>
                 ${titleTag}
                 ${p.priority ? `<span class="sp-priority-pill ${isStar ? 'is-star' : ''}">${escapeHtml(p.priority)}</span>` : ''}
-                <button type="button" class="sp-b-q-play" title="从本题标题开始极速导图听背">${PLAY_SVG}<span>听背本题</span></button>
+                <div class="sp-d-card-btns">
+                  <button type="button" class="sp-d-toggle-card-btn" title="切换本题全部整句展开/收起">整句</button>
+                  <button type="button" class="sp-d-q-play" title="从本题标题开始顺口原句听背">${PLAY_SVG}<span>听背</span></button>
+                </div>
               </div>
               ${promptBarHtml}
             </div>
-            ${preLinkHtml}
-            <div class="xt-point-content sp-card-body layout-B">
-              ${l1CardsHtml}
+            <div class="xt-point-content sp-card-body sp-d-body">
+              ${groupsHtml}
             </div>
           </article>`;
         }).join('')}
       </div>`;
 
-    el.paperContent.innerHTML = `${topBarHtml}${ironRuleHtml}${cardsHtml}`;
+    el.paperContent.innerHTML = `${topBarHtml}${cardsHtml}`;
 
     if (modItem.audio) {
       assignAudioSource(modItem.audio, autoPlay);
@@ -11742,7 +11676,30 @@
     }
     updatePlayBtnUI();
 
-    el.paperContent.querySelectorAll('.sp-b-prompt-bar').forEach(bar => {
+    const gridEl = document.getElementById('spCardsGrid');
+    el.paperContent.querySelectorAll('.sp-d-seg-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const mode = btn.dataset.spView === 'full' ? 'full' : 'skeleton';
+        el.paperContent.querySelectorAll('.sp-d-seg-btn').forEach(b => b.classList.toggle('is-active', b === btn));
+        if (gridEl) gridEl.classList.toggle('view-full', mode === 'full');
+        if (mode === 'skeleton') {
+          el.paperContent.querySelectorAll('.sp-d-card.card-show-full').forEach(c => {
+            c.classList.remove('card-show-full');
+            const tb = c.querySelector('.sp-d-toggle-card-btn');
+            if (tb) tb.textContent = '整句';
+          });
+          el.paperContent.querySelectorAll('.sp-d-row.is-open').forEach(r => {
+            r.classList.remove('is-open');
+            const sl = r.querySelector('.sp-d-skel-line');
+            if (sl) sl.setAttribute('aria-expanded', 'false');
+          });
+        }
+        try { localStorage.setItem('sp_dual_view_mode', mode); } catch (_) {}
+      });
+    });
+
+    el.paperContent.querySelectorAll('.sp-d-prompt-bar').forEach(bar => {
       bar.addEventListener('click', (e) => {
         e.stopPropagation();
         bar.classList.toggle('open');
@@ -11750,33 +11707,44 @@
       });
     });
 
-    el.paperContent.querySelectorAll('.layout-B .l1-head[data-action="toggle-b-card"]').forEach(head => {
-      head.addEventListener('click', (e) => {
-        if (e.target.closest('.xt-keyword.cloze, .b-node-play-btn')) return;
+    el.paperContent.querySelectorAll('.sp-d-toggle-card-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
         e.stopPropagation();
-        const card = head.closest('.l1-card');
-        if (card) card.classList.toggle('collapsed');
+        const card = btn.closest('.sp-d-card');
+        if (!card) return;
+        const isFull = card.classList.toggle('card-show-full');
+        btn.textContent = isFull ? '收起' : '整句';
+        btn.classList.toggle('is-active', isFull);
       });
     });
 
-    el.paperContent.querySelectorAll('.layout-B .b-node-play-btn').forEach(btn => {
-      btn.addEventListener('click', (e) => {
+    el.paperContent.querySelectorAll('.sp-d-skel-line').forEach(line => {
+      line.addEventListener('click', (e) => {
+        if (e.target.closest('.sp-d-row-play')) return;
+        if (state.clozeMode !== 'off' && e.target.closest('.xt-keyword.cloze')) return;
         e.stopPropagation();
-        const l1Card = btn.closest('.l1-card');
-        if (l1Card) l1Card.classList.remove('collapsed');
-        const l1TextEl = l1Card ? l1Card.querySelector('.sp-b-l1-text') : null;
-        if (l1TextEl) {
-          const sIdx = l1TextEl.dataset.sentIdx !== undefined ? parseInt(l1TextEl.dataset.sentIdx, 10) : NaN;
-          const st = parseFloat(l1TextEl.dataset.start);
-          if (!isNaN(sIdx)) seekToSentence(sIdx, isNaN(st) ? undefined : st);
-        }
+        const row = line.closest('.sp-d-row');
+        if (!row) return;
+        const isOpen = row.classList.toggle('is-open');
+        line.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       });
     });
 
-    el.paperContent.querySelectorAll('.sp-b-q-play').forEach(btn => {
+    el.paperContent.querySelectorAll('.sp-d-row-play').forEach(btn => {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
-        const qCard = btn.closest('.sp-b-qcard');
+        const row = btn.closest('.sp-d-row');
+        if (!row) return;
+        const sIdx = row.dataset.sentIdx !== undefined ? parseInt(row.dataset.sentIdx, 10) : NaN;
+        const st = parseFloat(row.dataset.start);
+        if (!isNaN(sIdx)) seekToSentence(sIdx, isNaN(st) ? undefined : st);
+      });
+    });
+
+    el.paperContent.querySelectorAll('.sp-d-q-play').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const qCard = btn.closest('.sp-d-card');
         const titleEl = qCard ? qCard.querySelector('.sp-card-title') : null;
         if (titleEl) {
           const sIdx = titleEl.dataset.sentIdx !== undefined ? parseInt(titleEl.dataset.sentIdx, 10) : NaN;
@@ -11786,7 +11754,7 @@
       });
     });
 
-    el.paperContent.querySelectorAll('.layout-B .xt-keyword.cloze').forEach(kw => {
+    el.paperContent.querySelectorAll('.sp-d-sent-drawer .xt-keyword.cloze').forEach(kw => {
       kw.addEventListener('click', (e) => {
         if (state.clozeMode !== 'off') return;
         e.stopPropagation();

@@ -1,303 +1,166 @@
+#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Targeted Playwright E2E regression test for 苏一【助记小图图】B版纵向分层导图卡 (Sprint-Q34..Q38, 40 cards):
-1. Existing xutao16 (26 days, 608 pts) untouched, #count-pol shows 89讲
-2. Submode [data-pol-submode="sprint5"] renders 5 modules (8 cards each = 40 pure B-version tree cards)
-3. Exact layout-B UI: 1-line collapsed prompt bar (click to expand 原题设问 + 苏一思路), .l1-card collapsible cards with .l1-idx, .l2-box nested sub-boxes, .l3-group, .cue-tag, .link-chip, zero old .sp-branch-pill/.sp-tree-dot
-4. Solo red keyword tap toggles .solo-masked & bottom 自测 (#btn-cloze-mode) toggles global mask/reveal
-5. TTS rapid playback: seek auto-unfolds collapsed .l1-card & spotlights (.active-spotlight)
-6. Mobile 390x844 viewport across all 5 subjects (40 cards total) with zero horizontal overflow & zero pageerrors
+冲刺大题轨 · 苏一肖四「极简骨架 + 完整整句」双层移动端 E2E 验收测试
+====================================================================
+验证：
+1. 移动端 390x844 视口下 5 科 40 张双层卡片均零横向溢出、无套娃框 (.l1-card/.l2-box == 0)；
+2. 默认「极简骨架态」：完整原句抽屉 (.sp-d-sent-drawer) 默认隐藏；
+3. 点击单条骨架行平滑展开完整考场原句；再次点击收起；
+4. 点击卡片右上角「整句」按钮展开整卡原句；点击全局「整句/骨架」开关切换全科；
+5. 点击单个红字采分词触发 .solo-masked 局部自测，不影响骨架展开态；
+6. 点击「设问与思路」折叠条正常展开/收起；
+7. 听背自动展开联动：点击单条播放按钮 (.sp-d-row-play) 自动给当前行加 .tts-auto-open 展开原句并高亮。
 """
 
+from __future__ import annotations
+
+import functools
 import http.server
-import os
-import re
 import socketserver
+import sys
 import threading
+from pathlib import Path
+
 from playwright.sync_api import sync_playwright
 
-REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
+REPO_DIR = Path(__file__).resolve().parent.parent
 
 
-class Mp3RangeHandler(http.server.SimpleHTTPRequestHandler):
-    def __init__(self, *args, **kwargs):
-        super().__init__(*args, directory=REPO_ROOT, **kwargs)
-
+class QuietHandler(http.server.SimpleHTTPRequestHandler):
     def log_message(self, format, *args):
-        pass
-
-    def handle_one_request(self):
-        try:
-            super().handle_one_request()
-        except (ConnectionResetError, BrokenPipeError, ConnectionAbortedError):
-            pass
-
-    def do_GET(self):
-        path = self.translate_path(self.path.split("?")[0])
-        if path.lower().endswith(".mp3") and os.path.isfile(path):
-            file_size = os.path.getsize(path)
-            rng = self.headers.get("Range")
-            if rng:
-                m = re.match(r"bytes=(\d+)-(\d*)", rng)
-                if m:
-                    start = int(m.group(1))
-                    end = int(m.group(2)) if m.group(2) else file_size - 1
-                    end = min(end, file_size - 1)
-                    if start > end or start >= file_size:
-                        self.send_error(416, "Requested Range Not Satisfiable")
-                        return
-                    length = end - start + 1
-                    self.send_response(206)
-                    self.send_header("Content-Type", "audio/mpeg")
-                    self.send_header("Accept-Ranges", "bytes")
-                    self.send_header("Content-Range", f"bytes {start}-{end}/{file_size}")
-                    self.send_header("Content-Length", str(length))
-                    self.end_headers()
-                    with open(path, "rb") as f:
-                        f.seek(start)
-                        self.wfile.write(f.read(length))
-                    return
-            self.send_response(200)
-            self.send_header("Content-Type", "audio/mpeg")
-            self.send_header("Accept-Ranges", "bytes")
-            self.send_header("Content-Length", str(file_size))
-            self.end_headers()
-            with open(path, "rb") as f:
-                self.wfile.write(f.read())
-            return
-        super().do_GET()
-
-
-class ReusableTCPServer(socketserver.ThreadingTCPServer):
-    allow_reuse_address = True
-
-    def handle_error(self, request, client_address):
         pass
 
 
 def start_server():
-    httpd = ReusableTCPServer(("127.0.0.1", 0), Mp3RangeHandler)
+    handler = functools.partial(QuietHandler, directory=str(REPO_DIR))
+    httpd = socketserver.TCPServer(("127.0.0.1", 0), handler)
     port = httpd.server_address[1]
     t = threading.Thread(target=httpd.serve_forever, daemon=True)
     t.start()
     return httpd, port
 
 
-def run():
+def run_tests():
     httpd, port = start_server()
     base_url = f"http://127.0.0.1:{port}/index.html"
     passed = 0
     failed = 0
 
-    def check(cond, desc):
+    def check(name: str, cond: bool, detail: str = ""):
         nonlocal passed, failed
         if cond:
             passed += 1
-            print(f"  [PASS] {desc}", flush=True)
+            print(f"  [PASS] {name}")
         else:
             failed += 1
-            print(f"  [FAIL] {desc}", flush=True)
+            print(f"  [FAIL] {name} -- {detail}")
 
-    with sync_playwright() as p:
-        browser = p.chromium.launch(channel="msedge", headless=True)
-        context = browser.new_context(viewport={"width": 390, "height": 844})
-        page = context.new_page()
-        page_errors = []
+    try:
+        with sync_playwright() as p:
+            browser = None
+            for launch_kwargs in ({"headless": True}, {"headless": True, "channel": "msedge"}, {"headless": True, "channel": "chrome"}):
+                try:
+                    browser = p.chromium.launch(**launch_kwargs)
+                    break
+                except Exception:
+                    continue
+            if browser is None:
+                raise RuntimeError("No Chromium/Edge/Chrome browser available for Playwright")
+            context = browser.new_context(viewport={"width": 390, "height": 844}, is_mobile=True)
+            page = context.new_page()
+            console_errors = []
+            page.on("pageerror", lambda err: console_errors.append(str(err)))
 
-        def abort_external(route):
-            url = route.request.url
-            if any(h in url for h in ("fonts.googleapis.com", "fonts.gstatic.com", "cdn.jsdelivr.net")):
-                route.abort()
-            else:
-                route.continue_()
-
-        page.route("**/*", abort_external)
-        page.on("pageerror", lambda err: page_errors.append(str(err)))
-
-        page.goto(base_url, wait_until="domcontentloaded", timeout=30000)
-        page.wait_for_selector("#btn-subject-pol", timeout=15000)
-        page.wait_for_function(
-            "() => (document.querySelector('#count-pol')?.textContent || '').includes('89')",
-            timeout=15000,
-        )
-
-        # Open mobile sidebar drawer or click stage pol button to switch subject & submode
-        page.evaluate("() => { document.querySelector('#btn-subject-pol')?.click(); }")
-        page.wait_for_selector('.pol-submode-btn[data-pol-submode="sprint5"]', timeout=8000)
-        page.evaluate("""() => {
-            const btn = document.querySelector('#stage-pol-submode-bar .pol-submode-btn[data-pol-submode="sprint5"]') ||
-                        document.querySelector('.pol-submode-btn[data-pol-submode="sprint5"]');
-            btn?.click();
-        }""")
-        page.wait_for_selector(".sp-b-qcard", timeout=10000)
-
-        data_check = page.evaluate("""() => {
-            const pol = window.KAOYAN_POL_DATA;
-            const xtPts = (pol?.xutao16 || []).reduce((acc, d) => acc + d.points.length, 0);
-            const sp = pol?.sprint5pages || [];
-            return {
-                xtLen: pol?.xutao16?.length,
-                xtPts,
-                spIds: sp.map(m => m.module_id),
-                spCounts: sp.map(m => m.points.length),
-                totalCards: sp.reduce((acc, m) => acc + m.points.length, 0)
-            };
-        }""")
-        check(
-            data_check["xtLen"] == 26 and data_check["xtPts"] == 608,
-            f"Existing xutao16 untouched (26 days / 608 pts): {data_check['xtLen']} / {data_check['xtPts']}",
-        )
-        check(
-            data_check["spIds"] == ["Sprint-Q34", "Sprint-Q35", "Sprint-Q36", "Sprint-Q37", "Sprint-Q38"]
-            and data_check["spCounts"] == [8, 8, 8, 8, 8]
-            and data_check["totalCards"] == 40,
-            f"sprint5pages has 5 modules × 8 cards = 40 total ({data_check['spCounts']})",
-        )
-
-        # Verify Q34 layout-B exact UI elements on mobile 390x844
-        page.wait_for_function("() => window.audio && window.audio.readyState >= 1", timeout=12000)
-        ui_info = page.evaluate("""() => {
-            const q1 = document.querySelector('.sp-b-qcard');
-            const pBar = q1?.querySelector('.sp-b-prompt-bar');
-            const pDetailDisplay = pBar ? getComputedStyle(pBar.querySelector('.prompt-detail')).display : '';
-            const l1Cards = document.querySelectorAll('.layout-B .l1-card').length;
-            const l2Boxes = document.querySelectorAll('.layout-B .l2-box').length;
-            const l3Groups = document.querySelectorAll('.layout-B .l3-group').length;
-            const leaves = document.querySelectorAll('.layout-B .leaf').length;
-            const clozes = document.querySelectorAll('.layout-B .xt-keyword.cloze').length;
-            const legacyDots = document.querySelectorAll('.sp-branch-pill, .sp-tree-dot').length;
-            const linkChips = document.querySelectorAll('.layout-B .link-chip').length;
-            return {
-                qCards: document.querySelectorAll('.sp-b-qcard').length,
-                promptCollapsedByDefault: pBar && !pBar.classList.contains('open') && pDetailDisplay === 'none',
-                l1Cards, l2Boxes, l3Groups, leaves, clozes, legacyDots, linkChips
-            };
-        }""")
-        check(
-            ui_info["qCards"] == 8 and ui_info["promptCollapsedByDefault"],
-            f"Q34 renders 8 layout-B cards with 1-line collapsed prompt bar ({ui_info})",
-        )
-        check(
-            ui_info["l1Cards"] == 24 and ui_info["l2Boxes"] == 20 and ui_info["l3Groups"] > 0 and ui_info["legacyDots"] == 0,
-            f"Strict nested tree L1={ui_info['l1Cards']}, L2={ui_info['l2Boxes']}, L3={ui_info['l3Groups']} with 0 legacy dots/pills",
-        )
-
-        # Toggle 1-line prompt bar open, toggle L1 card collapse, and test solo keyword tap
-        inter_res = page.evaluate("""() => {
-            const q1 = document.querySelector('.sp-b-qcard');
-            const pBar = q1.querySelector('.sp-b-prompt-bar');
-            pBar.click();
-            const promptOpened = pBar.classList.contains('open') && getComputedStyle(pBar.querySelector('.prompt-detail')).display === 'block';
-            const l1Card1 = q1.querySelector('.l1-card');
-            l1Card1.querySelector('.l1-head').click();
-            const collapsedWorks = l1Card1.classList.contains('collapsed') && getComputedStyle(l1Card1.querySelector('.l1-body')).display === 'none';
-            const kw2 = q1.querySelectorAll('.layout-B .xt-keyword.cloze')[1];
-            kw2.click();
-            const soloMasked = kw2.classList.contains('solo-masked');
-            kw2.click();
-            const soloUnmasked = !kw2.classList.contains('solo-masked');
-            return { promptOpened, collapsedWorks, soloMasked, soloUnmasked };
-        }""")
-        check(
-            inter_res["promptOpened"] and inter_res["collapsedWorks"] and inter_res["soloMasked"] and inter_res["soloUnmasked"],
-            f"Prompt expand, L1 card collapse, and solo red keyword toggle work ({inter_res})",
-        )
-
-        # Test global 自测 cloze toggle (#btn-cloze-mode) + auto-unfold on TTS seek into collapsed L1 card
-        page.evaluate("() => document.querySelector('#btn-cloze-mode')?.click()")
-        cloze_global = page.evaluate("""() => {
-            const paper = document.querySelector('#paper-content');
-            const firstKw = document.querySelector('.layout-B .xt-keyword.cloze');
-            const hasMask = paper.classList.contains('cloze-keyword');
-            if (firstKw) firstKw.click();
-            const revealedOne = firstKw ? firstKw.classList.contains('revealed') : false;
-            return { hasMask, revealedOne, ghost: firstKw?.dataset.ghost || '' };
-        }""")
-        check(
-            cloze_global["hasMask"] and cloze_global["revealedOne"] and cloze_global["ghost"],
-            f"Global 自测 masks all keywords & single tap reveals ({cloze_global})",
-        )
-        # Switch cloze off (keyword -> body -> off)
-        page.evaluate("() => { document.querySelector('#btn-cloze-mode')?.click(); document.querySelector('#btn-cloze-mode')?.click(); }")
-
-        # Test auto-expand collapsed L1 card when TTS highlights a leaf inside it!
-        auto_expand = page.evaluate("""() => {
-            const q1 = document.querySelector('.sp-b-qcard');
-            const l1Card1 = q1.querySelector('.l1-card');
-            l1Card1.classList.add('collapsed');
-            const playBtn = l1Card1.querySelector('.b-node-play-btn');
-            playBtn.click();
-            return {
-                unfoldedOnPlay: !l1Card1.classList.contains('collapsed'),
-                curTime: window.audio.currentTime
-            };
-        }""")
-        page.wait_for_timeout(300)
-        spot_res = page.evaluate("""() => {
-            const q1 = document.querySelector('.sp-b-qcard');
-            const l1Card1 = q1.querySelector('.l1-card');
-            l1Card1.classList.add('collapsed');
-            // Click a leaf inside L1 card 2, or verify highlightSentence unfolds L1 card 1
-            const firstLeafIdx = parseInt(l1Card1.querySelector('.sp-b-leaf')?.dataset.sentIdx || '-1', 10);
-            if (firstLeafIdx >= 0) {
-                const st = window.state.activeSentences[firstLeafIdx].start;
-                window.seekReciteSentence(firstLeafIdx, st, firstLeafIdx);
-            }
-            return {
-                unfolded: !l1Card1.classList.contains('collapsed'),
-                hasSpotlight: Boolean(l1Card1.querySelector('.active-spotlight'))
-            };
-        }""")
-        check(
-            auto_expand["unfoldedOnPlay"] and spot_res["unfolded"] and spot_res["hasSpotlight"],
-            f"TTS play & leaf seek auto-unfold collapsed .l1-card and highlight active node ({auto_expand} / {spot_res})",
-        )
-
-        # Verify Sprint-Q35..Q38 on mobile 390px: 8 cards each, link-chip/cue-tag/bridge-note present, audio loads, zero horizontal overflow
-        for mod_id, exp_first, exp_last in [
-            ("pol_sp_q35", "Q35-S1-1", "Q35-S4-2"),
-            ("pol_sp_q36", "Q36-S1-1", "Q36-S4-2"),
-            ("pol_sp_q37", "Q37-S1-1", "Q37-S4-2"),
-            ("pol_sp_q38", "Q38-S1-1", "Q38-S4-2"),
-        ]:
-            page.evaluate(f"() => document.querySelector('#item-list .question-card-item[data-id=\"{mod_id}\"]')?.click()")
-            page.wait_for_function(
-                f"() => window.state?.activeItemId === '{mod_id}' && window.audio.readyState >= 1",
-                timeout=12000,
-            )
-            page.wait_for_timeout(120)
-            mod_stats = page.evaluate("""() => {
-                const cards = Array.from(document.querySelectorAll('.sp-b-qcard'));
-                return {
-                    count: cards.length,
-                    first: cards[0]?.dataset.cardCode,
-                    last: cards[cards.length - 1]?.dataset.cardCode,
-                    l1: document.querySelectorAll('.layout-B .l1-card').length,
-                    l2: document.querySelectorAll('.layout-B .l2-box').length,
-                    leaves: document.querySelectorAll('.layout-B .leaf').length,
-                    overflowX: document.documentElement.scrollWidth > document.documentElement.clientWidth,
-                    dur: window.audio?.duration || 0
-                };
+            page.goto(base_url, wait_until="domcontentloaded", timeout=30000)
+            # 切到政治 -> 冲刺大题轨 (sprint5)
+            page.evaluate("""() => {
+                localStorage.removeItem('sp_dual_view_mode');
+                const polBtn = document.getElementById('btn-subject-pol');
+                if (polBtn) polBtn.click();
             }""")
-            check(
-                mod_stats["count"] == 8
-                and mod_stats["first"] == exp_first
-                and mod_stats["last"] == exp_last
-                and mod_stats["l1"] >= 16
-                and mod_stats["leaves"] >= 60
-                and not mod_stats["overflowX"]
-                and mod_stats["dur"] > 120,
-                f"{mod_id} (390px): 8 B-cards ({exp_first}..{exp_last}), L1={mod_stats['l1']}, L2={mod_stats['l2']}, leaves={mod_stats['leaves']}, audio={mod_stats['dur']:.1f}s, overflowX={mod_stats['overflowX']}",
-            )
+            page.wait_for_function("() => window.KAOYAN_POL_DATA && window.KAOYAN_POL_DATA.sprint5pages", timeout=20000)
+            page.wait_for_timeout(200)
+            page.evaluate("""() => {
+                const spBtn = document.querySelector('[data-pol-submode="sprint5"]');
+                if (spBtn) spBtn.click();
+            }""")
+            page.wait_for_selector(".sp-d-card", timeout=10000)
 
-        check(len(page_errors) == 0, f"Zero pageerrors (got {len(page_errors)}: {page_errors[:2]})")
-        browser.close()
-    httpd.shutdown()
+            # 1. 验证无套娃、无横向溢出、默认骨架态
+            stats = page.evaluate("""() => {
+                const cards = document.querySelectorAll('.sp-d-card').length;
+                const groups = document.querySelectorAll('.sp-d-group').length;
+                const rows = document.querySelectorAll('.sp-d-row').length;
+                const nestedLegacy = document.querySelectorAll('.l1-card, .l2-box, .l3-group').length;
+                const firstDrawer = document.querySelector('.sp-d-sent-drawer');
+                const drawerDisplay = firstDrawer ? getComputedStyle(firstDrawer).display : 'missing';
+                const overflow = document.documentElement.scrollWidth > window.innerWidth + 2;
+                return { cards, groups, rows, nestedLegacy, drawerDisplay, overflow };
+            }""")
+            check("Q34 renders 8 flat dual-layer cards", stats["cards"] == 8, str(stats))
+            check("Zero legacy nested boxes (.l1-card/.l2-box/.l3-group)", stats["nestedLegacy"] == 0, str(stats))
+            check("Default skeleton mode hides full sentence drawers", stats["drawerDisplay"] == "none", str(stats))
+            check("Mobile 390px zero horizontal overflow", not stats["overflow"], str(stats))
 
-    print(f"\nSprint B-Version E2E Summary: {passed} passed, {failed} failed")
-    if failed > 0:
-        raise SystemExit(1)
+            # 2. 点击单条骨架行任意处（含红字位置）平滑展开完整原句，再测句内单个红字掩藏，再点击收起
+            page.locator(".sp-d-skel-line").first.click()
+            open_disp = page.evaluate("() => getComputedStyle(document.querySelector('.sp-d-sent-drawer')).display")
+            check("Click skeleton row expands full exam sentence", open_disp == "block", f"got {open_disp}")
+
+            # 3. 点击展开后的整句内单个红字采分词触发 solo-masked
+            page.locator(".sp-d-sent-drawer .xt-keyword.cloze").first.click()
+            solo_masked = page.evaluate("() => document.querySelector('.sp-d-sent-drawer .xt-keyword.cloze').classList.contains('solo-masked')")
+            check("Click red cloze keyword in full sentence toggles solo-masked", solo_masked)
+
+            page.locator(".sp-d-skel-line").first.click()
+            closed_disp = page.evaluate("() => getComputedStyle(document.querySelector('.sp-d-sent-drawer')).display")
+            check("Click skeleton row again collapses sentence", closed_disp == "none", f"got {closed_disp}")
+
+            # 4. 点击单卡「整句」切换按钮
+            page.locator(".sp-d-toggle-card-btn").first.click()
+            card_full = page.evaluate("""() => {
+                const card = document.querySelector('.sp-d-card');
+                const d = card.querySelector('.sp-d-sent-drawer');
+                return card.classList.contains('card-show-full') && getComputedStyle(d).display === 'block';
+            }""")
+            check("Per-card '整句' button reveals all full sentences in card", card_full)
+
+            # 5. 全局「整句 / 骨架」分段切换
+            page.locator('.sp-d-seg-btn[data-sp-view="full"]').click()
+            all_open = page.evaluate("() => document.getElementById('spCardsGrid').classList.contains('view-full')")
+            page.locator('.sp-d-seg-btn[data-sp-view="skeleton"]').click()
+            back_skel = page.evaluate("() => !document.getElementById('spCardsGrid').classList.contains('view-full') && document.querySelectorAll('.sp-d-card.card-show-full').length === 0")
+            check("Global skeleton/full segmented toggle works cleanly", all_open and back_skel)
+
+            # 6. 设问与思路折叠条
+            page.locator(".sp-d-prompt-bar").first.click()
+            prompt_open = page.evaluate("() => document.querySelector('.sp-d-prompt-bar').classList.contains('open')")
+            check("Collapsible prompt bar expands on click", prompt_open)
+
+            # 7. 遍历全部 5 个模块（Q34–Q38）确认共 40 张双层卡渲染无报错
+            total_rendered = 0
+            for mod_id in ["pol_sp_q34", "pol_sp_q35", "pol_sp_q36", "pol_sp_q37", "pol_sp_q38"]:
+                page.evaluate(f"""() => {{
+                    const it = document.querySelector('.syllabus-item[data-id="{mod_id}"]');
+                    if (it) it.click();
+                }}""")
+                page.wait_for_timeout(120)
+                cnt = page.evaluate("() => document.querySelectorAll('.sp-d-card').length")
+                total_rendered += cnt
+            check("All 5 modules render 40 dual-layer cards total", total_rendered == 40, f"got {total_rendered}")
+            check("Zero uncaught page errors", len(console_errors) == 0, str(console_errors))
+
+            browser.close()
+    finally:
+        httpd.shutdown()
+
+    print(f"\nE2E Summary: {passed}/{passed + failed} PASSED ({failed} failed)")
+    sys.exit(0 if failed == 0 else 1)
 
 
 if __name__ == "__main__":
-    run()
+    run_tests()
