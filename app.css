@@ -16141,4 +16141,19 @@ body.drawer-scroll-locked .floating-quick-stack {
     padding: 6px 8px;
     margin-bottom: 10px;
   }
+  /* 移动端播放坞紧凑瘦身：保留全部循环选择/进度条/倍速功能，同时减少垂直占屏高度 */
+  .player-dock:not(.dock-collapsed) {
+    padding-top: 6px !important;
+    padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 8px) !important;
+  }
+  .player-dock:not(.dock-collapsed) .listen-progress-row {
+    margin-top: 2px !important;
+    margin-bottom: 2px !important;
+    font-size: 11px !important;
+    line-height: 1.35 !important;
+  }
+  .player-dock:not(.dock-collapsed) .dock-progress-wrap {
+    margin-top: 3px !important;
+    margin-bottom: 4px !important;
+  }
 }

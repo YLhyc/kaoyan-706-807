@@ -7352,7 +7352,7 @@
         }
         state.isPlaying = true;
         playAudioWithStateSync('Resume play', true);
-        if (!document.hidden && isDesktopDockPermanent()) expandPlayerDock();
+        if (!document.hidden) expandPlayerDock();
         ensureMediaMetadataPopulated();
         updateMediaSessionState(true);
         updatePlayBtnUI();
@@ -7815,7 +7815,7 @@
       }
 
       updatePlayBtnUI();
-      if (!document.hidden && isDesktopDockPermanent()) expandPlayerDock();
+      if (!document.hidden) expandPlayerDock();
       ensureMediaMetadataPopulated();
       updateMediaSessionState(true);
       scheduleNextTrackPrefetch();
@@ -9665,7 +9665,7 @@
   // ==========================================
   // PWA 自动热更新与版本检视服务
   // ==========================================
-  const APP_BUILD_ID = '3.5.30';
+  const APP_BUILD_ID = '3.5.31';
   let latestUpdatePayload = null;
 
   function showToast(msg, duration = 2500, actionOpt = null) {
