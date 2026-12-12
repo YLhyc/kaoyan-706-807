@@ -1,14 +1,14 @@
 // 考研背诵手卷 · 离线 PWA Service Worker (v3.5.12)
-const CACHE_NAME = 'kaoyan-all-in-one-v3.5.27';
+const CACHE_NAME = 'kaoyan-all-in-one-v3.5.28';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
-  './app.css?v=3.5.27',
-  './app.js?v=3.5.27',
-  './listen_tracking.js?v=3.5.27',
-  './ai_sync.js?v=3.5.27',
-  './data/kaoyan_data.js?v=3.5.27',
-  './data/kaoyan_data_pol.js?v=3.5.27',
+  './app.css?v=3.5.28',
+  './app.js?v=3.5.28',
+  './listen_tracking.js?v=3.5.28',
+  './ai_sync.js?v=3.5.28',
+  './data/kaoyan_data.js?v=3.5.28',
+  './data/kaoyan_data_pol.js?v=3.5.28',
   './version.json',
   './manifest.json',
   './favicon.svg',

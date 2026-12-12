@@ -2252,12 +2252,12 @@ body,
   padding: 6px 0;
 }
 
-/* --- 核心关键词标红粗体 --- */
+/* --- 核心关键词标红粗体（净排：去掉杂乱下划线，改用纯朱砂加粗） --- */
 .kw-red {
   color: var(--vermilion);
-  font-weight: 700;
-  border-bottom: 1.5px solid rgba(166, 58, 36, 0.35);
-  padding-bottom: 1px;
+  font-weight: 600;
+  border-bottom: none;
+  padding-bottom: 0;
 }
 
 /* --- 轨道二：全局审题与立意建构卡片 --- */
@@ -15802,4 +15802,134 @@ body.drawer-scroll-locked .floating-quick-stack {
 
 [data-theme="dark"] .sp-reserved-hot-badge {
   color: #fbbf24;
+}
+
+/* ============================================================================
+   706 / 807 轨道一「仅看论点」模式 + 单点红字局部遮盖 + 轨道二导图默认折叠
+   ============================================================================ */
+.t1-outline-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 2px 10px;
+  margin-bottom: 6px;
+}
+
+.t1-outline-hint {
+  font-size: 11.5px;
+  color: var(--ink-muted, #8C7F71);
+}
+
+.t1-outline-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 0.5px solid rgba(112, 92, 72, 0.28);
+  background: transparent;
+  color: #5C5146;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+}
+
+.t1-outline-toggle-btn:hover,
+.t1-outline-toggle-btn.is-active {
+  background: #A63A28;
+  border-color: #A63A28;
+  color: #FFFDF9;
+}
+
+[data-theme="dark"] .t1-outline-toggle-btn {
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #d6d3d1;
+}
+
+[data-theme="dark"] .t1-outline-toggle-btn.is-active {
+  background: #c84b36;
+  border-color: #c84b36;
+  color: #fafaf9;
+}
+
+#paper-content.t1-outline-only .exam-section-card:not(.t1-card-open):not(.t1-tts-open) > :not(.section-card-header) {
+  display: none !important;
+}
+
+#paper-content.t1-outline-only .exam-section-card .section-card-header {
+  cursor: pointer;
+}
+
+#paper-content.t1-outline-only .exam-section-card:not(.t1-card-open):not(.t1-tts-open) {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  margin-bottom: 8px;
+}
+
+/* 706/807 轨道一/二单点红字局部遮盖 (.solo-masked) */
+#paper-content:not(.pol-scope) .kw-red,
+#paper-content:not(.pol-scope) .cloze,
+#paper-content:not(.pol-scope) .stream-kw {
+  border-bottom: none;
+  cursor: pointer;
+}
+
+#paper-content:not(.pol-scope) .kw-red.solo-masked,
+#paper-content:not(.pol-scope) .cloze.solo-masked,
+#paper-content:not(.pol-scope) .stream-kw.solo-masked {
+  color: transparent !important;
+  background: #E8D9CA !important;
+  border-radius: 3px;
+  padding: 0 2px;
+  user-select: none;
+}
+
+[data-theme="dark"] #paper-content:not(.pol-scope) .kw-red.solo-masked,
+[data-theme="dark"] #paper-content:not(.pol-scope) .cloze.solo-masked,
+[data-theme="dark"] #paper-content:not(.pol-scope) .stream-kw.solo-masked {
+  background: rgba(255, 255, 255, 0.16) !important;
+}
+
+/* 轨道二顶部「因果逻辑导图卡」默认折叠为 1 行精简条，首屏直达核心分论点 */
+.relay-mindmap-card .relay-mm-toggle-head {
+  cursor: pointer;
+  margin-bottom: 0;
+}
+
+.relay-mindmap-card .relay-mm-head-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.relay-mindmap-card .relay-mm-chev {
+  color: var(--ink-muted, #8C7F71);
+  transition: transform 0.18s ease;
+}
+
+.relay-mindmap-card:not(.is-collapsed) .relay-mm-chev {
+  transform: rotate(180deg);
+}
+
+.relay-mindmap-card.is-collapsed .relay-mm-collapsible {
+  display: none;
+}
+
+.relay-mindmap-card:not(.is-collapsed) .relay-mm-collapsible {
+  margin-top: 8px;
+}
+
+@media (max-width: 560px) {
+  .relay-mindmap-card.is-collapsed {
+    padding-top: 8px;
+    padding-bottom: 8px;
+    margin-bottom: 8px;
+  }
+  .relay-toolbar {
+    padding: 6px 8px;
+    margin-bottom: 10px;
+  }
 }

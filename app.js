@@ -4526,7 +4526,7 @@
         if (state.clozeMode === 'keyword' && (e.target.closest('.cloze') || e.target.closest('.kw-red') || e.target.closest('.stream-kw'))) {
           return;
         }
-        if (state.clozeMode === 'off' && e.target.closest('.sp-d-sent-drawer .xt-keyword.cloze')) {
+        if (state.clozeMode === 'off' && e.target.closest('.sp-d-sent-drawer .xt-keyword.cloze, #paper-content:not(.pol-scope) .kw-red, #paper-content:not(.pol-scope) .cloze, #paper-content:not(.pol-scope) .stream-kw')) {
           return;
         }
         const clickedTimedSent = e.target.closest('[data-sent-idx], [data-sent-id], [data-linked-sent-idx], .t1-linked-sent, .recite-sent[data-start], .recite-sent-item[data-start], .recite-sentence[data-start], .tj-sent-span[data-start]');
@@ -4911,7 +4911,7 @@
         );
         if (!isRangePicking) {
           if (state.clozeMode === 'keyword' && (e.target.closest('.cloze') || e.target.closest('.kw-red') || e.target.closest('.stream-kw'))) return;
-          if (state.clozeMode === 'off' && e.target.closest('.sp-d-sent-drawer .xt-keyword.cloze')) return;
+          if (state.clozeMode === 'off' && e.target.closest('.sp-d-sent-drawer .xt-keyword.cloze, #paper-content:not(.pol-scope) .kw-red, #paper-content:not(.pol-scope) .cloze, #paper-content:not(.pol-scope) .stream-kw')) return;
           if (state.clozeMode === 'body') {
             const isAlreadyVisible = elItem.classList.contains('cloze-revealed') || elItem.classList.contains('active-spotlight');
             if (!isAlreadyVisible) {
@@ -5026,8 +5026,13 @@
 
       el.paperContent.innerHTML = trackObj.html;
 
-      if (state.currentTrack === 1 && state.activeItem && state.activeItem.relay_micro && state.currentSubject !== 'en' && state.currentSubject !== 'pol') {
-        enhanceTrack1WithRelayHelpers(state.activeItem);
+      if (state.currentTrack === 1 && state.activeItem && (state.currentSubject === '706' || state.currentSubject === '807')) {
+        if (state.activeItem.relay_micro) {
+          enhanceTrack1WithRelayHelpers(state.activeItem);
+        }
+        setupTrack1OutlineAndSoloCloze();
+      } else {
+        el.paperContent.classList.remove('t1-outline-only');
       }
 
       // 绑定权威高光追踪与点击点读事件
@@ -5237,6 +5242,26 @@
     wrap.querySelectorAll('.relay-seg-btn').forEach(b => {
       b.classList.toggle('active', b.dataset.relayMode === state.relayMode);
     });
+    const mmHead = wrap.querySelector('.relay-mm-toggle-head');
+    if (mmHead) {
+      mmHead.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const card = mmHead.closest('.relay-mindmap-card');
+        if (!card) return;
+        const collapsed = card.classList.toggle('is-collapsed');
+        mmHead.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+      });
+    }
+
+    wrap.querySelectorAll('.kw-red, .cloze, .stream-kw').forEach(kw => {
+      kw.addEventListener('click', (e) => {
+        if (state.clozeMode !== 'off') return;
+        e.stopPropagation();
+        e.preventDefault();
+        kw.classList.toggle('solo-masked');
+      });
+    });
+
     const glueBtn = wrap.querySelector('.relay-glue-toggle');
     if (glueBtn) glueBtn.classList.toggle('active', state.relayShowGlue);
 
@@ -5363,24 +5388,29 @@
         </div>
         <h2 class="exam-title-h2">${slotMap.has('title') ? renderRelaySlotHtml(slotMap, 'title', item.title || '') : (item.title || '')}</h2>
       </div>
-      <div class="relay-chain-bar relay-mindmap-card">
-        <div class="relay-chain-head">
+      <div class="relay-chain-bar relay-mindmap-card is-collapsed">
+        <div class="relay-chain-head relay-mm-toggle-head" role="button" tabindex="0" aria-expanded="false">
           <span class="relay-mm-head-title">
             <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 11.2 15.6 6.8M8.5 12.8l7.1 4.4"/></svg>
-            <span>因果逻辑导图 · 点击节点直达对应板块</span>
+            <span>因果逻辑导图</span>
           </span>
-          <span class="relay-chain-count">共 ${(rm.sections || []).length} ${rm.is_noun_collection ? '题' : '脉接力'}</span>
+          <span class="relay-mm-head-right">
+            <span class="relay-chain-count">共 ${(rm.sections || []).length} ${rm.is_noun_collection ? '题' : '脉接力'}</span>
+            <svg class="relay-mm-chev" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </span>
         </div>
-        <div class="relay-mm-root-row">
-          <span class="relay-mm-root-pill">${item.author ? `${item.author} · ` : ''}${item.topic || item.title || ''}</span>
+        <div class="relay-mm-collapsible">
+          <div class="relay-mm-root-row">
+            <span class="relay-mm-root-pill">${item.author ? `${item.author} · ` : ''}${item.topic || item.title || ''}</span>
+          </div>
+          <div class="relay-chain-nodes relay-mm-flow">${chainHtml}</div>
+          ${toolDiagramHtml}
+          ${rm.narrative_hook ? `<div class="relay-narrative-hook"><span class="rnh-tag">${hookLabelText}</span><span>${hookHtml}</span></div>` : ''}
+          ${rm.guard ? `<div class="relay-guard-strip">
+            <span class="relay-guard-tag">防混</span>
+            <span>${guardHtml}</span>
+          </div>` : ''}
         </div>
-        <div class="relay-chain-nodes relay-mm-flow">${chainHtml}</div>
-        ${toolDiagramHtml}
-        ${rm.narrative_hook ? `<div class="relay-narrative-hook"><span class="rnh-tag">${hookLabelText}</span><span>${hookHtml}</span></div>` : ''}
-        ${rm.guard ? `<div class="relay-guard-strip">
-          <span class="relay-guard-tag">防混</span>
-          <span>${guardHtml}</span>
-        </div>` : ''}
       </div>
       <div class="relay-toolbar" role="toolbar" aria-label="接力微缩背诵模式">
         <div class="relay-seg-group">
@@ -5554,6 +5584,26 @@
       });
     });
 
+    const mmHead = wrap.querySelector('.relay-mm-toggle-head');
+    if (mmHead) {
+      mmHead.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const card = mmHead.closest('.relay-mindmap-card');
+        if (!card) return;
+        const collapsed = card.classList.toggle('is-collapsed');
+        mmHead.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+      });
+    }
+
+    wrap.querySelectorAll('.kw-red, .cloze, .stream-kw').forEach(kw => {
+      kw.addEventListener('click', (e) => {
+        if (state.clozeMode !== 'off') return;
+        e.stopPropagation();
+        e.preventDefault();
+        kw.classList.toggle('solo-masked');
+      });
+    });
+
     const glueBtn = wrap.querySelector('.relay-glue-toggle');
     if (glueBtn) {
       glueBtn.addEventListener('click', (e) => {
@@ -5603,6 +5653,65 @@
             seekToSentence(first.dataset.sentId || 0, st);
           }
         }
+      });
+    });
+  }
+
+  function setupTrack1OutlineAndSoloCloze() {
+    if (!el.paperContent) return;
+    const cards = Array.from(el.paperContent.querySelectorAll('.exam-section-card'));
+    if (cards.length > 0) {
+      let outlineOn = false;
+      try { outlineOn = localStorage.getItem('t1_outline_only_mode') === '1'; } catch (_) {}
+      el.paperContent.classList.toggle('t1-outline-only', outlineOn);
+
+      const bar = document.createElement('div');
+      bar.className = 't1-outline-bar';
+      bar.innerHTML = `
+        <span class="t1-outline-hint">共 ${cards.length} 个核心板块 · 点击红字可单点遮盖自测</span>
+        <button type="button" class="t1-outline-toggle-btn ${outlineOn ? 'is-active' : ''}" id="btnT1OutlineOnly">
+          <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+          <span>${outlineOn ? '展开全文' : '仅看论点'}</span>
+        </button>
+      `;
+      const insertAfter = el.paperContent.querySelector('.relay-t1-chain-bar') || el.paperContent.querySelector('.exam-title-box');
+      if (insertAfter) {
+        insertAfter.insertAdjacentElement('afterend', bar);
+      } else {
+        el.paperContent.prepend(bar);
+      }
+
+      const toggleBtn = bar.querySelector('#btnT1OutlineOnly');
+      toggleBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isNowOutline = el.paperContent.classList.toggle('t1-outline-only');
+        toggleBtn.classList.toggle('is-active', isNowOutline);
+        const lbl = toggleBtn.querySelector('span');
+        if (lbl) lbl.textContent = isNowOutline ? '展开全文' : '仅看论点';
+        if (!isNowOutline) {
+          cards.forEach(c => c.classList.remove('t1-card-open', 't1-tts-open'));
+        }
+        try { localStorage.setItem('t1_outline_only_mode', isNowOutline ? '1' : '0'); } catch (_) {}
+      });
+
+      cards.forEach(card => {
+        const hdr = card.querySelector('.section-card-header');
+        if (!hdr) return;
+        hdr.addEventListener('click', (e) => {
+          if (!el.paperContent.classList.contains('t1-outline-only')) return;
+          if (e.target.closest('.card-relay-btn, .card-ai-btn, button')) return;
+          e.stopPropagation();
+          card.classList.toggle('t1-card-open');
+        });
+      });
+    }
+
+    el.paperContent.querySelectorAll('.kw-red, .cloze, .stream-kw').forEach(kw => {
+      kw.addEventListener('click', (e) => {
+        if (state.clozeMode !== 'off') return;
+        e.stopPropagation();
+        e.preventDefault();
+        kw.classList.toggle('solo-masked');
       });
     });
   }
@@ -6142,10 +6251,17 @@
         if (state.polSubMode === 'sprint5' && el.paperContent) {
           el.paperContent.querySelectorAll('.sp-d-row.tts-auto-open').forEach(r => r.classList.remove('tts-auto-open'));
         }
+        if (el.paperContent && el.paperContent.classList.contains('t1-outline-only')) {
+          el.paperContent.querySelectorAll('.exam-section-card.t1-tts-open').forEach(c => c.classList.remove('t1-tts-open'));
+        }
         newSpotlightEls.forEach(node => {
           if (state.polSubMode === 'sprint5') {
             const spRow = node.closest('.sp-d-row');
             if (spRow) spRow.classList.add('tts-auto-open');
+          }
+          if (el.paperContent && el.paperContent.classList.contains('t1-outline-only')) {
+            const secCard = node.closest('.exam-section-card');
+            if (secCard) secCard.classList.add('t1-tts-open');
           }
           node.classList.add('active-spotlight');
           if (isLoopMode) {
@@ -6198,7 +6314,7 @@
 
         if (!skipScroll && scrollAnchorEl) {
           const rect = scrollAnchorEl.getBoundingClientRect();
-          const idealTop = vh * 0.40;
+          const idealTop = vh * 0.32;
           const delta = rect.top - idealTop;
           if (forceScroll || Math.abs(delta) > 50) {
             lastScrollTs = now;
@@ -7236,7 +7352,7 @@
         }
         state.isPlaying = true;
         playAudioWithStateSync('Resume play', true);
-        if (!document.hidden) expandPlayerDock();
+        if (!document.hidden && isDesktopDockPermanent()) expandPlayerDock();
         ensureMediaMetadataPopulated();
         updateMediaSessionState(true);
         updatePlayBtnUI();
@@ -7699,7 +7815,7 @@
       }
 
       updatePlayBtnUI();
-      if (!document.hidden) expandPlayerDock();
+      if (!document.hidden && isDesktopDockPermanent()) expandPlayerDock();
       ensureMediaMetadataPopulated();
       updateMediaSessionState(true);
       scheduleNextTrackPrefetch();
@@ -9549,7 +9665,7 @@
   // ==========================================
   // PWA 自动热更新与版本检视服务
   // ==========================================
-  const APP_BUILD_ID = '3.5.27';
+  const APP_BUILD_ID = '3.5.28';
   let latestUpdatePayload = null;
 
   function showToast(msg, duration = 2500, actionOpt = null) {
