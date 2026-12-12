@@ -106,26 +106,33 @@ def run_tests():
             check("Default skeleton mode hides full sentence drawers", stats["drawerDisplay"] == "none", str(stats))
             check("Mobile 390px zero horizontal overflow", not stats["overflow"], str(stats))
 
-            # 2. 点击单条骨架行任意处（含红字位置）平滑展开完整原句，再测句内单个红字掩藏，再点击收起
+            # 2. 点击单条骨架行原地切换为完整原句（骨架隐藏，绝不重复），测句内单个红字掩藏，再点收起按钮回骨架
             page.locator(".sp-d-skel-line").first.click()
-            open_disp = page.evaluate("() => getComputedStyle(document.querySelector('.sp-d-sent-drawer')).display")
-            check("Click skeleton row expands full exam sentence", open_disp == "block", f"got {open_disp}")
+            open_state = page.evaluate("""() => {
+                const row = document.querySelector('.sp-d-row');
+                return {
+                    drawer: getComputedStyle(row.querySelector('.sp-d-sent-drawer')).display,
+                    skel: getComputedStyle(row.querySelector('.sp-d-skel-line')).display
+                };
+            }""")
+            check("Click skeleton row swaps in-place to full exam sentence (zero duplication)",
+                  open_state["drawer"] == "flex" and open_state["skel"] == "none", str(open_state))
 
             # 3. 点击展开后的整句内单个红字采分词触发 solo-masked
             page.locator(".sp-d-sent-drawer .xt-keyword.cloze").first.click()
             solo_masked = page.evaluate("() => document.querySelector('.sp-d-sent-drawer .xt-keyword.cloze').classList.contains('solo-masked')")
             check("Click red cloze keyword in full sentence toggles solo-masked", solo_masked)
 
-            page.locator(".sp-d-skel-line").first.click()
+            page.locator(".sp-d-sent-collapse").first.click()
             closed_disp = page.evaluate("() => getComputedStyle(document.querySelector('.sp-d-sent-drawer')).display")
-            check("Click skeleton row again collapses sentence", closed_disp == "none", f"got {closed_disp}")
+            check("Click collapse button returns row to skeleton", closed_disp == "none", f"got {closed_disp}")
 
             # 4. 点击单卡「整句」切换按钮
             page.locator(".sp-d-toggle-card-btn").first.click()
             card_full = page.evaluate("""() => {
                 const card = document.querySelector('.sp-d-card');
                 const d = card.querySelector('.sp-d-sent-drawer');
-                return card.classList.contains('card-show-full') && getComputedStyle(d).display === 'block';
+                return card.classList.contains('card-show-full') && getComputedStyle(d).display === 'flex';
             }""")
             check("Per-card '整句' button reveals all full sentences in card", card_full)
 

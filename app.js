@@ -2490,8 +2490,8 @@
         headerText = '腿姐 · 11天冲刺带背原声';
         pillText = '腿姐 · 冲刺';
       } else if (mode === 'sprint5') {
-        headerText = '龙安朗 · 冲刺大题轨 · 苏一助记小图图';
-        pillText = '龙安朗 · 助记小图图';
+        headerText = '龙安朗 · 冲刺大题轨 · 苏一肖四速背';
+        pillText = '龙安朗 · 肖四速背';
       } else {
         headerText = isT1 ? '龙安朗 · 整章原书清爽通读' : '龙安朗 · 名师微考点精析';
         pillText = isT1 ? '整章背诵' : '微考点精析';
@@ -2749,7 +2749,7 @@
         const isXt = state.polSubMode === 'xutao16';
         const isSp5 = state.polSubMode === 'sprint5';
         const subCount = (item.track2 && item.track2.subCards) ? item.track2.subCards.length : 0;
-        const tagText = isRecite47 ? (item.importance || '必背') : (isXt ? '26天带背' : (isSp5 ? '助记小图图' : '冲刺背诵'));
+        const tagText = isRecite47 ? (item.importance || '必背') : (isXt ? '26天带背' : (isSp5 ? '肖四速背' : '冲刺背诵'));
         const scoreText = isRecite47 ? (item.chapterNum || `第${idx+1}章`) : (isSp5 ? (item.module_id || `Sprint-Q${item.question_num}`) : `Day ${item.day}`);
         const descText = isRecite47
           ? `${item.categoryName || '考研政治'} · ${subCount}微考点`
@@ -4083,7 +4083,7 @@
       }
       selectItem(picked.id, true);
     }
-    showToast(`已为你抽查【${picked.level || picked.importance || (picked.polMode === 'xutao16' ? '徐涛26天' : (picked.polMode === 'sprint5' ? '助记小图图' : '腿姐11天')) || '必背'}】${picked.title}，立即开始磨耳背诵！`, 3000);
+    showToast(`已为你抽查【${picked.level || picked.importance || (picked.polMode === 'xutao16' ? '徐涛26天' : (picked.polMode === 'sprint5' ? '肖四速背' : '腿姐11天')) || '必背'}】${picked.title}，立即开始磨耳背诵！`, 3000);
   }
 
   // 权威时间戳净化引擎：严格确保递增、数值合法、0-based连续idx，且每句 end 决不越过下句 start
@@ -6263,7 +6263,7 @@
         showToast('当前为腿姐冲刺讲义伴读模式', 2000);
         return;
       } else if (state.polSubMode === 'sprint5') {
-        showToast('当前为冲刺大题轨 · 苏一助记小图图极速听背模式', 2000);
+        showToast('当前为冲刺大题轨 · 苏一肖四速背听背模式', 2000);
         return;
       }
     }
@@ -6499,7 +6499,7 @@
         const tagEl = card.querySelector('.sp-code-tag, .q-id-pill');
         const spTitleEl = card.querySelector('.sp-card-title');
         badge = tagEl ? tagEl.textContent.trim() : `卡 ${idx + 1}`;
-        desc = spTitleEl ? spTitleEl.textContent.trim() : '苏一助记小图图核心题卡';
+        desc = spTitleEl ? spTitleEl.textContent.trim() : '苏一肖四速背核心题卡';
       } else if (card.classList.contains('xt-day-point-card')) {
         const tagEl = card.querySelector('.xt-point-num-tag');
         const spTitleEl = card.querySelector('.sp-card-title');
@@ -6663,7 +6663,7 @@
         } else if (state.polSubMode === 'xutao16') {
           trackLabel = state.polXtVoice === 'anlang' ? '龙安朗 · AI干货' : '徐涛 · 原声带背';
         } else if (state.polSubMode === 'sprint5') {
-          trackLabel = '龙安朗 · 助记小图图';
+          trackLabel = '龙安朗 · 肖四速背';
         } else {
           trackLabel = '腿姐 · 冲刺讲义';
         }
@@ -6795,7 +6795,7 @@
     if (state.currentSubject === 'pol') {
       if (state.polSubMode === 'recite47') trackLabel = isT1 ? '轨一·原书背诵' : '轨二·微考点伴读';
       else if (state.polSubMode === 'xutao16') trackLabel = state.polXtVoice === 'anlang' ? '龙安朗·AI干货' : '徐涛·原声带背';
-      else if (state.polSubMode === 'sprint5') trackLabel = '龙安朗·助记小图图';
+      else if (state.polSubMode === 'sprint5') trackLabel = '龙安朗·肖四速背';
       else trackLabel = '腿姐·冲刺讲义';
     } else if (state.currentSubject === 'en') {
       trackLabel = isT1 ? '轨一·磨耳版' : '轨二·拓展版';
@@ -6999,7 +6999,7 @@
         } else if (state.polSubMode === 'xutao16') {
           el.drawerTrackBadge.textContent = state.polXtVoice === 'anlang' ? '徐涛26天 · AI干货' : '徐涛26天 · 原声带背';
         } else if (state.polSubMode === 'sprint5') {
-          el.drawerTrackBadge.textContent = '冲刺大题轨 · 助记小图图';
+          el.drawerTrackBadge.textContent = '冲刺大题轨 · 肖四速背';
         } else {
           el.drawerTrackBadge.textContent = '腿姐11天 · 冲刺讲义';
         }
@@ -9549,7 +9549,7 @@
   // ==========================================
   // PWA 自动热更新与版本检视服务
   // ==========================================
-  const APP_BUILD_ID = '3.5.26';
+  const APP_BUILD_ID = '3.5.27';
   let latestUpdatePayload = null;
 
   function showToast(msg, duration = 2500, actionOpt = null) {
@@ -10417,7 +10417,7 @@
     pushList(pol?.chapters47, 'pol', '47题背诵');
     pushList(pol?.xutao16, 'pol', '徐涛26天');
     pushList(pol?.tuijie11, 'pol', '腿姐11页');
-    pushList(pol?.sprint5pages, 'pol', '冲刺大题轨 · 苏一助记小图图');
+    pushList(pol?.sprint5pages, 'pol', '冲刺大题轨 · 苏一肖四速背');
     return res;
   }
 
@@ -10894,7 +10894,7 @@
       el.stageTier.textContent = '题眼';
       el.stageTier.className = 'tier-badge tier-T1';
     } else if (state.polSubMode === 'sprint5') {
-      el.stageTopic.textContent = '冲刺大题轨 · 苏一助记小图图';
+      el.stageTopic.textContent = '冲刺大题轨 · 苏一肖四速背';
       el.stageScore.textContent = item.module_id || `Sprint-Q${item.question_num}`;
       el.stageTier.textContent = `${(item.points || []).length}卡`;
       el.stageTier.className = 'tier-badge tier-T0';
@@ -11596,13 +11596,11 @@
                 <div class="sp-d-row recite-sent${it.is_note ? ' is-note' : ''}" data-sent-id="${escapeHtml(itId)}" data-start="${st}" data-end="${ed}">
                   <div class="sp-d-skel-line" role="button" tabindex="0" aria-expanded="false">
                     <div class="sp-d-skel-main">${cueHtml}<span class="sp-d-skel-text">${it.skeleton_html || ''}</span></div>
-                    <span class="sp-d-row-actions">
-                      <button type="button" class="sp-d-row-play" title="从本句开始听背" aria-label="从本句开始听背">${PLAY_SVG}</button>
-                      <span class="sp-d-row-chev" aria-hidden="true">${CHEV_SVG}</span>
-                    </span>
+                    <span class="sp-d-row-chev" aria-hidden="true">${CHEV_SVG}</span>
                   </div>
                   <div class="sp-d-sent-drawer">
-                    <div class="sp-d-sent-text">${it.sentence_html || ''}</div>
+                    <div class="sp-d-sent-text">${cueHtml}${it.sentence_html || ''}</div>
+                    <button type="button" class="sp-d-sent-collapse" title="收起为骨架" aria-label="收起为骨架">${CHEV_SVG}</button>
                   </div>
                 </div>`;
             }).join('');
@@ -11611,7 +11609,6 @@
               <section class="sp-d-group" data-gi="${gIdx}">
                 <div class="sp-d-ghead recite-sent" data-sent-id="${escapeHtml(gId)}" data-start="${gSt}" data-end="${gEd}">
                   <span class="sp-d-gtitle"><span class="sp-d-gnum">${numLabel}</span>${escapeHtml(g.title || '')}</span>
-                  <span class="sp-d-gplay" aria-hidden="true">${PLAY_SVG}</span>
                 </div>
                 <div class="sp-d-list">
                   ${itemsHtml}
@@ -11720,24 +11717,23 @@
 
     el.paperContent.querySelectorAll('.sp-d-skel-line').forEach(line => {
       line.addEventListener('click', (e) => {
-        if (e.target.closest('.sp-d-row-play')) return;
         if (state.clozeMode !== 'off' && e.target.closest('.xt-keyword.cloze')) return;
         e.stopPropagation();
         const row = line.closest('.sp-d-row');
         if (!row) return;
-        const isOpen = row.classList.toggle('is-open');
-        line.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        row.classList.add('is-open');
+        line.setAttribute('aria-expanded', 'true');
       });
     });
 
-    el.paperContent.querySelectorAll('.sp-d-row-play').forEach(btn => {
+    el.paperContent.querySelectorAll('.sp-d-sent-collapse').forEach(btn => {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
         const row = btn.closest('.sp-d-row');
         if (!row) return;
-        const sIdx = row.dataset.sentIdx !== undefined ? parseInt(row.dataset.sentIdx, 10) : NaN;
-        const st = parseFloat(row.dataset.start);
-        if (!isNaN(sIdx)) seekToSentence(sIdx, isNaN(st) ? undefined : st);
+        row.classList.remove('is-open', 'tts-auto-open');
+        const line = row.querySelector('.sp-d-skel-line');
+        if (line) line.setAttribute('aria-expanded', 'false');
       });
     });
 
