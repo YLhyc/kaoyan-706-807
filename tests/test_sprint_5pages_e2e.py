@@ -1,16 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-冲刺大题轨 · 苏一肖四「极简骨架 + 完整整句」双层移动端 E2E 验收测试
-====================================================================
-验证：
-1. 移动端 390x844 视口下 5 科 40 张双层卡片均零横向溢出、无套娃框 (.l1-card/.l2-box == 0)；
-2. 默认「极简骨架态」：完整原句抽屉 (.sp-d-sent-drawer) 默认隐藏；
-3. 点击单条骨架行平滑展开完整考场原句；再次点击收起；
-4. 点击卡片右上角「整句」按钮展开整卡原句；点击全局「整句/骨架」开关切换全科；
-5. 点击单个红字采分词触发 .solo-masked 局部自测，不影响骨架展开态；
-6. 点击「设问与思路」折叠条正常展开/收起；
-7. 听背自动展开联动：点击单条播放按钮 (.sp-d-row-play) 自动给当前行加 .tts-auto-open 展开原句并高亮。
+冲刺大题轨 · 苏一肖四「原版高清思维导图 + 完整考场原句听背」移动端 E2E 验收测试
 """
 
 from __future__ import annotations
@@ -76,9 +67,9 @@ def run_tests():
             page.on("pageerror", lambda err: console_errors.append(str(err)))
 
             page.goto(base_url, wait_until="domcontentloaded", timeout=30000)
-            # 切到政治 -> 冲刺大题轨 (sprint5)
+
             page.evaluate("""() => {
-                localStorage.removeItem('sp_dual_view_mode');
+                localStorage.removeItem('sp_mindmap_ans_mode');
                 const polBtn = document.getElementById('btn-subject-pol');
                 if (polBtn) polBtn.click();
             }""")
@@ -88,77 +79,63 @@ def run_tests():
                 const spBtn = document.querySelector('[data-pol-submode="sprint5"]');
                 if (spBtn) spBtn.click();
             }""")
-            page.wait_for_selector(".sp-d-card", timeout=10000)
+            page.wait_for_selector(".sp-d-card .sp-mm-img", timeout=10000)
+            page.wait_for_timeout(300)
 
-            # 1. 验证无套娃、无横向溢出、默认骨架态
+            # 1. 验证原版高清思维导图加载 + 默认收起文字答案 + 零横向溢出
             stats = page.evaluate("""() => {
                 const cards = document.querySelectorAll('.sp-d-card').length;
-                const groups = document.querySelectorAll('.sp-d-group').length;
-                const rows = document.querySelectorAll('.sp-d-row').length;
-                const nestedLegacy = document.querySelectorAll('.l1-card, .l2-box, .l3-group').length;
-                const firstDrawer = document.querySelector('.sp-d-sent-drawer');
-                const drawerDisplay = firstDrawer ? getComputedStyle(firstDrawer).display : 'missing';
+                const imgs = Array.from(document.querySelectorAll('.sp-mm-img'));
+                const firstLoaded = imgs.length > 0 && imgs[0].complete && imgs[0].naturalWidth > 500;
+                const firstAns = document.querySelector('.sp-mm-ans-body');
+                const ansDisplay = firstAns ? getComputedStyle(firstAns).display : 'missing';
                 const overflow = document.documentElement.scrollWidth > window.innerWidth + 2;
-                return { cards, groups, rows, nestedLegacy, drawerDisplay, overflow };
+                return { cards, imgCount: imgs.length, firstLoaded, ansDisplay, overflow };
             }""")
-            check("Q34 renders 8 flat dual-layer cards", stats["cards"] == 8, str(stats))
-            check("Zero legacy nested boxes (.l1-card/.l2-box/.l3-group)", stats["nestedLegacy"] == 0, str(stats))
-            check("Default skeleton mode hides full sentence drawers", stats["drawerDisplay"] == "none", str(stats))
+            check("Q34 renders 8 cards with 9 original mindmap images", stats["cards"] == 8 and stats["imgCount"] == 9, str(stats))
+            check("First mindmap WebP loaded with high resolution (>500px)", stats["firstLoaded"], str(stats))
+            check("Default mindmap-only mode hides answer body", stats["ansDisplay"] == "none", str(stats))
             check("Mobile 390px zero horizontal overflow", not stats["overflow"], str(stats))
 
-            # 2. 点击单条骨架行原地切换为完整原句（骨架隐藏，绝不重复），测句内单个红字掩藏，再点收起按钮回骨架
-            page.locator(".sp-d-skel-line").first.click()
-            open_state = page.evaluate("""() => {
-                const row = document.querySelector('.sp-d-row');
-                return {
-                    drawer: getComputedStyle(row.querySelector('.sp-d-sent-drawer')).display,
-                    skel: getComputedStyle(row.querySelector('.sp-d-skel-line')).display
-                };
-            }""")
-            check("Click skeleton row swaps in-place to full exam sentence (zero duplication)",
-                  open_state["drawer"] == "flex" and open_state["skel"] == "none", str(open_state))
+            # 2. 点击思维导图打开全屏缩放灯箱，测试 1.6x 缩放与关闭
+            page.locator(".sp-mm-frame").first.click()
+            lb_open = page.evaluate("() => document.getElementById('spMindmapLightbox')?.classList.contains('open')")
+            check("Tap mindmap opens fullscreen zoom lightbox", bool(lb_open))
+            page.locator('.sp-mm-lb-zoom[data-zoom="1.6"]').click()
+            zoomed_w = page.evaluate("() => document.querySelector('.sp-mm-lb-img')?.style.width")
+            check("Lightbox 1.6x zoom scales mindmap cleanly", zoomed_w == "160%", f"got {zoomed_w}")
+            page.locator(".sp-mm-lb-close").click()
+            lb_closed = page.evaluate("() => !document.getElementById('spMindmapLightbox')?.classList.contains('open')")
+            check("Lightbox close button dismisses overlay", bool(lb_closed))
 
-            # 3. 点击展开后的整句内单个红字采分词触发 solo-masked
-            page.locator(".sp-d-sent-drawer .xt-keyword.cloze").first.click()
-            solo_masked = page.evaluate("() => document.querySelector('.sp-d-sent-drawer .xt-keyword.cloze').classList.contains('solo-masked')")
-            check("Click red cloze keyword in full sentence toggles solo-masked", solo_masked)
+            # 3. 点击答案展开条 -> 展开完整考场原句 -> 单点红字局部遮盖 -> 收起
+            page.locator(".sp-mm-ans-toggle").first.click()
+            ans_open = page.evaluate("() => getComputedStyle(document.querySelector('.sp-mm-ans-body')).display === 'flex'")
+            check("Click answer toggle expands clean full exam sentences", ans_open)
+            page.locator(".sp-mm-ans-body .xt-keyword.cloze").first.click()
+            solo_masked = page.evaluate("() => document.querySelector('.sp-mm-ans-body .xt-keyword.cloze').classList.contains('solo-masked')")
+            check("Click red cloze keyword in answer toggles solo-masked", solo_masked)
 
-            page.locator(".sp-d-sent-collapse").first.click()
-            closed_disp = page.evaluate("() => getComputedStyle(document.querySelector('.sp-d-sent-drawer')).display")
-            check("Click collapse button returns row to skeleton", closed_disp == "none", f"got {closed_disp}")
-
-            # 4. 点击单卡「整句」切换按钮
-            page.locator(".sp-d-toggle-card-btn").first.click()
-            card_full = page.evaluate("""() => {
-                const card = document.querySelector('.sp-d-card');
-                const d = card.querySelector('.sp-d-sent-drawer');
-                return card.classList.contains('card-show-full') && getComputedStyle(d).display === 'flex';
-            }""")
-            check("Per-card '整句' button reveals all full sentences in card", card_full)
-
-            # 5. 全局「整句 / 骨架」分段切换
-            page.locator('.sp-d-seg-btn[data-sp-view="full"]').click()
+            # 4. 全局「导图+答案 / 仅看导图」切换
+            page.locator('.sp-d-seg-btn[data-sp-view="all"]').click()
             all_open = page.evaluate("() => document.getElementById('spCardsGrid').classList.contains('view-full')")
-            page.locator('.sp-d-seg-btn[data-sp-view="skeleton"]').click()
-            back_skel = page.evaluate("() => !document.getElementById('spCardsGrid').classList.contains('view-full') && document.querySelectorAll('.sp-d-card.card-show-full').length === 0")
-            check("Global skeleton/full segmented toggle works cleanly", all_open and back_skel)
+            page.locator('.sp-d-seg-btn[data-sp-view="map"]').click()
+            back_map = page.evaluate("() => !document.getElementById('spCardsGrid').classList.contains('view-full')")
+            check("Global map/all segmented toggle works cleanly", all_open and back_map)
 
-            # 6. 设问与思路折叠条
-            page.locator(".sp-d-prompt-bar").first.click()
-            prompt_open = page.evaluate("() => document.querySelector('.sp-d-prompt-bar').classList.contains('open')")
-            check("Collapsible prompt bar expands on click", prompt_open)
-
-            # 7. 遍历全部 5 个模块（Q34–Q38）确认共 40 张双层卡渲染无报错
-            total_rendered = 0
+            # 5. 遍历全部 5 科模块（Q34–Q38）确认共 40 张卡、41 张原版导图全部渲染
+            total_cards = 0
+            total_imgs = 0
             for mod_id in ["pol_sp_q34", "pol_sp_q35", "pol_sp_q36", "pol_sp_q37", "pol_sp_q38"]:
                 page.evaluate(f"""() => {{
-                    const it = document.querySelector('.syllabus-item[data-id="{mod_id}"]');
+                    const it = document.querySelector('#syllabus-list [data-id="{mod_id}"], .syllabus-item[data-id="{mod_id}"], [data-id="{mod_id}"]');
                     if (it) it.click();
                 }}""")
-                page.wait_for_timeout(120)
-                cnt = page.evaluate("() => document.querySelectorAll('.sp-d-card').length")
-                total_rendered += cnt
-            check("All 5 modules render 40 dual-layer cards total", total_rendered == 40, f"got {total_rendered}")
+                page.wait_for_timeout(150)
+                c, im = page.evaluate("() => [document.querySelectorAll('.sp-d-card').length, document.querySelectorAll('.sp-mm-img').length]")
+                total_cards += c
+                total_imgs += im
+            check("All 5 modules render 40 cards & 41 original mindmaps", total_cards == 40 and total_imgs == 41, f"cards={total_cards}, imgs={total_imgs}")
             check("Zero uncaught page errors", len(console_errors) == 0, str(console_errors))
 
             browser.close()

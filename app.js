@@ -4526,7 +4526,7 @@
         if (state.clozeMode === 'keyword' && (e.target.closest('.cloze') || e.target.closest('.kw-red') || e.target.closest('.stream-kw'))) {
           return;
         }
-        if (state.clozeMode === 'off' && e.target.closest('.sp-d-sent-drawer .xt-keyword.cloze, #paper-content:not(.pol-scope) .kw-red, #paper-content:not(.pol-scope) .cloze, #paper-content:not(.pol-scope) .stream-kw')) {
+        if (state.clozeMode === 'off' && e.target.closest('.sp-mm-ans-body .xt-keyword.cloze, .sp-d-sent-drawer .xt-keyword.cloze, #paper-content:not(.pol-scope) .kw-red, #paper-content:not(.pol-scope) .cloze, #paper-content:not(.pol-scope) .stream-kw')) {
           return;
         }
         const clickedTimedSent = e.target.closest('[data-sent-idx], [data-sent-id], [data-linked-sent-idx], .t1-linked-sent, .recite-sent[data-start], .recite-sent-item[data-start], .recite-sentence[data-start], .tj-sent-span[data-start]');
@@ -4911,7 +4911,7 @@
         );
         if (!isRangePicking) {
           if (state.clozeMode === 'keyword' && (e.target.closest('.cloze') || e.target.closest('.kw-red') || e.target.closest('.stream-kw'))) return;
-          if (state.clozeMode === 'off' && e.target.closest('.sp-d-sent-drawer .xt-keyword.cloze, #paper-content:not(.pol-scope) .kw-red, #paper-content:not(.pol-scope) .cloze, #paper-content:not(.pol-scope) .stream-kw')) return;
+          if (state.clozeMode === 'off' && e.target.closest('.sp-mm-ans-body .xt-keyword.cloze, .sp-d-sent-drawer .xt-keyword.cloze, #paper-content:not(.pol-scope) .kw-red, #paper-content:not(.pol-scope) .cloze, #paper-content:not(.pol-scope) .stream-kw')) return;
           if (state.clozeMode === 'body') {
             const isAlreadyVisible = elItem.classList.contains('cloze-revealed') || elItem.classList.contains('active-spotlight');
             if (!isAlreadyVisible) {
@@ -6249,15 +6249,15 @@
       if (!isSameSet) {
         const isLoopMode = state.playMode === 'sentence';
         if (state.polSubMode === 'sprint5' && el.paperContent) {
-          el.paperContent.querySelectorAll('.sp-d-row.tts-auto-open').forEach(r => r.classList.remove('tts-auto-open'));
+          el.paperContent.querySelectorAll('.sp-d-card.tts-card-active').forEach(c => c.classList.remove('tts-card-active'));
         }
         if (el.paperContent && el.paperContent.classList.contains('t1-outline-only')) {
           el.paperContent.querySelectorAll('.exam-section-card.t1-tts-open').forEach(c => c.classList.remove('t1-tts-open'));
         }
         newSpotlightEls.forEach(node => {
           if (state.polSubMode === 'sprint5') {
-            const spRow = node.closest('.sp-d-row');
-            if (spRow) spRow.classList.add('tts-auto-open');
+            const spCard = node.closest('.sp-d-card');
+            if (spCard) spCard.classList.add('tts-card-active');
           }
           if (el.paperContent && el.paperContent.classList.contains('t1-outline-only')) {
             const secCard = node.closest('.exam-section-card');
@@ -9665,7 +9665,7 @@
   // ==========================================
   // PWA 自动热更新与版本检视服务
   // ==========================================
-  const APP_BUILD_ID = '3.5.28';
+  const APP_BUILD_ID = '3.5.29';
   let latestUpdatePayload = null;
 
   function showToast(msg, duration = 2500, actionOpt = null) {
@@ -11632,6 +11632,58 @@
     notifyPaperRendered();
   }
 
+  function openSprintMindmapLightbox(imgSrc, titleText) {
+    let overlay = document.getElementById('spMindmapLightbox');
+    if (!overlay) {
+      overlay = document.createElement('div');
+      overlay.id = 'spMindmapLightbox';
+      overlay.className = 'sp-mm-lightbox';
+      overlay.innerHTML = `
+        <div class="sp-mm-lb-bar">
+          <span class="sp-mm-lb-title"></span>
+          <div class="sp-mm-lb-tools">
+            <button type="button" class="sp-mm-lb-zoom is-active" data-zoom="1">1x</button>
+            <button type="button" class="sp-mm-lb-zoom" data-zoom="1.6">1.6x</button>
+            <button type="button" class="sp-mm-lb-zoom" data-zoom="2.2">2.2x</button>
+            <button type="button" class="sp-mm-lb-close" aria-label="关闭大图">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="sp-mm-lb-canvas">
+          <img class="sp-mm-lb-img" alt="苏一原版思维导图" />
+        </div>
+      `;
+      document.body.appendChild(overlay);
+      overlay.querySelector('.sp-mm-lb-close').addEventListener('click', () => overlay.classList.remove('open'));
+      overlay.querySelector('.sp-mm-lb-canvas').addEventListener('click', (e) => {
+        if (e.target === e.currentTarget) overlay.classList.remove('open');
+      });
+      overlay.querySelectorAll('.sp-mm-lb-zoom').forEach(zBtn => {
+        zBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const z = parseFloat(zBtn.dataset.zoom || '1');
+          overlay.querySelectorAll('.sp-mm-lb-zoom').forEach(b => b.classList.toggle('is-active', b === zBtn));
+          const lbImg = overlay.querySelector('.sp-mm-lb-img');
+          if (lbImg) {
+            lbImg.style.width = z === 1 ? '100%' : `${Math.round(z * 100)}%`;
+            lbImg.style.maxWidth = z === 1 ? '100%' : 'none';
+          }
+        });
+      });
+    }
+    const lbTitle = overlay.querySelector('.sp-mm-lb-title');
+    const lbImg = overlay.querySelector('.sp-mm-lb-img');
+    if (lbTitle) lbTitle.textContent = titleText || '苏一原版助记小图图';
+    if (lbImg) {
+      lbImg.src = imgSrc;
+      lbImg.style.width = '100%';
+      lbImg.style.maxWidth = '100%';
+    }
+    overlay.querySelectorAll('.sp-mm-lb-zoom').forEach(b => b.classList.toggle('is-active', b.dataset.zoom === '1'));
+    overlay.classList.add('open');
+  }
+
   function renderPolSprint5Pages(modItem, autoPlay = false, restoreTime = false) {
     resetAudioTrackPlayback(autoPlay);
     resetAudioProgressUI();
@@ -11643,22 +11695,23 @@
     const isMastered = getMasteryStatus(modItem.id) === 'mastered';
     const CHEV_SVG = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>`;
     const PLAY_SVG = `<svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.6-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></svg>`;
+    const ZOOM_SVG = `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>`;
     const CN_NUM = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];
-    const savedDualMode = (typeof localStorage !== 'undefined' && localStorage.getItem('sp_dual_view_mode') === 'full') ? 'full' : 'skeleton';
+    const savedAnsMode = (typeof localStorage !== 'undefined' && localStorage.getItem('sp_mindmap_ans_mode') === 'all') ? 'all' : 'map';
 
     const topBarHtml = `
       <div class="sp-top-header sp-d-top-header">
         <div>
           <div class="sp-track-title">
             <svg class="pol-btn-svg" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-            <span>冲刺大题轨 · 苏一肖四双层速背（${escapeHtml(modItem.module_id || '')} · ${points.length} 问）</span>
+            <span>冲刺大题轨 · 苏一肖四原版导图速背（${escapeHtml(modItem.module_id || '')} · ${points.length} 问）</span>
           </div>
-          <div class="sp-track-meta">${escapeHtml(modItem.cadence || modItem.subtitle || '')} · 默看骨架 · 点展整句 · 顺口听背</div>
+          <div class="sp-track-meta">${escapeHtml(modItem.cadence || modItem.subtitle || '')} · 原版导图点按放大 · 顺口原句听背</div>
         </div>
         <div class="sp-d-top-controls">
           <div class="sp-d-mode-seg" role="group" aria-label="视图模式切换">
-            <button type="button" class="sp-d-seg-btn ${savedDualMode === 'skeleton' ? 'is-active' : ''}" data-sp-view="skeleton">骨架</button>
-            <button type="button" class="sp-d-seg-btn ${savedDualMode === 'full' ? 'is-active' : ''}" data-sp-view="full">整句</button>
+            <button type="button" class="sp-d-seg-btn ${savedAnsMode === 'map' ? 'is-active' : ''}" data-sp-view="map">仅看导图</button>
+            <button type="button" class="sp-d-seg-btn ${savedAnsMode === 'all' ? 'is-active' : ''}" data-sp-view="all">导图+答案</button>
           </div>
           <button type="button" class="seal-btn ${isMastered ? 'sealed' : ''}" id="sealBtn_${modItem.id}">
             <span class="seal-mark">研毕</span>
@@ -11669,7 +11722,7 @@
 
     const allSentences = [];
     const cardsHtml = `
-      <div class="xt-day-points-grid sp-cards-grid sp-d-grid ${savedDualMode === 'full' ? 'view-full' : ''}" id="spCardsGrid">
+      <div class="xt-day-points-grid sp-cards-grid sp-d-grid ${savedAnsMode === 'all' ? 'view-full' : ''}" id="spCardsGrid">
         ${points.map((p, idx) => {
           const isStar = String(p.priority || '').includes('★');
           const hasLeadAudio = typeof p.lead_start === 'number' && typeof p.lead_end === 'number' && p.lead_end > p.lead_start;
@@ -11683,6 +11736,17 @@
               text: `${p.code || ''} ${p.title || ''}`.trim()
             });
           }
+
+          const mmImgs = Array.isArray(p.mindmap_imgs) ? p.mindmap_imgs : [];
+          const mmHtml = mmImgs.length > 0 ? `
+            <div class="sp-mm-stage">
+              ${mmImgs.map((src, mIdx) => `
+                <div class="sp-mm-frame" data-mm-src="${escapeHtml(src)}" data-mm-title="${escapeHtml(p.title || p.code || '')}" role="button" tabindex="0" title="点击全屏放大查看思维导图">
+                  <img class="sp-mm-img" src="${escapeHtml(src)}" alt="${escapeHtml(p.title || '苏一思维导图')} 导图${mmImgs.length > 1 ? ` ${mIdx + 1}` : ''}" loading="${idx < 2 ? 'eager' : 'lazy'}" decoding="async" />
+                  <span class="sp-mm-zoom-badge">${ZOOM_SVG}<span>点图放大</span></span>
+                </div>
+              `).join('')}
+            </div>` : '';
 
           const groups = Array.isArray(p.groups) ? p.groups : [];
           const groupsHtml = groups.map((g, gIdx) => {
@@ -11709,15 +11773,8 @@
               });
               const cueHtml = it.tag ? `<span class="sp-d-cue">${escapeHtml(it.tag)}</span>` : '';
               return `
-                <div class="sp-d-row recite-sent${it.is_note ? ' is-note' : ''}" data-sent-id="${escapeHtml(itId)}" data-start="${st}" data-end="${ed}">
-                  <div class="sp-d-skel-line" role="button" tabindex="0" aria-expanded="false">
-                    <div class="sp-d-skel-main">${cueHtml}<span class="sp-d-skel-text">${it.skeleton_html || ''}</span></div>
-                    <span class="sp-d-row-chev" aria-hidden="true">${CHEV_SVG}</span>
-                  </div>
-                  <div class="sp-d-sent-drawer">
-                    <div class="sp-d-sent-text">${cueHtml}${it.sentence_html || ''}</div>
-                    <button type="button" class="sp-d-sent-collapse" title="收起为骨架" aria-label="收起为骨架">${CHEV_SVG}</button>
-                  </div>
+                <div class="sp-d-row sp-mm-ans-row recite-sent${it.is_note ? ' is-note' : ''}" data-sent-id="${escapeHtml(itId)}" data-start="${st}" data-end="${ed}">
+                  <div class="sp-d-sent-text">${cueHtml}${it.sentence_html || ''}</div>
                 </div>`;
             }).join('');
 
@@ -11756,14 +11813,21 @@
                 ${titleTag}
                 ${p.priority ? `<span class="sp-priority-pill ${isStar ? 'is-star' : ''}">${escapeHtml(p.priority)}</span>` : ''}
                 <div class="sp-d-card-btns">
-                  <button type="button" class="sp-d-toggle-card-btn" title="切换本题全部整句展开/收起">整句</button>
+                  <button type="button" class="sp-d-toggle-card-btn" title="展开/收起完整考场参考答案">答案</button>
                   <button type="button" class="sp-d-q-play" title="从本题标题开始顺口原句听背">${PLAY_SVG}<span>听背</span></button>
                 </div>
               </div>
               ${promptBarHtml}
             </div>
-            <div class="xt-point-content sp-card-body sp-d-body">
-              ${groupsHtml}
+            ${mmHtml}
+            <div class="sp-mm-ans-wrap">
+              <button type="button" class="sp-mm-ans-toggle" aria-expanded="false">
+                <span>完整考场原句（点击展开 · 听背自动对照）</span>
+                <span class="sp-mm-ans-chev">${CHEV_SVG}</span>
+              </button>
+              <div class="xt-point-content sp-card-body sp-d-body sp-mm-ans-body">
+                ${groupsHtml}
+              </div>
             </div>
           </article>`;
         }).join('')}
@@ -11793,22 +11857,25 @@
     el.paperContent.querySelectorAll('.sp-d-seg-btn').forEach(btn => {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
-        const mode = btn.dataset.spView === 'full' ? 'full' : 'skeleton';
+        const mode = btn.dataset.spView === 'all' ? 'all' : 'map';
         el.paperContent.querySelectorAll('.sp-d-seg-btn').forEach(b => b.classList.toggle('is-active', b === btn));
-        if (gridEl) gridEl.classList.toggle('view-full', mode === 'full');
-        if (mode === 'skeleton') {
+        if (gridEl) gridEl.classList.toggle('view-full', mode === 'all');
+        if (mode === 'map') {
           el.paperContent.querySelectorAll('.sp-d-card.card-show-full').forEach(c => {
             c.classList.remove('card-show-full');
             const tb = c.querySelector('.sp-d-toggle-card-btn');
-            if (tb) tb.textContent = '整句';
-          });
-          el.paperContent.querySelectorAll('.sp-d-row.is-open').forEach(r => {
-            r.classList.remove('is-open');
-            const sl = r.querySelector('.sp-d-skel-line');
-            if (sl) sl.setAttribute('aria-expanded', 'false');
+            if (tb) { tb.textContent = '答案'; tb.classList.remove('is-active'); }
           });
         }
-        try { localStorage.setItem('sp_dual_view_mode', mode); } catch (_) {}
+        try { localStorage.setItem('sp_mindmap_ans_mode', mode); } catch (_) {}
+      });
+    });
+
+    el.paperContent.querySelectorAll('.sp-mm-frame').forEach(frame => {
+      frame.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const src = frame.dataset.mmSrc;
+        if (src) openSprintMindmapLightbox(src, frame.dataset.mmTitle || '');
       });
     });
 
@@ -11820,36 +11887,29 @@
       });
     });
 
+    const toggleCardAnswer = (card) => {
+      if (!card) return;
+      const isFull = card.classList.toggle('card-show-full');
+      const hdrBtn = card.querySelector('.sp-d-toggle-card-btn');
+      if (hdrBtn) {
+        hdrBtn.textContent = isFull ? '收起' : '答案';
+        hdrBtn.classList.toggle('is-active', isFull);
+      }
+      const barBtn = card.querySelector('.sp-mm-ans-toggle');
+      if (barBtn) barBtn.setAttribute('aria-expanded', isFull ? 'true' : 'false');
+    };
+
     el.paperContent.querySelectorAll('.sp-d-toggle-card-btn').forEach(btn => {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
-        const card = btn.closest('.sp-d-card');
-        if (!card) return;
-        const isFull = card.classList.toggle('card-show-full');
-        btn.textContent = isFull ? '收起' : '整句';
-        btn.classList.toggle('is-active', isFull);
+        toggleCardAnswer(btn.closest('.sp-d-card'));
       });
     });
 
-    el.paperContent.querySelectorAll('.sp-d-skel-line').forEach(line => {
-      line.addEventListener('click', (e) => {
-        if (state.clozeMode !== 'off' && e.target.closest('.xt-keyword.cloze')) return;
-        e.stopPropagation();
-        const row = line.closest('.sp-d-row');
-        if (!row) return;
-        row.classList.add('is-open');
-        line.setAttribute('aria-expanded', 'true');
-      });
-    });
-
-    el.paperContent.querySelectorAll('.sp-d-sent-collapse').forEach(btn => {
+    el.paperContent.querySelectorAll('.sp-mm-ans-toggle').forEach(btn => {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
-        const row = btn.closest('.sp-d-row');
-        if (!row) return;
-        row.classList.remove('is-open', 'tts-auto-open');
-        const line = row.querySelector('.sp-d-skel-line');
-        if (line) line.setAttribute('aria-expanded', 'false');
+        toggleCardAnswer(btn.closest('.sp-d-card'));
       });
     });
 
@@ -11866,7 +11926,7 @@
       });
     });
 
-    el.paperContent.querySelectorAll('.sp-d-sent-drawer .xt-keyword.cloze').forEach(kw => {
+    el.paperContent.querySelectorAll('.sp-mm-ans-body .xt-keyword.cloze').forEach(kw => {
       kw.addEventListener('click', (e) => {
         if (state.clozeMode !== 'off') return;
         e.stopPropagation();

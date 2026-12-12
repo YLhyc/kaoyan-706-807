@@ -112,6 +112,10 @@ polData.sprint5pages.forEach((mod, idx) => {
     assert(p.anlang_start >= prevCardEnd - 0.01, `${p.code} overlaps previous card`);
     assert(typeof p.lead_start === 'number' && typeof p.lead_end === 'number' && p.lead_end > p.lead_start, `${p.code} invalid lead ts`);
     prevCardEnd = p.anlang_end;
+    assert(Array.isArray(p.mindmap_imgs) && p.mindmap_imgs.length >= 1, `${p.code} missing original mindmap_imgs`);
+    p.mindmap_imgs.forEach((imgRel) => {
+      assert(fs.existsSync(path.join(REPO_DIR, imgRel)), `${p.code} missing mindmap image file: ${imgRel}`);
+    });
     assert(Array.isArray(p.groups) && p.groups.length > 0, `${p.code} missing dual-layer groups`);
 
     let prevTs = p.lead_end;
